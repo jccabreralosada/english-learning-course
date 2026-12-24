@@ -38,3 +38,18 @@ Short English–Spanish vocabulary tables grouped by situation.
 | the United States | Estados Unidos |
 
 Country names and weekday names are capitalized in English. Longer explanations are in [1A](../elementary/unit_01/lesson_a.md), [1B](../elementary/unit_01/lesson_b.md) and [1C](../elementary/unit_01/lesson_c.md).
+
+## At the hotel
+
+| English | Español |
+|---|---|
+| front desk / reception | recepción |
+| receptionist | recepcionista |
+| guest | huésped |
+| reservation / booking | reserva |
+| room key / key card | llave / tarjeta de acceso |
+| lift (UK) / elevator (US) | ascensor |
+| check-in | registro de entrada |
+| check-out | salida del hotel |
+
+See [Practical English 1](../elementary/unit_01/practical_english.md) for examples and practice.
