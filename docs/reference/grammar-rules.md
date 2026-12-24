@@ -44,3 +44,17 @@ Compact patterns for looking up a form. For explanations and practice, open the 
 | Origin question | Where + be + subject + from? | Where are you from? |
 
 **Learn the full concepts:** [1A — affirmative *be*](../elementary/unit_01/lesson_a.md) · [1B — questions and negatives](../elementary/unit_01/lesson_b.md) · [1C — possessive adjectives](../elementary/unit_01/lesson_c.md).
+
+## Singular and plural nouns
+
+| Pattern | Example |
+|---|---|
+| one countable thing: a/an + noun | a pen / an umbrella |
+| most plurals: noun + -s | books |
+| common endings -s/-sh/-ch/-x/-z: -es | boxes |
+| consonant + y: -ies | dictionaries |
+| some nouns: irregular plural | child → children |
+| singular/plural noun + be | The key is here. / The keys are here. |
+| place | in = inside; on = on a surface; under = below |
+
+See [Elementary 2A](../elementary/unit_02/lesson_a.md) for explanations and exceptions.
