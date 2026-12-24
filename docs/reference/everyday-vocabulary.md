@@ -268,3 +268,18 @@ Use *in winter*, *in the summer*. Weather is normally uncountable; *nice weather
 | small / medium / large | pequeño / mediano / grande |
 
 Use *some clothes*, *a pair of jeans*, *these trousers are*, *this pair is*. Size labels vary by brand and country. See [Practical English 3](../elementary/unit_05/practical_english.md).
+
+## Stories and lost property
+
+| English | Español |
+|---|---|
+| visitor | visitante |
+| shopkeeper | tendero/a |
+| stall | puesto de venta |
+| wallet | billetera / cartera |
+| missing | que no se encuentra |
+| relieved | aliviado/a |
+| suddenly | de repente |
+| finally | finalmente |
+
+See [Elementary 6A](../elementary/unit_06/lesson_a.md) for storytelling and original practice.

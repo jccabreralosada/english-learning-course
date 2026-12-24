@@ -846,6 +846,44 @@ levels:
     - music
     status: source_index_confirmed
     source_note: ''
+    lessons:
+    - id: elementary.unit_06.lesson_a
+      source_lesson: "6A"
+      title: "A North African story"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 6A; lesson begins on textbook page 46"
+        verified_against_user_image: true
+      grammar:
+      - {name: "object pronouns: me, you, him, etc.", origin: source_index_confirmed}
+      - {name: "subject/object/possessive contrast, objects after prepositions, pronoun reference and familiar verb phrases", origin: program_extension}
+      vocabulary:
+      - {name: "words in a story", origin: source_index_confirmed}
+      - {name: "story roles, events, feelings, sequencing and lost-and-found collocations", origin: program_extension}
+      source_pronunciation:
+      - {name: "vowel contrasts exemplified by my, sit and see", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_01.lesson_a","elementary.unit_01.lesson_c","elementary.unit_03.lesson_a","elementary.unit_03.lesson_c","elementary.unit_05.lesson_a","elementary.unit_05.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Distinguish subject, object and possessive forms; use object pronouns after verbs and prepositions and maintain clear references.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use natural story, lost-and-found and action collocations to connect people, places, events and feelings.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a coherent fictional narrative in the present using clear object-pronoun references, a problem and a conclusion.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify who acts, who receives the action and what object pronouns refer to in fresh spoken stories.", origin: program_extension}
+      - {skill: speaking, outcome: "Contribute to a changing fictional story, ask for clarification and negotiate returning an item with natural object pronouns.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible vowel contrasts exemplified by my, sit and see in meaningful phrases.", origin: program_extension}
+      writing_outcome: "Write an original connected fictional story in the present with distinct people and objects, clear pronoun reference and a plausible ending."
+      review_tags: ["object_pronouns","subject_object_contrast","pronoun_reference","story_vocabulary","vowel_contrasts"]
+      content_version: "0.1.0"
+      editorial_status: in_review
   - number: 7
     grammar:
     - 'past simple: be (was/were)'

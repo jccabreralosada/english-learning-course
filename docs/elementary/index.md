@@ -40,6 +40,10 @@ Start building sentences, asking simple questions and communicating in familiar 
 3. **[5C — A city for all seasons](unit_05/lesson_c.md)** — present simple versus continuous, weather, seasons and London place names.
 4. **[Practical English 3 — Buying clothes](unit_05/practical_english.md)** — shop requests, clothes, sizes, fit and prices.
 
+## Unit 6 — Stories, interests and everyday communication
+
+1. **[6A — A North African story](unit_06/lesson_a.md)** — object pronouns, story words and clear references.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

@@ -88,3 +88,14 @@ See [Elementary 5C](../elementary/unit_05/lesson_c.md).
 | very / too (size) | intensity / excess for a purpose | very big / too big to wear comfortably |
 
 See [Practical English 3](../elementary/unit_05/practical_english.md).
+
+## Subject, object and possession
+
+| Contrast | Examples |
+|---|---|
+| he / him / his | He calls me. I call him. His phone is here. |
+| she / her | She calls me. I call her. Her phone is here. |
+| they / them / their | They help us. We help them. Their bags are here. |
+| look for / find | I'm looking for my keys. I finally find them. |
+
+See [Elementary 6A](../elementary/unit_06/lesson_a.md).

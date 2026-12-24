@@ -69,3 +69,7 @@ Wear describes what someone has on; put on describes the act of getting dressed.
 | try on | probarse | Try on the jacket. / Try it on. |
 
 With a pronoun, place it between try and on. See [Practical English 3](../elementary/unit_05/practical_english.md).
+
+## Returning and finding things
+
+With separable verbs, an object pronoun goes between verb and particle: *pick it up*, *give it back*. With *look for*, keep the two words together: *look for it*. See [Elementary 6A](../elementary/unit_06/lesson_a.md).

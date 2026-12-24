@@ -124,3 +124,14 @@ See [Elementary 5C](../elementary/unit_05/lesson_c.md).
 | decline | No, thanks. I'll leave it for now. | No, gracias. La dejo por ahora. |
 
 See [Practical English 3](../elementary/unit_05/practical_english.md).
+
+## Clarify who or what
+
+| Expression | Function |
+|---|---|
+| Do you mean the visitor? | check the referent |
+| Can you give it back to me? | politely ask for an item |
+| Who is helping her? | ask who acts |
+| Is this your bag? | check ownership |
+
+See [Elementary 6A](../elementary/unit_06/lesson_a.md).

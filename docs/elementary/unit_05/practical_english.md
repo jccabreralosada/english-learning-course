@@ -473,6 +473,8 @@ Continue the dialogue with natural follow-ups instead of reading a fixed script.
 
 **Previous:** [5C — A city for all seasons](lesson_c.md).
 
+**Next:** [6A — A North African story](../unit_06/lesson_a.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Useful Expressions](../../reference/useful-expressions.md) · [Collocations](../../reference/collocations.md) · [Numbers & Dates](../../reference/numbers-dates.md).
 
 ---

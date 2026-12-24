@@ -122,3 +122,15 @@ See [Elementary 5C](../elementary/unit_05/lesson_c.md).
 | fit well | quedar bien de talla | The shoes fit well. |
 
 See [Practical English 3](../elementary/unit_05/practical_english.md).
+
+## Stories and lost-and-found situations
+
+| Phrase | Meaning |
+|---|---|
+| ask for help | pedir ayuda |
+| wait for someone | esperar a alguien |
+| give something back | devolver algo |
+| pick something up | recoger algo |
+| go back to a place | regresar a un lugar |
+
+See [Elementary 6A](../elementary/unit_06/lesson_a.md) for object placement and reference.

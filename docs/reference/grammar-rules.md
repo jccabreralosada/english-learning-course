@@ -218,3 +218,17 @@ Time clues help, but context decides. *I have a ticket* (possession) versus *I'm
 | can + base verb | Can I try it on? |
 
 Clothes is plural; say *some clothes*, *a pair of jeans*, *two pairs of jeans*. See [Practical English 3](../elementary/unit_05/practical_english.md).
+
+## Object pronouns
+
+| Subject | Object | Possessive + noun |
+|---|---|---|
+| I | me | my key |
+| you | you | your key |
+| he | him | his key |
+| she | her | her key |
+| it | it | its cover |
+| we | us | our keys |
+| they | them | their keys |
+
+Use the object after a verb or preposition: *She helps him. Talk to me. Give it to us.* Use the subject to determine verb agreement: *She helps them; they help her*. Keep pronoun reference clear; repeat a name if necessary. See [Elementary 6A](../elementary/unit_06/lesson_a.md).

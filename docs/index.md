@@ -26,6 +26,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue with Unit 5:** [Elementary 5A — A vote for me!](elementary/unit_05/lesson_a.md) — talk about abilities, opportunities and polite requests with can/can't. [5B — A quiet life?](elementary/unit_05/lesson_b.md) describes actions in progress and everyday sounds. [5C — A city for all seasons](elementary/unit_05/lesson_c.md) contrasts routines and current activities while describing weather and seasons. Practise real-world shop language in [Practical English 3 — Buying clothes](elementary/unit_05/practical_english.md).
 
+**Continue with Unit 6:** [Elementary 6A — A North African story](elementary/unit_06/lesson_a.md) — use object pronouns to connect people, things and events in a short story.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |
