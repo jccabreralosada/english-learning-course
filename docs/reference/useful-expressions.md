@@ -109,3 +109,18 @@ See [Elementary 5B](../elementary/unit_05/lesson_b.md).
 | clarify a place | Do you mean the station or the square? | ¿Te refieres a la estación o a la plaza? |
 
 See [Elementary 5C](../elementary/unit_05/lesson_c.md).
+
+## Clothes shop
+
+| Situation | English | Español |
+|---|---|---|
+| ask for an item | I'm looking for a jacket. | Busco una chaqueta. |
+| ask about size | Do you have it in medium? | ¿La tienes en talla mediana? |
+| try clothes | Can I try it on? | ¿Me la puedo probar? |
+| ask for fitting room | Where are the fitting rooms? | ¿Dónde están los probadores? |
+| check fit | It fits well. / They're too tight. | Me queda bien. / Me quedan muy ajustados. |
+| price | How much is it? / How much are they? | ¿Cuánto cuesta? / ¿Cuánto cuestan? |
+| choose | I'll take it, please. | Me la llevo, por favor. |
+| decline | No, thanks. I'll leave it for now. | No, gracias. La dejo por ahora. |
+
+See [Practical English 3](../elementary/unit_05/practical_english.md).

@@ -61,3 +61,11 @@ Turn down reduces volume, while turn off stops a device. See [Elementary 5B](../
 | warm up | entrar en calor | Let's go inside and warm up. |
 
 Wear describes what someone has on; put on describes the act of getting dressed. See [Elementary 5C](../elementary/unit_05/lesson_c.md).
+
+## Trying clothes
+
+| Phrase | Español | Example |
+|---|---|---|
+| try on | probarse | Try on the jacket. / Try it on. |
+
+With a pronoun, place it between try and on. See [Practical English 3](../elementary/unit_05/practical_english.md).

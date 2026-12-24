@@ -8,6 +8,7 @@ The English Learning Program tutor must retrieve the approved main revision at t
    For elementary.unit_04.revise_and_check, use [elementary_unit_04_revise_and_check_protocol.md](elementary_unit_04_revise_and_check_protocol.md).
    Elementary 4A, 4B and 4C use [elementary_unit_04_tutor_protocol.md](elementary_unit_04_tutor_protocol.md), exact sections elementary.unit_04.lesson_a, elementary.unit_04.lesson_b and elementary.unit_04.lesson_c.
    Elementary 5A, 5B and 5C use [elementary_unit_05_tutor_protocol.md](elementary_unit_05_tutor_protocol.md), exact sections elementary.unit_05.lesson_a, elementary.unit_05.lesson_b and elementary.unit_05.lesson_c.
+   For elementary.unit_05.practical_english, use [elementary_unit_05_practical_english_protocol.md](elementary_unit_05_practical_english_protocol.md).
 4. Find the exact second-level heading matching the identifier; use only that section until the next second-level heading. Combine it with the public page and general pedagogical guidelines. If the file or heading is missing or inaccessible, disclose the limitation and use only verified public learning objectives. Do not fabricate assessments or evidence.
 5. This is a documented read-only interface, not a guarantee of automatic configuration of the separate ChatGPT project. Private assessment rubrics and progress remain separate.
 

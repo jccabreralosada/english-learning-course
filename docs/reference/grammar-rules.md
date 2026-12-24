@@ -206,3 +206,15 @@ Be agrees with the subject. Use no do/does in these continuous questions/negativ
 | current weather action | it + be + verb-ing | It's raining. |
 
 Time clues help, but context decides. *I have a ticket* (possession) versus *I'm having lunch* (activity). See [Elementary 5C](../elementary/unit_05/lesson_c.md).
+
+## Shopping: plural clothes and question patterns
+
+| Pattern | Example |
+|---|---|
+| plural garment | These trousers are too long. |
+| singular pair | This pair of trousers is too long. |
+| price with be | How much is it? / How much are they? |
+| price with cost | How much does it cost? / How much do they cost? |
+| can + base verb | Can I try it on? |
+
+Clothes is plural; say *some clothes*, *a pair of jeans*, *two pairs of jeans*. See [Practical English 3](../elementary/unit_05/practical_english.md).

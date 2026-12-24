@@ -106,8 +106,19 @@ See [Elementary 5B](../elementary/unit_05/lesson_b.md).
 | wear a coat | llevar puesto un abrigo | She's wearing a coat. |
 | get wet | mojarse | Don't get wet. |
 | stay indoors | quedarse dentro | Let's stay indoors. |
-| go for a walk | salir a caminar | We go for a walk on Sundays. |
 | catch a bus | tomar un autobús | He's catching a bus now. |
 | meet at the station | encontrarse en la estación | Let's meet at the station. |
 
 See [Elementary 5C](../elementary/unit_05/lesson_c.md).
+
+## Clothes shopping
+
+| Combination | Español | Example |
+|---|---|---|
+| a pair of jeans | unos jeans | This pair of jeans fits well. |
+| in medium | en talla mediana | Do you have it in medium? |
+| the right size | la talla correcta | This is the right size. |
+| out of stock | agotado | The blue one is out of stock. |
+| fit well | quedar bien de talla | The shoes fit well. |
+
+See [Practical English 3](../elementary/unit_05/practical_english.md).

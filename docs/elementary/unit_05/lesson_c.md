@@ -454,6 +454,8 @@ Continue with natural follow-up questions, not a fixed script. The tutor may slo
 
 **Previous:** [5B — A quiet life?](lesson_b.md).
 
+**Next:** [Practical English 3 — Buying clothes](practical_english.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Collocations](../../reference/collocations.md) · [Useful Expressions](../../reference/useful-expressions.md).
 
 ---

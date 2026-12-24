@@ -78,3 +78,13 @@ See [Elementary 5B](../elementary/unit_05/lesson_b.md) and the hear/listen to di
 | weather / season | atmospheric conditions vs part of the year | It's warm. / It's spring. |
 
 See [Elementary 5C](../elementary/unit_05/lesson_c.md).
+
+## Clothes and fit
+
+| Pair | Distinction | Example |
+|---|---|---|
+| clothes / clothing / cloth | plural garments / uncountable category / material | some clothes; warm clothing; a piece of cloth |
+| fit / suit / match | size / appearance on someone / items coordinated | It fits me. / Blue suits you. / The belt matches the shoes. |
+| very / too (size) | intensity / excess for a purpose | very big / too big to wear comfortably |
+
+See [Practical English 3](../elementary/unit_05/practical_english.md).

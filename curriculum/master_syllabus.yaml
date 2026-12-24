@@ -700,8 +700,29 @@ levels:
     - noise
     - weather and seasons
     status: source_index_confirmed
-    source_note: "Direct original contents page 2 review on 2026-12-24. Unit 5A page 38: can/can't, verb phrases (e.g. buy a newspaper), sentence stress. Unit 5B page 40: present continuous (be + verb + -ing), noise verbs and verb phrases, final ng sound. Unit 5C page 42: present simple versus present continuous, weather and seasons, and pronunciation of places in London. Companion activity to be authored sequentially."
+    source_note: "Direct original contents page 2 review on 2026-12-24. Unit 5A page 38: can/can't, verb phrases (e.g. buy a newspaper), sentence stress. Unit 5B page 40: present continuous (be + verb + -ing), noise verbs and verb phrases, final ng sound. Unit 5C page 42: present simple versus present continuous, weather and seasons, and pronunciation of places in London. Practical English Episode 3 page 44: buying clothes, clothes vocabulary. Original independent activity and tutor protocol."
     lesson_mapping_status: original_index_confirmed
+    source_followup:
+      type: practical_english
+      episode: 3
+      page: 44
+      topic: "buying clothes"
+      vocabulary: "clothes"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Practical English Episode 3 after Unit 5, textbook page 44; buying clothes and clothes vocabulary"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_05.practical_english
+      prerequisites: ["elementary.unit_02.lesson_a", "elementary.unit_02.lesson_b", "elementary.unit_03.lesson_c", "elementary.unit_05.lesson_a", "elementary.unit_05.lesson_b", "elementary.unit_05.lesson_c"]
+      path: docs/elementary/unit_05/practical_english.md
+      tutor_protocol: governance/elementary_unit_05_practical_english_protocol.md
+      editorial_status: in_review
+      content_version: "0.1.0"
     lessons:
     - id: elementary.unit_05.lesson_a
       source_lesson: "5A"

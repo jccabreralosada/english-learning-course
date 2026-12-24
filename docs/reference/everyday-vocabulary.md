@@ -248,3 +248,23 @@ See [Elementary 5B](../elementary/unit_05/lesson_b.md).
 | rainy season / dry season | temporada de lluvias / temporada seca |
 
 Use *in winter*, *in the summer*. Weather is normally uncountable; *nice weather*, not *a nice weather*. See [Elementary 5C](../elementary/unit_05/lesson_c.md).
+
+## Clothes and sizes
+
+| English | Español |
+|---|---|
+| shirt / T-shirt / blouse | camisa / camiseta / blusa |
+| jumper (UK) / sweater | suéter |
+| coat / jacket | abrigo / chaqueta |
+| dress / skirt | vestido / falda |
+| trousers (UK) / pants (US) | pantalones |
+| jeans / shorts | jeans / pantalones cortos |
+| trainers (UK) / sneakers (US) | zapatillas deportivas |
+| boots / socks | botas / calcetines |
+| hat / cap / belt | sombrero / gorra / cinturón |
+| sleeves / pockets | mangas / bolsillos |
+| plain / striped | liso / a rayas |
+| tight / loose | ajustado / holgado |
+| small / medium / large | pequeño / mediano / grande |
+
+Use *some clothes*, *a pair of jeans*, *these trousers are*, *this pair is*. Size labels vary by brand and country. See [Practical English 3](../elementary/unit_05/practical_english.md).

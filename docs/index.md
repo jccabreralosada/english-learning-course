@@ -24,7 +24,7 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue with Unit 4:** [Elementary 4A — Family photos](elementary/unit_04/lesson_a.md) — describe relationships and ask who an object belongs to. Then [4B — From morning to night](elementary/unit_04/lesson_b.md) helps you describe routines and arrange times and places. [4C — Blue Zones](elementary/unit_04/lesson_c.md) adds frequency adverbs and expressions, months and recurring events. Consolidate everyday life, family and schedules in [Revise and Check 3–4](elementary/unit_04/revise_and_check.md).
 
-**Continue with Unit 5:** [Elementary 5A — A vote for me!](elementary/unit_05/lesson_a.md) — talk about abilities, opportunities and polite requests with can/can't. [5B — A quiet life?](elementary/unit_05/lesson_b.md) describes actions in progress and everyday sounds. [5C — A city for all seasons](elementary/unit_05/lesson_c.md) contrasts routines and current activities while describing weather and seasons.
+**Continue with Unit 5:** [Elementary 5A — A vote for me!](elementary/unit_05/lesson_a.md) — talk about abilities, opportunities and polite requests with can/can't. [5B — A quiet life?](elementary/unit_05/lesson_b.md) describes actions in progress and everyday sounds. [5C — A city for all seasons](elementary/unit_05/lesson_c.md) contrasts routines and current activities while describing weather and seasons. Practise real-world shop language in [Practical English 3 — Buying clothes](elementary/unit_05/practical_english.md).
 
 ## Six connected skills
 
