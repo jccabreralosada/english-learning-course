@@ -19,6 +19,10 @@ Start building sentences, asking simple questions and communicating in familiar 
 3. **[2C — Slow down!](unit_02/lesson_c.md)** — instructions, shared suggestions and feelings.
 4. **[Revise and Check 1–2](unit_02/revise_and_check.md)** — cumulative self-study and oral consolidation.
 
+## Unit 3 — Everyday life
+
+1. **[3A — Britain: the good and the bad](unit_03/lesson_a.md)** — present simple affirmative and negative, everyday verb phrases and third-person endings.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

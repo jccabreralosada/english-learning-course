@@ -220,6 +220,8 @@ Ask the tutor to use new situations, not the printed answers. Keep the conversat
 
 **Previous:** [2C — Instructions and feelings](lesson_c.md).
 
+**Next:** [3A — Everyday routines and preferences](../unit_03/lesson_a.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [English Quick Reference](../../reference/index.md).
 
 ---

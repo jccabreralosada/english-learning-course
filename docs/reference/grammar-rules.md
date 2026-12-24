@@ -82,3 +82,15 @@ With ordinary adjectives, **quite** often means fairly in British English; its s
 | describe feelings | subject + be + adjective | I'm thirsty. |
 
 Use **please** and a suitable tone for polite instructions. See [Elementary 2C](../elementary/unit_02/lesson_c.md) for meaning and practice.
+
+## Present simple statements (most verbs)
+
+| Subject | Affirmative | Negative |
+|---|---|---|
+| I / you / we / they | I work. | I don't work. |
+| he / she / it | She works. | She doesn't work. |
+| he / she / it (irregular) | He has a car. | He doesn't have a car. |
+
+Use the present simple for habits, repeated activities, general facts and preferences. Common third-person forms: read → reads; watch → watches; study → studies; play → plays; go → goes; do → does; have → has. Use the **base verb** after don't/doesn't. Be is different: *She isn't tired*, not *She doesn't be tired*.
+
+See [Elementary 3A](../elementary/unit_03/lesson_a.md) for meaning, spelling and practice.

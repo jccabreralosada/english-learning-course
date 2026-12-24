@@ -20,6 +20,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue:** [Elementary 2A — Are you tidy or untidy?](elementary/unit_02/lesson_a.md) — singular and plural nouns, everyday objects and locations; then [Elementary 2B — Made in America](elementary/unit_02/lesson_b.md) — descriptions, colours and degree modifiers; and [Elementary 2C — Slow down!](elementary/unit_02/lesson_c.md) — instructions, suggestions and feelings. Finish with [Revise and Check 1–2](elementary/unit_02/revise_and_check.md).
 
+**Next:** [Elementary 3A — Britain: the good and the bad](elementary/unit_03/lesson_a.md) — describe habits, preferences and everyday facts.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

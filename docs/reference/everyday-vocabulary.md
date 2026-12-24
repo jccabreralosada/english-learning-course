@@ -83,3 +83,18 @@ See [Elementary 2B](../elementary/unit_02/lesson_b.md) for descriptions and natu
 | hot / cold | con calor / con frío |
 
 Use **be**: *I'm hungry* (tengo hambre); *I'm cold* (tengo frío). See [Elementary 2C](../elementary/unit_02/lesson_c.md).
+
+## Everyday activities
+
+| English | Español |
+|---|---|
+| have breakfast / lunch | desayunar / almorzar |
+| cook dinner | preparar la cena |
+| take the bus | tomar el autobús |
+| go to work / class | ir al trabajo / a clase |
+| work from home | trabajar desde casa |
+| do the shopping | hacer las compras |
+| listen to music | escuchar música |
+| meet friends | quedar con amigos |
+
+See [Elementary 3A](../elementary/unit_03/lesson_a.md) for phrases in context and present simple practice.
