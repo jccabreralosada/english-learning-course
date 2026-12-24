@@ -233,3 +233,18 @@ See [Elementary 5A](../elementary/unit_05/lesson_a.md) for describing abilities 
 | loud / quiet | fuerte (sonido) / tranquilo, silencioso |
 
 See [Elementary 5B](../elementary/unit_05/lesson_b.md).
+
+## Weather and seasons
+
+| English | Español |
+|---|---|
+| sunny / cloudy | soleado / nublado |
+| windy / foggy | ventoso / con niebla |
+| rainy / snowy | lluvioso / con nieve |
+| hot / warm / cool / cold | caluroso / cálido / fresco / frío |
+| wet / dry | mojado / seco |
+| spring / summer | primavera / verano |
+| autumn (fall, especially US) / winter | otoño / invierno |
+| rainy season / dry season | temporada de lluvias / temporada seca |
+
+Use *in winter*, *in the summer*. Weather is normally uncountable; *nice weather*, not *a nice weather*. See [Elementary 5C](../elementary/unit_05/lesson_c.md).

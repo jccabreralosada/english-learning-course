@@ -51,3 +51,13 @@ A noun object can follow the particle or come between verb and particle. Pronoun
 | pick up the phone | levantar/contestar el teléfono | She's picking up the phone. |
 
 Turn down reduces volume, while turn off stops a device. See [Elementary 5B](../elementary/unit_05/lesson_b.md).
+
+## Clothing and weather
+
+| Phrase | Español | Example |
+|---|---|---|
+| put on | ponerse | Put on your jacket. / Put it on. |
+| take off | quitarse | Take off your boots. / Take them off. |
+| warm up | entrar en calor | Let's go inside and warm up. |
+
+Wear describes what someone has on; put on describes the act of getting dressed. See [Elementary 5C](../elementary/unit_05/lesson_c.md).

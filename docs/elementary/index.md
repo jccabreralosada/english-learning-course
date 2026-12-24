@@ -37,6 +37,7 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 1. **[5A — A vote for me!](unit_05/lesson_a.md)** — can/can't, everyday verb phrases and sentence stress.
 2. **[5B — A quiet life?](unit_05/lesson_b.md)** — present continuous, everyday sounds and the final ng sound.
+3. **[5C — A city for all seasons](unit_05/lesson_c.md)** — present simple versus continuous, weather, seasons and London place names.
 
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 

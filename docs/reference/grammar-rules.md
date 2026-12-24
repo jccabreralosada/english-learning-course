@@ -190,3 +190,19 @@ Use the base verb without to or third-person s. Can does not take the auxiliary 
 | negative short answer | No, subject + negative be. | No, she isn't. |
 
 Be agrees with the subject. Use no do/does in these continuous questions/negatives. Common spelling: talk → talking, make → making, sit → sitting, lie → lying, fix → fixing, see → seeing. Ordinary states such as *know* usually take the simple form. See [Elementary 5B](../elementary/unit_05/lesson_b.md).
+
+## Present simple versus present continuous
+
+| Meaning | Pattern | Example |
+|---|---|---|
+| routine | subject + simple verb | She walks to class. |
+| negative routine | subject + don't/doesn't + base | She doesn't walk on Sundays. |
+| routine question | do/does + subject + base? | Does she walk every day? |
+| action now or temporary | subject + be + verb-ing | She's taking the bus today. |
+| negative current action | subject + be + not + verb-ing | She isn't walking now. |
+| current question | be + subject + verb-ing? | Is she walking now? |
+| ordinary state | present simple (normally) | I need a coat now. |
+| weather condition | it + be + adjective | It's cloudy. |
+| current weather action | it + be + verb-ing | It's raining. |
+
+Time clues help, but context decides. *I have a ticket* (possession) versus *I'm having lunch* (activity). See [Elementary 5C](../elementary/unit_05/lesson_c.md).

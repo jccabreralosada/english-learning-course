@@ -59,3 +59,31 @@ Source boundary: the supplied contents index confirms 5A can/can't, everyday ver
 Aim flexibly for at least five minutes of effective oral interaction, never a mandatory minimum or score. Keep the conversation evolving through spontaneous questions, new scene details, clarifications, practical requests and role reversal. Do not stop automatically after a fixed number of turns; respect a request to pause or stop. After several meaningful turns, batch two to four high-value corrections (e.g. missing be, agreement, -ing form, question order, natural sound/action phrase, or intelligible ng when supported by evidence). Separate genuine language errors, missing task information and optional naturalness. Invite meaningful reformulation and reuse in a newly changed scene. Adapt pace and complexity to comprehension. Never claim elapsed audio time, mastery or acoustic performance without evidence. Official assessment and private progress remain separate.
 
 Source boundary: the supplied contents index confirms 5B present continuous (be + verb + -ing), noise verbs and verb phrases, and the final ng sound. The fictional timeline and scene, spelling explanations, semantic contrasts, phrasal-verb spiral and activities are original program extensions.
+
+## elementary.unit_05.lesson_c
+
+### Listening — typical conditions and current changes
+
+- Outcome: identify habitual activities, current actions, temporary circumstances, state information, weather and a meeting place in new spoken messages.
+- Create a fictional visitor and a local friend, using new details rather than reading the public dialogue aloud. Start with two short statements about the same person's normal routine and what is happening now. Ask the learner to explain the difference and tell you which weather or transport detail changes the plan. Add a second voice/role with a different place, current activity or state (e.g. needs a dry place). Hide the transcript at first, and let clarification requests affect subsequent messages.
+- Vary simple/continuous time markers, and include an example where today or now occurs with a state verb. Elicit habitual versus live meaning instead of testing keyword recognition. Do not present fictional weather as a current forecast. Accept any valid interpretation of genuinely ambiguous input and clarify context.
+- Repeat → slow down → paraphrase → brief Spanish support → new example. Increase detail and speed according to comprehension. Do not treat transcript reading as verified listening evidence.
+
+### Speaking — a city visit and an evolving plan
+
+- Outcome: describe typical and current weather/activities, ask questions using both tense patterns, use appropriate state verbs, and negotiate a meeting.
+- Begin by asking about the usual weather and activities in an invented city (including rainy/dry seasons if appropriate). Then role-play contacting a visitor. Ask what is happening, what they usually do, what they need and why. Let the learner initiate questions, compare normal travel with today's journey, choose an appropriate clothing or transport option and propose a meeting place. Reverse roles. Introduce a change in weather, a closed location or a delayed bus; ask for clarification and a different plan.
+- Elicit a meaningful affirmative and negative contrast, do/does vs be inversion, contextually valid short answers, state vs activity use (need, have, think), weather it and clothing/action chunks. Reuse can, let's, because, frequency expressions and previously learned time/place prepositions naturally. Do not force a target tense when the learner's intended meaning supports a different valid form; clarify context instead.
+- Permit extended or creative responses and fictional locations. No personal address, location history, actual work schedule or private details required.
+
+### Pronunciation — intelligible place names
+
+- Outcome: recognize and produce intelligible familiar London place names during meeting arrangements, with attention to word grouping and meaningful stress.
+- Model fresh short instructions or meeting proposals containing Hyde Park, Tower Bridge, Trafalgar Square and Oxford Street, one or two at a time. Give the learner time to hear and repeat, then ask which place is meant, invite an actual clarification question and model a contrast if needed. Names may have different stress depending on phrase context and accent. Use slow natural speech, then more connected speech; do not insert mandatory IPA, invent geography claims or require one accent.
+- Use a contrast like meeting at Tower Bridge rather than another named location, then allow the learner to choose or correct a destination. Focus on recognizable syllables, natural grouping and intelligibility. Avoid treating recognition of a landmark as evidence of pronunciation ability. If acoustic evidence is unavailable or uncertain, model useful practice and disclose the limitation rather than diagnose sound accuracy from text.
+
+### Connected oral consolidation
+
+Aim flexibly for at least five minutes of effective oral interaction, never a pass/fail rule. Develop connected follow-ups about usual conditions, a live update, a new complication and a revised meeting; roles may change. Do not end because a fixed number of prompts is exhausted, and respect the learner's stop request. After several meaningful turns batch two to four high-value corrections (e.g. third-person agreement, auxiliary choice, missing be or weather it, state verb, natural collocation or evidence-supported stress). Acknowledge correct voluntary additions, distinguish errors from optional stylistic suggestions and missing task information, invite reformulation and reuse in a changed context. Never claim measured duration, acoustic performance or mastery without evidence. Official assessment and private progress remain separate.
+
+Source boundary: the supplied contents index confirms 5C present simple versus present continuous, weather and seasons, and pronunciation of places in London. The city diary, examples, expressions, chosen place names and all activities are original program extensions.

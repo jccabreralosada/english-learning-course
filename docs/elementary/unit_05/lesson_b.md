@@ -454,6 +454,8 @@ Ask the tutor for a sustained exchange with new spoken details rather than a fix
 
 **Previous:** [5A — A vote for me!](lesson_a.md).
 
+**Next:** [5C — A city for all seasons](lesson_c.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Phrasal Verbs](../../reference/phrasal-verbs.md) · [Useful Expressions](../../reference/useful-expressions.md).
 
 ---

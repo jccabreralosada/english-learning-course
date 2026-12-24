@@ -97,3 +97,17 @@ See [Elementary 5A](../elementary/unit_05/lesson_a.md).
 | speak quietly | hablar en voz baja | Can you speak quietly, please? |
 
 See [Elementary 5B](../elementary/unit_05/lesson_b.md).
+
+## Weather, travel and meeting
+
+| Combination | Español | Example |
+|---|---|---|
+| take an umbrella | llevar un paraguas | Take an umbrella today. |
+| wear a coat | llevar puesto un abrigo | She's wearing a coat. |
+| get wet | mojarse | Don't get wet. |
+| stay indoors | quedarse dentro | Let's stay indoors. |
+| go for a walk | salir a caminar | We go for a walk on Sundays. |
+| catch a bus | tomar un autobús | He's catching a bus now. |
+| meet at the station | encontrarse en la estación | Let's meet at the station. |
+
+See [Elementary 5C](../elementary/unit_05/lesson_c.md).

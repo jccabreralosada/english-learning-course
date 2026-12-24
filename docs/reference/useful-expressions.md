@@ -97,3 +97,15 @@ See [Elementary 5A](../elementary/unit_05/lesson_a.md).
 | Seek a quieter place | Is there a quieter place? | ¿Hay un lugar más tranquilo? |
 
 See [Elementary 5B](../elementary/unit_05/lesson_b.md).
+
+## Weather and changing a plan
+
+| Situation | English | Español |
+|---|---|---|
+| ask about weather | What's the weather like? | ¿Qué tiempo hace? |
+| ask about typical weather | What's the weather usually like in winter? | ¿Qué tiempo suele hacer en invierno? |
+| suggest a change | Let's go inside. | Entremos. |
+| explain a reason | I'm waiting inside because it's raining. | Estoy esperando dentro porque está lloviendo. |
+| clarify a place | Do you mean the station or the square? | ¿Te refieres a la estación o a la plaza? |
+
+See [Elementary 5C](../elementary/unit_05/lesson_c.md).

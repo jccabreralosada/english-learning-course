@@ -67,3 +67,14 @@ See [Elementary 5A](../elementary/unit_05/lesson_a.md).
 | quiet / quietly | describes a noun or state / describes how an action happens | a quiet room / speak quietly |
 
 See [Elementary 5B](../elementary/unit_05/lesson_b.md) and the hear/listen to distinction above.
+
+## Weather and actions
+
+| Pair | Distinction | Example |
+|---|---|---|
+| rainy / raining | adjective vs action in progress | It's a rainy day. / It's raining now. |
+| wear / put on | have on vs action of dressing | I'm wearing boots. / I'm putting them on. |
+| take / bring | movement from here vs toward a speaker or agreed destination | Take a coat when you leave. / Bring a coat to the picnic. |
+| weather / season | atmospheric conditions vs part of the year | It's warm. / It's spring. |
+
+See [Elementary 5C](../elementary/unit_05/lesson_c.md).
