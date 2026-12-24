@@ -267,6 +267,73 @@ def check_publication_consistency(syllabus, config, require_published=False):
     print(f"Checked {len(visible_pages)} published lesson metadata records and learner-visible pages")
 
 
+def check_supplementary_activities(syllabus, config, require_published=False):
+    """Validate registered supplementary activities separately from A/B/C lessons."""
+    candidates = []
+    for level in syllabus["levels"]:
+        for unit in level.get("units", []):
+            followup = unit.get("source_followup", {})
+            if followup.get("activity_id"):
+                candidates.append(followup)
+        candidates.extend(x for x in level.get("source_sections", []) if x.get("activity_id"))
+
+    def navigation(value):
+        if isinstance(value, str):
+            yield value
+        elif isinstance(value, list):
+            for child in value:
+                yield from navigation(child)
+        elif isinstance(value, dict):
+            for child in value.values():
+                yield from navigation(child)
+
+    nav = set(navigation(config.get("nav", [])))
+    ids, registered = set(), set()
+    for record in candidates:
+        aid = record["activity_id"]
+        if aid in ids:
+            fail(f"Duplicate activity ID: {aid}")
+        ids.add(aid)
+        if not re.fullmatch(r"[a-z_]+\.unit_[0-9]{2}\.(practical_english|colloquial_english|revise_and_check)", aid):
+            fail(f"Invalid supplementary activity ID: {aid}")
+        path = ROOT / record.get("path", "")
+        protocol = ROOT / record.get("tutor_protocol", "")
+        if DOCS.resolve() not in path.resolve().parents or not path.is_file():
+            fail(f"{aid}: supplementary page missing or outside docs")
+            continue
+        relative = path.relative_to(DOCS).as_posix()
+        registered.add(relative)
+        if relative not in nav:
+            fail(f"{aid}: supplementary page missing from navigation")
+        front, _ = frontmatter_and_body(path.read_text(encoding="utf-8"))
+        for key in ("activity_id", "content_version", "editorial_status"):
+            if not record.get(key) or front.get(key) != record[key]:
+                fail(f"{aid}: supplementary {key} differs from curriculum")
+        status = record.get("editorial_status")
+        if status not in {"in_review", "approved", "published"}:
+            fail(f"{aid}: invalid supplementary publication status")
+        if require_published and status != "published":
+            fail(f"{aid}: release requires published supplementary status")
+        if (ROOT / "governance").resolve() not in protocol.resolve().parents or not protocol.is_file():
+            fail(f"{aid}: supplementary tutor protocol missing")
+            continue
+        source = protocol.read_text(encoding="utf-8")
+        exact = re.findall(r"^## " + re.escape(aid) + r"$", source, re.M)
+        if len(exact) != 1:
+            fail(f"{aid}: exact protocol heading must occur once")
+        else:
+            section = source.split("## " + aid + "\n", 1)[1].split("\n## ", 1)[0]
+            for skill in ("Listening", "Speaking", "Pronunciation"):
+                if not re.search(r"^### " + skill + r"\b", section, re.M):
+                    fail(f"{aid}: supplementary tutor protocol missing {skill}")
+
+    for page in DOCS.rglob("*.md"):
+        front, _ = frontmatter_and_body(page.read_text(encoding="utf-8"))
+        if front.get("activity_id") and page.relative_to(DOCS).as_posix() not in registered:
+            fail(f"{page.relative_to(DOCS)}: unregistered supplementary activity")
+    print(f"Checked {len(candidates)} supplementary activity records")
+
+
 def check_docs():
     config = load_yaml(ROOT / "mkdocs.yml")
     if config.get("docs_dir") != "docs":
@@ -302,8 +369,9 @@ def check_docs():
             if not HTML_ALT.search(match.group(0)):
                 fail(f"{page.relative_to(ROOT)}: HTML image missing descriptive alt")
     require_published = os.environ.get("COURSE_RELEASE_GATE", "").lower() == "true"
-    check_publication_consistency(load_yaml(ROOT / "curriculum/master_syllabus.yaml"), config,
-                                  require_published=require_published)
+    syllabus = load_yaml(ROOT / "curriculum/master_syllabus.yaml")
+    check_publication_consistency(syllabus, config, require_published=require_published)
+    check_supplementary_activities(syllabus, config, require_published=require_published)
     print(f"Checked navigation and {len(pages)} Markdown documents")
 
 
