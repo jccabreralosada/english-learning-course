@@ -554,6 +554,25 @@ levels:
     status: source_index_confirmed
     source_note: "Direct original contents page 2 review on 2026-12-24. Unit 4A page 30: possessive 's, Whose, family, the son/mother vowel and the letter o. Unit 4B page 32: time (at, in, on) and place (at, in, to) prepositions, daily routine and linking. Unit 4C page 34: position of adverbs, expressions of frequency; months, adverbs and expressions of frequency; letter h."
     lesson_mapping_status: original_index_confirmed
+    source_followup:
+      type: revise_and_check
+      page: 36
+      coverage: "Units 3–4"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Revise and Check 3–4, textbook page 36; position and label only"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_04.revise_and_check
+      prerequisites: ["elementary.unit_03.lesson_a", "elementary.unit_03.lesson_b", "elementary.unit_03.lesson_c", "elementary.unit_04.lesson_a", "elementary.unit_04.lesson_b", "elementary.unit_04.lesson_c"]
+      path: docs/elementary/unit_04/revise_and_check.md
+      tutor_protocol: governance/elementary_unit_04_revise_and_check_protocol.md
+      editorial_status: in_review
+      content_version: "0.1.0"
     lessons:
     - id: elementary.unit_04.lesson_a
       source_lesson: "4A"

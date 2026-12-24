@@ -241,6 +241,27 @@ class TestCourseValidation(unittest.TestCase):
         finally:
             course.ERRORS[:] = old_errors
 
+    def test_release_gate_matches_every_registered_supplementary_activity(self):
+        syllabus = course.load_yaml(ROOT / "curriculum/master_syllabus.yaml")
+        config = course.load_yaml(ROOT / "mkdocs.yml")
+        records = []
+        for level in syllabus["levels"]:
+            records.extend(unit["source_followup"] for unit in level.get("units", [])
+                           if unit.get("source_followup", {}).get("activity_id"))
+            records.extend(record for record in level.get("source_sections", [])
+                           if record.get("activity_id"))
+        expected = sorted(
+            f"{record['activity_id']}: release requires published supplementary status"
+            for record in records if record["editorial_status"] != "published"
+        )
+        old_errors = list(course.ERRORS)
+        try:
+            course.ERRORS.clear()
+            course.check_supplementary_activities(syllabus, config, require_published=True)
+            self.assertEqual(sorted(course.ERRORS), expected)
+        finally:
+            course.ERRORS[:] = old_errors
+
     def test_supplementary_provenance_and_prerequisites_are_enforced(self):
         syllabus = course.load_yaml(ROOT / "curriculum/master_syllabus.yaml")
         config = course.load_yaml(ROOT / "mkdocs.yml")

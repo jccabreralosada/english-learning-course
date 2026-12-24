@@ -22,7 +22,7 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Next:** [Elementary 3A — Britain: the good and the bad](elementary/unit_03/lesson_a.md) — describe habits, preferences and everyday facts. Continue with [Elementary 3B — 9 to 5](elementary/unit_03/lesson_b.md) to ask questions about everyday life and talk about jobs; then [Elementary 3C — Love me, love my dog](elementary/unit_03/lesson_c.md) to form open questions and develop meaningful conversations. Practise these patterns in [Practical English 2 — At a café](elementary/unit_03/practical_english.md).
 
-**Continue with Unit 4:** [Elementary 4A — Family photos](elementary/unit_04/lesson_a.md) — describe relationships and ask who an object belongs to. Then [4B — From morning to night](elementary/unit_04/lesson_b.md) helps you describe routines and arrange times and places. [4C — Blue Zones](elementary/unit_04/lesson_c.md) adds frequency adverbs and expressions, months and recurring events.
+**Continue with Unit 4:** [Elementary 4A — Family photos](elementary/unit_04/lesson_a.md) — describe relationships and ask who an object belongs to. Then [4B — From morning to night](elementary/unit_04/lesson_b.md) helps you describe routines and arrange times and places. [4C — Blue Zones](elementary/unit_04/lesson_c.md) adds frequency adverbs and expressions, months and recurring events. Consolidate everyday life, family and schedules in [Revise and Check 3–4](elementary/unit_04/revise_and_check.md).
 
 ## Six connected skills
 

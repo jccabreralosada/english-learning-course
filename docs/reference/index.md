@@ -20,5 +20,5 @@ Find a word, verb form, rule or expression **without opening a full lesson**. Th
 !!! tip "Learning or looking up?"
     Use [Elementary lessons](../elementary/index.md) when you want explanations, exercises and Writing. Use this library when you only need to **check a form or meaning**. Some entries may belong to later levels; their presence here does **not** mean those lessons are available or mastered.
 
-**Current coverage:** Units 1–4, including *be*, pronouns and possession, numbers, objects, descriptions, instructions, present simple statements and questions, occupations, hotel and café situations, telling the time, family relationships, noun possessives, daily routines, time/place prepositions, frequency adverbs and expressions, and months. Entries expand progressively.
+**Current coverage:** Units 1–4, including *be*, pronouns and possession, numbers, objects, descriptions, instructions, present simple statements and questions, occupations, hotel and café situations, telling the time, family relationships, noun possessives, daily routines, time/place prepositions, frequency adverbs and expressions, and months. Entries expand progressively. For connected retrieval rather than lookup, use [Revise and Check 3–4](../elementary/unit_04/revise_and_check.md).
 

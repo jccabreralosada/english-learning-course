@@ -456,6 +456,8 @@ Ask the tutor for a sustained conversation about a fictional community schedule.
 
 **Previous:** [4B — From morning to night](lesson_b.md).
 
+**Next:** [Revise and Check 3–4](revise_and_check.md) — bring everyday routines, family, frequency and practical conversation together.
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Numbers & Dates](../../reference/numbers-dates.md) · [Useful Expressions](../../reference/useful-expressions.md).
 
 ---
