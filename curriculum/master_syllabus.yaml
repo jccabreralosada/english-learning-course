@@ -845,7 +845,27 @@ levels:
     - dates and ordinal numbers
     - music
     status: source_index_confirmed
-    source_note: ''
+    source_note: "Direct original contents page 2 review on 2026-12-24. Unit 6A page 46: object pronouns, words in a story, three vowel contrasts. Unit 6B page 48: like + verb-ing, dates, ordinal numbers, two th sounds and saying dates. Unit 6C page 50: revision be or do, music, y sound and giving opinions."
+    lesson_mapping_status: original_index_confirmed
+    source_followup:
+      type: revise_and_check
+      page: 52
+      coverage: "Units 5–6"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Revise and Check 5–6, textbook page 52; position and label only"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_06.revise_and_check
+      prerequisites: ["elementary.unit_05.lesson_a","elementary.unit_05.lesson_b","elementary.unit_05.lesson_c","elementary.unit_06.lesson_a","elementary.unit_06.lesson_b","elementary.unit_06.lesson_c"]
+      path: docs/elementary/unit_06/revise_and_check.md
+      tutor_protocol: governance/elementary_unit_06_revise_and_check_protocol.md
+      editorial_status: in_review
+      content_version: "0.1.0"
     lessons:
     - id: elementary.unit_06.lesson_a
       source_lesson: "6A"

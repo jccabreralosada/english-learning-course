@@ -48,6 +48,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 3. **[6C — Making music](unit_06/lesson_c.md)** — be or do, music vocabulary and giving opinions.
 
+4. **[Revise and Check 5–6](unit_06/revise_and_check.md)** — connected practice with present forms, preferences, object pronouns, dates and everyday conversation.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

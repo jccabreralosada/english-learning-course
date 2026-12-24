@@ -481,6 +481,8 @@ Continue with spontaneous conversation, varied roles and follow-up questions. As
 
 **Previous:** [6B — The third Friday in June](lesson_b.md).
 
+**Next:** [Revise and Check 5–6](revise_and_check.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Useful Expressions](../../reference/useful-expressions.md).
 
 ---
