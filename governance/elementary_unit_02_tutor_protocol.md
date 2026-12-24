@@ -24,3 +24,29 @@ Read this file via the course's public tutor protocol index using the exact less
 ### Connected oral consolidation
 
 Combine the listening, speaking and pronunciation tasks into a coherent room-search conversation, aiming flexibly for at least five minutes of effective oral interaction without a grading rule or mandatory minimum. Do not end automatically after a few answers; respect the learner's stop request. After several meaningful turns, batch two to four important corrections, distinguish optional style improvements, invite reformulation and reuse the corrected language in conversation. Adjust pace and complexity only as comprehension permits. Report evidence limitations honestly. All tasks here are formative; private progress and assessment rules remain separate.
+
+## elementary.unit_02.lesson_b
+
+### Listening — identify the described item
+
+- Outcome: identify an item from spoken colour, size, condition and intensity, and ask for clarification where needed.
+- Use a fictional lost-property desk. Tell the learner that three bags are available (describe each with different colours and sizes in a short oral exchange, without showing the text first). Ask the learner which bag is small, which is dark green, or which is really heavy. Do not reveal the answers before the learner tries.
+- Begin with a single short description. Progress to two linked descriptions, a contrast and a confirmation question. Vary nouns, use plural descriptions, and vary *very/really/quite* naturally without presenting them as an exact intensity scale. Repeat → slow down → paraphrase → concise Spanish support as necessary, then use a fresh item to check meaning.
+
+### Speaking — describe and identify belongings
+
+- Outcome: communicate descriptions in both adjective + noun and subject + be + adjective patterns, including negative or question forms of be.
+- Tutor: a shop assistant or lost-property clerk; learner: a customer. Ask what the item looks like, its colour, condition and size, and where it is. Elicit a description without supplying an exact target sentence. Introduce a second similar object, ask the learner to distinguish it from the first, and switch roles so the learner asks spontaneous questions.
+- Invite extensions: a pair of shoes, two notebooks, a fictional gift or an ideal desk. Accept valid alternative adjectives, adjective order in context, regional spellings and natural conversational fragments; prompt a complete sentence when needed to practise the target structure. Explain *Can I have a look?* and *try on* as useful chunks, not an assessment of untaught modal grammar.
+
+### Pronunciation — vowel quality and length
+
+- Outcome: distinguish selected meaningful vowel contrasts in familiar words and use them intelligibly in connected speech.
+- Start with the meaning contrast *ship/sheep* (a boat vs an animal) and *sit/seat* (an action vs a place to sit). Model both in short contexts and ask the learner which word they heard before asking for repetition. Add *full/fool* only if appropriate; explain the meaning and do not label the learner with either word.
+- Model *big* and *green* in natural descriptive phrases. Vowel contrasts can involve both quality and duration; do not ask learners simply to stretch every vowel. Use accessible descriptions of mouth position only when useful, no obligatory IPA, and accept intelligible accent variation. If audio or transcription is uncertain, report the limitation instead of diagnosing a pronunciation error.
+
+### Connected oral consolidation
+
+Aim flexibly for at least five minutes of effective interaction without treating time as an assessment criterion. Extend the shop or lost-property conversation with clarification, choice, comparison and role reversal. Do not stop automatically after a fixed number of exchanges. Respect the learner's decision to stop. After several meaningful turns, offer two to four high-value corrections (especially adjective order, be, number agreement and comprehensibility), distinguishing genuine errors from optional style. Invite reformulation, then continue the exchange and check whether the learner can reuse the corrected structure in a new context. Adapt speed and difficulty; make no claims about duration, mastery or acoustic evidence that you cannot verify. Formal assessment and private progress remain separate.
+
+Source boundary: the supplied contents index confirms adjectives, colours, degree modifiers and long/short vowel sounds. All examples, listening and speaking scenarios, oral contrasts and teaching sequence above are original program extensions.

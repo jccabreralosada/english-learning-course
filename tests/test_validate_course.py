@@ -175,6 +175,26 @@ class TestCourseValidation(unittest.TestCase):
                 self.assertIn(skill, section, f"{lesson_id} missing {skill}")
             self.assertGreater(len(section.strip()), 350)
 
+    def test_all_visible_main_lessons_resolve_to_exact_tutor_sections(self):
+        """Every materialized A/B/C page has a uniquely retrievable oral protocol."""
+        import re
+        for page in sorted((ROOT / "docs").rglob("lesson_*.md")):
+            front, _ = course.frontmatter_and_body(page.read_text(encoding="utf-8"))
+            lesson_id = front["lesson_id"]
+            level, unit, _ = lesson_id.split(".")
+            name = "unit_01_tutor_protocol.md" if (level, unit) == ("elementary", "unit_01") else f"{level}_{unit}_tutor_protocol.md"
+            path = ROOT / "governance" / name
+            with self.subTest(lesson_id=lesson_id):
+                self.assertTrue(path.is_file(), f"Missing protocol: {path.name}")
+                protocol = path.read_text(encoding="utf-8")
+                marker = r"^## " + re.escape(lesson_id) + r"$"
+                matches = list(re.finditer(marker, protocol, re.M))
+                self.assertEqual(len(matches), 1, f"Expected one exact heading for {lesson_id}")
+                section = re.split(r"^## ", protocol[matches[0].end():], maxsplit=1, flags=re.M)[0]
+                for skill in ("Listening", "Speaking", "Pronunciation"):
+                    self.assertRegex(section, r"(?m)^### " + skill + r"\b")
+                self.assertGreater(len(section.strip()), 350)
+
     def test_supplementary_activity_metadata_and_protocol(self):
         syllabus = course.load_yaml(ROOT / "curriculum/master_syllabus.yaml")
         config = course.load_yaml(ROOT / "mkdocs.yml")
@@ -201,3 +221,4 @@ class TestCourseValidation(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

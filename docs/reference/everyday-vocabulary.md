@@ -53,3 +53,20 @@ Country names and weekday names are capitalized in English. Longer explanations 
 | check-out | salida del hotel |
 
 See [Practical English 1](../elementary/unit_01/practical_english.md) for examples and practice.
+
+## Colours and descriptions
+
+| English | Español |
+|---|---|
+| black / white | negro / blanco |
+| red / blue / green | rojo / azul / verde |
+| yellow / orange / pink | amarillo / naranja / rosado |
+| purple / brown / grey (gray) | morado / marrón / gris |
+| light blue / dark green | azul claro / verde oscuro |
+| big / small | grande / pequeño |
+| clean / dirty | limpio / sucio |
+| cheap / expensive | barato / caro |
+| heavy / light | pesado / ligero |
+| quiet / noisy | silencioso / ruidoso |
+
+See [Elementary 2B](../elementary/unit_02/lesson_b.md) for descriptions and natural combinations.

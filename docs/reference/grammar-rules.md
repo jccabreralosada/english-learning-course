@@ -58,3 +58,15 @@ Compact patterns for looking up a form. For explanations and practice, open the 
 | place | in = inside; on = on a surface; under = below |
 
 See [Elementary 2A](../elementary/unit_02/lesson_a.md) for explanations and exceptions.
+
+## Descriptive adjectives
+
+| Pattern | Example |
+|---|---|
+| adjective before noun | a blue bag |
+| subject + be + adjective | The bag is blue. |
+| adjective unchanged with plural | two blue bags |
+| article chosen by next sound | an old bag / a new umbrella |
+| degree modifier + adjective | very cold / really useful / quite small |
+
+With ordinary adjectives, **quite** often means fairly in British English; its strength varies in context. See [Elementary 2B](../elementary/unit_02/lesson_b.md) for usage, exceptions and examples.

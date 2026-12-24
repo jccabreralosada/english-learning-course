@@ -290,6 +290,44 @@ levels:
       review_tags: ["singular_plural_nouns", "classroom_objects", "in_on_under", "plural_endings"]
       content_version: "0.1.0"
       editorial_status: in_review
+    - id: elementary.unit_02.lesson_b
+      source_lesson: "2B"
+      title: "Made in America"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 2B; lesson begins on textbook page 16"
+        verified_against_user_image: true
+      grammar:
+      - {name: "adjectives", origin: source_index_confirmed}
+      - {name: "adjective position, invariability and article choice in context", origin: program_extension}
+      vocabulary:
+      - {name: "colours", origin: source_index_confirmed}
+      - {name: "adjectives", origin: source_index_confirmed}
+      - {name: "modifiers: very, really, quite", origin: source_index_confirmed}
+      source_pronunciation:
+      - {name: "long and short vowel sounds", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_02.lesson_a"]
+      skills: ["grammar", "vocabulary", "writing", "listening", "speaking", "pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Use adjectives before nouns and after be, maintaining adjective form with singular and plural nouns.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Describe familiar objects using colours, common adjective combinations and suitable degree modifiers.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write an original description that helps a reader identify two objects.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify an item from spoken descriptions of colour, size, condition and intensity.", origin: program_extension}
+      - {skill: speaking, outcome: "Describe and distinguish objects in a shop or lost-property conversation.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Communicate meaningful vowel contrasts intelligibly in short descriptive utterances.", origin: program_extension}
+      writing_outcome: "Write a clear original lost-property description of two fictional objects using adjectives, colours and a degree modifier."
+      review_tags: ["adjectives", "adjective_position", "colours", "degree_modifiers", "vowel_contrasts"]
+      content_version: "0.1.0"
+      editorial_status: in_review
   - number: 3
     grammar:
     - present simple affirmative/negative

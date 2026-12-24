@@ -15,7 +15,9 @@ Start building sentences, asking simple questions and communicating in familiar 
 ## Unit 2 — Objects, descriptions and instructions
 
 1. **[2A — Are you tidy or untidy?](unit_02/lesson_a.md)** — singular and plural nouns, familiar objects, and positions with *in/on/under*.
+2. **[2B — Made in America](unit_02/lesson_b.md)** — adjectives, colours, and *very/really/quite*.
 
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.
+

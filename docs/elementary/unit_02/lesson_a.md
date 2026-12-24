@@ -299,8 +299,11 @@ The tutor uses new examples and gives targeted feedback. This is ungraded practi
 | singular/plural be | is / are | The bag is here. / The bags are here. |
 | location | in / on / under | My keys are in my bag. |
 
+**Next:** [2B — Adjectives, colours and descriptions](lesson_b.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Practical English 1](../unit_01/practical_english.md) · [English Quick Reference](../../reference/index.md).
 
 ---
 
 The topic sequence follows the supplied contents index of *English File Elementary, Fourth Edition*. All explanations, examples and practice are original. The A1 learning orientation is provisional, not certification.
+

@@ -12,8 +12,9 @@ The program follows a verified topic sequence from **Elementary** to **Advanced 
 | [Advanced](../advanced/index.md) | Explore more demanding language choices and communication |
 | [Advanced Plus](../advanced_plus/index.md) | Extend nuance, independence and complex communication |
 
-**Available lessons:** [Elementary 1A](../elementary/unit_01/lesson_a.md), [1B](../elementary/unit_01/lesson_b.md) [1C](../elementary/unit_01/lesson_c.md) and [Practical English 1](../elementary/unit_01/practical_english.md). Continue with [Elementary 2A](../elementary/unit_02/lesson_a.md). The other levels currently offer introductions, not complete study lessons.
+**Available lessons:** [Elementary 1A](../elementary/unit_01/lesson_a.md), [1B](../elementary/unit_01/lesson_b.md), [1C](../elementary/unit_01/lesson_c.md) and [Practical English 1](../elementary/unit_01/practical_english.md). Continue with [Elementary 2A](../elementary/unit_02/lesson_a.md) and [2B](../elementary/unit_02/lesson_b.md). The other levels currently offer introductions, not complete study lessons.
 
 Grammar, Vocabulary, Writing, Listening, Speaking and Pronunciation matter equally. This site provides self-study material and reference; the interactive tutor handles guided oral practice, assessments and private learning progress.
 
 Need to check a form quickly? Open [English Quick Reference](../reference/index.md).
+
