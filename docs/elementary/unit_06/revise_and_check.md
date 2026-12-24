@@ -4,7 +4,7 @@ activity_id: elementary.unit_06.revise_and_check
 level: elementary
 unit: 6
 content_version: 0.1.0
-editorial_status: in_review
+editorial_status: published
 source_origin: source_index_confirmed
 prerequisites:
   - elementary.unit_05.lesson_a

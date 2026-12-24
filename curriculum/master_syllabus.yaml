@@ -571,7 +571,7 @@ levels:
       prerequisites: ["elementary.unit_03.lesson_a", "elementary.unit_03.lesson_b", "elementary.unit_03.lesson_c", "elementary.unit_04.lesson_a", "elementary.unit_04.lesson_b", "elementary.unit_04.lesson_c"]
       path: docs/elementary/unit_04/revise_and_check.md
       tutor_protocol: governance/elementary_unit_04_revise_and_check_protocol.md
-      editorial_status: in_review
+      editorial_status: published
       content_version: "0.1.0"
     lessons:
     - id: elementary.unit_04.lesson_a
@@ -612,7 +612,7 @@ levels:
       writing_outcome: "Write a coherent fictional family or lost-property message and identify relationships and ownership through singular and plural possessives."
       review_tags: ["possessive_s","whose","possessive_adjectives","family_relationships","letter_o_vowels"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_04.lesson_b
       source_lesson: "4B"
       title: "From morning to night"
@@ -650,7 +650,7 @@ levels:
       writing_outcome: "Write a coherent fictional weekday or other everyday routine using natural time/place prepositions, verb phrases and connectors."
       review_tags: ["time_prepositions","place_prepositions","movement_to","daily_routine","connected_speech_linking"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_04.lesson_c
       source_lesson: "4C"
       title: "Blue Zones"
@@ -689,7 +689,7 @@ levels:
       writing_outcome: "Write an original fictional routine and calendar message using frequency adverbs and expressions, a state with be, a month and a How often exchange."
       review_tags: ["frequency_adverbs","frequency_expressions","how_often","months","letter_h"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
   - number: 5
     grammar:
     - can / can’t
@@ -721,7 +721,7 @@ levels:
       prerequisites: ["elementary.unit_02.lesson_a", "elementary.unit_02.lesson_b", "elementary.unit_03.lesson_c", "elementary.unit_05.lesson_a", "elementary.unit_05.lesson_b", "elementary.unit_05.lesson_c"]
       path: docs/elementary/unit_05/practical_english.md
       tutor_protocol: governance/elementary_unit_05_practical_english_protocol.md
-      editorial_status: in_review
+      editorial_status: published
       content_version: "0.1.0"
     lessons:
     - id: elementary.unit_05.lesson_a
@@ -760,7 +760,7 @@ levels:
       writing_outcome: "Write an original fictional offer of help using can/can't, skill collocations, an availability phrase, meaningful questions and a coherent response."
       review_tags: ["can_cant","modal_ability","modal_permission","modal_requests","verb_phrases","sentence_stress"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_05.lesson_b
       source_lesson: "5B"
       title: "A quiet life?"
@@ -797,7 +797,7 @@ levels:
       writing_outcome: "Write a coherent fictional live update using present continuous forms, action and sound phrases, a question, and a polite request and reply."
       review_tags: ["present_continuous","be_ing","ing_spelling","noise_and_sound","action_verbs","ng_sound"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_05.lesson_c
       source_lesson: "5C"
       title: "A city for all seasons"
@@ -834,7 +834,7 @@ levels:
       writing_outcome: "Write an original message and reply contrasting usual seasonal activities with a current situation, weather conditions and a plausible meeting suggestion."
       review_tags: ["present_simple_vs_continuous","time_context","state_verbs","weather","seasons","london_place_names"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
   - number: 6
     grammar:
     - object pronouns
@@ -864,7 +864,7 @@ levels:
       prerequisites: ["elementary.unit_05.lesson_a","elementary.unit_05.lesson_b","elementary.unit_05.lesson_c","elementary.unit_06.lesson_a","elementary.unit_06.lesson_b","elementary.unit_06.lesson_c"]
       path: docs/elementary/unit_06/revise_and_check.md
       tutor_protocol: governance/elementary_unit_06_revise_and_check_protocol.md
-      editorial_status: in_review
+      editorial_status: published
       content_version: "0.1.0"
     lessons:
     - id: elementary.unit_06.lesson_a
@@ -903,7 +903,7 @@ levels:
       writing_outcome: "Write an original connected fictional story in the present with distinct people and objects, clear pronoun reference and a plausible ending."
       review_tags: ["object_pronouns","subject_object_contrast","pronoun_reference","story_vocabulary","vowel_contrasts"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_06.lesson_b
       source_lesson: "6B"
       title: "The third Friday in June"
@@ -940,7 +940,7 @@ levels:
       writing_outcome: "Write an original fictional event invitation and response using activity preferences, a clear date and time, and a reason or alternative."
       review_tags: ["like_verb_ing","preferences","ing_spelling_review","ordinal_numbers","calendar_dates","th_sound_contrast"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_06.lesson_c
       source_lesson: "6C"
       title: "Making music"
@@ -977,7 +977,7 @@ levels:
       writing_outcome: "Write an original fictional hobby-group notice and exchange with accurate question structures, preferences, opinions and a plausible decision."
       review_tags: ["be_or_do","present_simple_review","present_continuous_review","music_vocabulary","preferences_and_opinions","y_sound"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
   - number: 7
     grammar:
     - 'past simple: be (was/were)'
