@@ -200,3 +200,20 @@ See [Elementary 4B](../elementary/unit_04/lesson_b.md) for an original timetable
 | every week | todas las semanas |
 
 See [Elementary 4C](../elementary/unit_04/lesson_c.md) and [months](numbers-dates.md#months).
+
+## Skills and practical tasks
+
+| English | Español |
+|---|---|
+| ride a bike | montar en bicicleta |
+| drive a car | conducir un coche/carro |
+| swim | nadar |
+| play chess | jugar al ajedrez |
+| play the guitar | tocar la guitarra |
+| take photos | hacer/tomar fotos |
+| make a poster | hacer un cartel |
+| carry a box | llevar/cargar una caja |
+| help a visitor | ayudar a un visitante |
+| use a computer | usar un ordenador/computador |
+
+See [Elementary 5A](../elementary/unit_05/lesson_a.md) for describing abilities and practical possibilities.

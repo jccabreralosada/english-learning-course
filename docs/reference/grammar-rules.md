@@ -163,3 +163,17 @@ Ordinary plurals (books) do not take an apostrophe. A noun possessive can descri
 | every + singular time word | every Monday |
 
 *Sometimes* can also come at the beginning or end. *Not always* and *never* have different meanings. General frequency adverbs do not correspond to exact percentages. See [Elementary 4C](../elementary/unit_04/lesson_c.md).
+
+## Can and can't
+
+| Purpose | Pattern | Example |
+|---|---|---|
+| ability / possibility | subject + can + base verb | She can drive. |
+| negative | subject + can't/cannot + base verb | She can't come today. |
+| yes/no question | Can + subject + base verb? | Can she drive? |
+| open question | question word + can + subject + base verb? | Where can we meet? |
+| subject question | Who + can + base verb? | Who can help? |
+| short answers | Yes, subject + can. / No, subject + can't. | Yes, I can. |
+| permission / request | Can I/you + base verb? | Can I sit here? |
+
+Use the base verb without to or third-person s. Can does not take the auxiliary do/does in these questions or negatives (but do can be the main verb: What can you do?). Context distinguishes ability, availability, permission and requests. See [Elementary 5A](../elementary/unit_05/lesson_a.md).

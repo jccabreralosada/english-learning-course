@@ -71,3 +71,17 @@ See [Elementary 4B](../elementary/unit_04/lesson_b.md).
 | make time for reading | sacar tiempo para leer | I usually make time for reading. |
 
 See [Elementary 4C](../elementary/unit_04/lesson_c.md).
+
+## Skills and practical help
+
+| Combination | Español | Example |
+|---|---|---|
+| speak a language | hablar un idioma | I can speak Italian. |
+| draw a picture | dibujar | She can draw a picture. |
+| send a message | enviar un mensaje | Can you send a message? |
+| answer a question | responder una pregunta | He can answer the question. |
+| give directions | dar indicaciones | She can give directions. |
+| help with a task | ayudar con una tarea | Can you help with the posters? |
+| buy a newspaper | comprar un periódico | You can buy a newspaper here. |
+
+See [Elementary 5A](../elementary/unit_05/lesson_a.md).

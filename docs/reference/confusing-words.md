@@ -45,3 +45,14 @@ See [Elementary 4A](../elementary/unit_04/lesson_a.md).
 | look after / look for | take care of / try to find | Look after the garden. / Look for a book. |
 
 See [Elementary 4C](../elementary/unit_04/lesson_c.md).
+
+## Abilities and common actions
+
+| Pair | Difference | Examples |
+|---|---|---|
+| can / know | ability or possibility + base verb / know information | I can swim. / I know the answer. |
+| ride / drive | travel on a bike or as a passenger / control a car | ride a bike / drive a car |
+| hear / listen to | receive a sound / intentionally pay attention | I can hear music. / I listen to music. |
+| speak / say | use a language / express particular words | speak English / say hello |
+
+See [Elementary 5A](../elementary/unit_05/lesson_a.md).

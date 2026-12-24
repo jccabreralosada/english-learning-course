@@ -71,3 +71,17 @@ See [Elementary 4B](../elementary/unit_04/lesson_b.md).
 | Recurring annual event | Every September. | Cada septiembre. |
 
 See [Elementary 4C](../elementary/unit_04/lesson_c.md).
+
+## Abilities and requests
+
+| Situation | English | Español |
+|---|---|---|
+| Ask about ability | What can you do? | ¿Qué sabes/puedes hacer? |
+| Offer help | Can I help you? | ¿Puedo ayudarte? |
+| Ask for permission | Can I sit here? | ¿Puedo sentarme aquí? |
+| Request | Can you help me, please? | ¿Puedes ayudarme, por favor? |
+| Accept | Sure. / Of course. | Claro. / Por supuesto. |
+| Decline politely | Sorry, I can't right now. | Lo siento, no puedo ahora mismo. |
+| Suggest an option | We can meet at six. | Podemos quedar a las seis. |
+
+See [Elementary 5A](../elementary/unit_05/lesson_a.md).

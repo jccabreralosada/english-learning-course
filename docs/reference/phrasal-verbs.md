@@ -34,3 +34,11 @@ Compare **look after** (care for) and **look for** (search for). Keep the two-wo
 | get on well with (UK) / get along well with | llevarse bien con | I get on well with my cousin. |
 
 See [Elementary 4A](../elementary/unit_04/lesson_a.md) for context and the contrast with *look after*.
+
+## Forms and practical tasks
+
+| Expression | Español | Example |
+|---|---|---|
+| fill in / fill out (a form) | rellenar/completar un formulario | Can you fill in this form? |
+
+A noun object can follow the particle or come between verb and particle. Pronouns go between: *fill it in / fill it out*. See [Elementary 5A](../elementary/unit_05/lesson_a.md) for this contrast with turn on/off and look for/after.

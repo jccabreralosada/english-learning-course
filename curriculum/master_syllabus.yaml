@@ -700,7 +700,46 @@ levels:
     - noise
     - weather and seasons
     status: source_index_confirmed
-    source_note: ''
+    source_note: "Direct original contents page 2 review on 2026-12-24. Unit 5A page 38: can/can't, verb phrases (e.g. buy a newspaper), sentence stress. Further lesson records are created sequentially."
+    lesson_mapping_status: original_index_confirmed
+    lessons:
+    - id: elementary.unit_05.lesson_a
+      source_lesson: "5A"
+      title: "A vote for me!"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 5A; lesson begins on textbook page 38"
+        verified_against_user_image: true
+      grammar:
+      - {name: "can / can't", origin: source_index_confirmed}
+      - {name: "ability, availability, permission, requests and modal vs ordinary verb contrast", origin: program_extension}
+      vocabulary:
+      - {name: "verb phrases", origin: source_index_confirmed}
+      - {name: "skill and practical task collocations, phrasal-verb spiral", origin: program_extension}
+      source_pronunciation:
+      - {name: "sentence stress", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_02.lesson_c","elementary.unit_03.lesson_a","elementary.unit_03.lesson_c","elementary.unit_04.lesson_b","elementary.unit_04.lesson_c"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Form can/can't with base verbs, direct modal questions and short answers; distinguish ability, possibility, permission and common requests.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use natural everyday skill and practical task verb phrases, including reviewed phrasal verbs, in familiar original situations.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a coherent fictional message describing skills, limitations and availability, with relevant questions and a response.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify fresh spoken abilities and limitations, and distinguish availability, permission and requests in context.", origin: program_extension}
+      - {skill: speaking, outcome: "Describe skills and limitations, ask and answer can questions, and negotiate a fictional changing plan using natural requests.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize weak and strong can and meaningful sentence stress in positive and negative statements and questions, and communicate intelligibly.", origin: program_extension}
+      writing_outcome: "Write an original fictional offer of help using can/can't, skill collocations, an availability phrase, meaningful questions and a coherent response."
+      review_tags: ["can_cant","modal_ability","modal_permission","modal_requests","verb_phrases","sentence_stress"]
+      content_version: "0.1.0"
+      editorial_status: in_review
   - number: 6
     grammar:
     - object pronouns

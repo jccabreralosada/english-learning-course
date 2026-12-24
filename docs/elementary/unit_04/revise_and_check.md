@@ -391,6 +391,8 @@ Try a new example from each pattern you found difficult tomorrow or the next tim
 
 **Previous:** [4C — Blue Zones](lesson_c.md).
 
+**Next:** [5A — A vote for me!](../unit_05/lesson_a.md) — describe abilities and make requests.
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Numbers & Dates](../../reference/numbers-dates.md) · [Useful Expressions](../../reference/useful-expressions.md).
 
 ---

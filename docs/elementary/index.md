@@ -33,6 +33,10 @@ Start building sentences, asking simple questions and communicating in familiar 
 3. **[4C — Blue Zones](unit_04/lesson_c.md)** — frequency adverbs and expressions, months and recurring events.
 4. **[Revise and Check 3–4](unit_04/revise_and_check.md)** — connected grammar, vocabulary, Writing and oral consolidation.
 
+## Unit 5 — Skills and everyday situations
+
+1. **[5A — A vote for me!](unit_05/lesson_a.md)** — can/can't, everyday verb phrases and sentence stress.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.
