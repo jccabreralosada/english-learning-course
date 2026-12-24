@@ -519,6 +519,8 @@ Ask your tutor to develop a sustained two-way exchange with fresh information an
 
 **Previous:** [4A — Family relationships](lesson_a.md).
 
+**Next:** [4C — Blue Zones](lesson_c.md) — say how often activities happen.
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Phrasal Verbs](../../reference/phrasal-verbs.md) · [Collocations](../../reference/collocations.md).
 
 ---

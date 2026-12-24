@@ -552,7 +552,7 @@ levels:
     - months
     - frequency expressions
     status: source_index_confirmed
-    source_note: "Direct original contents page 2 review on 2026-12-24. Unit 4A page 30: possessive 's, Whose, family, the son/mother vowel and the letter o. Unit 4B page 32: time (at, in, on) and place (at, in, to) prepositions, daily routine and linking. Further records are created sequentially."
+    source_note: "Direct original contents page 2 review on 2026-12-24. Unit 4A page 30: possessive 's, Whose, family, the son/mother vowel and the letter o. Unit 4B page 32: time (at, in, on) and place (at, in, to) prepositions, daily routine and linking. Unit 4C page 34: position of adverbs, expressions of frequency; months, adverbs and expressions of frequency; letter h."
     lesson_mapping_status: original_index_confirmed
     lessons:
     - id: elementary.unit_04.lesson_a
@@ -630,6 +630,45 @@ levels:
       - {skill: pronunciation, outcome: "Recognize familiar words in connected speech and link words intelligibly while preserving key details.", origin: program_extension}
       writing_outcome: "Write a coherent fictional weekday or other everyday routine using natural time/place prepositions, verb phrases and connectors."
       review_tags: ["time_prepositions","place_prepositions","movement_to","daily_routine","connected_speech_linking"]
+      content_version: "0.1.0"
+      editorial_status: in_review
+    - id: elementary.unit_04.lesson_c
+      source_lesson: "4C"
+      title: "Blue Zones"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 4C; lesson begins on textbook page 34"
+        verified_against_user_image: true
+      grammar:
+      - {name: "position of adverbs", origin: source_index_confirmed}
+      - {name: "expressions of frequency", origin: source_index_confirmed}
+      - {name: "how often questions, negation and flexible adverb placement", origin: program_extension}
+      vocabulary:
+      - {name: "months", origin: source_index_confirmed}
+      - {name: "adverbs and expressions of frequency", origin: source_index_confirmed}
+      - {name: "community events, calendar phrases and recurring activity collocations", origin: program_extension}
+      source_pronunciation:
+      - {name: "the letter h", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_01.lesson_b","elementary.unit_03.lesson_a","elementary.unit_03.lesson_c","elementary.unit_04.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Use common frequency adverbs in neutral positions with ordinary verbs and be; form How often questions and exact frequency expressions.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Recognize, spell and use month names, recurring calendar phrases and everyday activity collocations.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a coherent fictional routine and calendar message distinguishing recurring and particular events.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Retrieve frequency, month, person and activity from new spoken routine and calendar messages.", origin: program_extension}
+      - {skill: speaking, outcome: "Discuss fictional routines, ask frequency questions and negotiate a changing event schedule through connected conversation.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible initial h in familiar words and recognize selected silent-h words in context.", origin: program_extension}
+      writing_outcome: "Write an original fictional routine and calendar message using frequency adverbs and expressions, a state with be, a month and a How often exchange."
+      review_tags: ["frequency_adverbs","frequency_expressions","how_often","months","letter_h"]
       content_version: "0.1.0"
       editorial_status: in_review
   - number: 5

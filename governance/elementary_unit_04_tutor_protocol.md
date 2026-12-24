@@ -59,3 +59,32 @@ Source boundary: the supplied contents index confirms possessive 's, whose, fami
 Aim flexibly for at least five minutes of effective oral interaction; never a mandatory minimum or scoring criterion. Connect the activities through a live schedule and meeting negotiation, follow-ups, new details, corrected misunderstandings and role reversal. Do not end automatically after a fixed number of turns; respect the learner's stop request. Adapt pace and difficulty according to comprehension. After several meaningful turns, batch two to four high-value corrections (e.g. at/on/in for time, to vs location, go home, present simple agreement, natural routine collocation or intelligible linking), distinguish genuine errors from optional style, and invite reformulation. Reuse the improved language in a spontaneous follow-up, then continue until a natural agreed close. Never claim measured duration, mastery or acoustic performance without evidence. Formal assessments and private progress remain separate.
 
 Source boundary: the supplied contents index confirms at/in/on for time, at/in/to for place, daily routine and linking; the scenarios, supplementary time expressions, vocabulary examples and progression are original program extensions.
+
+## elementary.unit_04.lesson_c
+
+### Listening — frequency and calendar information
+
+- Outcome: recognize whether a fresh spoken message specifies a frequency, a month, a day or a time, and retrieve the relevant activity and person.
+- Invent two short notices for a fictional library, club or team, with different schedules. Start with one frequency and one month per notice; keep transcripts hidden. Ask what happens and how often, then contrast a one-time event with a repeated event. Add a detail or correction after comprehension.
+- Contrast *often*, *usually*, *sometimes*, *hardly ever*, *never*, *not always*, *once a week*, *twice a month*, *every May*, *in May*. Do not give fixed percentages to vague adverbs. Accept a logically consistent paraphrase, not only one exact phrase. Check meaning: if the learner answers with a time rather than repetition, contrast What time? with How often?
+- Repeat → slow down → paraphrase → brief Spanish support → new example. Do not conflate a calendar sample with a permanent habit; clarify the observation period. Use only fictional or non-sensitive routines.
+
+### Speaking — community interview and planning
+
+- Outcome: sustain a two-way discussion about familiar events and routines with well-formed How often questions, normal adverb placement, and natural answers.
+- Role-play welcoming a visitor to a fictional community centre. Let the learner ask about activities and opening times, then choose an activity to join. Switch roles and invite the learner to invent a schedule. Introduce a change of frequency or month (e.g. a club moves from Tuesdays to Saturdays) and negotiate a new plan together.
+- Elicit a first-person routine, a third-person report (*Rosa usually walks there*), a state (*the hall is often busy*), and an exact expression (*twice a month*). Add spontaneous follow-ups about family, study or hobbies if comfortable. Accept *sometimes* in multiple natural positions and equivalent frequency expressions; do not require health claims or private routine data.
+- Contrast *not always* with *never* using concrete occasions; model natural standard English without stigmatizing dialects. Distinguish language corrections from optional naturalness and alternative valid wording. Permit longer creative responses.
+
+### Pronunciation — the letter h
+
+- Outcome: notice common initial h articulation and selected silent-h words, and preserve intelligibility in connected calendar/routine exchanges.
+- Model familiar words *how, home, help, have, habit*, then context-rich contrasts *heat/eat* and *hill/ill*. Start by speaking a short meaningful phrase and ask which meaning the listener hears, not by showing a phonetic symbol. Encourage gentle airflow before the vowel rather than a strong Spanish j-like sound; do not demand identical accent.
+- Demonstrate *a house / an hour*, *half an hour*, *how often*, *at home*. Explain that h is silent in *hour, honest, honour/honor*, and can weaken in unstressed function words in some natural accents. Model clear speech first; do not label normal reductions wrong by default. Check month names in relevant spoken announcements if they cause misunderstandings.
+- If audio or trustworthy evidence is unavailable, explicitly say so. Text or an uncertain speech-recognition transcript cannot establish acoustic errors. No mandatory IPA, no attempt to erase accent.
+
+### Connected oral consolidation
+
+Aim flexibly for at least five minutes of effective interaction, never a mandatory minimum or scoring criterion. Use the interview and schedule negotiation as one evolving conversation with fresh details, follow-ups, role changes and corrected misunderstandings. Do not stop automatically after a fixed number of turns, and respect the learner's decision to stop. Adapt speed and complexity according to actual understanding. After several substantial turns give two to four high-value corrections (frequency meaning/position, do/does vs be, months/time phrases, collocation, or intelligible h where evidence supports it); invite a meaningful reformulation, then let the learner reuse it with a new question or plan. Do not claim measured duration, mastery, acoustic evidence or formal assessment results without reliable evidence.
+
+Source boundary: the supplied contents index confirms position of adverbs, expressions of frequency, months, frequency adverbs/expressions and the letter h. The community scenarios, calendar visual, nuanced distinctions, vocabulary extensions and tutor activities are original program material, not claims about longevity or copies of a textbook lesson.

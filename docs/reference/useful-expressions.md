@@ -59,3 +59,15 @@ See [Practical English 2](../elementary/unit_03/practical_english.md) for more p
 | Clarify | At six in the evening? | ¿A las seis de la tarde? |
 
 See [Elementary 4B](../elementary/unit_04/lesson_b.md).
+
+## Frequency and recurrence
+
+| Situation | English | Español |
+|---|---|---|
+| Ask frequency | How often do you go there? | ¿Con qué frecuencia vas allá? |
+| Exact frequency | Twice a month. | Dos veces al mes. |
+| Repeating weekday | Every Friday. | Todos los viernes. |
+| General frequency | I hardly ever go there. | Casi nunca voy allá. |
+| Recurring annual event | Every September. | Cada septiembre. |
+
+See [Elementary 4C](../elementary/unit_04/lesson_c.md).

@@ -34,3 +34,14 @@ See [Elementary 3B](../elementary/unit_03/lesson_b.md) for context and practice.
 | child / children | singular / irregular plural | one child / two children |
 
 See [Elementary 4A](../elementary/unit_04/lesson_a.md).
+
+## Frequency and time
+
+| Pair | Difference | Examples |
+|---|---|---|
+| how often / what time | repetition / clock time | Twice a week. / At seven. |
+| every day / everyday | frequency phrase / adjective | I read every day. / Everyday English. |
+| not always / never | not on every occasion / on no relevant occasion | I don't always walk. / I never drive. |
+| look after / look for | take care of / try to find | Look after the garden. / Look for a book. |
+
+See [Elementary 4C](../elementary/unit_04/lesson_c.md).

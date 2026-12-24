@@ -184,3 +184,19 @@ See [Elementary 4A](../elementary/unit_04/lesson_a.md) for relationships from di
 | go to bed / fall asleep | irse a la cama / quedarse dormido/a |
 
 See [Elementary 4B](../elementary/unit_04/lesson_b.md) for an original timetable, examples and practice.
+
+## General frequency
+
+| English | Español |
+|---|---|
+| always | siempre |
+| usually | normalmente |
+| often | a menudo |
+| sometimes | a veces |
+| hardly ever | casi nunca |
+| never | nunca |
+| once / twice | una vez / dos veces |
+| three times | tres veces |
+| every week | todas las semanas |
+
+See [Elementary 4C](../elementary/unit_04/lesson_c.md) and [months](numbers-dates.md#months).

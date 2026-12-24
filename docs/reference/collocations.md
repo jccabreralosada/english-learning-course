@@ -59,3 +59,15 @@ See [Elementary 4A](../elementary/unit_04/lesson_a.md).
 | fall asleep | quedarse dormido/a | She falls asleep at eleven. |
 
 See [Elementary 4B](../elementary/unit_04/lesson_b.md).
+
+## Recurring activities
+
+| Combination | Español | Example |
+|---|---|---|
+| go for a walk | salir a caminar | I often go for a walk. |
+| spend time with family | pasar tiempo con la familia | We usually spend time with family. |
+| keep in touch | mantener el contacto | We keep in touch by phone. |
+| have a chat | conversar | They sometimes have a chat. |
+| make time for reading | sacar tiempo para leer | I usually make time for reading. |
+
+See [Elementary 4C](../elementary/unit_04/lesson_c.md).

@@ -148,3 +148,18 @@ Ordinary plurals (books) do not take an apostrophe. A noun possessive can descri
 | travel mode | by bus; by train; by car |
 
 *At the weekend* (UK) and *on the weekend* (US) are natural alternatives. See [Elementary 4B](../elementary/unit_04/lesson_b.md) for contrasts and exceptions.
+
+## Frequency adverbs and expressions
+
+| Pattern | Example |
+|---|---|
+| subject + frequency adverb + ordinary verb | She usually walks. |
+| subject + be + frequency adverb | She is usually free. |
+| negative meaning with never | She never drives. |
+| do/does + subject + adverb + base verb? | Does she often walk? |
+| How often + do/does + subject + base verb? | How often do you meet? |
+| How often + be + subject...? | How often is the room busy? |
+| once/twice/three times a period | twice a month |
+| every + singular time word | every Monday |
+
+*Sometimes* can also come at the beginning or end. *Not always* and *never* have different meanings. General frequency adverbs do not correspond to exact percentages. See [Elementary 4C](../elementary/unit_04/lesson_c.md).

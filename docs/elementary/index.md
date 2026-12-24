@@ -30,6 +30,7 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 1. **[4A — Family photos](unit_04/lesson_a.md)** — family relationships, possessive nouns and whose questions.
 2. **[4B — From morning to night](unit_04/lesson_b.md)** — time and place prepositions, daily routine and connected speech.
+3. **[4C — Blue Zones](unit_04/lesson_c.md)** — frequency adverbs and expressions, months and recurring events.
 
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 

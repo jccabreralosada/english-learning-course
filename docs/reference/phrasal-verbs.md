@@ -25,7 +25,7 @@ Compare *wake up* (stop sleeping) and *get up* (leave the bed). See [Elementary 
 | look for | buscar | I look for my keys. |
 | go out | salir (por ocio) | We go out on Fridays. |
 
-Compare **look after** (care for) and **look for** (search for). See [Elementary 3C](../elementary/unit_03/lesson_c.md).
+Compare **look after** (care for) and **look for** (search for). Keep the two-word chunks together before the object: *look after it*, *look for it*. See [Elementary 3C](../elementary/unit_03/lesson_c.md) and [4C](../elementary/unit_04/lesson_c.md).
 
 ## Relationships
 

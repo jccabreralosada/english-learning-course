@@ -15,10 +15,10 @@ Find a word, verb form, rule or expression **without opening a full lesson**. Th
 | [Collocations](collocations.md) | Words naturally used together |
 | [Useful Expressions](useful-expressions.md) | Frequent functional phrases |
 | [Confusing Words](confusing-words.md) | Similar words with different meanings |
-| [Numbers & Dates](numbers-dates.md) | Numbers 0–100 and clock times |
+| [Numbers & Dates](numbers-dates.md) | Numbers 0–100, clock times and months |
 
 !!! tip "Learning or looking up?"
-    Use [Elementary Units 1–3](../elementary/index.md) when you want explanations, exercises and Writing. Use this library when you only need to **check a form or meaning**. Some entries may belong to later levels; their presence here does **not** mean those lessons are available or mastered.
+    Use [Elementary lessons](../elementary/index.md) when you want explanations, exercises and Writing. Use this library when you only need to **check a form or meaning**. Some entries may belong to later levels; their presence here does **not** mean those lessons are available or mastered.
 
-**Current coverage:** Units 1–3 and 4A–4B, including *be*, pronouns and possession, numbers, objects, descriptions, instructions, present simple statements and questions, occupations, hotel and café situations, telling the time, family relationships, noun possessives, daily routines and time/place prepositions. Entries expand progressively.
+**Current coverage:** Units 1–4, including *be*, pronouns and possession, numbers, objects, descriptions, instructions, present simple statements and questions, occupations, hotel and café situations, telling the time, family relationships, noun possessives, daily routines, time/place prepositions, frequency adverbs and expressions, and months. Entries expand progressively.
 

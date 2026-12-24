@@ -46,9 +46,21 @@ Use o'clock only for exact hours. **Past** = after the hour; **to** = before the
 
 See [Practical English 2](../elementary/unit_03/practical_english.md) for clock diagrams, prices and practice.
 
+## Months
+| Month | Español | Month | Español |
+|---|---|---|---|
+| January | enero | July | julio |
+| February | febrero | August | agosto |
+| March | marzo | September | septiembre |
+| April | abril | October | octubre |
+| May | mayo | November | noviembre |
+| June | junio | December | diciembre |
+
+Capitalize each month. Use **in July** for a month, **every July** for annual repetition, and **from April to October** for a range. See [Elementary 4C](../elementary/unit_04/lesson_c.md).
+
 ## Dates
 
-Date conventions and ordinal numbers will be covered in a later lesson.
+Exact date conventions and ordinal numbers will be covered in a later lesson.
 
 
 Time phrases: **at 7:15**, **on Monday morning**, **in the evening**, **from nine to five**, **at night**, **every Monday** (no preposition). See [Elementary 4B](../elementary/unit_04/lesson_b.md).
