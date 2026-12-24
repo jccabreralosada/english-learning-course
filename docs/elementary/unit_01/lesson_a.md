@@ -4,7 +4,7 @@ lesson_id: elementary.unit_01.lesson_a
 level: elementary
 unit: 1
 source_lesson: 1A
-content_version: 0.1.0
+content_version: 0.1.1
 editorial_status: published
 cefr_orientation: A1
 cefr_alignment: provisional_program_orientation
@@ -355,7 +355,7 @@ For **16–20**, read each new situation carefully. Each task combines at least 
 16. **A new student arrives.** Complete the two-sentence introduction with the correct **subject + full form of *be***: "Hello. ___ ___ Maya. I am a student." (You are Maya.)
 17. **Two classmates are in Room 8.** Replace *Omar and Lina* with a pronoun and **rewrite the whole sentence using a contraction**: "Omar and Lina are in Room eight."
 18. **A calendar notice.** Correct **all three** mistakes in this line and write the complete sentence: "*it are monday.*"
-19. **A technology club introduction.** Arrange the words and choose **a/an**: *(engineer / an / is / Sofia)*. Write one complete sentence.
+19. **A technology club introduction.** Arrange the words and choose **a/an**: *(engineer / a or an / is / Sofia)*. Write one complete sentence.
 20. **A small group introduces itself.** Complete **both** statements using the correct form of *be*. Then contract the **second** statement: "I ___ Alex. Maya and I ___ students."
 
 ??? note "Answer key and explanations — open after attempting the exercises"
@@ -471,7 +471,7 @@ Write **four original affirmative sentences** about an imaginary class or a fami
 
 **Original model (use different information):** *I'm Eli. She's a student. We are classmates. It's Tuesday.*
 
-**Optional extension:** Create a short **six-line** dialogue between two classmates using greetings from section 6, at least two affirmative sentences with *be* and a day or number. Expressions like *Nice to meet you* are **fixed phrases for recognition and use**, not grammar you must analyse today.
+**Optional extension:** Create a short **six-line** dialogue between two classmates using greetings from section 5, at least two affirmative sentences with *be* and a day or number. Expressions like *Nice to meet you* are **fixed phrases for recognition and use**, not grammar you must analyse today.
 
 ??? note "Self-check and valid writing examples"
 
@@ -495,7 +495,7 @@ Your interactive English Learning Program tutor can guide you through these opti
 | Speaking | Introduce yourself and a classmate in short affirmative sentences. | Say *I'm…*, then introduce a classmate using *he*, *she* or *they*. |
 | Pronunciation | Notice vowel differences and stressed syllables. | Listen and repeat familiar words such as *Monday* and *student*, paying attention to stress. |
 
-You can ask the tutor to slow down, repeat or rephrase. The exercises here are for self-study; formal feedback and assessments take place with the separate tutor.
+Keep a first-meeting conversation going with fresh questions and details. After several meaningful turns, ask for two to four useful corrections, try the improved expressions and continue. You can ask the tutor to slow down, repeat or rephrase. The exercises here are for self-study; formal feedback and assessments take place with the separate tutor.
 
 ## 10. Quick reference
 

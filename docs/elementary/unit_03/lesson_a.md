@@ -4,7 +4,7 @@ lesson_id: elementary.unit_03.lesson_a
 level: elementary
 unit: 3
 source_lesson: 3A
-content_version: 0.1.0
+content_version: 0.1.1
 editorial_status: in_review
 cefr_orientation: A1
 cefr_alignment: provisional_program_orientation
@@ -291,7 +291,7 @@ Use the subject and verb given, adding any other supplied words.
     2. **walks** — her neighbour is one person.
     3. **close** — shops is plural.
     4. **enjoy** — we uses the base form.
-    5. **has** — the singular form of have is irregular.
+    5. **has** — the third-person singular form of have is irregular.
     6. **He watches TV in the evening.** Watch takes -es.
     7. **Amira studies English on Mondays.** Consonant + y becomes -ies for this singular subject.
     8. **My friends go to class together.** The plural subject takes the base form.

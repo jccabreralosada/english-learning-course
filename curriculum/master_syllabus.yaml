@@ -134,7 +134,7 @@ levels:
         origin: program_extension
       writing_outcome: "Write three original affirmative sentences introducing people."
       review_tags: ["be_affirmative","subject_pronouns","days_of_week","numbers_0_20"]
-      content_version: "0.1.0"
+      content_version: "0.1.1"
       editorial_status: published
     - id: elementary.unit_01.lesson_b
       source_lesson: "1B"
@@ -156,7 +156,9 @@ levels:
       - name: "numbers 21–100"
         origin: source_index_confirmed
       source_pronunciation:
-      - name: "consonant sounds"
+      - name: "weak unstressed central vowel (schwa)"
+        origin: source_index_confirmed
+      - name: "consonant sounds (chair/share/job initial sounds)"
         origin: source_index_confirmed
       - name: "word stress"
         origin: source_index_confirmed
@@ -187,11 +189,11 @@ levels:
         outcome: "Recognize positive and negative answers to simple be questions."
         origin: program_extension
       - skill: pronunciation
-        outcome: "Deliver short questions and answers intelligibly with suitable sentence stress."
+        outcome: "Recognize the weak unstressed vowel and selected consonants; pronounce country names and numbers with intelligible word stress."
         origin: program_extension
       writing_outcome: "Write three original questions and answers about people's countries."
       review_tags: ["be_negative","be_questions","countries","numbers_21_100"]
-      content_version: "0.1.0"
+      content_version: "0.1.1"
       editorial_status: published
     - id: elementary.unit_01.lesson_c
       source_lesson: "1C"
@@ -211,7 +213,7 @@ levels:
       - name: "classroom language"
         origin: source_index_confirmed
       source_pronunciation:
-      - name: "vowel sounds"
+      - name: "vowel sounds (go, blue, car vowel groups)"
         origin: source_index_confirmed
       - name: "the alphabet"
         origin: source_index_confirmed
@@ -244,11 +246,11 @@ levels:
         outcome: "Identify familiar classroom instructions and simple contact details."
         origin: program_extension
       - skill: pronunciation
-        outcome: "Make letters and short classroom phrases intelligible when spelling simple information."
+        outcome: "Make letters and short classroom phrases intelligible, including the selected go/blue/car vowel groups and sentence stress."
         origin: program_extension
       writing_outcome: "Write a short original classroom dialogue using possessive adjectives."
       review_tags: ["possessive_adjectives","classroom_language","spelling"]
-      content_version: "0.1.0"
+      content_version: "0.1.1"
       editorial_status: published
   - number: 2
     grammar:
@@ -316,7 +318,7 @@ levels:
       - {skill: pronunciation, outcome: "Communicate singular and plural distinctions with intelligible final endings in context.", origin: program_extension}
       writing_outcome: "Write a short original description of a workspace with singular and plural objects and location prepositions."
       review_tags: ["singular_plural_nouns", "classroom_objects", "in_on_under", "plural_endings"]
-      content_version: "0.1.0"
+      content_version: "0.1.1"
       editorial_status: in_review
     - id: elementary.unit_02.lesson_b
       source_lesson: "2B"
@@ -354,7 +356,7 @@ levels:
       - {skill: pronunciation, outcome: "Communicate meaningful vowel contrasts intelligibly in short descriptive utterances.", origin: program_extension}
       writing_outcome: "Write a clear original lost-property description of two fictional objects using adjectives, colours and a degree modifier."
       review_tags: ["adjectives", "adjective_position", "colours", "degree_modifiers", "vowel_contrasts"]
-      content_version: "0.1.0"
+      content_version: "0.1.1"
       editorial_status: in_review
     - id: elementary.unit_02.lesson_c
       source_lesson: "2C"
@@ -392,7 +394,7 @@ levels:
       - {skill: pronunciation, outcome: "Link familiar short phrases intelligibly while preserving positive and negative meaning.", origin: program_extension}
       writing_outcome: "Write an original helpful message with feelings, polite positive and negative instructions and shared suggestions."
       review_tags: ["imperatives", "negative_imperatives", "lets_suggestions", "feelings", "linking"]
-      content_version: "0.1.0"
+      content_version: "0.1.1"
       editorial_status: in_review
   - number: 3
     grammar:
@@ -426,7 +428,7 @@ levels:
       path: docs/elementary/unit_03/practical_english.md
       tutor_protocol: governance/elementary_unit_03_practical_english_protocol.md
       editorial_status: in_review
-      content_version: "0.1.0"
+      content_version: "0.1.1"
     lessons:
     - id: elementary.unit_03.lesson_a
       source_lesson: "3A"
@@ -462,7 +464,7 @@ levels:
       - {skill: pronunciation, outcome: "Recognize and use intelligible third-person endings in connected clauses.", origin: program_extension}
       writing_outcome: "Write an original connected profile of everyday habits using affirmative and negative present simple forms for different subjects."
       review_tags: ["present_simple_affirmative","present_simple_negative","third_person_singular","common_verb_phrases","third_person_s_pronunciation"]
-      content_version: "0.1.0"
+      content_version: "0.1.1"
       editorial_status: in_review
     - id: elementary.unit_03.lesson_b
       source_lesson: "3B"
@@ -537,7 +539,7 @@ levels:
       - {skill: pronunciation, outcome: "Recognize and use intelligible sentence stress, including context-dependent focus, in familiar open questions.", origin: program_extension}
       writing_outcome: "Write an original fictional interview with open and yes/no questions, meaningful follow-up answers and a brief coherent third-person summary."
       review_tags: ["question_words","question_word_order","auxiliary_do_does","be_questions","subject_questions","sentence_stress"]
-      content_version: "0.1.0"
+      content_version: "0.1.1"
       editorial_status: in_review
   - number: 4
     grammar:

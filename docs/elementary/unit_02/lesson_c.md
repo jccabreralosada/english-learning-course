@@ -4,7 +4,7 @@ lesson_id: elementary.unit_02.lesson_c
 level: elementary
 unit: 2
 source_lesson: 2C
-content_version: 0.1.0
+content_version: 0.1.1
 editorial_status: in_review
 cefr_orientation: A1
 cefr_alignment: provisional_program_orientation
@@ -309,7 +309,7 @@ Try these before opening the answers. All practice is original and ungraded.
 3. Complete: I'm cold and you're cold. ___ close the window.
 4. Complete the negative shared suggestion: It's very noisy here. Let's ___ stay here.
 5. Correct: *Let's to go home.*
-6. Correct: *Let's don't open the window.*
+6. Rewrite in the usual neutral form: *Let's don't open the window.*
 7. Correct: *Lets sit down.*
 8. Change a listener-only instruction to a shared suggestion: *Wait outside.*
 9. Change *Don't eat here* to a negative shared suggestion.
@@ -372,13 +372,13 @@ Two fictional friends are waiting at a station. Alex is tired and thirsty. The c
 | Prompt | Possible start |
 |---|---|
 | Check how Alex is | Are you ...? |
-| Acknowledge the situation | The room is ... |
+| Acknowledge the feeling | You're ... |
 | Give help | Sit ... |
 | Avoid an action | Don't ... |
 | Suggest a shared plan | Let's ... |
 
 ??? example "One possible message"
-    Hi Alex. Are you tired? The waiting room is really noisy. Sit here, please. Don't leave your bag here. Let's go to the café and get some water.
+    Hi Alex! Are you OK? You're tired and thirsty. Sit here, please. Don't leave your bag here. Let's go to the café and get some water.
 
 ### B. Independent writing
 

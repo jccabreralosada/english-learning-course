@@ -4,7 +4,7 @@ lesson_id: elementary.unit_02.lesson_b
 level: elementary
 unit: 2
 source_lesson: 2B
-content_version: 0.1.0
+content_version: 0.1.1
 editorial_status: in_review
 cefr_orientation: A1
 cefr_alignment: provisional_program_orientation
@@ -357,7 +357,7 @@ A fictional lost-property office has this information:
 Write four or five sentences. Begin with *My backpack is...* Use a noun phrase (*a small dark blue backpack*) and a plural adjective pattern for the notebooks. Use a location expression from 2A.
 
 ??? example "One possible version"
-    My backpack is dark blue. It's a small backpack and it's quite light. It's under a chair. My two notebooks are green. They're new and they're in the backpack.
+    My backpack is dark blue. It's a small dark blue backpack and it's quite light. It's under a chair. My two notebooks are green. They're new and they're in the backpack.
 
 ### B. Independent writing
 

@@ -1,5 +1,7 @@
 # Elementary editorial production plan — proposal
 
+**Release-policy update (23 December 2026):** The standing authorization in `governance/autonomous_release_workflow.md` governs course-content publishing. Where this earlier document mentions individual user approval or describes an earlier release state, apply the superseding three-unit batch workflow and current GitHub state instead. Official assessment and private progress remain unchanged.
+
 **Status:** Editorial production proposal, updated after 1A/1B publication. Not authorization to approve or publish other lessons.
 
 ## Current coverage

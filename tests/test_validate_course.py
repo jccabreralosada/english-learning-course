@@ -195,6 +195,36 @@ class TestCourseValidation(unittest.TestCase):
                     self.assertRegex(section, r"(?m)^### " + skill + r"\b")
                 self.assertGreater(len(section.strip()), 350)
 
+    def test_elementary_first_batch_sustained_oral_guidance(self):
+        """Check the first batch's explicit formative conversation safeguards."""
+        import re
+        syllabus = course.load_yaml(ROOT / "curriculum/master_syllabus.yaml")
+        units = syllabus["levels"][0]["units"][:3]
+        self.assertEqual([unit["number"] for unit in units], [1, 2, 3])
+        count = 0
+        for unit in units:
+            number = unit["number"]
+            name = ("unit_01_tutor_protocol.md" if number == 1
+                    else f"elementary_unit_{number:02}_tutor_protocol.md")
+            activities = [(lesson["id"], ROOT / "governance" / name)
+                          for lesson in unit["lessons"]]
+            followup = unit["source_followup"]
+            activities.append((followup["activity_id"], ROOT / followup["tutor_protocol"]))
+            self.assertEqual(len(activities), 4)
+            for identifier, path in activities:
+                with self.subTest(identifier=identifier):
+                    source = path.read_text(encoding="utf-8")
+                    marker = "## " + identifier + "\n"
+                    self.assertEqual(source.count(marker), 1)
+                    section = source.split(marker, 1)[1].split("\n## ", 1)[0]
+                    self.assertRegex(section, r"(?i)five minutes")
+                    self.assertRegex(section, r"(?i)two to four")
+                    self.assertRegex(section, r"(?i)reformulat")
+                    self.assertRegex(section, r"(?i)stop")
+                    self.assertRegex(section, r"(?i)(?:not|never|neither|without).*?(?:mandatory|minimum|criterion|grading|scor)")
+                    count += 1
+        self.assertEqual(count, 12)
+
     def test_supplementary_activity_metadata_and_protocol(self):
         syllabus = course.load_yaml(ROOT / "curriculum/master_syllabus.yaml")
         config = course.load_yaml(ROOT / "mkdocs.yml")

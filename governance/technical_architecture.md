@@ -1,5 +1,7 @@
 # English Learning Program — Technical Architecture
 
+**Release-policy update (23 December 2026):** The standing authorization in `governance/autonomous_release_workflow.md` governs course-content publishing. Where this earlier document mentions individual user approval or describes an earlier release state, apply the superseding three-unit batch workflow and current GitHub state instead. Official assessment and private progress remain unchanged.
+
 **Version:** 1.2.0 (implementation status reviewed 2026-11-10; changes in PR #1 remain unapproved until merged)
 
 ## 1. System boundary

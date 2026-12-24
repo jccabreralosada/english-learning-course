@@ -4,7 +4,7 @@ lesson_id: elementary.unit_02.lesson_a
 level: elementary
 unit: 2
 source_lesson: 2A
-content_version: 0.1.0
+content_version: 0.1.1
 editorial_status: in_review
 cefr_orientation: A1
 cefr_alignment: provisional_program_orientation
@@ -76,13 +76,13 @@ Do not use **a/an** with plural nouns: *two notebooks*, not *a two notebooks*. I
 | Ending | Rule | Singular → plural |
 |---|---|---|
 | most endings | add -s | desk → desks; bag → bags |
-| -s, -sh, -ch, -x, -z | usually add -es | bus → buses; brush → brushes; watch → watches; box → boxes; quiz → quizzes |
+| -s, -sh, -ch, -x, -z | usually add -es | bus → buses; brush → brushes; watch → watches; box → boxes; quiz → quizzes (double z) |
 | consonant + -y | change y to ies | city → cities; dictionary → dictionaries |
 | vowel + -y | add -s | key → keys; toy → toys |
 
 Do not add an apostrophe for an ordinary plural: *three books*, not *three book's*. The spelling of some noun endings is less predictable: *photo → photos*, *potato → potatoes*, *knife → knives*, but *roof → roofs*. Learn these examples as words rather than assuming all nouns ending in **-o**, **-f** or **-fe** use one rule.
 
-For the sound, some endings are short (like *books* or *bags*), while others add another syllable (*boxes*, *watches*, *buses*). Your tutor will model the difference. Some words with **-ch** pronounced like **k** take **-s** (e.g., *stomach → stomachs*), so don't overgeneralize the spelling table.
+For the sound, compare the quiet s-like ending in *books*, the voiced z-like ending in *bags*, and the extra syllable in *boxes*, *watches* and *buses*. Your tutor will model the difference. Some words with **-ch** pronounced like **k** take **-s** (e.g., *stomach → stomachs*), so don't overgeneralize the spelling table.
 
 !!! question "Quick check"
     Write the plural of *key* and *dictionary*. Why are they different?
@@ -285,7 +285,7 @@ Self-check:
 | Speaking | Describe a room and find objects. | Role-play a missing-key or missing-charger search with follow-up questions. |
 | Pronunciation | Make plural endings understandable. | Distinguish singular and plural *book/books*, *bag/bags*, *box/boxes* in connected short sentences. |
 
-The tutor uses new examples and gives targeted feedback. This is ungraded practice; the formal assessment is separate.
+The tutor uses new examples and keeps the room-search conversation going with natural follow-ups and role changes. After several meaningful turns, ask for two to four useful corrections, reformulate and continue. This is ungraded practice; the formal assessment is separate.
 
 ## 10. Quick reference
 

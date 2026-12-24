@@ -21,7 +21,7 @@ PAGES = [
     "reference/collocations/", "reference/useful-expressions/",
     "reference/confusing-words/", "reference/numbers-dates/",
 ]
-CAPTURE = {"", "curriculum/", "elementary/", "reference/", "reference/grammar-rules/", "intermediate/", "elementary/unit_01/practical_english/", "elementary/unit_02/lesson_a/", "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/", "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/", "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/", "elementary/unit_03/practical_english/"}
+CAPTURE = {"elementary/unit_01/lesson_a/", "elementary/unit_01/lesson_b/", "elementary/unit_01/lesson_c/", "", "curriculum/", "elementary/", "reference/", "reference/grammar-rules/", "intermediate/", "elementary/unit_01/practical_english/", "elementary/unit_02/lesson_a/", "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/", "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/", "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/", "elementary/unit_03/practical_english/"}
 SIZES = [("desktop-light", 1440, 900, "default"),
          ("desktop-dark", 1440, 900, "slate"),
          ("mobile-light", 390, 844, "default"),
@@ -100,12 +100,21 @@ def main():
                 if path in CAPTURE:
                     slug=path.strip("/").replace("/","-") or "home"
                     page.screenshot(path=str(output/f"after-{slug}-{label}.png"),full_page=(slug in {"home","elementary","reference","intermediate"}))
-                if path == "elementary/unit_03/practical_english/":
-                    clock=page.locator('article img[src*="coffee_time_clocks.svg"]')
-                    if clock.count() != 1:
-                        problems.append(f"{label} {path}: expected one clock explainer")
+                # Capture the teaching diagrams themselves, not just the page header.
+                diagram = {
+                    "elementary/unit_01/lesson_a/": ("be_subject_map.svg", "be-subject-map"),
+                    "elementary/unit_01/lesson_b/": ("be_negative_questions.svg", "be-question-map"),
+                    "elementary/unit_01/lesson_c/": ("possessive_owner_map.svg", "possessive-map"),
+                    "elementary/unit_02/lesson_c/": ("instructions_suggestions.svg", "instruction-map"),
+                    "elementary/unit_03/practical_english/": ("coffee_time_clocks.svg", "clock-explainer"),
+                }.get(path)
+                if diagram:
+                    file, slug = diagram
+                    target = page.locator(f'article img[src*="{file}"]')
+                    if target.count() != 1:
+                        problems.append(f"{label} {path}: expected one {file} explainer")
                     else:
-                        clock.screenshot(path=str(output/f"clock-explainer-{label}.png"))
+                        target.screenshot(path=str(output/f"{slug}-{label}.png"))
                 results.append({"path":path,"viewport":label,**details})
             context.close()
         # Check browser-resolved local article links and fragments, including

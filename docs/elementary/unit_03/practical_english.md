@@ -3,7 +3,7 @@ title: "Practical English 2 — At a café"
 activity_id: elementary.unit_03.practical_english
 level: elementary
 unit: 3
-content_version: 0.1.0
+content_version: 0.1.1
 editorial_status: in_review
 source_origin: source_index_confirmed
 prerequisites:
@@ -304,7 +304,7 @@ Try before revealing the answers. This is ungraded retrieval, not a formal test.
     13. **What time does the café open?** At seven thirty in the morning.
     14. **What time does it close?** At five forty-five p.m. / quarter to six in the evening.
     15. **What time does the café close?** Use base close after does.
-    16. For example: *Hello. Can I have a small coffee, please? — With milk? — Yes, please. How much is that? — £2.20. — Thank you.* Accept any coherent exchange with suitable polite expressions.
+    16. For example: *Hello. Can I have a small coffee, please? — With milk? — Yes, please. How much is that? — Two pounds twenty. — Thank you.* Accept any coherent exchange with suitable polite expressions.
 
 ## 7. Self-study practice — tell the time
 

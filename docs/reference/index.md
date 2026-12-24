@@ -18,7 +18,7 @@ Find a word, verb form, rule or expression **without opening a full lesson**. Th
 | [Numbers & Dates](numbers-dates.md) | Numbers 0–100 and clock times |
 
 !!! tip "Learning or looking up?"
-    Use [Elementary Unit 1](../elementary/index.md) when you want explanations, exercises and Writing. Use this library when you only need to **check a form or meaning**. Some entries may belong to later levels; their presence here does **not** mean those lessons are available or mastered.
+    Use [Elementary Units 1–3](../elementary/index.md) when you want explanations, exercises and Writing. Use this library when you only need to **check a form or meaning**. Some entries may belong to later levels; their presence here does **not** mean those lessons are available or mastered.
 
 **Current coverage:** Units 1–3, including *be*, pronouns and possession, numbers, objects, descriptions, instructions, present simple statements and questions, occupations, hotel and café situations, and telling the time. Entries expand progressively.
 

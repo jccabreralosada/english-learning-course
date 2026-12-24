@@ -4,7 +4,7 @@ lesson_id: elementary.unit_03.lesson_c
 level: elementary
 unit: 3
 source_lesson: 3C
-content_version: 0.1.0
+content_version: 0.1.1
 editorial_status: in_review
 cefr_orientation: A1
 cefr_alignment: provisional_program_orientation
@@ -433,7 +433,7 @@ Use these invented notes about Nina.
 | Reason | likes walks because they are relaxing |
 | Transport | by bus |
 
-Write five or six natural interview questions and Nina's answers. Include at least four different question words or phrases. Add a follow-up based on something Nina says. Then write a three-sentence summary about Nina.
+Write five to seven natural interview questions and Nina's answers. Include at least four different question words or phrases. Add a follow-up based on something Nina says. Then write a three-sentence summary about Nina.
 
 ??? example "One possible interview"
     **A:** Where do you live?
