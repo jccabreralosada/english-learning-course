@@ -102,14 +102,31 @@ class TestCourseValidation(unittest.TestCase):
         try:
             course.ERRORS.clear()
             course.check_publication_consistency(syllabus, config, require_published=True)
-            c = next(x for x in syllabus["levels"][0]["units"][0]["lessons"]
-                     if x["source_lesson"] == "1C")
-            has_c_page = (ROOT / "docs/elementary/unit_01/lesson_c.md").exists()
-            if has_c_page and c["editorial_status"] != "published":
-                self.assertTrue(any("release page requires published status" in e
-                                    for e in course.ERRORS))
-            else:
-                self.assertEqual(course.ERRORS, [])
+            # Derive the expected release failures from every actual lesson,
+            # including future levels and units. Draft branches may contain
+            # in-review pages; the real release gate must reject each one.
+            records = {
+                record["id"]: record
+                for level in syllabus["levels"]
+                for unit in level.get("units", [])
+                for record in unit.get("lessons", [])
+            }
+            expected = []
+            for page in sorted((ROOT / "docs").rglob("lesson_*.md")):
+                metadata, _ = course.frontmatter_and_body(page.read_text(encoding="utf-8"))
+                lesson_id = metadata["lesson_id"]
+                self.assertIn(lesson_id, records)
+                status = records[lesson_id]["editorial_status"]
+                if status != "published":
+                    relative = page.relative_to(ROOT / "docs").as_posix()
+                    expected.append(f"{relative}: release page requires published status, found {status}")
+            self.assertCountEqual(course.ERRORS, expected)
+
+            # A draft validation must still pass all consistency checks,
+            # including frontmatter, navigation and public copy.
+            course.ERRORS.clear()
+            course.check_publication_consistency(syllabus, config, require_published=False)
+            self.assertEqual(course.ERRORS, [])
         finally:
             course.ERRORS[:] = old_errors
 
