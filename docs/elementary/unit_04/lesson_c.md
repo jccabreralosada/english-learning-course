@@ -171,13 +171,13 @@ These expressions normally appear near the end of a clause, or at the beginning 
 
 ### Step 3 — Read the pattern, not a made-up percentage
 
-Here is one complete fictional week for a library volunteer group. The word **yes** indicates an activity takes place; **—** means no activity that day. Use the table to describe this week, or a routine **if the same pattern repeats**.
+Here is one complete fictional week for a library volunteer group. Each row shows the days when an activity takes place and the number of occasions. Use the table to describe this week, or a routine **if the same pattern repeats**.
 
-| Activity | Mon | Tue | Wed | Thu | Fri | Sat | Sun |
-|---|---|---|---|---|---|---|---|
-| Check the noticeboard | yes | yes | yes | yes | yes | yes | yes |
-| Open the reading room | yes | — | yes | — | yes | — | — |
-| Meet the book club | — | — | — | — | — | yes | — |
+| Activity | Days | Times this week |
+|---|---|---|
+| Check the noticeboard | Mon–Sun (all seven days) | 7 |
+| Open the reading room | Mon, Wed, Fri | 3 |
+| Meet the book club | Sat | 1 |
 
 - The group checks the noticeboard every day.
 - The reading room opens three times this week (three times a week if this schedule repeats).

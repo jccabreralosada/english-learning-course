@@ -50,6 +50,9 @@ def main():
             for path in PAGES:
                 response=page.goto(args.base_url+path,wait_until="domcontentloaded",timeout=25000)
                 page.evaluate("(scheme)=>document.body.setAttribute('data-md-color-scheme',scheme)",scheme)
+                # Allow the Material palette transition to settle before checking
+                # the page or taking evidentiary screenshots.
+                page.wait_for_timeout(350)
                 if not response or response.status != 200:
                     problems.append(f"{label} {path}: non-200 response")
                     continue
@@ -122,9 +125,8 @@ def main():
                     if timetable.count() != 1:
                         problems.append(f"{label} {path}: expected one frequency timetable")
                     else:
-                        # Capture the visible table wrapper, including mobile scrolling.
-                        wrapper = timetable.locator("xpath=..")
-                        wrapper.screenshot(path=str(output/f"frequency-timetable-{label}.png"))
+                        # Capture the compact table itself in each viewport.
+                        timetable.screenshot(path=str(output/f"frequency-timetable-{label}.png"))
                 results.append({"path":path,"viewport":label,**details})
             context.close()
         # Check browser-resolved local article links and fragments, including
