@@ -135,3 +135,16 @@ See [Practical English 3](../elementary/unit_05/practical_english.md).
 | Is this your bag? | check ownership |
 
 See [Elementary 6A](../elementary/unit_06/lesson_a.md).
+
+## Interests and invitations
+
+| Expression | Function |
+|---|---|
+| What do you like doing? | ask about interests |
+| Me too! / Me neither! | agree informally with a positive/negative statement |
+| Would you like to come? | invite politely |
+| I'd love to. / No, thanks. | accept or decline |
+| What's the date? | ask for the date |
+| Do you mean June fifth or June fifteenth? | clarify a date |
+
+See [Elementary 6B](../elementary/unit_06/lesson_b.md).

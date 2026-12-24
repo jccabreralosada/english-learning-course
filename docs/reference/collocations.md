@@ -134,3 +134,14 @@ See [Practical English 3](../elementary/unit_05/practical_english.md).
 | go back to a place | regresar a un lugar |
 
 See [Elementary 6A](../elementary/unit_06/lesson_a.md) for object placement and reference.
+
+## Interests and scheduling
+
+| Phrase | Meaning |
+|---|---|
+| play chess | jugar ajedrez |
+| go swimming | ir a nadar |
+| meet up with friends | quedar con amigos |
+| agree on a date | acordar una fecha |
+
+See [Elementary 6B](../elementary/unit_06/lesson_b.md) for preference sentences and event planning.

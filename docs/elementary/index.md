@@ -44,6 +44,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 1. **[6A — A North African story](unit_06/lesson_a.md)** — object pronouns, story words and clear references.
 
+2. **[6B — The third Friday in June](unit_06/lesson_b.md)** — activity preferences, ordinal numbers and calendar dates.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

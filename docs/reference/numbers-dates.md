@@ -60,7 +60,30 @@ Capitalize each month. Use **in July** for a month, **every July** for annual re
 
 ## Dates
 
-Exact date conventions and ordinal numbers will be covered in a later lesson.
+| Cardinal | Ordinal | Short form |
+|---|---|---|
+| one | first | 1st |
+| two | second | 2nd |
+| three | third | 3rd |
+| four | fourth | 4th |
+| five | fifth | 5th |
+| eight | eighth | 8th |
+| nine | ninth | 9th |
+| twelve | twelfth | 12th |
+| twenty | twentieth | 20th |
+| twenty-one | twenty-first | 21st |
+| thirty | thirtieth | 30th |
+| thirty-one | thirty-first | 31st |
+
+Ordinals show position; cardinals show quantity. Most take -th, but 11th, 12th, 13th always use th. Change only the last word in compounds: twenty-third.
+
+| Written date | Common spoken form |
+|---|---|
+| 19 June | the nineteenth of June |
+| June 19 | June nineteenth |
+| 21 July | the twenty-first of July |
+
+Day–month and month–day conventions differ. Write the month as a word to avoid ambiguity: 3 June or June 3. Use **on** for an exact date, **in** for a month, **at** for a time. Use no preposition with next Friday. A third Friday is the third occurrence of that weekday, not necessarily day 3. See [Elementary 6B](../elementary/unit_06/lesson_b.md) for all dates 1–31 and practice.
 
 
 Time phrases: **at 7:15**, **on Monday morning**, **in the evening**, **from nine to five**, **at night**, **every Monday** (no preposition). See [Elementary 4B](../elementary/unit_04/lesson_b.md).

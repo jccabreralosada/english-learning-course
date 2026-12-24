@@ -283,3 +283,17 @@ Use *some clothes*, *a pair of jeans*, *these trousers are*, *this pair is*. Siz
 | finally | finalmente |
 
 See [Elementary 6A](../elementary/unit_06/lesson_a.md) for storytelling and original practice.
+
+## Interests and events
+
+| English | Español |
+|---|---|
+| book club | club de lectura |
+| photo walk | paseo fotográfico |
+| cooking club | club de cocina |
+| event | evento |
+| invitation | invitación |
+| date | fecha |
+| ordinal number | número ordinal |
+
+See [Elementary 6B](../elementary/unit_06/lesson_b.md) for preferences and dates.

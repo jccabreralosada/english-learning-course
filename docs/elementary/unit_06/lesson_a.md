@@ -426,6 +426,8 @@ Ask for a conversation with spontaneous follow-ups and changes to the story, not
 
 **Previous:** [Practical English 3 — Buying clothes](../unit_05/practical_english.md).
 
+**Next:** [6B — The third Friday in June](lesson_b.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Collocations](../../reference/collocations.md).
 
 ---

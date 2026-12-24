@@ -99,3 +99,15 @@ See [Practical English 3](../elementary/unit_05/practical_english.md).
 | look for / find | I'm looking for my keys. I finally find them. |
 
 See [Elementary 6A](../elementary/unit_06/lesson_a.md).
+
+## Preferences and dates
+
+| Contrast | Examples |
+|---|---|
+| like / enjoy | I like swimming. I like to swim. I enjoy swimming. |
+| like / would like | I like visiting museums. I'd like to visit one this Saturday. |
+| like doing / be doing | I like dancing. I'm dancing now. |
+| day / date | What day is it? Friday. What's the date? 19 June. |
+| three / third | Three people. The third Friday. |
+
+See [Elementary 6B](../elementary/unit_06/lesson_b.md).

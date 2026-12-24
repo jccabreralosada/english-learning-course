@@ -884,6 +884,43 @@ levels:
       review_tags: ["object_pronouns","subject_object_contrast","pronoun_reference","story_vocabulary","vowel_contrasts"]
       content_version: "0.1.0"
       editorial_status: in_review
+    - id: elementary.unit_06.lesson_b
+      source_lesson: "6B"
+      title: "The third Friday in June"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 6B; lesson begins on textbook page 48"
+        verified_against_user_image: true
+      grammar:
+      - {name: "like + verb-ing", origin: source_index_confirmed}
+      - {name: "preference statements and questions, love/enjoy/hate, like + to, contrast with current actions and polite would like to chunk", origin: program_extension}
+      vocabulary:
+      - {name: "the date, ordinal numbers", origin: source_index_confirmed}
+      - {name: "leisure and interest collocations, scheduling and date clarification", origin: program_extension}
+      source_pronunciation:
+      - {name: "unvoiced and voiced th, saying the date", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_01.lesson_a","elementary.unit_01.lesson_b","elementary.unit_03.lesson_a","elementary.unit_03.lesson_b","elementary.unit_03.lesson_c","elementary.unit_04.lesson_b","elementary.unit_04.lesson_c","elementary.unit_05.lesson_b","elementary.unit_06.lesson_a"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Express and ask about activity preferences using like/love/enjoy and verb-ing; distinguish preferences from actions in progress and particular wishes.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use natural activity phrases, ordinal numbers and unambiguous date and time expressions to arrange a fictional event.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write an original invitation and reply communicating preferences, a possible date and time and an appropriate decision.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Retrieve preferences and exact dates or times from fresh spoken event information and clarify ambiguous details.", origin: program_extension}
+      - {skill: speaking, outcome: "Negotiate a changing fictional event plan with natural preference questions, date confirmation and polite invitation and response.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible unvoiced and voiced th and clear ordinal dates in connected speech.", origin: program_extension}
+      writing_outcome: "Write an original fictional event invitation and response using activity preferences, a clear date and time, and a reason or alternative."
+      review_tags: ["like_verb_ing","preferences","ing_spelling_review","ordinal_numbers","calendar_dates","th_sound_contrast"]
+      content_version: "0.1.0"
+      editorial_status: in_review
   - number: 7
     grammar:
     - 'past simple: be (was/were)'

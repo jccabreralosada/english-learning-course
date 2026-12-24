@@ -232,3 +232,17 @@ Clothes is plural; say *some clothes*, *a pair of jeans*, *two pairs of jeans*. 
 | they | them | their keys |
 
 Use the object after a verb or preposition: *She helps him. Talk to me. Give it to us.* Use the subject to determine verb agreement: *She helps them; they help her*. Keep pronoun reference clear; repeat a name if necessary. See [Elementary 6A](../elementary/unit_06/lesson_a.md).
+
+## Activity preferences
+
+| Pattern | Example |
+|---|---|
+| like + verb-ing | I like swimming. |
+| he/she/it + likes | She likes cooking. |
+| don't/doesn't + like | He doesn't like waiting. |
+| do/does + subject + like | Do you like reading? |
+| enjoy + verb-ing | We enjoy dancing. |
+| like + to + base verb | I like to read before bed. |
+| would like to + base verb | I'd like to come on Friday. |
+
+Like + -ing names the activity, not an action happening now. Like + to is also grammatical; enjoy normally takes -ing. Use would like to for a polite particular wish or invitation. See [Elementary 6B](../elementary/unit_06/lesson_b.md).
