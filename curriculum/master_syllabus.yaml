@@ -62,6 +62,11 @@ levels:
       topic: "checking in"
       vocabulary: "in a hotel"
       origin: source_index_confirmed
+      activity_id: elementary.unit_01.practical_english
+      path: docs/elementary/unit_01/practical_english.md
+      tutor_protocol: governance/elementary_unit_01_practical_english_protocol.md
+      editorial_status: in_review
+      content_version: "0.1.0"
     lessons:
     - id: elementary.unit_01.lesson_a
       source_lesson: "1A"
