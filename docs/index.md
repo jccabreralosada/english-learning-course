@@ -16,6 +16,7 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 | [1A — Welcome to the class](elementary/unit_01/lesson_a.md) | Subject pronouns, affirmative *be*, days, numbers 0–20 |
 | [1B — One world](elementary/unit_01/lesson_b.md) | Negative and question forms of *be*, countries, numbers 21–100 |
 | [1C — What's your email?](elementary/unit_01/lesson_c.md) | Possessive adjectives, classroom language and spelling |
+| [Practical English 1 — At the hotel](elementary/unit_01/practical_english.md) | Check in, confirm a reservation and ask for help politely |
 
 ## Six connected skills
 
