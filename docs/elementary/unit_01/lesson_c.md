@@ -452,6 +452,8 @@ You can ask the tutor to speak more slowly or repeat a word. Formal evaluation i
 
 **A short Unit 1 review:** Introduce yourself using *I'm…*; make a negative with *be*; ask someone *Are you from…?*; then identify a classroom object using *his, her, our* or *their*. These are practice prompts, not official test items.
 
+**Next:** [Practical English 1 — At the hotel](practical_english.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [1A — Welcome to the class](lesson_a.md) · [1B — One world](lesson_b.md).
 
 ---
