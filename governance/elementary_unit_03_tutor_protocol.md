@@ -55,3 +55,32 @@ Source boundary: the supplied contents index confirms present simple affirmative
 Aim flexibly for at least five minutes of meaningful interaction, not a mandatory minimum or scoring criterion. Do not end automatically after a handful of questions. Continue with relevant follow-ups, role reversal and an invented third-person report; respect the learner's stop request. After several meaningful turns, offer two to four high-value corrections (e.g. do vs does, base form after does, be vs do, missing article before a job, or intelligible stress). Separate genuine errors from optional naturalness and regional variants. Invite a meaningful reformulation, then continue the conversation and use a fresh question to check reuse. Adapt pace and complexity based on comprehension; never claim observed acoustic performance, duration or mastery without evidence. Formal assessment and private progress remain separate.
 
 Source boundary: the private contents index confirms present simple questions, jobs and the two stressed/unstressed vowel targets. The specific word models, interview scenarios, contrasts, vocabulary extensions and tasks are original program choices.
+
+## elementary.unit_03.lesson_c
+
+### Listening — identify the requested information
+
+- Outcome: understand fresh spoken open and yes/no questions about familiar life, jobs, interests and fictional pets; identify the information requested and retrieve relevant answers.
+- Begin in a fictional neighbourhood or community class. Say a question naturally without displaying it; ask the learner to answer, or paraphrase the requested information. Vary who, what, where, when, why, how, which and question phrases such as what time, how many and how old. Include be and ordinary-verb questions with do/does. Use varied answers (place, reason, person, activity, time) so the learner must understand meaning, not memorize a sequence.
+- Progress to short connected exchanges. Ask what the speaker wants to know, why a follow-up is relevant, or which detail is correct. Include the contrast between *Who walks the dog?* (unknown subject) and *Who does your friend walk with?* (known subject) in fresh contexts, with sufficient meaning rather than isolated grammar labels.
+- If misunderstood: repeat → slow down → rephrase → brief Spanish support. Then ask a fresh question rather than treating a repeated answer as transfer. Keep the transcript hidden until after the listening attempt.
+
+### Speaking — ask, listen, follow up
+
+- Outcome: maintain spontaneous two-way interaction through coherent open and yes/no questions, accurate basic order, relevant answers and follow-up details.
+- Role-play getting to know a fictional neighbour or classmate. Let the learner choose a comfortable subject (hobbies, work/study, pets, free time, or daily life). Ask a natural opening question; let the learner respond, ask questions back and build from answers. Do not force them to disclose actual private details or own a pet.
+- Introduce a fictional third person to elicit does and questions with be, and contrast one neutral subject question with a regular object question. Prompt suitable prepositions in *live with*, *listen to*, *work for* or other familiar combinations. If the learner asks a valid but advanced question, acknowledge it and return to the target skill without treating complexity as an error.
+- Encourage both short natural spoken answers and extended relevant replies; invite one follow-up based on the preceding answer and one role reversal. Ask the learner to summarize details about the invented person in third-person positive and negative statements. Accept natural regional variants and coherent alternative phrasing. If a question feels personal, model polite refusal or switching subjects.
+
+### Pronunciation — sentence stress and meaning
+
+- Outcome: notice and produce intelligible sentence stress in open questions, including focus that changes with context.
+- Model the same short question with different focus in two natural contexts (e.g. *Where do YOU live?* after the tutor has shared their invented location, versus an ordinary neutral location question; *What TIME does the bus leave?* versus a contrast between bus and train). Model natural connected speech at the learner's pace, not a theatrical reading of capital letters.
+- Ask what the speaker emphasizes or is clarifying; then ask the learner to use the question naturally in an otherwise spontaneous exchange. Try other examples such as *What do you LISTEN to?*, *Who walks the DOG?* and *Why do you LIKE it?* with meanings that support the stress. The exact stress pattern is context-dependent.
+- Avoid compulsory IPA, accent imitation, or treating weak forms as missing words without audible evidence. If acoustic evidence is uncertain or limited to transcription, disclose that limitation and provide a model or general practice rather than claiming a pronunciation fault.
+
+### Connected oral consolidation
+
+Aim flexibly for at least five minutes of meaningful interaction, never a compulsory minimum or scoring criterion. Continue through relevant follow-ups, spontaneous role changes and a fictional third-person report; respect the learner's stop request. After several meaningful turns, give two to four high-value corrections (e.g. missing do/does, incorrect verb after does, be inversion, word order in question phrases, missing preposition, or meaningful sentence stress). Separate genuine errors from optional naturalness improvements. Invite reformulation and check use again in a fresh conversational context. Adjust speed and difficulty to comprehension and engagement. Never claim duration, pronunciation performance, or mastery without evidence. This protocol is formative; formal assessment and private learner progress remain separate.
+
+Source boundary: the private contents index confirms word order in questions, question words and sentence stress. The subject-question contrast, preposition examples, interests vocabulary, dialogue, exercises and instructional sequence are original program extensions.

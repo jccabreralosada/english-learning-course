@@ -289,7 +289,7 @@ You can say:
 
 Recognize **look for** as a useful verb + preposition combination meaning **buscar**. *Look at* means direct your eyes towards something: *Look at the list*. The example *She's looking for a job* describes an activity in progress; learn the expression as a chunk for now. For a habitual situation you can say *I look for new jobs online every week.* You will learn the full present continuous pattern later.
 
-There are many valid answers to *What do you do?* (the familiar question about a person's usual work or role): *I'm a student*, *I'm retired*, *I look after my children*, *I'm looking for work*. We will build open questions systematically in the next lesson. A person is not defined by a job. Do not press if someone prefers not to answer.
+There are many valid answers to *What do you do?* (the familiar question about a person's usual work or role): *I'm a student*, *I'm retired*, *I look after my children*, *I'm looking for work*. Build open questions systematically in [3C](lesson_c.md). A person is not defined by a job. Do not press if someone prefers not to answer.
 
 ## 6. Read the interview
 
@@ -513,6 +513,8 @@ The tutor should use new details and develop a flexible, sustained conversation.
 | work + as + role / for + employer | I work as a cook for a small company. |
 
 **Previous:** [3A — Everyday routines and preferences](lesson_a.md).
+
+**Next:** [3C — Open questions and interests](lesson_c.md).
 
 **Reference:** [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Collocations](../../reference/collocations.md) · [Confusing Words](../../reference/confusing-words.md) · [Elementary overview](../index.md).
 

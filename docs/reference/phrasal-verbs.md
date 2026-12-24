@@ -16,3 +16,13 @@ A small searchable starting list. Phrasal verbs are combinations of a verb and o
 These entries are **look-up vocabulary**, not claims that the associated grammar is covered in Elementary Unit 1. See [Elementary 2C](../elementary/unit_02/lesson_c.md) for instructions and common action chunks.
 
 Compare *wake up* (stop sleeping) and *get up* (leave the bed). See [Elementary 3A](../elementary/unit_03/lesson_a.md) for routine examples and the position of a pronoun with **turn on/off**.
+
+## Interests and care
+
+| Expression | Español | Example |
+|---|---|---|
+| look after | cuidar (de) | She looks after a cat. |
+| look for | buscar | I look for my keys. |
+| go out | salir (por ocio) | We go out on Fridays. |
+
+Compare **look after** (care for) and **look for** (search for). See [Elementary 3C](../elementary/unit_03/lesson_c.md).

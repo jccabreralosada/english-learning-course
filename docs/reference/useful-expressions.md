@@ -19,3 +19,17 @@ Short functional phrases for real situations. Some are **fixed expressions** to 
 
 For guided dialogue practice, see [Elementary Unit 1](../elementary/index.md).
 
+## Open questions and follow-ups
+
+| Situation | English | Español |
+|---|---|---|
+| Ask for a reason | Why do you like it? | ¿Por qué te gusta? |
+| Give a reason | Because it's quiet. | Porque es tranquilo. |
+| Check a clock time | What time do you start work? | ¿A qué hora empiezas a trabajar? |
+| Show interest | Really? | ¿De verdad? |
+| Return a question | And you? | ¿Y tú? |
+| Ask for clarification | What do you mean? | ¿Qué quieres decir? |
+| Request repetition | Can you say that again, please? | ¿Puedes repetirlo, por favor? |
+| Politely decline | I'd rather not say. | Prefiero no decirlo. |
+
+See [Elementary 3C](../elementary/unit_03/lesson_c.md) for open questions and connected conversation.

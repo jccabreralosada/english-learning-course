@@ -107,3 +107,16 @@ See [Elementary 3A](../elementary/unit_03/lesson_a.md) for meaning, spelling and
 Use **do + I/you/we/they + base verb** or **does + he/she/it + base verb**. Do not repeat the third-person ending after does. With **be**, invert be and the subject instead. Match the pronoun and helper in the short answer.
 
 See [Elementary 3B](../elementary/unit_03/lesson_b.md) for question forms, explanations and practice.
+
+## Open questions (question words)
+
+| Pattern | Example |
+|---|---|
+| question phrase + do/does + subject + base verb? | Where does she live? |
+| question phrase + be + subject? | Where is she? |
+| who/what as unknown subject + verb? | Who lives here? |
+| question phrase + do/does + subject + verb + preposition? | What do you listen to? |
+
+Use the base verb after do/does; retain prepositions that belong to the phrase. Keep question phrases together, such as **how many pets**, **what time** and **how old**. In a neutral affirmative subject question, who/what normally takes the place of the unknown subject without a helper: *Who feeds the cat?* Compare *Who does she feed?*
+
+See [Elementary 3C](../elementary/unit_03/lesson_c.md) for detailed contrasts, common errors and practice.

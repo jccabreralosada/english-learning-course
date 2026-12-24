@@ -117,3 +117,20 @@ See [Elementary 3A](../elementary/unit_03/lesson_a.md) for phrases in context an
 | workplace | lugar de trabajo |
 
 Say *a teacher*, *an engineer*, *a university teacher* (choose a/an by sound). See [Elementary 3B](../elementary/unit_03/lesson_b.md) for jobs, workplace phrases and useful regional alternatives.
+
+## Question words and everyday interests
+
+| English | Español |
+|---|---|
+| what / which | qué / cuál (which often signals a choice) |
+| who / whose | quién / de quién |
+| where / when | dónde / cuándo |
+| why / how | por qué / cómo |
+| what time / how old | a qué hora / qué edad |
+| how many / how often | cuántos/as / con qué frecuencia |
+| have a pet | tener una mascota |
+| walk the dog | pasear al perro |
+| go for a walk | salir a caminar |
+| spend time with friends | pasar tiempo con amigos |
+
+See [Elementary 3C](../elementary/unit_03/lesson_c.md) for meaning and questions in context.
