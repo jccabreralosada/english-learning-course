@@ -47,3 +47,15 @@ See [Elementary 3C](../elementary/unit_03/lesson_c.md) for open questions and co
 | Scheduled time | What time does the café open? | ¿A qué hora abre la cafetería? |
 
 See [Practical English 2](../elementary/unit_03/practical_english.md) for more polite request chunks and conversation.
+
+## Routines and meeting times
+
+| Situation | English | Español |
+|---|---|---|
+| Ask about a routine | What time do you get up? | ¿A qué hora te levantas? |
+| Ask about location | Where do you work? | ¿Dónde trabajas? |
+| Ask about destination | Where do you go after work? | ¿Adónde vas después del trabajo? |
+| Suggest meeting | Let's meet at the library at six. | Quedemos en la biblioteca a las seis. |
+| Clarify | At six in the evening? | ¿A las seis de la tarde? |
+
+See [Elementary 4B](../elementary/unit_04/lesson_b.md).

@@ -50,3 +50,5 @@ See [Practical English 2](../elementary/unit_03/practical_english.md) for clock 
 
 Date conventions and ordinal numbers will be covered in a later lesson.
 
+
+Time phrases: **at 7:15**, **on Monday morning**, **in the evening**, **from nine to five**, **at night**, **every Monday** (no preposition). See [Elementary 4B](../elementary/unit_04/lesson_b.md).

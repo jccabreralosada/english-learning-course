@@ -552,7 +552,7 @@ levels:
     - months
     - frequency expressions
     status: source_index_confirmed
-    source_note: "Direct original contents page 2 review on 2026-12-24. Unit 4A page 30: possessive 's, Whose, family, the son/mother vowel and the letter o. Further records are created sequentially."
+    source_note: "Direct original contents page 2 review on 2026-12-24. Unit 4A page 30: possessive 's, Whose, family, the son/mother vowel and the letter o. Unit 4B page 32: time (at, in, on) and place (at, in, to) prepositions, daily routine and linking. Further records are created sequentially."
     lesson_mapping_status: original_index_confirmed
     lessons:
     - id: elementary.unit_04.lesson_a
@@ -592,6 +592,44 @@ levels:
       - {skill: pronunciation, outcome: "Notice the vowel in son and mother and contrast common pronunciations of written o in intelligible speech.", origin: program_extension}
       writing_outcome: "Write a coherent fictional family or lost-property message and identify relationships and ownership through singular and plural possessives."
       review_tags: ["possessive_s","whose","possessive_adjectives","family_relationships","letter_o_vowels"]
+      content_version: "0.1.0"
+      editorial_status: in_review
+    - id: elementary.unit_04.lesson_b
+      source_lesson: "4B"
+      title: "From morning to night"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 4B; lesson begins on textbook page 32"
+        verified_against_user_image: true
+      grammar:
+      - {name: "prepositions of time (at, in, on)", origin: source_index_confirmed}
+      - {name: "prepositions of place (at, in, to)", origin: source_index_confirmed}
+      - {name: "time range, no-preposition expressions, home and transport contrasts", origin: program_extension}
+      vocabulary:
+      - {name: "daily routine", origin: source_index_confirmed}
+      - {name: "routine collocations, phrasal verbs and sequence connectors", origin: program_extension}
+      source_pronunciation:
+      - {name: "linking in connected speech", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_02.lesson_a","elementary.unit_03.lesson_a","elementary.unit_03.lesson_c","elementary.unit_04.lesson_a"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Choose appropriate time prepositions and contrast activity location with destination, including common home expressions.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use natural daily routine phrases and sequence connectors in original descriptions.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a coherent fictional routine and a short time-and-place meeting exchange.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify times, activities and locations or destinations in fresh spoken routine descriptions.", origin: program_extension}
+      - {skill: speaking, outcome: "Describe routines and negotiate a fictional appointment through connected questions and follow-ups.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize familiar words in connected speech and link words intelligibly while preserving key details.", origin: program_extension}
+      writing_outcome: "Write a coherent fictional weekday or other everyday routine using natural time/place prepositions, verb phrases and connectors."
+      review_tags: ["time_prepositions","place_prepositions","movement_to","daily_routine","connected_speech_linking"]
       content_version: "0.1.0"
       editorial_status: in_review
   - number: 5

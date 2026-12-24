@@ -132,3 +132,19 @@ See [Elementary 3C](../elementary/unit_03/lesson_c.md) for detailed contrasts, c
 | omit a known associated noun | It's Maya's. |
 
 Ordinary plurals (books) do not take an apostrophe. A noun possessive can describe relationships as well as ownership. **Whose** asks about ownership/association; **who's** contracts who is (or who has in other contexts). See [Elementary 4A](../elementary/unit_04/lesson_a.md).
+
+## Time and place prepositions
+
+| Pattern | Example |
+|---|---|
+| at + clock time / named point | at nine; at noon; at night |
+| on + weekday/date | on Thursday morning; on 12 May |
+| in + month/year/general part of day | in June; in the evening |
+| no preposition before every/this/next | every Monday; this evening |
+| at + activity location or point | at school; at the bus stop |
+| in + area/interior | in Bogotá; in a classroom |
+| to + destination after go | go to work |
+| fixed home phrases | go home; get home; at home |
+| travel mode | by bus; by train; by car |
+
+*At the weekend* (UK) and *on the weekend* (US) are natural alternatives. See [Elementary 4B](../elementary/unit_04/lesson_b.md) for contrasts and exceptions.

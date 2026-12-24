@@ -462,6 +462,8 @@ Keep a sustained two-way conversation alive with spontaneous details and questio
 
 **Previous:** [Practical English 2 — At a café](../unit_03/practical_english.md).
 
+**Next:** [4B — From morning to night](lesson_b.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Confusing Words](../../reference/confusing-words.md).
 
 ---

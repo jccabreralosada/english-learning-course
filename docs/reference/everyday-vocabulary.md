@@ -167,3 +167,20 @@ See [Practical English 2](../elementary/unit_03/practical_english.md) for café 
 | relatives | familiares / parientes |
 
 See [Elementary 4A](../elementary/unit_04/lesson_a.md) for relationships from different people's perspectives.
+
+## Daily routine
+
+| English | Español |
+|---|---|
+| wake up / get up | despertarse / levantarse |
+| make the bed | tender la cama |
+| take/have a shower | ducharse |
+| get dressed | vestirse |
+| brush your teeth | cepillarse los dientes |
+| leave home / get home | salir de casa / llegar a casa |
+| start/finish work | comenzar / terminar de trabajar |
+| take a break | tomar un descanso |
+| do the dishes | lavar los platos |
+| go to bed / fall asleep | irse a la cama / quedarse dormido/a |
+
+See [Elementary 4B](../elementary/unit_04/lesson_b.md) for an original timetable, examples and practice.

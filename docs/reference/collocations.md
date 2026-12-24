@@ -45,3 +45,17 @@ See [Elementary 3B](../elementary/unit_03/lesson_b.md) for questions in everyday
 | family photo | foto familiar | This is our family photo. |
 
 See [Elementary 4A](../elementary/unit_04/lesson_a.md).
+
+## Routine and time
+
+| Combination | Español | Example |
+|---|---|---|
+| make the bed | tender la cama | She makes the bed. |
+| take/have a shower | ducharse | I take a shower at seven. |
+| get dressed | vestirse | He gets dressed at eight. |
+| brush your teeth | cepillarse los dientes | I brush my teeth after breakfast. |
+| do the dishes | lavar los platos | We do the dishes after dinner. |
+| go to bed | irse a la cama | She goes to bed at ten. |
+| fall asleep | quedarse dormido/a | She falls asleep at eleven. |
+
+See [Elementary 4B](../elementary/unit_04/lesson_b.md).
