@@ -8,5 +8,9 @@ A small searchable starting list. Phrasal verbs are combinations of a verb and o
 | sit down | sentarse | Sit down, please. |
 | turn on | encender | Turn on the light. |
 | turn off | apagar | Turn off the light. |
+| slow down | ir más despacio | Slow down, please. |
+| stand up | ponerse de pie | Stand up, please. |
+| come in | entrar | Come in! |
 
-These entries are **look-up vocabulary**, not claims that the associated grammar is covered in Elementary Unit 1. Additional entries will be selected from verified course topics and everyday usage.
+These entries are **look-up vocabulary**, not claims that the associated grammar is covered in Elementary Unit 1. See [Elementary 2C](../elementary/unit_02/lesson_c.md) for instructions and common action chunks.
+

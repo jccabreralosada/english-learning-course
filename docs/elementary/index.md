@@ -16,6 +16,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 1. **[2A — Are you tidy or untidy?](unit_02/lesson_a.md)** — singular and plural nouns, familiar objects, and positions with *in/on/under*.
 2. **[2B — Made in America](unit_02/lesson_b.md)** — adjectives, colours, and *very/really/quite*.
+3. **[2C — Slow down!](unit_02/lesson_c.md)** — instructions, shared suggestions and feelings.
+4. **[Revise and Check 1–2](unit_02/revise_and_check.md)** — cumulative self-study and oral consolidation.
 
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 

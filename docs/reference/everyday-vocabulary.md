@@ -70,3 +70,16 @@ See [Practical English 1](../elementary/unit_01/practical_english.md) for exampl
 | quiet / noisy | silencioso / ruidoso |
 
 See [Elementary 2B](../elementary/unit_02/lesson_b.md) for descriptions and natural combinations.
+
+## Feelings and physical states
+
+| English | Español |
+|---|---|
+| happy / sad | feliz / triste |
+| angry / worried | enojado/a / preocupado/a |
+| nervous / excited | nervioso/a / emocionado/a |
+| bored / tired | aburrido/a / cansado/a |
+| hungry / thirsty | con hambre / con sed |
+| hot / cold | con calor / con frío |
+
+Use **be**: *I'm hungry* (tengo hambre); *I'm cold* (tengo frío). See [Elementary 2C](../elementary/unit_02/lesson_c.md).

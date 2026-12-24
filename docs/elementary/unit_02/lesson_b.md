@@ -398,6 +398,8 @@ Ask your tutor to begin slowly and build a real conversation. The tutor introduc
 
 **Previous:** [2A — Singular and plural nouns](lesson_a.md).
 
+**Next:** [2C — Instructions and feelings](lesson_c.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar rules](../../reference/grammar-rules.md) · [Everyday vocabulary](../../reference/everyday-vocabulary.md).
 
 ---

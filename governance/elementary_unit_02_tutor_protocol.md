@@ -50,3 +50,30 @@ Combine the listening, speaking and pronunciation tasks into a coherent room-sea
 Aim flexibly for at least five minutes of effective interaction without treating time as an assessment criterion. Extend the shop or lost-property conversation with clarification, choice, comparison and role reversal. Do not stop automatically after a fixed number of exchanges. Respect the learner's decision to stop. After several meaningful turns, offer two to four high-value corrections (especially adjective order, be, number agreement and comprehensibility), distinguishing genuine errors from optional style. Invite reformulation, then continue the exchange and check whether the learner can reuse the corrected structure in a new context. Adapt speed and difficulty; make no claims about duration, mastery or acoustic evidence that you cannot verify. Formal assessment and private progress remain separate.
 
 Source boundary: the supplied contents index confirms adjectives, colours, degree modifiers and long/short vowel sounds. All examples, listening and speaking scenarios, oral contrasts and teaching sequence above are original program extensions.
+
+## elementary.unit_02.lesson_c
+
+### Listening — hear what action is intended
+
+- Outcome: distinguish instructions, negative instructions and shared suggestions, and identify a familiar feeling or physical state.
+- Begin orally without displaying a transcript: put the learner in a fictional station with a companion. Deliver short directions (e.g. an object to put in a particular place), a negative instruction, a suggestion and a statement about a feeling. Ask the learner what action is expected, who should act and whether it is positive or negative, not just to repeat the words.
+- Progress to connected turns: a reason or feeling followed by a request or suggestion. Include familiar plural objects, locations, colours and numbers from earlier lessons. Vary the examples and avoid predictable ordering. If comprehension fails: repeat → slow down → paraphrase → brief Spanish support → a new unseen example. Do not expose the answer or transcript before the attempt.
+
+### Speaking — respond and make plans together
+
+- Outcome: describe an emotional or physical state using be + adjective, give polite instructions and negotiate shared plans with let's / let's not.
+- Role-play two friends arriving at a station or a first class. Tutor describes a manageable fictional problem; learner responds freely with a feeling, helpful instruction, question or suggestion. Follow up to obtain a relevant reason, a different plan, or a brief clarification. Then reverse roles so the learner introduces the problem and the tutor makes suggestions.
+- Vary the tone and audience (friend, visitor, station worker). Ask why a direct warning is different from a polite request. Accept appropriate natural requests such as *Can you wait a moment, please?*, even while eliciting target imperative patterns. Do not require the learner to use a negative imperative when it would be unkind or unnatural in context.
+- Include connected turns using earlier be questions, adjectives, objects and location descriptions. Accept independent vocabulary and extended answers; distinguish task information, true errors, and optional naturalness changes.
+
+### Pronunciation — linked words and meaningful boundaries
+
+- Outcome: use understandable linking in short connected phrases while preserving the meaning of negative instructions and suggestions.
+- Model a slow natural *turn off*, *pick it up*, *come in*, then the same phrases in full instructions. Contrast deliberately separated words with connected speech without forcing speed. Ask the learner which action they heard, then model and practise their own original instructions.
+- Listen for meaningful positive/negative contrasts such as *Wait here* vs *Don't wait here* and *Let's go* vs *Let's not go*. Accept intelligible accent variation. Do not prescribe IPA or treat accent imitation as the objective. If audio or speech recognition is unavailable or uncertain, report that limitation and do not diagnose acoustic errors from text alone.
+
+### Connected oral consolidation
+
+Aim flexibly for at least five minutes of effective exchange without a grading rule or mandatory threshold. Keep a realistic conversation alive through choices, follow-up questions and role reversal; do not stop automatically after a fixed number of turns. Respect the learner's stop request. After several meaningful turns, deliver two to four high-value corrections (e.g. base verb after don't, let's not, be + feeling adjective, or audible negative meaning). Separate an actual error from optional style or tone. Invite reformulation, continue the conversation and use new contexts to check transfer. Adapt speed, support and complexity; report evidence limitations honestly. This is formative practice; official assessment criteria and private progress stay separate.
+
+Source boundary: the supplied contents index confirms imperatives, let's, feelings and linking. The scenarios, action-phrase spiral, instruction contrasts, exercises and teaching sequence are original program extensions.

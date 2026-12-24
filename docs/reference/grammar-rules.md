@@ -70,3 +70,15 @@ See [Elementary 2A](../elementary/unit_02/lesson_a.md) for explanations and exce
 | degree modifier + adjective | very cold / really useful / quite small |
 
 With ordinary adjectives, **quite** often means fairly in British English; its strength varies in context. See [Elementary 2B](../elementary/unit_02/lesson_b.md) for usage, exceptions and examples.
+
+## Imperatives and shared suggestions
+
+| Purpose | Pattern | Example |
+|---|---|---|
+| instruction | base verb | Open the window. |
+| negative instruction | don't + base verb | Don't open it. |
+| shared suggestion | let's + base verb | Let's sit down. |
+| negative shared suggestion | let's not + base verb | Let's not go there. |
+| describe feelings | subject + be + adjective | I'm thirsty. |
+
+Use **please** and a suitable tone for polite instructions. See [Elementary 2C](../elementary/unit_02/lesson_c.md) for meaning and practice.

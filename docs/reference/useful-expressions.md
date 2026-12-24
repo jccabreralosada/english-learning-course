@@ -12,5 +12,10 @@ Short functional phrases for real situations. Some are **fixed expressions** to 
 | Asking origin | Where are you from? | ¿De dónde eres? |
 | Responding | I'm from Colombia. | Soy de Colombia. |
 | Gratitude | Thank you. | Gracias. |
+| Check how someone feels | Are you OK? | ¿Estás bien? |
+| Suggest a pause | Let's take a break. | Tomemos un descanso. |
+| Agree to a suggestion | Good idea! | ¡Buena idea! |
+| Ask someone to wait | Wait a moment, please. | Espera un momento, por favor. |
 
 For guided dialogue practice, see [Elementary Unit 1](../elementary/index.md).
+

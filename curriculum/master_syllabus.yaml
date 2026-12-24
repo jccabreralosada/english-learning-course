@@ -252,6 +252,24 @@ levels:
     - feelings
     status: source_index_confirmed
     source_note: ''
+    source_followup:
+      type: revise_and_check
+      page: 20
+      coverage: "Units 1–2"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Revise and Check 1–2, textbook page 20; position and label only"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_02.revise_and_check
+      path: docs/elementary/unit_02/revise_and_check.md
+      tutor_protocol: governance/elementary_unit_02_revise_and_check_protocol.md
+      editorial_status: in_review
+      content_version: "0.1.0"
     lessons:
     - id: elementary.unit_02.lesson_a
       source_lesson: "2A"
@@ -326,6 +344,44 @@ levels:
       - {skill: pronunciation, outcome: "Communicate meaningful vowel contrasts intelligibly in short descriptive utterances.", origin: program_extension}
       writing_outcome: "Write a clear original lost-property description of two fictional objects using adjectives, colours and a degree modifier."
       review_tags: ["adjectives", "adjective_position", "colours", "degree_modifiers", "vowel_contrasts"]
+      content_version: "0.1.0"
+      editorial_status: in_review
+    - id: elementary.unit_02.lesson_c
+      source_lesson: "2C"
+      title: "Slow down!"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 2C; lesson begins on textbook page 18"
+        verified_against_user_image: true
+      grammar:
+      - {name: "imperatives", origin: source_index_confirmed}
+      - {name: "let's", origin: source_index_confirmed}
+      - {name: "negative imperatives and negative shared suggestions; polite requests in context", origin: program_extension}
+      vocabulary:
+      - {name: "feelings", origin: source_index_confirmed}
+      - {name: "action chunks and common phrasal verbs in instructions", origin: program_extension}
+      source_pronunciation:
+      - {name: "linking", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_02.lesson_b"]
+      skills: ["grammar", "vocabulary", "writing", "listening", "speaking", "pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Distinguish and produce positive and negative imperatives and shared suggestions with let's.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Describe familiar feelings and physical states and use common helpful action chunks.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a fictional friendly message responding to a feeling with suitable instructions and suggestions.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify an instruction, suggestion or feeling in short connected spoken exchanges.", origin: program_extension}
+      - {skill: speaking, outcome: "Give polite instructions, describe feelings and negotiate shared plans in a familiar scenario.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Link familiar short phrases intelligibly while preserving positive and negative meaning.", origin: program_extension}
+      writing_outcome: "Write an original helpful message with feelings, polite positive and negative instructions and shared suggestions."
+      review_tags: ["imperatives", "negative_imperatives", "lets_suggestions", "feelings", "linking"]
       content_version: "0.1.0"
       editorial_status: in_review
   - number: 3
