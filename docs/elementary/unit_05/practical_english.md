@@ -225,14 +225,14 @@ Shops have different payment, exchange and return policies. A receipt records a 
 
 This is an original fictional shop display. Use it to choose an item and check the total, not to make a real purchase. Only listed sizes are currently available in this invented shop.
 
-| Item | Colour | Sizes in stock | Price |
-|---|---|---|---:|
-| Rain jacket | navy | S, L | £32.00 |
-| Rain jacket | olive green | M, L | £32.00 |
-| Plain T-shirt | white | S, M, L | £12.50 |
-| Cotton shirt | blue | S, M | £24.50 |
-| Trainers (one pair) | grey | 38, 39, 40 | £40.00 |
-| Socks (one pair) | black | one size | £4.50 |
+| Item and colour | Sizes | Price |
+|---|---|---:|
+| Rain jacket, navy | S, L | £32.00 |
+| Rain jacket, olive green | M, L | £32.00 |
+| Plain T-shirt, white | S, M, L | £12.50 |
+| Cotton shirt, blue | S, M | £24.50 |
+| Grey trainers (pair) | 38, 39, 40 | £40.00 |
+| Black socks (pair) | one size | £4.50 |
 
 This format lets you compare colour, size and price at a glance. It does not tell you how a particular size fits. If you want a medium navy jacket, it is not listed in stock. You can ask for olive green in medium or ask when navy is available.
 

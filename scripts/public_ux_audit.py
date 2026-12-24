@@ -157,7 +157,16 @@ def main():
                     if chart.count() != 1:
                         problems.append(f"{label} {path}: expected one clothes-shop stock and price display")
                     else:
-                        chart.screenshot(path=str(output/f"clothes-shop-display-{label}.png"))
+                        # The teaching display must be fully visible in a single
+                        # mobile view. Center it before taking evidence to avoid
+                        # capturing a different scroll position on narrow screens.
+                        chart.evaluate("(table) => table.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})")
+                        page.wait_for_timeout(350)
+                        fits = chart.evaluate("(table) => { const r = table.getBoundingClientRect(); return r.left >= -1 && r.right <= innerWidth + 1 && r.top >= 56 && r.bottom <= innerHeight + 1; }")
+                        if not fits:
+                            problems.append(f"{label} {path}: clothes-shop display not fully visible in viewport")
+                        else:
+                            chart.screenshot(path=str(output/f"clothes-shop-display-{label}.png"))
                 results.append({"path":path,"viewport":label,**details})
             context.close()
         # Check browser-resolved local article links and fragments, including
