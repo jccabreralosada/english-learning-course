@@ -26,6 +26,10 @@ Start building sentences, asking simple questions and communicating in familiar 
 3. **[3C — Love me, love my dog](unit_03/lesson_c.md)** — question words, natural question order and follow-up questions.
 4. **[Practical English 2 — At a café](unit_03/practical_english.md)** — order politely, ask prices and tell the time.
 
+## Unit 4 — Families and routines
+
+1. **[4A — Family photos](unit_04/lesson_a.md)** — family relationships, possessive nouns and whose questions.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

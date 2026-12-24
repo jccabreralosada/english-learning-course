@@ -149,3 +149,21 @@ See [Elementary 3C](../elementary/unit_03/lesson_c.md) for meaning and questions
 | cash / card | efectivo / tarjeta |
 
 See [Practical English 2](../elementary/unit_03/practical_english.md) for café vocabulary, ordering and telling the time.
+
+## Family relationships
+
+| English | Español |
+|---|---|
+| parent / parents | padre o madre / padres |
+| mother / mum (UK) / mom (US) | madre / mamá |
+| father / dad | padre / papá |
+| son / daughter | hijo / hija |
+| brother / sister / sibling | hermano / hermana / hermano/a |
+| husband / wife / partner | esposo / esposa / pareja |
+| grandparents | abuelos |
+| aunt / uncle | tía / tío |
+| niece / nephew | sobrina / sobrino |
+| cousin | primo/a |
+| relatives | familiares / parientes |
+
+See [Elementary 4A](../elementary/unit_04/lesson_a.md) for relationships from different people's perspectives.

@@ -23,3 +23,14 @@ For the underlying rule, see [possessive adjectives](../elementary/unit_01/lesso
 | go to work | travel to or begin one's usual work | I go to work by bus. |
 
 See [Elementary 3B](../elementary/unit_03/lesson_b.md) for context and practice.
+
+## Ownership and family
+
+| Pair | Difference | Examples |
+|---|---|---|
+| whose / who's | whose asks ownership; who's = who is in this example | Whose key is this? / Who's here? |
+| sister's / sisters' | one sister / multiple sisters (possessive) | my sister's room / my sisters' room |
+| parents / relatives | mother, father or other parents / wider family | My parents are here. / I visit relatives. |
+| child / children | singular / irregular plural | one child / two children |
+
+See [Elementary 4A](../elementary/unit_04/lesson_a.md).

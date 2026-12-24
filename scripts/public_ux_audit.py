@@ -13,7 +13,7 @@ PAGES = [
     "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/",
     "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/",
     "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/",
-    "elementary/unit_03/practical_english/",
+    "elementary/unit_03/practical_english/", "elementary/unit_04/lesson_a/",
     "pre_intermediate/", "intermediate/", "intermediate_plus/",
     "upper_intermediate/", "advanced/", "advanced_plus/", "reference/",
     "reference/verb-forms/", "reference/everyday-vocabulary/",
@@ -21,7 +21,7 @@ PAGES = [
     "reference/collocations/", "reference/useful-expressions/",
     "reference/confusing-words/", "reference/numbers-dates/",
 ]
-CAPTURE = {"elementary/unit_01/lesson_a/", "elementary/unit_01/lesson_b/", "elementary/unit_01/lesson_c/", "", "curriculum/", "elementary/", "reference/", "reference/grammar-rules/", "intermediate/", "elementary/unit_01/practical_english/", "elementary/unit_02/lesson_a/", "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/", "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/", "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/", "elementary/unit_03/practical_english/"}
+CAPTURE = {"elementary/unit_04/lesson_a/", "elementary/unit_01/lesson_a/", "elementary/unit_01/lesson_b/", "elementary/unit_01/lesson_c/", "", "curriculum/", "elementary/", "reference/", "reference/grammar-rules/", "intermediate/", "elementary/unit_01/practical_english/", "elementary/unit_02/lesson_a/", "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/", "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/", "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/", "elementary/unit_03/practical_english/"}
 SIZES = [("desktop-light", 1440, 900, "default"),
          ("desktop-dark", 1440, 900, "slate"),
          ("mobile-light", 390, 844, "default"),
@@ -107,6 +107,7 @@ def main():
                     "elementary/unit_01/lesson_c/": ("possessive_owner_map.svg", "possessive-map"),
                     "elementary/unit_02/lesson_c/": ("instructions_suggestions.svg", "instruction-map"),
                     "elementary/unit_03/practical_english/": ("coffee_time_clocks.svg", "clock-explainer"),
+                    "elementary/unit_04/lesson_a/": ("family_relationships.svg", "family-map"),
                 }.get(path)
                 if diagram:
                     file, slug = diagram

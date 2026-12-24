@@ -20,5 +20,5 @@ Find a word, verb form, rule or expression **without opening a full lesson**. Th
 !!! tip "Learning or looking up?"
     Use [Elementary Units 1–3](../elementary/index.md) when you want explanations, exercises and Writing. Use this library when you only need to **check a form or meaning**. Some entries may belong to later levels; their presence here does **not** mean those lessons are available or mastered.
 
-**Current coverage:** Units 1–3, including *be*, pronouns and possession, numbers, objects, descriptions, instructions, present simple statements and questions, occupations, hotel and café situations, and telling the time. Entries expand progressively.
+**Current coverage:** Units 1–3 and 4A, including *be*, pronouns and possession, numbers, objects, descriptions, instructions, present simple statements and questions, occupations, hotel and café situations, telling the time, family relationships and noun possessives. Entries expand progressively.
 

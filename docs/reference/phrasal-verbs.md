@@ -26,3 +26,11 @@ Compare *wake up* (stop sleeping) and *get up* (leave the bed). See [Elementary 
 | go out | salir (por ocio) | We go out on Fridays. |
 
 Compare **look after** (care for) and **look for** (search for). See [Elementary 3C](../elementary/unit_03/lesson_c.md).
+
+## Relationships
+
+| Expression | Español | Example |
+|---|---|---|
+| get on well with (UK) / get along well with | llevarse bien con | I get on well with my cousin. |
+
+See [Elementary 4A](../elementary/unit_04/lesson_a.md) for context and the contrast with *look after*.

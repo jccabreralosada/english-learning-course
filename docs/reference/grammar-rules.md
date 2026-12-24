@@ -120,3 +120,15 @@ See [Elementary 3B](../elementary/unit_03/lesson_b.md) for question forms, expla
 Use the base verb after do/does; retain prepositions that belong to the phrase. Keep question phrases together, such as **how many pets**, **what time** and **how old**. In a neutral affirmative subject question, who/what normally takes the place of the unknown subject without a helper: *Who feeds the cat?* Compare *Who does she feed?*
 
 See [Elementary 3C](../elementary/unit_03/lesson_c.md) for detailed contrasts, common errors and practice.
+
+## Possessive nouns and whose
+
+| Pattern | Example |
+|---|---|
+| singular owner + 's | Maya's notebook |
+| regular plural owner ending in s + apostrophe | my parents' room |
+| irregular plural owner + 's | the children's toys |
+| whose + noun + question | Whose keys are these? |
+| omit a known associated noun | It's Maya's. |
+
+Ordinary plurals (books) do not take an apostrophe. A noun possessive can describe relationships as well as ownership. **Whose** asks about ownership/association; **who's** contracts who is (or who has in other contexts). See [Elementary 4A](../elementary/unit_04/lesson_a.md).

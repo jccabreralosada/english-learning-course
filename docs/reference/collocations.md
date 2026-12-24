@@ -33,3 +33,15 @@ See [Elementary 3A](../elementary/unit_03/lesson_a.md) to use these phrases in p
 | look for a job | buscar un empleo | I look for jobs online. |
 
 See [Elementary 3B](../elementary/unit_03/lesson_b.md) for questions in everyday work contexts.
+
+## Family and relationships
+
+| Combination | Español | Example |
+|---|---|---|
+| have a sister | tener una hermana | I have a sister. |
+| be an only child | ser hijo/a único/a | Jo is an only child. |
+| live with family | vivir con la familia | She lives with her parents. |
+| visit relatives | visitar a familiares | We visit relatives on Sundays. |
+| family photo | foto familiar | This is our family photo. |
+
+See [Elementary 4A](../elementary/unit_04/lesson_a.md).
