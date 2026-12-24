@@ -525,6 +525,8 @@ Continue with spontaneous follow-ups and changed plans. Ask the tutor to repeat,
 
 **Previous:** [6A — A North African story](lesson_a.md).
 
+**Next:** [6C — Making music](lesson_c.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Numbers & Dates](../../reference/numbers-dates.md) · [Useful Expressions](../../reference/useful-expressions.md).
 
 ---

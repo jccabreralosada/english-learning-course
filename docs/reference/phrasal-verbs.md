@@ -73,3 +73,7 @@ With a pronoun, place it between try and on. See [Practical English 3](../elemen
 ## Returning and finding things
 
 With separable verbs, an object pronoun goes between verb and particle: *pick it up*, *give it back*. With *look for*, keep the two words together: *look for it*. See [Elementary 6A](../elementary/unit_06/lesson_a.md).
+
+## Music in everyday conversation
+
+*Put on some music* means start playing music. *Turn it down* means reduce the volume. Both are separable in these senses: put it on, turn it down. See [Elementary 6C](../elementary/unit_06/lesson_c.md).

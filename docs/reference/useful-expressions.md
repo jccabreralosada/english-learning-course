@@ -148,3 +148,15 @@ See [Elementary 6A](../elementary/unit_06/lesson_a.md).
 | Do you mean June fifth or June fifteenth? | clarify a date |
 
 See [Elementary 6B](../elementary/unit_06/lesson_b.md).
+
+## Give an opinion
+
+| Expression | Function |
+|---|---|
+| What do you think of it? | ask someone's opinion |
+| I think it's interesting. | give an opinion |
+| I like it because it's quiet. | give a reason |
+| I agree. | agree |
+| I prefer something quieter. | politely express a different preference |
+
+See [Elementary 6C](../elementary/unit_06/lesson_c.md).

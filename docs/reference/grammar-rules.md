@@ -246,3 +246,15 @@ Use the object after a verb or preposition: *She helps him. Talk to me. Give it 
 | would like to + base verb | I'd like to come on Friday. |
 
 Like + -ing names the activity, not an action happening now. Like + to is also grammatical; enjoy normally takes -ing. Use would like to for a polite particular wish or invitation. See [Elementary 6B](../elementary/unit_06/lesson_b.md).
+
+## Be, do or can?
+
+| Meaning | Question |
+|---|---|
+| identity, description, place | Are you ready? |
+| regular activity or preference | Do you like music? |
+| third-person regular activity | Does she sing? |
+| action in progress | Is she singing? |
+| ability | Can she sing? |
+
+Use be directly for its questions and negatives, do/does + base verb for ordinary simple questions and negatives, and be + -ing for continuous. Can takes a base verb. Match the short answer to the question: *Yes, I am / Yes, I do / Yes, I can*. See [Elementary 6C](../elementary/unit_06/lesson_c.md).

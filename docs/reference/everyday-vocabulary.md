@@ -297,3 +297,21 @@ See [Elementary 6A](../elementary/unit_06/lesson_a.md) for storytelling and orig
 | ordinal number | número ordinal |
 
 See [Elementary 6B](../elementary/unit_06/lesson_b.md) for preferences and dates.
+
+## Music and groups
+
+| English | Español |
+|---|---|
+| musician | músico/a |
+| singer | cantante |
+| band | banda / grupo musical |
+| guitar | guitarra |
+| piano | piano |
+| drums | batería |
+| keyboard | teclado |
+| violin | violín |
+| concert | concierto |
+| rehearsal | ensayo |
+| audience | público |
+
+Music is usually uncountable: some music, a song, two songs. See [Elementary 6C](../elementary/unit_06/lesson_c.md).

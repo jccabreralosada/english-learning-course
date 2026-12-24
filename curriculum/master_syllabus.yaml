@@ -921,6 +921,43 @@ levels:
       review_tags: ["like_verb_ing","preferences","ing_spelling_review","ordinal_numbers","calendar_dates","th_sound_contrast"]
       content_version: "0.1.0"
       editorial_status: in_review
+    - id: elementary.unit_06.lesson_c
+      source_lesson: "6C"
+      title: "Making music"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 6C; lesson begins on textbook page 50"
+        verified_against_user_image: true
+      grammar:
+      - {name: "revision: be or do", origin: source_index_confirmed}
+      - {name: "present be, ordinary present simple, continuous, can, question order, short answers and subject questions", origin: program_extension}
+      vocabulary:
+      - {name: "music", origin: source_index_confirmed}
+      - {name: "music people, instruments, activity collocations and opinion phrases", origin: program_extension}
+      source_pronunciation:
+      - {name: "y sound exemplified by yes and you; giving opinions", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_01.lesson_a","elementary.unit_01.lesson_b","elementary.unit_03.lesson_a","elementary.unit_03.lesson_b","elementary.unit_03.lesson_c","elementary.unit_05.lesson_a","elementary.unit_05.lesson_b","elementary.unit_05.lesson_c","elementary.unit_06.lesson_a","elementary.unit_06.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Choose be, do/does or can in meaningful present-tense statements, negatives and questions; form natural short answers.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use everyday music and hobby phrases and express or ask about opinions with a reason and polite response.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write an original connected fictional group exchange about routines, current activities, preferences and opinions.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Retrieve routine, current action, identity, ability and opinion information from new spoken group descriptions.", origin: program_extension}
+      - {skill: speaking, outcome: "Ask and answer meaningful questions using be/do/can, clarify details, give opinions and negotiate a fictional group visit.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible y sounds in familiar words and meaningful stress when giving opinions.", origin: program_extension}
+      writing_outcome: "Write an original fictional hobby-group notice and exchange with accurate question structures, preferences, opinions and a plausible decision."
+      review_tags: ["be_or_do","present_simple_review","present_continuous_review","music_vocabulary","preferences_and_opinions","y_sound"]
+      content_version: "0.1.0"
+      editorial_status: in_review
   - number: 7
     grammar:
     - 'past simple: be (was/were)'

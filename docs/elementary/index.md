@@ -46,6 +46,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 2. **[6B — The third Friday in June](unit_06/lesson_b.md)** — activity preferences, ordinal numbers and calendar dates.
 
+3. **[6C — Making music](unit_06/lesson_c.md)** — be or do, music vocabulary and giving opinions.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

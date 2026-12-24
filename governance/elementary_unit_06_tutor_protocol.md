@@ -59,3 +59,32 @@ Source boundary: supplied contents page 2 confirms 6A, textbook page 46, object 
 Aim flexibly for at least five minutes of effective oral interaction, never a mandatory threshold or a score. Continue through new preferences, calendar alternatives, spontaneous clarification and a changed plan; let the learner pause or stop. After several meaningful turns, batch two to four important corrections (e.g. subject agreement, auxiliary choice, like/enjoy complement, date/preposition clarity, natural activity phrase or evidence-supported th contrast). Separate language errors, missing information and optional naturalness; acknowledge valid added language and invite reformulation using a new event. Never claim elapsed duration, sound accuracy or mastery without reliable evidence. Official assessment and private progress remain separate.
 
 Source boundary: supplied contents page 2 confirms 6B, textbook page 48, like + verb-ing, the date and ordinal numbers, two th sounds and saying dates. The fictional calendar, activity choices, grammatical contrasts and all prompts are original program extensions.
+
+## elementary.unit_06.lesson_c
+
+### Listening — distinguish meanings and opinions
+
+- Outcome: identify identity, state, location, routines, current actions, ability, and opinions in fresh spoken descriptions.
+- Invent a new fictional hobby or music group with a short schedule and two or three characters. Do not read the public dialogue. Use a short message such as *The room is open. The group meets on Fridays. They're checking the chairs now.* Ask about the location/status, usual activity and current activity separately. Add a different opinion and a reason. Invite the learner to explain what each person means and ask a clarification question.
+- Use natural spoken contrasts between *Are you...?*, *Do you...?*, *Does she...?*, *Is she ...ing?*, and *Can you...?*, adapting complexity and speed gradually. Include a question where the learner needs to identify the helper from meaning rather than memorizing a keyword.
+- Initially hide the transcript where possible. Repeat → slow down → paraphrase → brief Spanish support → fresh example. Treat written comprehension separately from listening evidence. No recordings, songs, personal details or actual events required.
+
+### Speaking — a changing group visit
+
+- Outcome: use be, do/does and can in connected interaction, ask about activities and opinions, give reasons and resolve a fictional plan.
+- Begin with the learner asking about the group, its place, regular schedule and current situation. Switch roles, let the learner invent a different group, and introduce a natural complication such as a different meeting place or unavailable date. Invite new questions and options, then negotiate and confirm a decision. A fictional technology study group or any familiar hobby is equally valid.
+- Elicit ordinary present be, a simple verb question/negative, a continuous question, can for ability, a natural short answer, object pronouns, preference phrases and a polite opinion with because. Do not impose a target form when another form communicates a different valid meaning; clarify the intended meaning first. Encourage spontaneous follow-up questions and natural responses.
+- Ask opinions about imaginary activities or broad styles; no real songs, artist knowledge or personal preferences required. Accept differing views and polite ways of disagreeing. Do not grade the opinion itself.
+
+### Pronunciation — the y sound and giving opinions
+
+- Outcome: identify and produce an intelligible initial y sound in common words and phrase stress for simple opinions and contrasts.
+- Model *yes, you, young, year, yellow* and the corresponding glide in *music*. It is a short glide toward the following vowel, not a separate full syllable; avoid forcing a single regional accent. Use a contrast such as *ear/year* in a clear meaningful context (explain the words first). Ask which word the learner hears, then invite a natural phrase or question, e.g. *Are you ready?* or *Do you like music?*
+- Model opinion chunks at a comfortable natural pace: *I THINK it's relaxing* for emphasis on the opinion, or *I prefer QUIET music* when contrasting music volumes. Stress depends on context; do not prescribe one fixed pattern. Ask the learner to respond with their own opinion, reason and clarification. Accept intelligible regional variation; do not require IPA.
+- If no reliable acoustic evidence is available, state the limitation and offer models or listening practice rather than diagnosing a pronunciation error from automatic transcription.
+
+### Connected oral consolidation
+
+Aim flexibly for at least five minutes of effective oral interaction, never a mandatory threshold or score. Keep the exchange evolving through fresh group details, questions, roles, opinions and a practical decision; respect a request to pause or stop. After several meaningful turns, batch two to four high-value corrections (e.g. be/do/can selection, subject agreement, auxiliary position, base verb after does, meaningful short answer, natural music phrase or evidence-supported pronunciation). Distinguish genuine errors, missing details and optional naturalness; acknowledge valid spontaneous production. Invite reformulation and reuse in a changed situation. Never claim elapsed duration, acoustic accuracy or mastery without reliable evidence. Official assessment and private progress remain separate.
+
+Source boundary: supplied contents page 2 confirms 6C, textbook page 50, review of be or do, music, the y sound and giving opinions. The fictional notices, vocabulary choices, explanation, contrasts, interactions and exercises are original program extensions.

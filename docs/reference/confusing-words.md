@@ -111,3 +111,14 @@ See [Elementary 6A](../elementary/unit_06/lesson_a.md).
 | three / third | Three people. The third Friday. |
 
 See [Elementary 6B](../elementary/unit_06/lesson_b.md).
+
+## Music and opinions
+
+| Contrast | Examples |
+|---|---|
+| music / song | I like music. I like this song. |
+| practise / practice | UK verb practise, noun practice; US practice for both. |
+| be / do | Are you ready? Do you like music? |
+| think / thinking | I think it's fun. I'm thinking about the concert. |
+
+See [Elementary 6C](../elementary/unit_06/lesson_c.md).

@@ -17,7 +17,7 @@ PAGES = [
     "elementary/unit_04/lesson_b/", "elementary/unit_04/lesson_c/",
     "elementary/unit_04/revise_and_check/", "elementary/unit_05/lesson_a/",
     "elementary/unit_05/lesson_b/", "elementary/unit_05/lesson_c/",
-    "elementary/unit_05/practical_english/", "elementary/unit_06/lesson_a/", "elementary/unit_06/lesson_b/",
+    "elementary/unit_05/practical_english/", "elementary/unit_06/lesson_a/", "elementary/unit_06/lesson_b/", "elementary/unit_06/lesson_c/",
     "pre_intermediate/", "intermediate/", "intermediate_plus/",
     "upper_intermediate/", "advanced/", "advanced_plus/", "reference/",
     "reference/verb-forms/", "reference/everyday-vocabulary/",
@@ -25,7 +25,7 @@ PAGES = [
     "reference/collocations/", "reference/useful-expressions/",
     "reference/confusing-words/", "reference/numbers-dates/",
 ]
-CAPTURE = {"elementary/unit_06/lesson_b/", "elementary/unit_06/lesson_a/", "elementary/unit_05/practical_english/", "elementary/unit_05/lesson_c/", "elementary/unit_05/lesson_b/", "elementary/unit_05/lesson_a/", "elementary/unit_04/revise_and_check/", "elementary/unit_04/lesson_c/", "elementary/unit_04/lesson_b/", "elementary/unit_04/lesson_a/", "elementary/unit_01/lesson_a/", "elementary/unit_01/lesson_b/", "elementary/unit_01/lesson_c/", "", "curriculum/", "elementary/", "reference/", "reference/grammar-rules/", "intermediate/", "elementary/unit_01/practical_english/", "elementary/unit_02/lesson_a/", "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/", "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/", "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/", "elementary/unit_03/practical_english/"}
+CAPTURE = {"elementary/unit_06/lesson_c/", "elementary/unit_06/lesson_b/", "elementary/unit_06/lesson_a/", "elementary/unit_05/practical_english/", "elementary/unit_05/lesson_c/", "elementary/unit_05/lesson_b/", "elementary/unit_05/lesson_a/", "elementary/unit_04/revise_and_check/", "elementary/unit_04/lesson_c/", "elementary/unit_04/lesson_b/", "elementary/unit_04/lesson_a/", "elementary/unit_01/lesson_a/", "elementary/unit_01/lesson_b/", "elementary/unit_01/lesson_c/", "", "curriculum/", "elementary/", "reference/", "reference/grammar-rules/", "intermediate/", "elementary/unit_01/practical_english/", "elementary/unit_02/lesson_a/", "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/", "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/", "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/", "elementary/unit_03/practical_english/"}
 SIZES = [("desktop-light", 1440, 900, "default"),
          ("desktop-dark", 1440, 900, "slate"),
          ("mobile-light", 390, 844, "default"),
@@ -179,6 +179,18 @@ def main():
                             problems.append(f"{label} {path}: ordinal-Friday calendar not fully visible")
                         else:
                             chart.screenshot(path=str(output/f"ordinal-friday-calendar-{label}.png"))
+                if path == "elementary/unit_06/lesson_c/":
+                    chart = page.locator("article table").filter(has_text="Leo is a musician.").filter(has_text="Leo is playing the piano.")
+                    if chart.count() != 1:
+                        problems.append(f"{label} {path}: expected one be/do meaning chart")
+                    else:
+                        chart.evaluate("(table) => table.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})")
+                        page.wait_for_timeout(350)
+                        fits = chart.evaluate("(table) => { const r = table.getBoundingClientRect(); return r.left >= -1 && r.right <= innerWidth + 1 && r.top >= 56 && r.bottom <= innerHeight + 1; }")
+                        if not fits:
+                            problems.append(f"{label} {path}: be/do meaning chart not fully visible")
+                        else:
+                            chart.screenshot(path=str(output/f"be-do-meaning-chart-{label}.png"))
                 results.append({"path":path,"viewport":label,**details})
             context.close()
         # Check browser-resolved local article links and fragments, including

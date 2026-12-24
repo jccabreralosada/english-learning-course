@@ -145,3 +145,15 @@ See [Elementary 6A](../elementary/unit_06/lesson_a.md) for object placement and 
 | agree on a date | acordar una fecha |
 
 See [Elementary 6B](../elementary/unit_06/lesson_b.md) for preference sentences and event planning.
+
+## Music activities
+
+| Phrase | Meaning |
+|---|---|
+| play the guitar | tocar la guitarra |
+| sing a song | cantar una canción |
+| listen to music | escuchar música |
+| go to a concert | ir a un concierto |
+| play in a band | tocar en una banda |
+
+See [Elementary 6C](../elementary/unit_06/lesson_c.md).
