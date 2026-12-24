@@ -18,6 +18,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 | [1C — What's your email?](elementary/unit_01/lesson_c.md) | Possessive adjectives, classroom language and spelling |
 | [Practical English 1 — At the hotel](elementary/unit_01/practical_english.md) | Check in, confirm a reservation and ask for help politely |
 
+**Continue:** [Elementary 2A — Are you tidy or untidy?](elementary/unit_02/lesson_a.md) — singular and plural nouns, everyday objects and locations.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |
