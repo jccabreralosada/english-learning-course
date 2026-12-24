@@ -270,6 +270,10 @@ def check_publication_consistency(syllabus, config, require_published=False):
 def check_supplementary_activities(syllabus, config, require_published=False):
     """Validate registered supplementary activities separately from A/B/C lessons."""
     candidates = []
+    lesson_ids = {
+        lesson["id"] for level in syllabus["levels"]
+        for unit in level.get("units", []) for lesson in unit.get("lessons", [])
+    }
     for level in syllabus["levels"]:
         for unit in level.get("units", []):
             followup = unit.get("source_followup", {})
@@ -309,6 +313,20 @@ def check_supplementary_activities(syllabus, config, require_published=False):
         for key in ("activity_id", "content_version", "editorial_status"):
             if not record.get(key) or front.get(key) != record[key]:
                 fail(f"{aid}: supplementary {key} differs from curriculum")
+        if record.get("origin") == "source_index_confirmed":
+            if front.get("source_origin") != "source_index_confirmed":
+                fail(f"{aid}: supplementary source origin differs from curriculum")
+            if not any(src.get("type") == "user_supplied_index"
+                       and src.get("verified_against_user_image") is True
+                       and src.get("asset") and src.get("scope")
+                       and re.fullmatch(r"[a-f0-9]{64}", src.get("asset_sha256", ""))
+                       for src in record.get("source_references", [])):
+                fail(f"{aid}: confirmed supplementary activity needs original-index fingerprint and scope")
+            if record.get("practice_scope_origin") != "program_extension":
+                fail(f"{aid}: supplementary practice must be distinguished from index topics")
+        deps = record.get("prerequisites", [])
+        if not deps or deps != front.get("prerequisites") or any(dep not in lesson_ids for dep in deps):
+            fail(f"{aid}: invalid or mismatched supplementary prerequisites")
         status = record.get("editorial_status")
         if status not in {"in_review", "approved", "published"}:
             fail(f"{aid}: invalid supplementary publication status")
@@ -386,3 +404,4 @@ if __name__ == "__main__":
     if ERRORS:
         sys.exit(1)
     print("All course structure checks passed")
+

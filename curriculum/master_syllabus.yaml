@@ -62,7 +62,16 @@ levels:
       topic: "checking in"
       vocabulary: "in a hotel"
       origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Practical English Episode 1, textbook page 12; checking in and hotel vocabulary"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
       activity_id: elementary.unit_01.practical_english
+      prerequisites: ["elementary.unit_01.lesson_a", "elementary.unit_01.lesson_b", "elementary.unit_01.lesson_c"]
       path: docs/elementary/unit_01/practical_english.md
       tutor_protocol: governance/elementary_unit_01_practical_english_protocol.md
       editorial_status: in_review
@@ -266,6 +275,7 @@ levels:
         verified_against_user_image: true
       practice_scope_origin: program_extension
       activity_id: elementary.unit_02.revise_and_check
+      prerequisites: ["elementary.unit_01.lesson_a", "elementary.unit_01.lesson_b", "elementary.unit_01.lesson_c", "elementary.unit_02.lesson_a", "elementary.unit_02.lesson_b", "elementary.unit_02.lesson_c"]
       path: docs/elementary/unit_02/revise_and_check.md
       tutor_protocol: governance/elementary_unit_02_revise_and_check_protocol.md
       editorial_status: in_review
@@ -394,8 +404,29 @@ levels:
     - jobs
     - question words
     status: source_index_confirmed
-    source_note: "Unit 3A title, page, grammar, vocabulary and pronunciation checked directly against the original supplied Elementary contents page 2 on 2026-12-23; 3B and 3C checked directly on 2026-12-24. Practical English 2 follows Unit 3 (page 28). No publisher exercises or text reproduced."
+    source_note: "Unit 3A title, page, grammar, vocabulary and pronunciation checked directly against the original supplied Elementary contents page 2 on 2026-12-23; 3B and 3C checked directly on 2026-12-24. Practical English 2 (page 28, buying a coffee and telling the time) was also directly checked on 2026-12-24. No publisher exercises or text reproduced."
     lesson_mapping_status: original_index_confirmed
+    source_followup:
+      type: practical_english
+      episode: 2
+      page: 28
+      topic: "buying a coffee"
+      vocabulary: "telling the time"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Practical English Episode 2 after Unit 3, textbook page 28; buying a coffee and telling the time"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_03.practical_english
+      prerequisites: ["elementary.unit_03.lesson_a", "elementary.unit_03.lesson_b", "elementary.unit_03.lesson_c"]
+      path: docs/elementary/unit_03/practical_english.md
+      tutor_protocol: governance/elementary_unit_03_practical_english_protocol.md
+      editorial_status: in_review
+      content_version: "0.1.0"
     lessons:
     - id: elementary.unit_03.lesson_a
       source_lesson: "3A"

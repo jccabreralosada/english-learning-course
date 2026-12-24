@@ -211,6 +211,23 @@ class TestCourseValidation(unittest.TestCase):
         finally:
             course.ERRORS[:] = old_errors
 
+    def test_supplementary_provenance_and_prerequisites_are_enforced(self):
+        syllabus = course.load_yaml(ROOT / "curriculum/master_syllabus.yaml")
+        config = course.load_yaml(ROOT / "mkdocs.yml")
+        record = syllabus["levels"][0]["units"][0]["source_followup"]
+        record["source_references"][0]["asset_sha256"] = "invalid"
+        record["practice_scope_origin"] = "source_index_confirmed"
+        record["prerequisites"] = ["elementary.unit_99.lesson_a"]
+        old_errors = list(course.ERRORS)
+        try:
+            course.ERRORS.clear()
+            course.check_supplementary_activities(syllabus, config)
+            self.assertTrue(any("original-index fingerprint and scope" in e for e in course.ERRORS))
+            self.assertTrue(any("distinguished from index topics" in e for e in course.ERRORS))
+            self.assertTrue(any("mismatched supplementary prerequisites" in e for e in course.ERRORS))
+        finally:
+            course.ERRORS[:] = old_errors
+
     def test_external_link_is_not_local(self):
         self.assertIsNone(course.local_target(ROOT / "docs/index.md", "https://example.org/external"))
 

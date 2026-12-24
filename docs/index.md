@@ -20,7 +20,7 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue:** [Elementary 2A — Are you tidy or untidy?](elementary/unit_02/lesson_a.md) — singular and plural nouns, everyday objects and locations; then [Elementary 2B — Made in America](elementary/unit_02/lesson_b.md) — descriptions, colours and degree modifiers; and [Elementary 2C — Slow down!](elementary/unit_02/lesson_c.md) — instructions, suggestions and feelings. Finish with [Revise and Check 1–2](elementary/unit_02/revise_and_check.md).
 
-**Next:** [Elementary 3A — Britain: the good and the bad](elementary/unit_03/lesson_a.md) — describe habits, preferences and everyday facts. Continue with [Elementary 3B — 9 to 5](elementary/unit_03/lesson_b.md) to ask questions about everyday life and talk about jobs; then [Elementary 3C — Love me, love my dog](elementary/unit_03/lesson_c.md) to form open questions and develop meaningful conversations.
+**Next:** [Elementary 3A — Britain: the good and the bad](elementary/unit_03/lesson_a.md) — describe habits, preferences and everyday facts. Continue with [Elementary 3B — 9 to 5](elementary/unit_03/lesson_b.md) to ask questions about everyday life and talk about jobs; then [Elementary 3C — Love me, love my dog](elementary/unit_03/lesson_c.md) to form open questions and develop meaningful conversations. Practise these patterns in [Practical English 2 — At a café](elementary/unit_03/practical_english.md).
 
 ## Six connected skills
 

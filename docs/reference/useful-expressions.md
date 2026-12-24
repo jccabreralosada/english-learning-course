@@ -33,3 +33,17 @@ For guided dialogue practice, see [Elementary Unit 1](../elementary/index.md).
 | Politely decline | I'd rather not say. | Prefiero no decirlo. |
 
 See [Elementary 3C](../elementary/unit_03/lesson_c.md) for open questions and connected conversation.
+
+## Ordering and confirming time
+
+| Situation | English | Español |
+|---|---|---|
+| Order | I'd like a coffee, please. | Quisiera un café, por favor. |
+| Choose takeaway | To go, please. | Para llevar, por favor. |
+| Decline more items | No, that's all, thanks. | No, eso es todo, gracias. |
+| Ask the total | How much is that? | ¿Cuánto es? |
+| Ask to pay by card | Can I pay by card? | ¿Puedo pagar con tarjeta? |
+| Current time | What time is it? | ¿Qué hora es? |
+| Scheduled time | What time does the café open? | ¿A qué hora abre la cafetería? |
+
+See [Practical English 2](../elementary/unit_03/practical_english.md) for more polite request chunks and conversation.

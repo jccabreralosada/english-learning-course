@@ -13,6 +13,7 @@ PAGES = [
     "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/",
     "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/",
     "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/",
+    "elementary/unit_03/practical_english/",
     "pre_intermediate/", "intermediate/", "intermediate_plus/",
     "upper_intermediate/", "advanced/", "advanced_plus/", "reference/",
     "reference/verb-forms/", "reference/everyday-vocabulary/",
@@ -20,7 +21,7 @@ PAGES = [
     "reference/collocations/", "reference/useful-expressions/",
     "reference/confusing-words/", "reference/numbers-dates/",
 ]
-CAPTURE = {"", "curriculum/", "elementary/", "reference/", "reference/grammar-rules/", "intermediate/", "elementary/unit_01/practical_english/", "elementary/unit_02/lesson_a/", "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/", "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/", "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/"}
+CAPTURE = {"", "curriculum/", "elementary/", "reference/", "reference/grammar-rules/", "intermediate/", "elementary/unit_01/practical_english/", "elementary/unit_02/lesson_a/", "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/", "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/", "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/", "elementary/unit_03/practical_english/"}
 SIZES = [("desktop-light", 1440, 900, "default"),
          ("desktop-dark", 1440, 900, "slate"),
          ("mobile-light", 390, 844, "default"),
@@ -99,6 +100,12 @@ def main():
                 if path in CAPTURE:
                     slug=path.strip("/").replace("/","-") or "home"
                     page.screenshot(path=str(output/f"after-{slug}-{label}.png"),full_page=(slug in {"home","elementary","reference","intermediate"}))
+                if path == "elementary/unit_03/practical_english/":
+                    clock=page.locator('article img[src*="coffee_time_clocks.svg"]')
+                    if clock.count() != 1:
+                        problems.append(f"{label} {path}: expected one clock explainer")
+                    else:
+                        clock.screenshot(path=str(output/f"clock-explainer-{label}.png"))
                 results.append({"path":path,"viewport":label,**details})
             context.close()
         # Check browser-resolved local article links and fragments, including

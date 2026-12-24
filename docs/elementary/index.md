@@ -24,6 +24,7 @@ Start building sentences, asking simple questions and communicating in familiar 
 1. **[3A — Britain: the good and the bad](unit_03/lesson_a.md)** — present simple affirmative and negative, everyday verb phrases and third-person endings.
 2. **[3B — 9 to 5](unit_03/lesson_b.md)** — yes/no questions, short answers and jobs.
 3. **[3C — Love me, love my dog](unit_03/lesson_c.md)** — question words, natural question order and follow-up questions.
+4. **[Practical English 2 — At a café](unit_03/practical_english.md)** — order politely, ask prices and tell the time.
 
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 

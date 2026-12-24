@@ -134,3 +134,18 @@ Say *a teacher*, *an engineer*, *a university teacher* (choose a/an by sound). S
 | spend time with friends | pasar tiempo con amigos |
 
 See [Elementary 3C](../elementary/unit_03/lesson_c.md) for meaning and questions in context.
+
+## At a café
+
+| English | Español |
+|---|---|
+| coffee / tea | café / té |
+| hot chocolate | chocolate caliente |
+| muffin / sandwich | magdalena / sándwich |
+| small / medium / large | pequeño / mediano / grande |
+| milk / sugar | leche / azúcar |
+| menu / total | menú / total |
+| receipt / change | recibo / cambio |
+| cash / card | efectivo / tarjeta |
+
+See [Practical English 2](../elementary/unit_03/practical_english.md) for café vocabulary, ordering and telling the time.

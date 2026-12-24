@@ -528,6 +528,8 @@ The tutor should use fresh, flexible follow-ups and a sustained two-way exchange
 
 **Previous:** [3B — Questions and jobs](lesson_b.md).
 
+**Next:** [Practical English 2 — At a café](practical_english.md).
+
 **Reference:** [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Useful Expressions](../../reference/useful-expressions.md) · [Phrasal Verbs](../../reference/phrasal-verbs.md) · [Elementary overview](../index.md).
 
 ---
