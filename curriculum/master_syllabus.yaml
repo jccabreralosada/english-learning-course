@@ -700,7 +700,7 @@ levels:
     - noise
     - weather and seasons
     status: source_index_confirmed
-    source_note: "Direct original contents page 2 review on 2026-12-24. Unit 5A page 38: can/can't, verb phrases (e.g. buy a newspaper), sentence stress. Further lesson records are created sequentially."
+    source_note: "Direct original contents page 2 review on 2026-12-24. Unit 5A page 38: can/can't, verb phrases (e.g. buy a newspaper), sentence stress. Unit 5B page 40: present continuous (be + verb + -ing), noise verbs and verb phrases, final ng sound. Further lesson records are created sequentially."
     lesson_mapping_status: original_index_confirmed
     lessons:
     - id: elementary.unit_05.lesson_a
@@ -738,6 +738,43 @@ levels:
       - {skill: pronunciation, outcome: "Recognize weak and strong can and meaningful sentence stress in positive and negative statements and questions, and communicate intelligibly.", origin: program_extension}
       writing_outcome: "Write an original fictional offer of help using can/can't, skill collocations, an availability phrase, meaningful questions and a coherent response."
       review_tags: ["can_cant","modal_ability","modal_permission","modal_requests","verb_phrases","sentence_stress"]
+      content_version: "0.1.0"
+      editorial_status: in_review
+    - id: elementary.unit_05.lesson_b
+      source_lesson: "5B"
+      title: "A quiet life?"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 5B; lesson begins on textbook page 40"
+        verified_against_user_image: true
+      grammar:
+      - {name: "present continuous: be + verb + -ing", origin: source_index_confirmed}
+      - {name: "affirmative, negative, questions, short answers, spelling and basic state/action contrast", origin: program_extension}
+      vocabulary:
+      - {name: "noise: verbs and verb phrases", origin: source_index_confirmed}
+      - {name: "sound perception and action collocations, polite requests and phrasal verbs", origin: program_extension}
+      source_pronunciation:
+      - {name: "final ng sound in sing and -ing forms", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_01.lesson_b","elementary.unit_03.lesson_a","elementary.unit_03.lesson_c","elementary.unit_04.lesson_b","elementary.unit_05.lesson_a"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Form present continuous statements, negatives, questions and short answers with be + verb-ing, and apply common -ing spelling rules.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use everyday sound and action verb phrases, distinguish hear from listen to, and make natural requests.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write an original live update describing activities in progress, a problem and a relevant polite request and reply.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Retrieve actions, people, locations and sound clues from new spoken scene descriptions.", origin: program_extension}
+      - {skill: speaking, outcome: "Describe a changing fictional scene, ask present continuous questions and negotiate a polite response to a disturbance.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible common final ng in familiar words and -ing forms without demanding accent imitation.", origin: program_extension}
+      writing_outcome: "Write a coherent fictional live update using present continuous forms, action and sound phrases, a question, and a polite request and reply."
+      review_tags: ["present_continuous","be_ing","ing_spelling","noise_and_sound","action_verbs","ng_sound"]
       content_version: "0.1.0"
       editorial_status: in_review
   - number: 6

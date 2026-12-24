@@ -42,3 +42,12 @@ See [Elementary 4A](../elementary/unit_04/lesson_a.md) for context and the contr
 | fill in / fill out (a form) | rellenar/completar un formulario | Can you fill in this form? |
 
 A noun object can follow the particle or come between verb and particle. Pronouns go between: *fill it in / fill it out*. See [Elementary 5A](../elementary/unit_05/lesson_a.md) for this contrast with turn on/off and look for/after.
+
+## Sound and devices
+
+| Expression | Español | Example |
+|---|---|---|
+| turn down | bajar (volumen) | Can you turn it down? |
+| pick up the phone | levantar/contestar el teléfono | She's picking up the phone. |
+
+Turn down reduces volume, while turn off stops a device. See [Elementary 5B](../elementary/unit_05/lesson_b.md).

@@ -85,3 +85,15 @@ See [Elementary 4C](../elementary/unit_04/lesson_c.md).
 | Suggest an option | We can meet at six. | Podemos quedar a las seis. |
 
 See [Elementary 5A](../elementary/unit_05/lesson_a.md).
+
+## Actions and sounds now
+
+| Situation | English | Español |
+|---|---|---|
+| Ask about an action | What are you doing? | ¿Qué estás haciendo? |
+| Report a sound | I can hear a noise. | Oigo un ruido. |
+| Check sound reception | Can you hear me? | ¿Me oyes? |
+| Request less noise | Can you turn down the volume, please? | ¿Puedes bajar el volumen, por favor? |
+| Seek a quieter place | Is there a quieter place? | ¿Hay un lugar más tranquilo? |
+
+See [Elementary 5B](../elementary/unit_05/lesson_b.md).

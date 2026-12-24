@@ -85,3 +85,15 @@ See [Elementary 4C](../elementary/unit_04/lesson_c.md).
 | buy a newspaper | comprar un periódico | You can buy a newspaper here. |
 
 See [Elementary 5A](../elementary/unit_05/lesson_a.md).
+
+## Sounds and ongoing actions
+
+| Combination | Español | Example |
+|---|---|---|
+| make a noise | hacer un ruido | The printer is making a noise. |
+| make a lot of noise | hacer mucho ruido | They're making a lot of noise. |
+| talk on the phone | hablar por teléfono | She's talking on the phone. |
+| move chairs | mover sillas | They're moving chairs. |
+| speak quietly | hablar en voz baja | Can you speak quietly, please? |
+
+See [Elementary 5B](../elementary/unit_05/lesson_b.md).

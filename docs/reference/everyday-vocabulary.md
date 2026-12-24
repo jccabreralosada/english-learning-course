@@ -217,3 +217,19 @@ See [Elementary 4C](../elementary/unit_04/lesson_c.md) and [months](numbers-date
 | use a computer | usar un ordenador/computador |
 
 See [Elementary 5A](../elementary/unit_05/lesson_a.md) for describing abilities and practical possibilities.
+
+## Noise, sound and actions
+
+| English | Español |
+|---|---|
+| a sound / a noise | un sonido / un ruido |
+| whisper / shout | susurrar / gritar |
+| laugh / cry | reírse / llorar |
+| ring (phone, bell) | sonar |
+| knock at/on the door | llamar/golpear la puerta |
+| bark | ladrar |
+| vacuum the floor | aspirar el suelo |
+| type on a keyboard | escribir en un teclado |
+| loud / quiet | fuerte (sonido) / tranquilo, silencioso |
+
+See [Elementary 5B](../elementary/unit_05/lesson_b.md).

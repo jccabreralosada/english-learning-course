@@ -177,3 +177,16 @@ Ordinary plurals (books) do not take an apostrophe. A noun possessive can descri
 | permission / request | Can I/you + base verb? | Can I sit here? |
 
 Use the base verb without to or third-person s. Can does not take the auxiliary do/does in these questions or negatives (but do can be the main verb: What can you do?). Context distinguishes ability, availability, permission and requests. See [Elementary 5A](../elementary/unit_05/lesson_a.md).
+
+## Present continuous
+
+| Purpose | Pattern | Example |
+|---|---|---|
+| action in progress | subject + am/is/are + verb-ing | She is reading. |
+| negative | subject + be + not + verb-ing | She isn't reading. |
+| yes/no question | be + subject + verb-ing? | Is she reading? |
+| open question | question word + be + subject + verb-ing? | What is she reading? |
+| positive short answer | Yes, subject + be. | Yes, she is. |
+| negative short answer | No, subject + negative be. | No, she isn't. |
+
+Be agrees with the subject. Use no do/does in these continuous questions/negatives. Common spelling: talk → talking, make → making, sit → sitting, lie → lying, fix → fixing, see → seeing. Ordinary states such as *know* usually take the simple form. See [Elementary 5B](../elementary/unit_05/lesson_b.md).

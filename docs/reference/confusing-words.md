@@ -56,3 +56,14 @@ See [Elementary 4C](../elementary/unit_04/lesson_c.md).
 | speak / say | use a language / express particular words | speak English / say hello |
 
 See [Elementary 5A](../elementary/unit_05/lesson_a.md).
+
+## Sounds and descriptions
+
+| Pair | Difference | Examples |
+|---|---|---|
+| sound / noise | general sound / often unwanted or unidentified sound | a pleasant sound / a strange noise |
+| noise / a noise | general disturbance / a particular sound | a lot of noise / a noise outside |
+| loud / loudly | describes a noun or state / describes how an action happens | a loud phone / talk loudly |
+| quiet / quietly | describes a noun or state / describes how an action happens | a quiet room / speak quietly |
+
+See [Elementary 5B](../elementary/unit_05/lesson_b.md) and the hear/listen to distinction above.
