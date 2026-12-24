@@ -13,7 +13,11 @@ PAGES = [
     "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/",
     "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/",
     "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/",
-    "elementary/unit_03/practical_english/",
+    "elementary/unit_03/practical_english/", "elementary/unit_04/lesson_a/",
+    "elementary/unit_04/lesson_b/", "elementary/unit_04/lesson_c/",
+    "elementary/unit_04/revise_and_check/", "elementary/unit_05/lesson_a/",
+    "elementary/unit_05/lesson_b/", "elementary/unit_05/lesson_c/",
+    "elementary/unit_05/practical_english/", "elementary/unit_06/lesson_a/", "elementary/unit_06/lesson_b/", "elementary/unit_06/lesson_c/", "elementary/unit_06/revise_and_check/",
     "pre_intermediate/", "intermediate/", "intermediate_plus/",
     "upper_intermediate/", "advanced/", "advanced_plus/", "reference/",
     "reference/verb-forms/", "reference/everyday-vocabulary/",
@@ -21,7 +25,7 @@ PAGES = [
     "reference/collocations/", "reference/useful-expressions/",
     "reference/confusing-words/", "reference/numbers-dates/",
 ]
-CAPTURE = {"elementary/unit_01/lesson_a/", "elementary/unit_01/lesson_b/", "elementary/unit_01/lesson_c/", "", "curriculum/", "elementary/", "reference/", "reference/grammar-rules/", "intermediate/", "elementary/unit_01/practical_english/", "elementary/unit_02/lesson_a/", "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/", "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/", "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/", "elementary/unit_03/practical_english/"}
+CAPTURE = {"elementary/unit_06/revise_and_check/", "elementary/unit_06/lesson_c/", "elementary/unit_06/lesson_b/", "elementary/unit_06/lesson_a/", "elementary/unit_05/practical_english/", "elementary/unit_05/lesson_c/", "elementary/unit_05/lesson_b/", "elementary/unit_05/lesson_a/", "elementary/unit_04/revise_and_check/", "elementary/unit_04/lesson_c/", "elementary/unit_04/lesson_b/", "elementary/unit_04/lesson_a/", "elementary/unit_01/lesson_a/", "elementary/unit_01/lesson_b/", "elementary/unit_01/lesson_c/", "", "curriculum/", "elementary/", "reference/", "reference/grammar-rules/", "intermediate/", "elementary/unit_01/practical_english/", "elementary/unit_02/lesson_a/", "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/", "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/", "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/", "elementary/unit_03/practical_english/"}
 SIZES = [("desktop-light", 1440, 900, "default"),
          ("desktop-dark", 1440, 900, "slate"),
          ("mobile-light", 390, 844, "default"),
@@ -49,6 +53,9 @@ def main():
             for path in PAGES:
                 response=page.goto(args.base_url+path,wait_until="domcontentloaded",timeout=25000)
                 page.evaluate("(scheme)=>document.body.setAttribute('data-md-color-scheme',scheme)",scheme)
+                # Allow the Material palette transition to settle before checking
+                # the page or taking evidentiary screenshots.
+                page.wait_for_timeout(350)
                 if not response or response.status != 200:
                     problems.append(f"{label} {path}: non-200 response")
                     continue
@@ -107,6 +114,7 @@ def main():
                     "elementary/unit_01/lesson_c/": ("possessive_owner_map.svg", "possessive-map"),
                     "elementary/unit_02/lesson_c/": ("instructions_suggestions.svg", "instruction-map"),
                     "elementary/unit_03/practical_english/": ("coffee_time_clocks.svg", "clock-explainer"),
+                    "elementary/unit_04/lesson_a/": ("family_relationships.svg", "family-map"),
                 }.get(path)
                 if diagram:
                     file, slug = diagram
@@ -115,6 +123,86 @@ def main():
                         problems.append(f"{label} {path}: expected one {file} explainer")
                     else:
                         target.screenshot(path=str(output/f"{slug}-{label}.png"))
+                if path == "elementary/unit_04/lesson_c/":
+                    timetable = page.locator("article table").filter(has_text="Check the noticeboard")
+                    if timetable.count() != 1:
+                        problems.append(f"{label} {path}: expected one frequency timetable")
+                    else:
+                        # Capture the compact table itself in each viewport.
+                        timetable.screenshot(path=str(output/f"frequency-timetable-{label}.png"))
+                if path == "elementary/unit_05/lesson_a/":
+                    chart = page.locator("article table").filter(has_text="take photos; make a poster")
+                    if chart.count() != 1:
+                        problems.append(f"{label} {path}: expected one volunteer skill chart")
+                    else:
+                        chart.screenshot(path=str(output/f"volunteer-skill-chart-{label}.png"))
+                if path == "elementary/unit_05/lesson_b/":
+                    for phrase, slug in [
+                        ("Lina starts moving chairs.", "continuous-timeline"),
+                        ("A printer is making a noise.", "live-action-chart"),
+                    ]:
+                        chart = page.locator("article table").filter(has_text=phrase)
+                        if chart.count() != 1:
+                            problems.append(f"{label} {path}: expected one {slug}")
+                        else:
+                            chart.screenshot(path=str(output/f"{slug}-{label}.png"))
+                if path == "elementary/unit_05/lesson_c/":
+                    chart = page.locator("article table").filter(has_text="Maya walks to class.")
+                    if chart.count() != 1:
+                        problems.append(f"{label} {path}: expected one usual-versus-current diary")
+                    else:
+                        chart.screenshot(path=str(output/f"routine-current-diary-{label}.png"))
+                if path == "elementary/unit_05/practical_english/":
+                    chart = page.locator("article table").filter(has_text="Rain jacket")
+                    if chart.count() != 1:
+                        problems.append(f"{label} {path}: expected one clothes-shop stock and price display")
+                    else:
+                        # The teaching display must be fully visible in a single
+                        # mobile view. Center it before taking evidence to avoid
+                        # capturing a different scroll position on narrow screens.
+                        chart.evaluate("(table) => table.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})")
+                        page.wait_for_timeout(350)
+                        fits = chart.evaluate("(table) => { const r = table.getBoundingClientRect(); return r.left >= -1 && r.right <= innerWidth + 1 && r.top >= 56 && r.bottom <= innerHeight + 1; }")
+                        if not fits:
+                            problems.append(f"{label} {path}: clothes-shop display not fully visible in viewport")
+                        else:
+                            chart.screenshot(path=str(output/f"clothes-shop-display-{label}.png"))
+                if path == "elementary/unit_06/lesson_b/":
+                    chart = page.locator("article table").filter(has_text="19 June").filter(has_text="Friday position")
+                    if chart.count() != 1:
+                        problems.append(f"{label} {path}: expected one ordinal-Friday calendar")
+                    else:
+                        chart.evaluate("(table) => table.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})")
+                        page.wait_for_timeout(350)
+                        fits = chart.evaluate("(table) => { const r = table.getBoundingClientRect(); return r.left >= -1 && r.right <= innerWidth + 1 && r.top >= 56 && r.bottom <= innerHeight + 1; }")
+                        if not fits:
+                            problems.append(f"{label} {path}: ordinal-Friday calendar not fully visible")
+                        else:
+                            chart.screenshot(path=str(output/f"ordinal-friday-calendar-{label}.png"))
+                if path == "elementary/unit_06/lesson_c/":
+                    chart = page.locator("article table").filter(has_text="Leo is a musician.").filter(has_text="Leo is playing the piano.")
+                    if chart.count() != 1:
+                        problems.append(f"{label} {path}: expected one be/do meaning chart")
+                    else:
+                        chart.evaluate("(table) => table.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})")
+                        page.wait_for_timeout(350)
+                        fits = chart.evaluate("(table) => { const r = table.getBoundingClientRect(); return r.left >= -1 && r.right <= innerWidth + 1 && r.top >= 56 && r.bottom <= innerHeight + 1; }")
+                        if not fits:
+                            problems.append(f"{label} {path}: be/do meaning chart not fully visible")
+                        else:
+                            chart.screenshot(path=str(output/f"be-do-meaning-chart-{label}.png"))
+                if path == "elementary/unit_06/revise_and_check/":
+                    chart = page.locator("article table").filter(has_text="Fri 5 June, 5 p.m.").filter(has_text="Chess club")
+                    if chart.count() != 1:
+                        problems.append(f"{label} {path}: expected one fictional June review schedule")
+                    else:
+                        chart.evaluate("(table) => table.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})")
+                        page.wait_for_timeout(350)
+                        fits = chart.evaluate("(table) => { const r = table.getBoundingClientRect(); return r.left >= -1 && r.right <= innerWidth + 1 && r.top >= 56 && r.bottom <= innerHeight + 1; }")
+                        if not fits:
+                            problems.append(f"{label} {path}: review schedule not fully visible")
+                        else:
+                            chart.screenshot(path=str(output/f"review-5-6-schedule-{label}.png"))
                 results.append({"path":path,"viewport":label,**details})
             context.close()
         # Check browser-resolved local article links and fragments, including

@@ -149,3 +149,169 @@ See [Elementary 3C](../elementary/unit_03/lesson_c.md) for meaning and questions
 | cash / card | efectivo / tarjeta |
 
 See [Practical English 2](../elementary/unit_03/practical_english.md) for café vocabulary, ordering and telling the time.
+
+## Family relationships
+
+| English | Español |
+|---|---|
+| parent / parents | padre o madre / padres |
+| mother / mum (UK) / mom (US) | madre / mamá |
+| father / dad | padre / papá |
+| son / daughter | hijo / hija |
+| brother / sister / sibling | hermano / hermana / hermano/a |
+| husband / wife / partner | esposo / esposa / pareja |
+| grandparents | abuelos |
+| aunt / uncle | tía / tío |
+| niece / nephew | sobrina / sobrino |
+| cousin | primo/a |
+| relatives | familiares / parientes |
+
+See [Elementary 4A](../elementary/unit_04/lesson_a.md) for relationships from different people's perspectives.
+
+## Daily routine
+
+| English | Español |
+|---|---|
+| wake up / get up | despertarse / levantarse |
+| make the bed | tender la cama |
+| take/have a shower | ducharse |
+| get dressed | vestirse |
+| brush your teeth | cepillarse los dientes |
+| leave home / get home | salir de casa / llegar a casa |
+| start/finish work | comenzar / terminar de trabajar |
+| take a break | tomar un descanso |
+| do the dishes | lavar los platos |
+| go to bed / fall asleep | irse a la cama / quedarse dormido/a |
+
+See [Elementary 4B](../elementary/unit_04/lesson_b.md) for an original timetable, examples and practice.
+
+## General frequency
+
+| English | Español |
+|---|---|
+| always | siempre |
+| usually | normalmente |
+| often | a menudo |
+| sometimes | a veces |
+| hardly ever | casi nunca |
+| never | nunca |
+| once / twice | una vez / dos veces |
+| three times | tres veces |
+| every week | todas las semanas |
+
+See [Elementary 4C](../elementary/unit_04/lesson_c.md) and [months](numbers-dates.md#months).
+
+## Skills and practical tasks
+
+| English | Español |
+|---|---|
+| ride a bike | montar en bicicleta |
+| drive a car | conducir un coche/carro |
+| swim | nadar |
+| play chess | jugar al ajedrez |
+| play the guitar | tocar la guitarra |
+| take photos | hacer/tomar fotos |
+| make a poster | hacer un cartel |
+| carry a box | llevar/cargar una caja |
+| help a visitor | ayudar a un visitante |
+| use a computer | usar un ordenador/computador |
+
+See [Elementary 5A](../elementary/unit_05/lesson_a.md) for describing abilities and practical possibilities.
+
+## Noise, sound and actions
+
+| English | Español |
+|---|---|
+| a sound / a noise | un sonido / un ruido |
+| whisper / shout | susurrar / gritar |
+| laugh / cry | reírse / llorar |
+| ring (phone, bell) | sonar |
+| knock at/on the door | llamar/golpear la puerta |
+| bark | ladrar |
+| vacuum the floor | aspirar el suelo |
+| type on a keyboard | escribir en un teclado |
+| loud / quiet | fuerte (sonido) / tranquilo, silencioso |
+
+See [Elementary 5B](../elementary/unit_05/lesson_b.md).
+
+## Weather and seasons
+
+| English | Español |
+|---|---|
+| sunny / cloudy | soleado / nublado |
+| windy / foggy | ventoso / con niebla |
+| rainy / snowy | lluvioso / con nieve |
+| hot / warm / cool / cold | caluroso / cálido / fresco / frío |
+| wet / dry | mojado / seco |
+| spring / summer | primavera / verano |
+| autumn (fall, especially US) / winter | otoño / invierno |
+| rainy season / dry season | temporada de lluvias / temporada seca |
+
+Use *in winter*, *in the summer*. Weather is normally uncountable; *nice weather*, not *a nice weather*. See [Elementary 5C](../elementary/unit_05/lesson_c.md).
+
+## Clothes and sizes
+
+| English | Español |
+|---|---|
+| shirt / T-shirt / blouse | camisa / camiseta / blusa |
+| jumper (UK) / sweater | suéter |
+| coat / jacket | abrigo / chaqueta |
+| dress / skirt | vestido / falda |
+| trousers (UK) / pants (US) | pantalones |
+| jeans / shorts | jeans / pantalones cortos |
+| trainers (UK) / sneakers (US) | zapatillas deportivas |
+| boots / socks | botas / calcetines |
+| hat / cap / belt | sombrero / gorra / cinturón |
+| sleeves / pockets | mangas / bolsillos |
+| plain / striped | liso / a rayas |
+| tight / loose | ajustado / holgado |
+| small / medium / large | pequeño / mediano / grande |
+
+Use *some clothes*, *a pair of jeans*, *these trousers are*, *this pair is*. Size labels vary by brand and country. See [Practical English 3](../elementary/unit_05/practical_english.md).
+
+## Stories and lost property
+
+| English | Español |
+|---|---|
+| visitor | visitante |
+| shopkeeper | tendero/a |
+| stall | puesto de venta |
+| wallet | billetera / cartera |
+| missing | que no se encuentra |
+| relieved | aliviado/a |
+| suddenly | de repente |
+| finally | finalmente |
+
+See [Elementary 6A](../elementary/unit_06/lesson_a.md) for storytelling and original practice.
+
+## Interests and events
+
+| English | Español |
+|---|---|
+| book club | club de lectura |
+| photo walk | paseo fotográfico |
+| cooking club | club de cocina |
+| event | evento |
+| invitation | invitación |
+| date | fecha |
+| ordinal number | número ordinal |
+
+See [Elementary 6B](../elementary/unit_06/lesson_b.md) for preferences and dates.
+
+## Music and groups
+
+| English | Español |
+|---|---|
+| musician | músico/a |
+| singer | cantante |
+| band | banda / grupo musical |
+| guitar | guitarra |
+| piano | piano |
+| drums | batería |
+| keyboard | teclado |
+| violin | violín |
+| concert | concierto |
+| rehearsal | ensayo |
+| audience | público |
+
+Music is usually uncountable: some music, a song, two songs. See [Elementary 6C](../elementary/unit_06/lesson_c.md).

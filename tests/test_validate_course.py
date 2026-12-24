@@ -195,12 +195,12 @@ class TestCourseValidation(unittest.TestCase):
                     self.assertRegex(section, r"(?m)^### " + skill + r"\b")
                 self.assertGreater(len(section.strip()), 350)
 
-    def test_elementary_first_batch_sustained_oral_guidance(self):
-        """Check the first batch's explicit formative conversation safeguards."""
+    def test_elementary_first_six_units_sustained_oral_guidance(self):
+        """Check explicit formative conversation safeguards in both authored batches."""
         import re
         syllabus = course.load_yaml(ROOT / "curriculum/master_syllabus.yaml")
-        units = syllabus["levels"][0]["units"][:3]
-        self.assertEqual([unit["number"] for unit in units], [1, 2, 3])
+        units = syllabus["levels"][0]["units"][:6]
+        self.assertEqual([unit["number"] for unit in units], [1, 2, 3, 4, 5, 6])
         count = 0
         for unit in units:
             number = unit["number"]
@@ -223,7 +223,7 @@ class TestCourseValidation(unittest.TestCase):
                     self.assertRegex(section, r"(?i)stop")
                     self.assertRegex(section, r"(?i)(?:not|never|neither|without).*?(?:mandatory|minimum|criterion|grading|scor)")
                     count += 1
-        self.assertEqual(count, 12)
+        self.assertEqual(count, 24)
 
     def test_supplementary_activity_metadata_and_protocol(self):
         syllabus = course.load_yaml(ROOT / "curriculum/master_syllabus.yaml")
@@ -238,6 +238,27 @@ class TestCourseValidation(unittest.TestCase):
             course.ERRORS.clear()
             course.check_supplementary_activities(syllabus, config, require_published=True)
             self.assertTrue(any("release requires published supplementary status" in e for e in course.ERRORS))
+        finally:
+            course.ERRORS[:] = old_errors
+
+    def test_release_gate_matches_every_registered_supplementary_activity(self):
+        syllabus = course.load_yaml(ROOT / "curriculum/master_syllabus.yaml")
+        config = course.load_yaml(ROOT / "mkdocs.yml")
+        records = []
+        for level in syllabus["levels"]:
+            records.extend(unit["source_followup"] for unit in level.get("units", [])
+                           if unit.get("source_followup", {}).get("activity_id"))
+            records.extend(record for record in level.get("source_sections", [])
+                           if record.get("activity_id"))
+        expected = sorted(
+            f"{record['activity_id']}: release requires published supplementary status"
+            for record in records if record["editorial_status"] != "published"
+        )
+        old_errors = list(course.ERRORS)
+        try:
+            course.ERRORS.clear()
+            course.check_supplementary_activities(syllabus, config, require_published=True)
+            self.assertEqual(sorted(course.ERRORS), expected)
         finally:
             course.ERRORS[:] = old_errors
 

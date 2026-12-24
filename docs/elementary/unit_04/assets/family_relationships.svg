@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" role="img" aria-labelledby="title desc">
+  <title id="title">Fictional family relationship map</title>
+  <desc id="desc">Mina and Omar are parents of Bea and Luis. Bea is Ivy's mother. Luis is Ivy's uncle. Mina and Omar are Ivy's grandparents.</desc>
+  <rect width="400" height="360" rx="14" fill="#f5f8fa"/>
+  <g font-family="Arial, sans-serif" fill="#192e40">
+    <text x="200" y="27" text-anchor="middle" font-size="17" font-weight="bold">One fictional family</text>
+    <g fill="none" stroke="#526477" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M105 91 V111 H295 V91 M200 111 V131 H105 V147 M200 131 H295 V147"/>
+      <path d="M105 204 V262"/>
+    </g>
+    <g stroke-width="1.8">
+      <rect x="36" y="43" width="138" height="48" rx="8" fill="#dce9f8" stroke="#375e87"/>
+      <rect x="226" y="43" width="138" height="48" rx="8" fill="#dce9f8" stroke="#375e87"/>
+      <rect x="36" y="147" width="138" height="57" rx="8" fill="#e2f1e8" stroke="#377151"/>
+      <rect x="226" y="147" width="138" height="57" rx="8" fill="#e2f1e8" stroke="#377151"/>
+      <rect x="36" y="262" width="138" height="54" rx="8" fill="#f9ebdc" stroke="#956030"/>
+    </g>
+    <g text-anchor="middle" font-size="18" font-weight="bold">
+      <text x="105" y="64">Mina</text>
+      <text x="295" y="64">Omar</text>
+      <text x="105" y="169">Bea</text>
+      <text x="295" y="169">Luis</text>
+      <text x="105" y="285">Ivy</text>
+    </g>
+    <g text-anchor="middle" font-size="13">
+      <text x="105" y="81">grandmother</text>
+      <text x="295" y="81">grandfather</text>
+      <text x="105" y="188">Ivy's mother</text>
+      <text x="295" y="188">Ivy's uncle</text>
+      <text x="105" y="303">Bea's daughter</text>
+      <text x="295" y="247" font-size="14">Bea and Luis</text>
+      <text x="295" y="265" font-size="14">are siblings.</text>
+      <text x="200" y="341">Lines show parent–child relationships.</text>
+    </g>
+  </g>
+</svg>

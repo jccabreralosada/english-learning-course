@@ -120,3 +120,141 @@ See [Elementary 3B](../elementary/unit_03/lesson_b.md) for question forms, expla
 Use the base verb after do/does; retain prepositions that belong to the phrase. Keep question phrases together, such as **how many pets**, **what time** and **how old**. In a neutral affirmative subject question, who/what normally takes the place of the unknown subject without a helper: *Who feeds the cat?* Compare *Who does she feed?*
 
 See [Elementary 3C](../elementary/unit_03/lesson_c.md) for detailed contrasts, common errors and practice.
+
+## Possessive nouns and whose
+
+| Pattern | Example |
+|---|---|
+| singular owner + 's | Maya's notebook |
+| regular plural owner ending in s + apostrophe | my parents' room |
+| irregular plural owner + 's | the children's toys |
+| whose + noun + question | Whose keys are these? |
+| omit a known associated noun | It's Maya's. |
+
+Ordinary plurals (books) do not take an apostrophe. A noun possessive can describe relationships as well as ownership. **Whose** asks about ownership/association; **who's** contracts who is (or who has in other contexts). See [Elementary 4A](../elementary/unit_04/lesson_a.md).
+
+## Time and place prepositions
+
+| Pattern | Example |
+|---|---|
+| at + clock time / named point | at nine; at noon; at night |
+| on + weekday/date | on Thursday morning; on 12 May |
+| in + month/year/general part of day | in June; in the evening |
+| no preposition before every/this/next | every Monday; this evening |
+| at + activity location or point | at school; at the bus stop |
+| in + area/interior | in Bogotá; in a classroom |
+| to + destination after go | go to work |
+| fixed home phrases | go home; get home; at home |
+| travel mode | by bus; by train; by car |
+
+*At the weekend* (UK) and *on the weekend* (US) are natural alternatives. See [Elementary 4B](../elementary/unit_04/lesson_b.md) for contrasts and exceptions.
+
+## Frequency adverbs and expressions
+
+| Pattern | Example |
+|---|---|
+| subject + frequency adverb + ordinary verb | She usually walks. |
+| subject + be + frequency adverb | She is usually free. |
+| negative meaning with never | She never drives. |
+| do/does + subject + adverb + base verb? | Does she often walk? |
+| How often + do/does + subject + base verb? | How often do you meet? |
+| How often + be + subject...? | How often is the room busy? |
+| once/twice/three times a period | twice a month |
+| every + singular time word | every Monday |
+
+*Sometimes* can also come at the beginning or end. *Not always* and *never* have different meanings. General frequency adverbs do not correspond to exact percentages. See [Elementary 4C](../elementary/unit_04/lesson_c.md).
+
+## Can and can't
+
+| Purpose | Pattern | Example |
+|---|---|---|
+| ability / possibility | subject + can + base verb | She can drive. |
+| negative | subject + can't/cannot + base verb | She can't come today. |
+| yes/no question | Can + subject + base verb? | Can she drive? |
+| open question | question word + can + subject + base verb? | Where can we meet? |
+| subject question | Who + can + base verb? | Who can help? |
+| short answers | Yes, subject + can. / No, subject + can't. | Yes, I can. |
+| permission / request | Can I/you + base verb? | Can I sit here? |
+
+Use the base verb without to or third-person s. Can does not take the auxiliary do/does in these questions or negatives (but do can be the main verb: What can you do?). Context distinguishes ability, availability, permission and requests. See [Elementary 5A](../elementary/unit_05/lesson_a.md).
+
+## Present continuous
+
+| Purpose | Pattern | Example |
+|---|---|---|
+| action in progress | subject + am/is/are + verb-ing | She is reading. |
+| negative | subject + be + not + verb-ing | She isn't reading. |
+| yes/no question | be + subject + verb-ing? | Is she reading? |
+| open question | question word + be + subject + verb-ing? | What is she reading? |
+| positive short answer | Yes, subject + be. | Yes, she is. |
+| negative short answer | No, subject + negative be. | No, she isn't. |
+
+Be agrees with the subject. Use no do/does in these continuous questions/negatives. Common spelling: talk → talking, make → making, sit → sitting, lie → lying, fix → fixing, see → seeing. Ordinary states such as *know* usually take the simple form. See [Elementary 5B](../elementary/unit_05/lesson_b.md).
+
+## Present simple versus present continuous
+
+| Meaning | Pattern | Example |
+|---|---|---|
+| routine | subject + simple verb | She walks to class. |
+| negative routine | subject + don't/doesn't + base | She doesn't walk on Sundays. |
+| routine question | do/does + subject + base? | Does she walk every day? |
+| action now or temporary | subject + be + verb-ing | She's taking the bus today. |
+| negative current action | subject + be + not + verb-ing | She isn't walking now. |
+| current question | be + subject + verb-ing? | Is she walking now? |
+| ordinary state | present simple (normally) | I need a coat now. |
+| weather condition | it + be + adjective | It's cloudy. |
+| current weather action | it + be + verb-ing | It's raining. |
+
+Time clues help, but context decides. *I have a ticket* (possession) versus *I'm having lunch* (activity). See [Elementary 5C](../elementary/unit_05/lesson_c.md).
+
+## Shopping: plural clothes and question patterns
+
+| Pattern | Example |
+|---|---|
+| plural garment | These trousers are too long. |
+| singular pair | This pair of trousers is too long. |
+| price with be | How much is it? / How much are they? |
+| price with cost | How much does it cost? / How much do they cost? |
+| can + base verb | Can I try it on? |
+
+Clothes is plural; say *some clothes*, *a pair of jeans*, *two pairs of jeans*. See [Practical English 3](../elementary/unit_05/practical_english.md).
+
+## Object pronouns
+
+| Subject | Object | Possessive + noun |
+|---|---|---|
+| I | me | my key |
+| you | you | your key |
+| he | him | his key |
+| she | her | her key |
+| it | it | its cover |
+| we | us | our keys |
+| they | them | their keys |
+
+Use the object after a verb or preposition: *She helps him. Talk to me. Give it to us.* Use the subject to determine verb agreement: *She helps them; they help her*. Keep pronoun reference clear; repeat a name if necessary. See [Elementary 6A](../elementary/unit_06/lesson_a.md).
+
+## Activity preferences
+
+| Pattern | Example |
+|---|---|
+| like + verb-ing | I like swimming. |
+| he/she/it + likes | She likes cooking. |
+| don't/doesn't + like | He doesn't like waiting. |
+| do/does + subject + like | Do you like reading? |
+| enjoy + verb-ing | We enjoy dancing. |
+| like + to + base verb | I like to read before bed. |
+| would like to + base verb | I'd like to come on Friday. |
+
+Like + -ing names the activity, not an action happening now. Like + to is also grammatical; enjoy normally takes -ing. Use would like to for a polite particular wish or invitation. See [Elementary 6B](../elementary/unit_06/lesson_b.md).
+
+## Be, do or can?
+
+| Meaning | Question |
+|---|---|
+| identity, description, place | Are you ready? |
+| regular activity or preference | Do you like music? |
+| third-person regular activity | Does she sing? |
+| action in progress | Is she singing? |
+| ability | Can she sing? |
+
+Use be directly for its questions and negatives, do/does + base verb for ordinary simple questions and negatives, and be + -ing for continuous. Can takes a base verb. Match the short answer to the question: *Yes, I am / Yes, I do / Yes, I can*. See [Elementary 6C](../elementary/unit_06/lesson_c.md).

@@ -26,6 +26,30 @@ Start building sentences, asking simple questions and communicating in familiar 
 3. **[3C — Love me, love my dog](unit_03/lesson_c.md)** — question words, natural question order and follow-up questions.
 4. **[Practical English 2 — At a café](unit_03/practical_english.md)** — order politely, ask prices and tell the time.
 
+## Unit 4 — Families and routines
+
+1. **[4A — Family photos](unit_04/lesson_a.md)** — family relationships, possessive nouns and whose questions.
+2. **[4B — From morning to night](unit_04/lesson_b.md)** — time and place prepositions, daily routine and connected speech.
+3. **[4C — Blue Zones](unit_04/lesson_c.md)** — frequency adverbs and expressions, months and recurring events.
+4. **[Revise and Check 3–4](unit_04/revise_and_check.md)** — connected grammar, vocabulary, Writing and oral consolidation.
+
+## Unit 5 — Skills and everyday situations
+
+1. **[5A — Vote for me!](unit_05/lesson_a.md)** — can/can't, everyday verb phrases and sentence stress.
+2. **[5B — A quiet life?](unit_05/lesson_b.md)** — present continuous, everyday sounds and the final ng sound.
+3. **[5C — A city for all seasons](unit_05/lesson_c.md)** — present simple versus continuous, weather, seasons and London place names.
+4. **[Practical English 3 — Buying clothes](unit_05/practical_english.md)** — shop requests, clothes, sizes, fit and prices.
+
+## Unit 6 — Stories, interests and everyday communication
+
+1. **[6A — A North African story](unit_06/lesson_a.md)** — object pronouns, story words and clear references.
+
+2. **[6B — The third Friday in June](unit_06/lesson_b.md)** — activity preferences, ordinal numbers and calendar dates.
+
+3. **[6C — Making music](unit_06/lesson_c.md)** — be or do, music vocabulary and giving opinions.
+
+4. **[Revise and Check 5–6](unit_06/revise_and_check.md)** — connected practice with present forms, preferences, object pronouns, dates and everyday conversation.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

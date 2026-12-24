@@ -415,6 +415,8 @@ Continue the exchange flexibly through follow-ups and role changes. After severa
 
 **Previous:** [3C — Open questions and interests](lesson_c.md).
 
+**Next:** [4A — Family photos](../unit_04/lesson_a.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Numbers & Dates](../../reference/numbers-dates.md) · [Useful Expressions](../../reference/useful-expressions.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md).
 
 ---

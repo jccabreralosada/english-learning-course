@@ -25,4 +25,55 @@ Compare *wake up* (stop sleeping) and *get up* (leave the bed). See [Elementary 
 | look for | buscar | I look for my keys. |
 | go out | salir (por ocio) | We go out on Fridays. |
 
-Compare **look after** (care for) and **look for** (search for). See [Elementary 3C](../elementary/unit_03/lesson_c.md).
+Compare **look after** (care for) and **look for** (search for). Keep the two-word chunks together before the object: *look after it*, *look for it*. See [Elementary 3C](../elementary/unit_03/lesson_c.md) and [4C](../elementary/unit_04/lesson_c.md).
+
+## Relationships
+
+| Expression | Español | Example |
+|---|---|---|
+| get on well with (UK) / get along well with | llevarse bien con | I get on well with my cousin. |
+
+See [Elementary 4A](../elementary/unit_04/lesson_a.md) for context and the contrast with *look after*.
+
+## Forms and practical tasks
+
+| Expression | Español | Example |
+|---|---|---|
+| fill in / fill out (a form) | rellenar/completar un formulario | Can you fill in this form? |
+
+A noun object can follow the particle or come between verb and particle. Pronouns go between: *fill it in / fill it out*. See [Elementary 5A](../elementary/unit_05/lesson_a.md) for this contrast with turn on/off and look for/after.
+
+## Sound and devices
+
+| Expression | Español | Example |
+|---|---|---|
+| turn down | bajar (volumen) | Can you turn it down? |
+| pick up the phone | levantar/contestar el teléfono | She's picking up the phone. |
+
+Turn down reduces volume, while turn off stops a device. See [Elementary 5B](../elementary/unit_05/lesson_b.md).
+
+## Clothing and weather
+
+| Phrase | Español | Example |
+|---|---|---|
+| put on | ponerse | Put on your jacket. / Put it on. |
+| take off | quitarse | Take off your boots. / Take them off. |
+| warm up | entrar en calor | Let's go inside and warm up. |
+
+Wear describes what someone has on; put on describes the act of getting dressed. See [Elementary 5C](../elementary/unit_05/lesson_c.md).
+
+## Trying clothes
+
+| Phrase | Español | Example |
+|---|---|---|
+| try on | probarse | Try on the jacket. / Try it on. |
+
+With a pronoun, place it between try and on. See [Practical English 3](../elementary/unit_05/practical_english.md).
+
+## Returning and finding things
+
+With separable verbs, an object pronoun goes between verb and particle: *pick it up*, *give it back*. With *look for*, keep the two words together: *look for it*. See [Elementary 6A](../elementary/unit_06/lesson_a.md).
+
+## Music in everyday conversation
+
+*Put on some music* means start playing music. *Turn it down* means reduce the volume. Both are separable in these senses: put it on, turn it down. See [Elementary 6C](../elementary/unit_06/lesson_c.md).

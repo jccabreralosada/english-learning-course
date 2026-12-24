@@ -23,3 +23,102 @@ For the underlying rule, see [possessive adjectives](../elementary/unit_01/lesso
 | go to work | travel to or begin one's usual work | I go to work by bus. |
 
 See [Elementary 3B](../elementary/unit_03/lesson_b.md) for context and practice.
+
+## Ownership and family
+
+| Pair | Difference | Examples |
+|---|---|---|
+| whose / who's | whose asks ownership; who's = who is in this example | Whose key is this? / Who's here? |
+| sister's / sisters' | one sister / multiple sisters (possessive) | my sister's room / my sisters' room |
+| parents / relatives | mother, father or other parents / wider family | My parents are here. / I visit relatives. |
+| child / children | singular / irregular plural | one child / two children |
+
+See [Elementary 4A](../elementary/unit_04/lesson_a.md).
+
+## Frequency and time
+
+| Pair | Difference | Examples |
+|---|---|---|
+| how often / what time | repetition / clock time | Twice a week. / At seven. |
+| every day / everyday | frequency phrase / adjective | I read every day. / Everyday English. |
+| not always / never | not on every occasion / on no relevant occasion | I don't always walk. / I never drive. |
+| look after / look for | take care of / try to find | Look after the garden. / Look for a book. |
+
+See [Elementary 4C](../elementary/unit_04/lesson_c.md).
+
+## Abilities and common actions
+
+| Pair | Difference | Examples |
+|---|---|---|
+| can / know | ability or possibility + base verb / know information | I can swim. / I know the answer. |
+| ride / drive | travel on a bike or as a passenger / control a car | ride a bike / drive a car |
+| hear / listen to | receive a sound / intentionally pay attention | I can hear music. / I listen to music. |
+| speak / say | use a language / express particular words | speak English / say hello |
+
+See [Elementary 5A](../elementary/unit_05/lesson_a.md).
+
+## Sounds and descriptions
+
+| Pair | Difference | Examples |
+|---|---|---|
+| sound / noise | general sound / often unwanted or unidentified sound | a pleasant sound / a strange noise |
+| noise / a noise | general disturbance / a particular sound | a lot of noise / a noise outside |
+| loud / loudly | describes a noun or state / describes how an action happens | a loud phone / talk loudly |
+| quiet / quietly | describes a noun or state / describes how an action happens | a quiet room / speak quietly |
+
+See [Elementary 5B](../elementary/unit_05/lesson_b.md) and the hear/listen to distinction above.
+
+## Weather and actions
+
+| Pair | Distinction | Example |
+|---|---|---|
+| rainy / raining | adjective vs action in progress | It's a rainy day. / It's raining now. |
+| wear / put on | have on vs action of dressing | I'm wearing boots. / I'm putting them on. |
+| take / bring | movement from here vs toward a speaker or agreed destination | Take a coat when you leave. / Bring a coat to the picnic. |
+| weather / season | atmospheric conditions vs part of the year | It's warm. / It's spring. |
+
+See [Elementary 5C](../elementary/unit_05/lesson_c.md).
+
+## Clothes and fit
+
+| Pair | Distinction | Example |
+|---|---|---|
+| clothes / clothing / cloth | plural garments / uncountable category / material | some clothes; warm clothing; a piece of cloth |
+| fit / suit / match | size / appearance on someone / items coordinated | It fits me. / Blue suits you. / The belt matches the shoes. |
+| very / too (size) | intensity / excess for a purpose | very big / too big to wear comfortably |
+
+See [Practical English 3](../elementary/unit_05/practical_english.md).
+
+## Subject, object and possession
+
+| Contrast | Examples |
+|---|---|
+| he / him / his | He calls me. I call him. His phone is here. |
+| she / her | She calls me. I call her. Her phone is here. |
+| they / them / their | They help us. We help them. Their bags are here. |
+| look for / find | I'm looking for my keys. I finally find them. |
+
+See [Elementary 6A](../elementary/unit_06/lesson_a.md).
+
+## Preferences and dates
+
+| Contrast | Examples |
+|---|---|
+| like / enjoy | I like swimming. I like to swim. I enjoy swimming. |
+| like / would like | I like visiting museums. I'd like to visit one this Saturday. |
+| like doing / be doing | I like dancing. I'm dancing now. |
+| day / date | What day is it? Friday. What's the date? 19 June. |
+| three / third | Three people. The third Friday. |
+
+See [Elementary 6B](../elementary/unit_06/lesson_b.md).
+
+## Music and opinions
+
+| Contrast | Examples |
+|---|---|
+| music / song | I like music. I like this song. |
+| practise / practice | UK verb practise, noun practice; US practice for both. |
+| be / do | Are you ready? Do you like music? |
+| think / thinking | I think it's fun. I'm thinking about the concert. |
+
+See [Elementary 6C](../elementary/unit_06/lesson_c.md).

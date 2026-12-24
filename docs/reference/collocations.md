@@ -33,3 +33,127 @@ See [Elementary 3A](../elementary/unit_03/lesson_a.md) to use these phrases in p
 | look for a job | buscar un empleo | I look for jobs online. |
 
 See [Elementary 3B](../elementary/unit_03/lesson_b.md) for questions in everyday work contexts.
+
+## Family and relationships
+
+| Combination | Español | Example |
+|---|---|---|
+| have a sister | tener una hermana | I have a sister. |
+| be an only child | ser hijo/a único/a | Jo is an only child. |
+| live with family | vivir con la familia | She lives with her parents. |
+| visit relatives | visitar a familiares | We visit relatives on Sundays. |
+| family photo | foto familiar | This is our family photo. |
+
+See [Elementary 4A](../elementary/unit_04/lesson_a.md).
+
+## Routine and time
+
+| Combination | Español | Example |
+|---|---|---|
+| make the bed | tender la cama | She makes the bed. |
+| take/have a shower | ducharse | I take a shower at seven. |
+| get dressed | vestirse | He gets dressed at eight. |
+| brush your teeth | cepillarse los dientes | I brush my teeth after breakfast. |
+| do the dishes | lavar los platos | We do the dishes after dinner. |
+| go to bed | irse a la cama | She goes to bed at ten. |
+| fall asleep | quedarse dormido/a | She falls asleep at eleven. |
+
+See [Elementary 4B](../elementary/unit_04/lesson_b.md).
+
+## Recurring activities
+
+| Combination | Español | Example |
+|---|---|---|
+| go for a walk | salir a caminar | I often go for a walk. |
+| spend time with family | pasar tiempo con la familia | We usually spend time with family. |
+| keep in touch | mantener el contacto | We keep in touch by phone. |
+| have a chat | conversar | They sometimes have a chat. |
+| make time for reading | sacar tiempo para leer | I usually make time for reading. |
+
+See [Elementary 4C](../elementary/unit_04/lesson_c.md).
+
+## Skills and practical help
+
+| Combination | Español | Example |
+|---|---|---|
+| speak a language | hablar un idioma | I can speak Italian. |
+| draw a picture | dibujar | She can draw a picture. |
+| send a message | enviar un mensaje | Can you send a message? |
+| answer a question | responder una pregunta | He can answer the question. |
+| give directions | dar indicaciones | She can give directions. |
+| help with a task | ayudar con una tarea | Can you help with the posters? |
+| buy a newspaper | comprar un periódico | You can buy a newspaper here. |
+
+See [Elementary 5A](../elementary/unit_05/lesson_a.md).
+
+## Sounds and ongoing actions
+
+| Combination | Español | Example |
+|---|---|---|
+| make a noise | hacer un ruido | The printer is making a noise. |
+| make a lot of noise | hacer mucho ruido | They're making a lot of noise. |
+| talk on the phone | hablar por teléfono | She's talking on the phone. |
+| move chairs | mover sillas | They're moving chairs. |
+| speak quietly | hablar en voz baja | Can you speak quietly, please? |
+
+See [Elementary 5B](../elementary/unit_05/lesson_b.md).
+
+## Weather, travel and meeting
+
+| Combination | Español | Example |
+|---|---|---|
+| take an umbrella | llevar un paraguas | Take an umbrella today. |
+| wear a coat | llevar puesto un abrigo | She's wearing a coat. |
+| get wet | mojarse | Don't get wet. |
+| stay indoors | quedarse dentro | Let's stay indoors. |
+| catch a bus | tomar un autobús | He's catching a bus now. |
+| meet at the station | encontrarse en la estación | Let's meet at the station. |
+
+See [Elementary 5C](../elementary/unit_05/lesson_c.md).
+
+## Clothes shopping
+
+| Combination | Español | Example |
+|---|---|---|
+| a pair of jeans | unos jeans | This pair of jeans fits well. |
+| in medium | en talla mediana | Do you have it in medium? |
+| the right size | la talla correcta | This is the right size. |
+| out of stock | agotado | The blue one is out of stock. |
+| fit well | quedar bien de talla | The shoes fit well. |
+
+See [Practical English 3](../elementary/unit_05/practical_english.md).
+
+## Stories and lost-and-found situations
+
+| Phrase | Meaning |
+|---|---|
+| ask for help | pedir ayuda |
+| wait for someone | esperar a alguien |
+| give something back | devolver algo |
+| pick something up | recoger algo |
+| go back to a place | regresar a un lugar |
+
+See [Elementary 6A](../elementary/unit_06/lesson_a.md) for object placement and reference.
+
+## Interests and scheduling
+
+| Phrase | Meaning |
+|---|---|
+| play chess | jugar ajedrez |
+| go swimming | ir a nadar |
+| meet up with friends | quedar con amigos |
+| agree on a date | acordar una fecha |
+
+See [Elementary 6B](../elementary/unit_06/lesson_b.md) for preference sentences and event planning.
+
+## Music activities
+
+| Phrase | Meaning |
+|---|---|
+| play the guitar | tocar la guitarra |
+| sing a song | cantar una canción |
+| listen to music | escuchar música |
+| go to a concert | ir a un concierto |
+| play in a band | tocar en una banda |
+
+See [Elementary 6C](../elementary/unit_06/lesson_c.md).

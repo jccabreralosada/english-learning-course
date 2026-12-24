@@ -552,7 +552,144 @@ levels:
     - months
     - frequency expressions
     status: source_index_confirmed
-    source_note: ''
+    source_note: "Direct original contents page 2 review on 2026-12-24. Unit 4A page 30: possessive 's, Whose, family, the son/mother vowel and the letter o. Unit 4B page 32: time (at, in, on) and place (at, in, to) prepositions, daily routine and linking. Unit 4C page 34: position of adverbs, expressions of frequency; months, adverbs and expressions of frequency; letter h."
+    lesson_mapping_status: original_index_confirmed
+    source_followup:
+      type: revise_and_check
+      page: 36
+      coverage: "Units 3–4"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Revise and Check 3–4, textbook page 36; position and label only"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_04.revise_and_check
+      prerequisites: ["elementary.unit_03.lesson_a", "elementary.unit_03.lesson_b", "elementary.unit_03.lesson_c", "elementary.unit_04.lesson_a", "elementary.unit_04.lesson_b", "elementary.unit_04.lesson_c"]
+      path: docs/elementary/unit_04/revise_and_check.md
+      tutor_protocol: governance/elementary_unit_04_revise_and_check_protocol.md
+      editorial_status: published
+      content_version: "0.1.0"
+    lessons:
+    - id: elementary.unit_04.lesson_a
+      source_lesson: "4A"
+      title: "Family photos"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 4A; lesson begins on textbook page 30"
+        verified_against_user_image: true
+      grammar:
+      - {name: "possessive 's", origin: source_index_confirmed}
+      - {name: "Whose questions", origin: source_index_confirmed}
+      - {name: "plural owners, joint ownership, contractions and spelling contrasts", origin: program_extension}
+      vocabulary:
+      - {name: "family", origin: source_index_confirmed}
+      - {name: "relationships, inclusive family terms and everyday family collocations", origin: program_extension}
+      source_pronunciation:
+      - {name: "stressed vowel in son and mother", origin: source_index_confirmed}
+      - {name: "the letter o", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_01.lesson_c","elementary.unit_02.lesson_a","elementary.unit_03.lesson_c"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Distinguish singular and plural noun possessives from contractions and ordinary plurals, and form natural whose questions.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Describe fictional family relationships from different perspectives and retrieve natural family expressions.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write an original connected photo description or lost-property exchange using possessives and a whose question.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify fictional relationships and ownership from fresh spoken descriptions; clarify ambiguity through context.", origin: program_extension}
+      - {skill: speaking, outcome: "Describe relationships, ask about ownership and give relevant answers in sustained exchanges.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Notice the vowel in son and mother and contrast common pronunciations of written o in intelligible speech.", origin: program_extension}
+      writing_outcome: "Write a coherent fictional family or lost-property message and identify relationships and ownership through singular and plural possessives."
+      review_tags: ["possessive_s","whose","possessive_adjectives","family_relationships","letter_o_vowels"]
+      content_version: "0.1.0"
+      editorial_status: published
+    - id: elementary.unit_04.lesson_b
+      source_lesson: "4B"
+      title: "From morning to night"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 4B; lesson begins on textbook page 32"
+        verified_against_user_image: true
+      grammar:
+      - {name: "prepositions of time (at, in, on)", origin: source_index_confirmed}
+      - {name: "prepositions of place (at, in, to)", origin: source_index_confirmed}
+      - {name: "time range, no-preposition expressions, home and transport contrasts", origin: program_extension}
+      vocabulary:
+      - {name: "daily routine", origin: source_index_confirmed}
+      - {name: "routine collocations, phrasal verbs and sequence connectors", origin: program_extension}
+      source_pronunciation:
+      - {name: "linking in connected speech", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_02.lesson_a","elementary.unit_03.lesson_a","elementary.unit_03.lesson_c","elementary.unit_04.lesson_a"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Choose appropriate time prepositions and contrast activity location with destination, including common home expressions.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use natural daily routine phrases and sequence connectors in original descriptions.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a coherent fictional routine and a short time-and-place meeting exchange.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify times, activities and locations or destinations in fresh spoken routine descriptions.", origin: program_extension}
+      - {skill: speaking, outcome: "Describe routines and negotiate a fictional appointment through connected questions and follow-ups.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize familiar words in connected speech and link words intelligibly while preserving key details.", origin: program_extension}
+      writing_outcome: "Write a coherent fictional weekday or other everyday routine using natural time/place prepositions, verb phrases and connectors."
+      review_tags: ["time_prepositions","place_prepositions","movement_to","daily_routine","connected_speech_linking"]
+      content_version: "0.1.0"
+      editorial_status: published
+    - id: elementary.unit_04.lesson_c
+      source_lesson: "4C"
+      title: "Blue Zones"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 4C; lesson begins on textbook page 34"
+        verified_against_user_image: true
+      grammar:
+      - {name: "position of adverbs", origin: source_index_confirmed}
+      - {name: "expressions of frequency", origin: source_index_confirmed}
+      - {name: "how often questions, negation and flexible adverb placement", origin: program_extension}
+      vocabulary:
+      - {name: "months", origin: source_index_confirmed}
+      - {name: "adverbs and expressions of frequency", origin: source_index_confirmed}
+      - {name: "community events, calendar phrases and recurring activity collocations", origin: program_extension}
+      source_pronunciation:
+      - {name: "the letter h", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_01.lesson_b","elementary.unit_03.lesson_a","elementary.unit_03.lesson_c","elementary.unit_04.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Use common frequency adverbs in neutral positions with ordinary verbs and be; form How often questions and exact frequency expressions.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Recognize, spell and use month names, recurring calendar phrases and everyday activity collocations.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a coherent fictional routine and calendar message distinguishing recurring and particular events.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Retrieve frequency, month, person and activity from new spoken routine and calendar messages.", origin: program_extension}
+      - {skill: speaking, outcome: "Discuss fictional routines, ask frequency questions and negotiate a changing event schedule through connected conversation.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible initial h in familiar words and recognize selected silent-h words in context.", origin: program_extension}
+      writing_outcome: "Write an original fictional routine and calendar message using frequency adverbs and expressions, a state with be, a month and a How often exchange."
+      review_tags: ["frequency_adverbs","frequency_expressions","how_often","months","letter_h"]
+      content_version: "0.1.0"
+      editorial_status: published
   - number: 5
     grammar:
     - can / can’t
@@ -563,7 +700,141 @@ levels:
     - noise
     - weather and seasons
     status: source_index_confirmed
-    source_note: ''
+    source_note: "Direct original contents page 2 review on 2026-12-24. Unit 5A page 38: can/can't, verb phrases (e.g. buy a newspaper), sentence stress. Unit 5B page 40: present continuous (be + verb + -ing), noise verbs and verb phrases, final ng sound. Unit 5C page 42: present simple versus present continuous, weather and seasons, and pronunciation of places in London. Practical English Episode 3 page 44: buying clothes, clothes vocabulary. Original independent activity and tutor protocol."
+    lesson_mapping_status: original_index_confirmed
+    source_followup:
+      type: practical_english
+      episode: 3
+      page: 44
+      topic: "buying clothes"
+      vocabulary: "clothes"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Practical English Episode 3 after Unit 5, textbook page 44; buying clothes and clothes vocabulary"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_05.practical_english
+      prerequisites: ["elementary.unit_02.lesson_a", "elementary.unit_02.lesson_b", "elementary.unit_03.lesson_c", "elementary.unit_05.lesson_a", "elementary.unit_05.lesson_b", "elementary.unit_05.lesson_c"]
+      path: docs/elementary/unit_05/practical_english.md
+      tutor_protocol: governance/elementary_unit_05_practical_english_protocol.md
+      editorial_status: published
+      content_version: "0.1.0"
+    lessons:
+    - id: elementary.unit_05.lesson_a
+      source_lesson: "5A"
+      title: "Vote for me!"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 5A; lesson begins on textbook page 38"
+        verified_against_user_image: true
+      grammar:
+      - {name: "can / can't", origin: source_index_confirmed}
+      - {name: "ability, availability, permission, requests and modal vs ordinary verb contrast", origin: program_extension}
+      vocabulary:
+      - {name: "verb phrases", origin: source_index_confirmed}
+      - {name: "skill and practical task collocations, phrasal-verb spiral", origin: program_extension}
+      source_pronunciation:
+      - {name: "sentence stress", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_02.lesson_c","elementary.unit_03.lesson_a","elementary.unit_03.lesson_c","elementary.unit_04.lesson_b","elementary.unit_04.lesson_c"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Form can/can't with base verbs, direct modal questions and short answers; distinguish ability, possibility, permission and common requests.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use natural everyday skill and practical task verb phrases, including reviewed phrasal verbs, in familiar original situations.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a coherent fictional message describing skills, limitations and availability, with relevant questions and a response.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify fresh spoken abilities and limitations, and distinguish availability, permission and requests in context.", origin: program_extension}
+      - {skill: speaking, outcome: "Describe skills and limitations, ask and answer can questions, and negotiate a fictional changing plan using natural requests.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize weak and strong can and meaningful sentence stress in positive and negative statements and questions, and communicate intelligibly.", origin: program_extension}
+      writing_outcome: "Write an original fictional offer of help using can/can't, skill collocations, an availability phrase, meaningful questions and a coherent response."
+      review_tags: ["can_cant","modal_ability","modal_permission","modal_requests","verb_phrases","sentence_stress"]
+      content_version: "0.1.0"
+      editorial_status: published
+    - id: elementary.unit_05.lesson_b
+      source_lesson: "5B"
+      title: "A quiet life?"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 5B; lesson begins on textbook page 40"
+        verified_against_user_image: true
+      grammar:
+      - {name: "present continuous: be + verb + -ing", origin: source_index_confirmed}
+      - {name: "affirmative, negative, questions, short answers, spelling and basic state/action contrast", origin: program_extension}
+      vocabulary:
+      - {name: "noise: verbs and verb phrases", origin: source_index_confirmed}
+      - {name: "sound perception and action collocations, polite requests and phrasal verbs", origin: program_extension}
+      source_pronunciation:
+      - {name: "final ng sound in sing and -ing forms", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_01.lesson_b","elementary.unit_03.lesson_a","elementary.unit_03.lesson_c","elementary.unit_04.lesson_b","elementary.unit_05.lesson_a"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Form present continuous statements, negatives, questions and short answers with be + verb-ing, and apply common -ing spelling rules.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use everyday sound and action verb phrases, distinguish hear from listen to, and make natural requests.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write an original live update describing activities in progress, a problem and a relevant polite request and reply.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Retrieve actions, people, locations and sound clues from new spoken scene descriptions.", origin: program_extension}
+      - {skill: speaking, outcome: "Describe a changing fictional scene, ask present continuous questions and negotiate a polite response to a disturbance.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible common final ng in familiar words and -ing forms without demanding accent imitation.", origin: program_extension}
+      writing_outcome: "Write a coherent fictional live update using present continuous forms, action and sound phrases, a question, and a polite request and reply."
+      review_tags: ["present_continuous","be_ing","ing_spelling","noise_and_sound","action_verbs","ng_sound"]
+      content_version: "0.1.0"
+      editorial_status: published
+    - id: elementary.unit_05.lesson_c
+      source_lesson: "5C"
+      title: "A city for all seasons"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 5C; lesson begins on textbook page 42"
+        verified_against_user_image: true
+      grammar:
+      - {name: "present simple versus present continuous", origin: source_index_confirmed}
+      - {name: "form comparison, contextual time clues, state/action meanings and weather subject it", origin: program_extension}
+      vocabulary:
+      - {name: "weather and seasons", origin: source_index_confirmed}
+      - {name: "weather and travel collocations, clothing phrasal verbs and meeting expressions", origin: program_extension}
+      source_pronunciation:
+      - {name: "places in London", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_03.lesson_a","elementary.unit_03.lesson_b","elementary.unit_03.lesson_c","elementary.unit_04.lesson_b","elementary.unit_04.lesson_c","elementary.unit_05.lesson_a","elementary.unit_05.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Distinguish regular events and states from actions in progress or temporary situations; form present simple and continuous statements, negatives, questions and short answers.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Describe typical and current weather and seasonal activities using accurate weather, clothing, travel and meeting chunks.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a connected fictional message about usual activities and current conditions, a need and a revised meeting plan.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Retrieve routine, action, weather, state and meeting details from fresh spoken messages.", origin: program_extension}
+      - {skill: speaking, outcome: "Contrast usual and current activities, ask questions and negotiate a changing fictional city visit.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible familiar London place names in meaningful exchanges.", origin: program_extension}
+      writing_outcome: "Write an original message and reply contrasting usual seasonal activities with a current situation, weather conditions and a plausible meeting suggestion."
+      review_tags: ["present_simple_vs_continuous","time_context","state_verbs","weather","seasons","london_place_names"]
+      content_version: "0.1.0"
+      editorial_status: published
   - number: 6
     grammar:
     - object pronouns
@@ -574,7 +845,139 @@ levels:
     - dates and ordinal numbers
     - music
     status: source_index_confirmed
-    source_note: ''
+    source_note: "Direct original contents page 2 review on 2026-12-24. Unit 6A page 46: object pronouns, words in a story, three vowel contrasts. Unit 6B page 48: like + verb-ing, dates, ordinal numbers, two th sounds and saying dates. Unit 6C page 50: revision be or do, music, y sound and giving opinions."
+    lesson_mapping_status: original_index_confirmed
+    source_followup:
+      type: revise_and_check
+      page: 52
+      coverage: "Units 5–6"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Revise and Check 5–6, textbook page 52; position and label only"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_06.revise_and_check
+      prerequisites: ["elementary.unit_05.lesson_a","elementary.unit_05.lesson_b","elementary.unit_05.lesson_c","elementary.unit_06.lesson_a","elementary.unit_06.lesson_b","elementary.unit_06.lesson_c"]
+      path: docs/elementary/unit_06/revise_and_check.md
+      tutor_protocol: governance/elementary_unit_06_revise_and_check_protocol.md
+      editorial_status: published
+      content_version: "0.1.0"
+    lessons:
+    - id: elementary.unit_06.lesson_a
+      source_lesson: "6A"
+      title: "A North African story"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 6A; lesson begins on textbook page 46"
+        verified_against_user_image: true
+      grammar:
+      - {name: "object pronouns: me, you, him, etc.", origin: source_index_confirmed}
+      - {name: "subject/object/possessive contrast, objects after prepositions, pronoun reference and familiar verb phrases", origin: program_extension}
+      vocabulary:
+      - {name: "words in a story", origin: source_index_confirmed}
+      - {name: "story roles, events, feelings, sequencing and lost-and-found collocations", origin: program_extension}
+      source_pronunciation:
+      - {name: "vowel contrasts exemplified by my, sit and see", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_01.lesson_a","elementary.unit_01.lesson_c","elementary.unit_03.lesson_a","elementary.unit_03.lesson_c","elementary.unit_05.lesson_a","elementary.unit_05.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Distinguish subject, object and possessive forms; use object pronouns after verbs and prepositions and maintain clear references.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use natural story, lost-and-found and action collocations to connect people, places, events and feelings.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a coherent fictional narrative in the present using clear object-pronoun references, a problem and a conclusion.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify who acts, who receives the action and what object pronouns refer to in fresh spoken stories.", origin: program_extension}
+      - {skill: speaking, outcome: "Contribute to a changing fictional story, ask for clarification and negotiate returning an item with natural object pronouns.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible vowel contrasts exemplified by my, sit and see in meaningful phrases.", origin: program_extension}
+      writing_outcome: "Write an original connected fictional story in the present with distinct people and objects, clear pronoun reference and a plausible ending."
+      review_tags: ["object_pronouns","subject_object_contrast","pronoun_reference","story_vocabulary","vowel_contrasts"]
+      content_version: "0.1.0"
+      editorial_status: published
+    - id: elementary.unit_06.lesson_b
+      source_lesson: "6B"
+      title: "The third Friday in June"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 6B; lesson begins on textbook page 48"
+        verified_against_user_image: true
+      grammar:
+      - {name: "like + verb-ing", origin: source_index_confirmed}
+      - {name: "preference statements and questions, love/enjoy/hate, like + to, contrast with current actions and polite would like to chunk", origin: program_extension}
+      vocabulary:
+      - {name: "the date, ordinal numbers", origin: source_index_confirmed}
+      - {name: "leisure and interest collocations, scheduling and date clarification", origin: program_extension}
+      source_pronunciation:
+      - {name: "unvoiced and voiced th, saying the date", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_01.lesson_a","elementary.unit_01.lesson_b","elementary.unit_03.lesson_a","elementary.unit_03.lesson_b","elementary.unit_03.lesson_c","elementary.unit_04.lesson_b","elementary.unit_04.lesson_c","elementary.unit_05.lesson_b","elementary.unit_06.lesson_a"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Express and ask about activity preferences using like/love/enjoy and verb-ing; distinguish preferences from actions in progress and particular wishes.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use natural activity phrases, ordinal numbers and unambiguous date and time expressions to arrange a fictional event.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write an original invitation and reply communicating preferences, a possible date and time and an appropriate decision.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Retrieve preferences and exact dates or times from fresh spoken event information and clarify ambiguous details.", origin: program_extension}
+      - {skill: speaking, outcome: "Negotiate a changing fictional event plan with natural preference questions, date confirmation and polite invitation and response.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible unvoiced and voiced th and clear ordinal dates in connected speech.", origin: program_extension}
+      writing_outcome: "Write an original fictional event invitation and response using activity preferences, a clear date and time, and a reason or alternative."
+      review_tags: ["like_verb_ing","preferences","ing_spelling_review","ordinal_numbers","calendar_dates","th_sound_contrast"]
+      content_version: "0.1.0"
+      editorial_status: published
+    - id: elementary.unit_06.lesson_c
+      source_lesson: "6C"
+      title: "Making music"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 6C; lesson begins on textbook page 50"
+        verified_against_user_image: true
+      grammar:
+      - {name: "revision: be or do", origin: source_index_confirmed}
+      - {name: "present be, ordinary present simple, continuous, can, question order, short answers and subject questions", origin: program_extension}
+      vocabulary:
+      - {name: "music", origin: source_index_confirmed}
+      - {name: "music people, instruments, activity collocations and opinion phrases", origin: program_extension}
+      source_pronunciation:
+      - {name: "y sound exemplified by yes and you; giving opinions", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_01.lesson_a","elementary.unit_01.lesson_b","elementary.unit_03.lesson_a","elementary.unit_03.lesson_b","elementary.unit_03.lesson_c","elementary.unit_05.lesson_a","elementary.unit_05.lesson_b","elementary.unit_05.lesson_c","elementary.unit_06.lesson_a","elementary.unit_06.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Choose be, do/does or can in meaningful present-tense statements, negatives and questions; form natural short answers.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use everyday music and hobby phrases and express or ask about opinions with a reason and polite response.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write an original connected fictional group exchange about routines, current activities, preferences and opinions.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Retrieve routine, current action, identity, ability and opinion information from new spoken group descriptions.", origin: program_extension}
+      - {skill: speaking, outcome: "Ask and answer meaningful questions using be/do/can, clarify details, give opinions and negotiate a fictional group visit.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible y sounds in familiar words and meaningful stress when giving opinions.", origin: program_extension}
+      writing_outcome: "Write an original fictional hobby-group notice and exchange with accurate question structures, preferences, opinions and a plausible decision."
+      review_tags: ["be_or_do","present_simple_review","present_continuous_review","music_vocabulary","preferences_and_opinions","y_sound"]
+      content_version: "0.1.0"
+      editorial_status: published
   - number: 7
     grammar:
     - 'past simple: be (was/were)'

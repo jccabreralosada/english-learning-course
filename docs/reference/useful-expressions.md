@@ -47,3 +47,116 @@ See [Elementary 3C](../elementary/unit_03/lesson_c.md) for open questions and co
 | Scheduled time | What time does the café open? | ¿A qué hora abre la cafetería? |
 
 See [Practical English 2](../elementary/unit_03/practical_english.md) for more polite request chunks and conversation.
+
+## Routines and meeting times
+
+| Situation | English | Español |
+|---|---|---|
+| Ask about a routine | What time do you get up? | ¿A qué hora te levantas? |
+| Ask about location | Where do you work? | ¿Dónde trabajas? |
+| Ask about destination | Where do you go after work? | ¿Adónde vas después del trabajo? |
+| Suggest meeting | Let's meet at the library at six. | Quedemos en la biblioteca a las seis. |
+| Clarify | At six in the evening? | ¿A las seis de la tarde? |
+
+See [Elementary 4B](../elementary/unit_04/lesson_b.md).
+
+## Frequency and recurrence
+
+| Situation | English | Español |
+|---|---|---|
+| Ask frequency | How often do you go there? | ¿Con qué frecuencia vas allá? |
+| Exact frequency | Twice a month. | Dos veces al mes. |
+| Repeating weekday | Every Friday. | Todos los viernes. |
+| General frequency | I hardly ever go there. | Casi nunca voy allá. |
+| Recurring annual event | Every September. | Cada septiembre. |
+
+See [Elementary 4C](../elementary/unit_04/lesson_c.md).
+
+## Abilities and requests
+
+| Situation | English | Español |
+|---|---|---|
+| Ask about ability | What can you do? | ¿Qué sabes/puedes hacer? |
+| Offer help | Can I help you? | ¿Puedo ayudarte? |
+| Ask for permission | Can I sit here? | ¿Puedo sentarme aquí? |
+| Request | Can you help me, please? | ¿Puedes ayudarme, por favor? |
+| Accept | Sure. / Of course. | Claro. / Por supuesto. |
+| Decline politely | Sorry, I can't right now. | Lo siento, no puedo ahora mismo. |
+| Suggest an option | We can meet at six. | Podemos quedar a las seis. |
+
+See [Elementary 5A](../elementary/unit_05/lesson_a.md).
+
+## Actions and sounds now
+
+| Situation | English | Español |
+|---|---|---|
+| Ask about an action | What are you doing? | ¿Qué estás haciendo? |
+| Report a sound | I can hear a noise. | Oigo un ruido. |
+| Check sound reception | Can you hear me? | ¿Me oyes? |
+| Request less noise | Can you turn down the volume, please? | ¿Puedes bajar el volumen, por favor? |
+| Seek a quieter place | Is there a quieter place? | ¿Hay un lugar más tranquilo? |
+
+See [Elementary 5B](../elementary/unit_05/lesson_b.md).
+
+## Weather and changing a plan
+
+| Situation | English | Español |
+|---|---|---|
+| ask about weather | What's the weather like? | ¿Qué tiempo hace? |
+| ask about typical weather | What's the weather usually like in winter? | ¿Qué tiempo suele hacer en invierno? |
+| suggest a change | Let's go inside. | Entremos. |
+| explain a reason | I'm waiting inside because it's raining. | Estoy esperando dentro porque está lloviendo. |
+| clarify a place | Do you mean the station or the square? | ¿Te refieres a la estación o a la plaza? |
+
+See [Elementary 5C](../elementary/unit_05/lesson_c.md).
+
+## Clothes shop
+
+| Situation | English | Español |
+|---|---|---|
+| ask for an item | I'm looking for a jacket. | Busco una chaqueta. |
+| ask about size | Do you have it in medium? | ¿La tienes en talla mediana? |
+| try clothes | Can I try it on? | ¿Me la puedo probar? |
+| ask for fitting room | Where are the fitting rooms? | ¿Dónde están los probadores? |
+| check fit | It fits well. / They're too tight. | Me queda bien. / Me quedan muy ajustados. |
+| price | How much is it? / How much are they? | ¿Cuánto cuesta? / ¿Cuánto cuestan? |
+| choose | I'll take it, please. | Me la llevo, por favor. |
+| decline | No, thanks. I'll leave it for now. | No, gracias. La dejo por ahora. |
+
+See [Practical English 3](../elementary/unit_05/practical_english.md).
+
+## Clarify who or what
+
+| Expression | Function |
+|---|---|
+| Do you mean the visitor? | check the referent |
+| Can you give it back to me? | politely ask for an item |
+| Who is helping her? | ask who acts |
+| Is this your bag? | check ownership |
+
+See [Elementary 6A](../elementary/unit_06/lesson_a.md).
+
+## Interests and invitations
+
+| Expression | Function |
+|---|---|
+| What do you like doing? | ask about interests |
+| Me too! / Me neither! | agree informally with a positive/negative statement |
+| Would you like to come? | invite politely |
+| I'd love to. / No, thanks. | accept or decline |
+| What's the date? | ask for the date |
+| Do you mean June fifth or June fifteenth? | clarify a date |
+
+See [Elementary 6B](../elementary/unit_06/lesson_b.md).
+
+## Give an opinion
+
+| Expression | Function |
+|---|---|
+| What do you think of it? | ask someone's opinion |
+| I think it's interesting. | give an opinion |
+| I like it because it's quiet. | give a reason |
+| I agree. | agree |
+| I prefer something quieter. | politely express a different preference |
+
+See [Elementary 6C](../elementary/unit_06/lesson_c.md).
