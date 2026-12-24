@@ -74,7 +74,7 @@ levels:
       prerequisites: ["elementary.unit_01.lesson_a", "elementary.unit_01.lesson_b", "elementary.unit_01.lesson_c"]
       path: docs/elementary/unit_01/practical_english.md
       tutor_protocol: governance/elementary_unit_01_practical_english_protocol.md
-      editorial_status: in_review
+      editorial_status: published
       content_version: "0.1.0"
     lessons:
     - id: elementary.unit_01.lesson_a
@@ -280,7 +280,7 @@ levels:
       prerequisites: ["elementary.unit_01.lesson_a", "elementary.unit_01.lesson_b", "elementary.unit_01.lesson_c", "elementary.unit_02.lesson_a", "elementary.unit_02.lesson_b", "elementary.unit_02.lesson_c"]
       path: docs/elementary/unit_02/revise_and_check.md
       tutor_protocol: governance/elementary_unit_02_revise_and_check_protocol.md
-      editorial_status: in_review
+      editorial_status: published
       content_version: "0.1.0"
     lessons:
     - id: elementary.unit_02.lesson_a
@@ -319,7 +319,7 @@ levels:
       writing_outcome: "Write a short original description of a workspace with singular and plural objects and location prepositions."
       review_tags: ["singular_plural_nouns", "classroom_objects", "in_on_under", "plural_endings"]
       content_version: "0.1.1"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_02.lesson_b
       source_lesson: "2B"
       title: "Made in America"
@@ -357,7 +357,7 @@ levels:
       writing_outcome: "Write a clear original lost-property description of two fictional objects using adjectives, colours and a degree modifier."
       review_tags: ["adjectives", "adjective_position", "colours", "degree_modifiers", "vowel_contrasts"]
       content_version: "0.1.1"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_02.lesson_c
       source_lesson: "2C"
       title: "Slow down!"
@@ -395,7 +395,7 @@ levels:
       writing_outcome: "Write an original helpful message with feelings, polite positive and negative instructions and shared suggestions."
       review_tags: ["imperatives", "negative_imperatives", "lets_suggestions", "feelings", "linking"]
       content_version: "0.1.1"
-      editorial_status: in_review
+      editorial_status: published
   - number: 3
     grammar:
     - present simple affirmative/negative
@@ -427,7 +427,7 @@ levels:
       prerequisites: ["elementary.unit_03.lesson_a", "elementary.unit_03.lesson_b", "elementary.unit_03.lesson_c"]
       path: docs/elementary/unit_03/practical_english.md
       tutor_protocol: governance/elementary_unit_03_practical_english_protocol.md
-      editorial_status: in_review
+      editorial_status: published
       content_version: "0.1.1"
     lessons:
     - id: elementary.unit_03.lesson_a
@@ -465,7 +465,7 @@ levels:
       writing_outcome: "Write an original connected profile of everyday habits using affirmative and negative present simple forms for different subjects."
       review_tags: ["present_simple_affirmative","present_simple_negative","third_person_singular","common_verb_phrases","third_person_s_pronunciation"]
       content_version: "0.1.1"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_03.lesson_b
       source_lesson: "3B"
       title: "9 to 5"
@@ -503,7 +503,7 @@ levels:
       writing_outcome: "Write a short original interview with yes/no questions, short answers and additional details, then summarize a fictional person's situation in third-person statements."
       review_tags: ["present_simple_questions","auxiliary_do_does","short_answers_do","jobs","work_collocations","stressed_and_unstressed_vowels"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_03.lesson_c
       source_lesson: "3C"
       title: "Love me, love my dog"
@@ -540,7 +540,7 @@ levels:
       writing_outcome: "Write an original fictional interview with open and yes/no questions, meaningful follow-up answers and a brief coherent third-person summary."
       review_tags: ["question_words","question_word_order","auxiliary_do_does","be_questions","subject_questions","sentence_stress"]
       content_version: "0.1.1"
-      editorial_status: in_review
+      editorial_status: published
   - number: 4
     grammar:
     - possessive ’s and whose
