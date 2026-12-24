@@ -12,6 +12,10 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 **Suggested study path:** 1A → 1B → 1C → Practical English. Each lesson includes small comprehension checks, practice solutions, Writing tasks and suggestions for interactive speaking, listening and pronunciation.
 
+## Unit 2 — Objects, descriptions and instructions
+
+1. **[2A — Are you tidy or untidy?](unit_02/lesson_a.md)** — singular and plural nouns, familiar objects, and positions with *in/on/under*.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.
