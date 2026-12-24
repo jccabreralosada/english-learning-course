@@ -8,8 +8,25 @@ Start building sentences, asking simple questions and communicating in familiar 
 2. **[1B — One world](unit_01/lesson_b.md)** — negative and question forms of *be*, countries and numbers 21–100.
 3. **[1C — What's your email?](unit_01/lesson_c.md)** — possessive adjectives, classroom language and spelling.
 
-**Suggested study path:** 1A → 1B → 1C. Each lesson includes small comprehension checks, practice solutions, Writing tasks and suggestions for interactive speaking, listening and pronunciation.
+4. **[Practical English 1 — At the hotel](unit_01/practical_english.md)** — check in, confirm details and ask for help politely.
+
+**Suggested study path:** 1A → 1B → 1C → Practical English. Each lesson includes small comprehension checks, practice solutions, Writing tasks and suggestions for interactive speaking, listening and pronunciation.
+
+## Unit 2 — Objects, descriptions and instructions
+
+1. **[2A — Are you tidy or untidy?](unit_02/lesson_a.md)** — singular and plural nouns, familiar objects, and positions with *in/on/under*.
+2. **[2B — Made in America](unit_02/lesson_b.md)** — adjectives, colours, and *very/really/quite*.
+3. **[2C — Slow down!](unit_02/lesson_c.md)** — instructions, shared suggestions and feelings.
+4. **[Revise and Check 1–2](unit_02/revise_and_check.md)** — cumulative self-study and oral consolidation.
+
+## Unit 3 — Everyday life
+
+1. **[3A — Britain: the good and the bad](unit_03/lesson_a.md)** — present simple affirmative and negative, everyday verb phrases and third-person endings.
+2. **[3B — 9 to 5](unit_03/lesson_b.md)** — yes/no questions, short answers and jobs.
+3. **[3C — Love me, love my dog](unit_03/lesson_c.md)** — question words, natural question order and follow-up questions.
+4. **[Practical English 2 — At a café](unit_03/practical_english.md)** — order politely, ask prices and tell the time.
 
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.
+

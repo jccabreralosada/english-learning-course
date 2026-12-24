@@ -1,6 +1,6 @@
 # Numbers & Dates
 
-Quick spelling lookup for beginner numbers. **Dates and time expressions** will be added as short reference tables when their formats are selected and checked; this page does not imply that those lessons are published.
+Quick spelling lookup for beginner numbers. Numbers and clock times are covered here; date expressions will expand in later lessons.
 
 ## Numbers 0–20
 
@@ -31,6 +31,22 @@ Quick spelling lookup for beginner numbers. **Dates and time expressions** will 
 
 Use a hyphen in compounds such as **forty-two** and **seventy-five**. The full 21–100 explanation is in [1B](../elementary/unit_01/lesson_b.md).
 
-## Dates and time
+## Telling the time
 
-A compact date-and-time reference will be added in a separate reviewed update. No date conventions are assumed here.
+| Written time | Digital-style | Past/to |
+|---|---|---|
+| 9:00 | nine o'clock | nine o'clock |
+| 9:05 | nine oh five | five past nine |
+| 9:15 | nine fifteen | (a) quarter past nine |
+| 9:30 | nine thirty | half past nine |
+| 9:45 | nine forty-five | (a) quarter to ten |
+| 9:50 | nine fifty | ten to ten |
+
+Use o'clock only for exact hours. **Past** = after the hour; **to** = before the next hour. For example, 9:45 is a quarter to **ten**. 8:00 a.m. is eight in the morning; 8:00 p.m. is eight in the evening. Use noon or midnight to avoid ambiguous twelve. Ask *What time is it?* or *What time does the class start?* Say *at nine* for an event time.
+
+See [Practical English 2](../elementary/unit_03/practical_english.md) for clock diagrams, prices and practice.
+
+## Dates
+
+Date conventions and ordinal numbers will be covered in a later lesson.
+

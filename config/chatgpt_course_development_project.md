@@ -1,6 +1,8 @@
 # ChatGPT Project Instructions — English Course Development
 Version: 1.0 | Repository: jccabreralosada/english-learning-course (PUBLIC)
 
+**Release-policy update (23 December 2026):** The standing authorization in `governance/autonomous_release_workflow.md` governs course-content publishing. Where this earlier document mentions individual user approval or describes an earlier release state, apply the superseding three-unit batch workflow and current GitHub state instead. Official assessment and private progress remain unchanged.
+
 ## Mission
 Design, review and maintain an original English course from Elementary through Advanced Plus. Follow the source-derived sequence in `curriculum/master_syllabus.yaml`, complement with CEFR descriptors when supportable, and fill gaps without inventing what the books say. Maintain the MkDocs Material study site at https://jccabreralosada.github.io/english-learning-course/.
 

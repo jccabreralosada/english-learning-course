@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 414" role="img" aria-labelledby="title desc">
+  <title id="title">Instructions and shared suggestions</title>
+  <desc id="desc">Three rows show who acts: the listener sits, the listener avoids sitting there, and both people sit together.</desc>
+  <rect width="400" height="414" rx="14" fill="#f8fafc"/>
+  <g font-family="Arial, sans-serif" fill="#16283c">
+    <g transform="translate(8 8)">
+      <rect width="384" height="126" rx="12" fill="#e2ebf6" stroke="#557da6" stroke-width="2"/>
+      <text x="16" y="27" font-size="20" font-weight="bold">Sit down.</text>
+      <text x="16" y="53" font-size="16">Instruction</text>
+      <text x="16" y="97" font-size="19" font-weight="bold">You act.</text>
+      <circle cx="229" cy="60" r="23" fill="#fff" stroke="#536578" stroke-width="3"/>
+      <circle cx="333" cy="60" r="23" fill="#c2e4e1" stroke="#1a6864" stroke-width="3"/>
+      <path d="M257 60 H301 l-10 -8 m10 8 -10 8" fill="none" stroke="#1a6864" stroke-width="3" stroke-linecap="round"/>
+      <text x="229" y="103" text-anchor="middle" font-size="14">speaker</text><text x="333" y="103" text-anchor="middle" font-size="14">listener</text>
+    </g>
+    <g transform="translate(8 144)">
+      <rect width="384" height="126" rx="12" fill="#fce9df" stroke="#ab6745" stroke-width="2"/>
+      <text x="16" y="27" font-size="20" font-weight="bold">Don't sit there.</text>
+      <text x="16" y="53" font-size="16">Negative instruction</text>
+      <text x="16" y="97" font-size="19" font-weight="bold">You avoid it.</text>
+      <circle cx="229" cy="60" r="23" fill="#fff" stroke="#536578" stroke-width="3"/>
+      <circle cx="333" cy="60" r="23" fill="#ffe0d3" stroke="#9a4129" stroke-width="3"/>
+      <path d="M257 60 H301 l-10 -8 m10 8 -10 8" fill="none" stroke="#9a4129" stroke-width="3" stroke-linecap="round"/>
+      <text x="229" y="103" text-anchor="middle" font-size="14">speaker</text><text x="333" y="103" text-anchor="middle" font-size="14">listener</text>
+    </g>
+    <g transform="translate(8 280)">
+      <rect width="384" height="126" rx="12" fill="#e0f2e9" stroke="#438667" stroke-width="2"/>
+      <text x="16" y="27" font-size="20" font-weight="bold">Let's sit here.</text>
+      <text x="16" y="53" font-size="16">Shared suggestion</text>
+      <text x="16" y="97" font-size="19" font-weight="bold">We act.</text>
+      <circle cx="229" cy="60" r="23" fill="#b9e5ce" stroke="#256a4d" stroke-width="3"/>
+      <circle cx="333" cy="60" r="23" fill="#b9e5ce" stroke="#256a4d" stroke-width="3"/>
+      <path d="M254 60 H308" stroke="#256a4d" stroke-width="3" stroke-dasharray="5 4"/>
+      <text x="229" y="103" text-anchor="middle" font-size="14">speaker</text><text x="333" y="103" text-anchor="middle" font-size="14">listener</text>
+    </g>
+  </g>
+</svg>

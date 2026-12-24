@@ -3,11 +3,17 @@
 import argparse
 import json
 from pathlib import Path
+from urllib.parse import unquote, urlsplit
 from playwright.sync_api import sync_playwright
 
 PAGES = [
     "", "curriculum/", "elementary/", "elementary/unit_01/lesson_a/",
     "elementary/unit_01/lesson_b/", "elementary/unit_01/lesson_c/",
+    "elementary/unit_01/practical_english/", "elementary/unit_02/lesson_a/",
+    "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/",
+    "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/",
+    "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/",
+    "elementary/unit_03/practical_english/",
     "pre_intermediate/", "intermediate/", "intermediate_plus/",
     "upper_intermediate/", "advanced/", "advanced_plus/", "reference/",
     "reference/verb-forms/", "reference/everyday-vocabulary/",
@@ -15,7 +21,7 @@ PAGES = [
     "reference/collocations/", "reference/useful-expressions/",
     "reference/confusing-words/", "reference/numbers-dates/",
 ]
-CAPTURE = {"", "curriculum/", "elementary/", "reference/", "reference/grammar-rules/", "intermediate/"}
+CAPTURE = {"elementary/unit_01/lesson_a/", "elementary/unit_01/lesson_b/", "elementary/unit_01/lesson_c/", "", "curriculum/", "elementary/", "reference/", "reference/grammar-rules/", "intermediate/", "elementary/unit_01/practical_english/", "elementary/unit_02/lesson_a/", "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/", "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/", "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/", "elementary/unit_03/practical_english/"}
 SIZES = [("desktop-light", 1440, 900, "default"),
          ("desktop-dark", 1440, 900, "slate"),
          ("mobile-light", 390, 844, "default"),
@@ -31,6 +37,9 @@ def main():
     output.mkdir(parents=True, exist_ok=True)
     problems=[]
     results=[]
+    rendered_pages={}
+    article_links=[]
+    checked_links=0
     with sync_playwright() as playwright:
         browser=playwright.chromium.launch(headless=True,args=["--no-sandbox"])
         for label, width, height, scheme in SIZES:
@@ -79,11 +88,62 @@ def main():
                 if details["invalidTables"]: problems.append(f"{label} {path}: non-scrollable wide tables")
                 if details["missingImages"] or details["missingAlt"]: problems.append(f"{label} {path}: missing image or alt")
                 if details["internalLeaks"]: problems.append(f"{label} {path}: internal editorial text visible")
+                if label == "desktop-light":
+                    # Capture resolved article URLs and all element IDs on the
+                    # actual served pages; check once after collecting all pages.
+                    rendered = page.evaluate("""() => ({
+                        ids: [...document.querySelectorAll('[id]')].map(el => el.id),
+                        links: [...document.querySelectorAll('article a[href]')].map(el => el.href)
+                    })""")
+                    rendered_pages[urlsplit(page.url).path] = set(rendered["ids"])
+                    article_links.extend((page.url, href) for href in rendered["links"])
                 if path in CAPTURE:
                     slug=path.strip("/").replace("/","-") or "home"
                     page.screenshot(path=str(output/f"after-{slug}-{label}.png"),full_page=(slug in {"home","elementary","reference","intermediate"}))
+                # Capture the teaching diagrams themselves, not just the page header.
+                diagram = {
+                    "elementary/unit_01/lesson_a/": ("be_subject_map.svg", "be-subject-map"),
+                    "elementary/unit_01/lesson_b/": ("be_negative_questions.svg", "be-question-map"),
+                    "elementary/unit_01/lesson_c/": ("possessive_owner_map.svg", "possessive-map"),
+                    "elementary/unit_02/lesson_c/": ("instructions_suggestions.svg", "instruction-map"),
+                    "elementary/unit_03/practical_english/": ("coffee_time_clocks.svg", "clock-explainer"),
+                }.get(path)
+                if diagram:
+                    file, slug = diagram
+                    target = page.locator(f'article img[src*="{file}"]')
+                    if target.count() != 1:
+                        problems.append(f"{label} {path}: expected one {file} explainer")
+                    else:
+                        target.screenshot(path=str(output/f"{slug}-{label}.png"))
                 results.append({"path":path,"viewport":label,**details})
             context.close()
+        # Check browser-resolved local article links and fragments, including
+        # Markdown heading permalinks. External sites are outside this local audit.
+        link_context=browser.new_context()
+        target_page=link_context.new_page()
+        origin=urlsplit(args.base_url)
+        for source, href in article_links:
+            target=urlsplit(href)
+            if (target.scheme, target.netloc) != (origin.scheme, origin.netloc):
+                continue
+            checked_links += 1
+            ids=rendered_pages.get(target.path)
+            if ids is None:
+                # Follow redirects and permit legitimate locally linked assets
+                # or unlisted pages. Fetch the target only if not already audited.
+                try:
+                    response=target_page.goto(href.split("#", 1)[0],wait_until="domcontentloaded",timeout=25000)
+                    if not response or response.status != 200:
+                        problems.append(f"broken article link: {source} -> {href}")
+                        continue
+                    ids=set(target_page.evaluate("() => [...document.querySelectorAll('[id]')].map(el => el.id)"))
+                    rendered_pages[target.path]=ids
+                except Exception as error:
+                    problems.append(f"article link unavailable: {source} -> {href}: {error}")
+                    continue
+            if target.fragment and unquote(target.fragment) not in ids:
+                problems.append(f"missing article anchor: {source} -> {href}")
+        link_context.close()
         # Baseline captures on the original main branch, independently built and served.
         context=browser.new_context(viewport={"width":1440,"height":900})
         page=context.new_page()
@@ -114,10 +174,12 @@ def main():
         context.close()
         browser.close()
     (output/"report.json").write_text(json.dumps({"pages":len(PAGES),"checks":len(results),
-                         "results":results,"problems":problems},indent=2),encoding="utf-8")
+                         "results":results,"article_links_checked":checked_links,"problems":problems},indent=2),encoding="utf-8")
     print(f"Audited {len(PAGES)} pages across four screen/theme combinations: {len(results)} cases")
+    print(f"Checked {checked_links} rendered local article links and anchors")
     for problem in problems: print("AUDIT ERROR:",problem)
     if problems: raise SystemExit(1)
 
 if __name__ == "__main__":
     main()
+

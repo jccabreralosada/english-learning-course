@@ -102,14 +102,31 @@ class TestCourseValidation(unittest.TestCase):
         try:
             course.ERRORS.clear()
             course.check_publication_consistency(syllabus, config, require_published=True)
-            c = next(x for x in syllabus["levels"][0]["units"][0]["lessons"]
-                     if x["source_lesson"] == "1C")
-            has_c_page = (ROOT / "docs/elementary/unit_01/lesson_c.md").exists()
-            if has_c_page and c["editorial_status"] != "published":
-                self.assertTrue(any("release page requires published status" in e
-                                    for e in course.ERRORS))
-            else:
-                self.assertEqual(course.ERRORS, [])
+            # Derive the expected release failures from every actual lesson,
+            # including future levels and units. Draft branches may contain
+            # in-review pages; the real release gate must reject each one.
+            records = {
+                record["id"]: record
+                for level in syllabus["levels"]
+                for unit in level.get("units", [])
+                for record in unit.get("lessons", [])
+            }
+            expected = []
+            for page in sorted((ROOT / "docs").rglob("lesson_*.md")):
+                metadata, _ = course.frontmatter_and_body(page.read_text(encoding="utf-8"))
+                lesson_id = metadata["lesson_id"]
+                self.assertIn(lesson_id, records)
+                status = records[lesson_id]["editorial_status"]
+                if status != "published":
+                    relative = page.relative_to(ROOT / "docs").as_posix()
+                    expected.append(f"{relative}: release page requires published status, found {status}")
+            self.assertCountEqual(course.ERRORS, expected)
+
+            # A draft validation must still pass all consistency checks,
+            # including frontmatter, navigation and public copy.
+            course.ERRORS.clear()
+            course.check_publication_consistency(syllabus, config, require_published=False)
+            self.assertEqual(course.ERRORS, [])
         finally:
             course.ERRORS[:] = old_errors
 
@@ -158,6 +175,89 @@ class TestCourseValidation(unittest.TestCase):
                 self.assertIn(skill, section, f"{lesson_id} missing {skill}")
             self.assertGreater(len(section.strip()), 350)
 
+    def test_all_visible_main_lessons_resolve_to_exact_tutor_sections(self):
+        """Every materialized A/B/C page has a uniquely retrievable oral protocol."""
+        import re
+        for page in sorted((ROOT / "docs").rglob("lesson_*.md")):
+            front, _ = course.frontmatter_and_body(page.read_text(encoding="utf-8"))
+            lesson_id = front["lesson_id"]
+            level, unit, _ = lesson_id.split(".")
+            name = "unit_01_tutor_protocol.md" if (level, unit) == ("elementary", "unit_01") else f"{level}_{unit}_tutor_protocol.md"
+            path = ROOT / "governance" / name
+            with self.subTest(lesson_id=lesson_id):
+                self.assertTrue(path.is_file(), f"Missing protocol: {path.name}")
+                protocol = path.read_text(encoding="utf-8")
+                marker = r"^## " + re.escape(lesson_id) + r"$"
+                matches = list(re.finditer(marker, protocol, re.M))
+                self.assertEqual(len(matches), 1, f"Expected one exact heading for {lesson_id}")
+                section = re.split(r"^## ", protocol[matches[0].end():], maxsplit=1, flags=re.M)[0]
+                for skill in ("Listening", "Speaking", "Pronunciation"):
+                    self.assertRegex(section, r"(?m)^### " + skill + r"\b")
+                self.assertGreater(len(section.strip()), 350)
+
+    def test_elementary_first_batch_sustained_oral_guidance(self):
+        """Check the first batch's explicit formative conversation safeguards."""
+        import re
+        syllabus = course.load_yaml(ROOT / "curriculum/master_syllabus.yaml")
+        units = syllabus["levels"][0]["units"][:3]
+        self.assertEqual([unit["number"] for unit in units], [1, 2, 3])
+        count = 0
+        for unit in units:
+            number = unit["number"]
+            name = ("unit_01_tutor_protocol.md" if number == 1
+                    else f"elementary_unit_{number:02}_tutor_protocol.md")
+            activities = [(lesson["id"], ROOT / "governance" / name)
+                          for lesson in unit["lessons"]]
+            followup = unit["source_followup"]
+            activities.append((followup["activity_id"], ROOT / followup["tutor_protocol"]))
+            self.assertEqual(len(activities), 4)
+            for identifier, path in activities:
+                with self.subTest(identifier=identifier):
+                    source = path.read_text(encoding="utf-8")
+                    marker = "## " + identifier + "\n"
+                    self.assertEqual(source.count(marker), 1)
+                    section = source.split(marker, 1)[1].split("\n## ", 1)[0]
+                    self.assertRegex(section, r"(?i)five minutes")
+                    self.assertRegex(section, r"(?i)two to four")
+                    self.assertRegex(section, r"(?i)reformulat")
+                    self.assertRegex(section, r"(?i)stop")
+                    self.assertRegex(section, r"(?i)(?:not|never|neither|without).*?(?:mandatory|minimum|criterion|grading|scor)")
+                    count += 1
+        self.assertEqual(count, 12)
+
+    def test_supplementary_activity_metadata_and_protocol(self):
+        syllabus = course.load_yaml(ROOT / "curriculum/master_syllabus.yaml")
+        config = course.load_yaml(ROOT / "mkdocs.yml")
+        old_errors = list(course.ERRORS)
+        try:
+            course.ERRORS.clear()
+            course.check_supplementary_activities(syllabus, config)
+            self.assertEqual(course.ERRORS, [])
+            record = syllabus["levels"][0]["units"][0]["source_followup"]
+            record["editorial_status"] = "in_review"
+            course.ERRORS.clear()
+            course.check_supplementary_activities(syllabus, config, require_published=True)
+            self.assertTrue(any("release requires published supplementary status" in e for e in course.ERRORS))
+        finally:
+            course.ERRORS[:] = old_errors
+
+    def test_supplementary_provenance_and_prerequisites_are_enforced(self):
+        syllabus = course.load_yaml(ROOT / "curriculum/master_syllabus.yaml")
+        config = course.load_yaml(ROOT / "mkdocs.yml")
+        record = syllabus["levels"][0]["units"][0]["source_followup"]
+        record["source_references"][0]["asset_sha256"] = "invalid"
+        record["practice_scope_origin"] = "source_index_confirmed"
+        record["prerequisites"] = ["elementary.unit_99.lesson_a"]
+        old_errors = list(course.ERRORS)
+        try:
+            course.ERRORS.clear()
+            course.check_supplementary_activities(syllabus, config)
+            self.assertTrue(any("original-index fingerprint and scope" in e for e in course.ERRORS))
+            self.assertTrue(any("distinguished from index topics" in e for e in course.ERRORS))
+            self.assertTrue(any("mismatched supplementary prerequisites" in e for e in course.ERRORS))
+        finally:
+            course.ERRORS[:] = old_errors
+
     def test_external_link_is_not_local(self):
         self.assertIsNone(course.local_target(ROOT / "docs/index.md", "https://example.org/external"))
 
@@ -168,3 +268,4 @@ class TestCourseValidation(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+

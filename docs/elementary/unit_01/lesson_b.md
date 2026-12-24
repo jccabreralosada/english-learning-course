@@ -4,7 +4,7 @@ lesson_id: elementary.unit_01.lesson_b
 level: elementary
 unit: 1
 source_lesson: 1B
-content_version: 0.1.0
+content_version: 0.1.1
 editorial_status: published
 cefr_orientation: A1
 cefr_alignment: provisional_program_orientation
@@ -23,7 +23,7 @@ review_tags:
 
 **Elementary · Unit 1B** · **A1 learning orientation**
 
-This is an **original self-study lesson** based on the *topics* of English File Elementary, Fourth Edition, Unit 1B: **negative statements and questions with be**, **countries**, **numbers 21–100**, and **consonant sounds / word stress**. All explanations, dialogues, examples, answers, and visuals here are original program materials, not copies of the textbook.
+This is an **original self-study lesson** based on the *topics* of English File Elementary, Fourth Edition, Unit 1B: **negative statements and questions with be**, **countries**, **numbers 21–100**, and **a weak unstressed vowel, selected consonant sounds and word stress**. All explanations, dialogues, examples, answers, and visuals here are original program materials, not copies of the textbook.
 
 !!! info "Your study route"
     **Grammar in four steps (understand → examples → check → continue) → Vocabulary → Everyday English → 20 ungraded exercises → Writing in three stages → Oral tutor handoff → Quick reference.** Pause between blocks. Listening, Speaking and Pronunciation are practised with English Learning Program.
@@ -508,9 +508,9 @@ Use these activities with your interactive English Learning Program tutor. Begin
 |---|---|---|
 | Listening | Recognize a country and a number between 21 and 100. | Listen to a fictional introduction and repeat the country and number. |
 | Speaking | Ask about origins and give short answers with *be*. | Ask *Where are you from?* and *Are you from…?* in an imaginary first meeting. |
-| Pronunciation | Hear initial consonants and notice word stress. | Practise *Canada, Brazil, Japan* and pairs such as *thirteen / thirty*. |
+| Pronunciation | Hear the weak unstressed vowel, selected consonants and word stress. | Listen to *Canada, Japan, China, Chile*, *shop, job*, and *thirteen / thirty*. |
 
-Ask for repetition or simpler examples whenever needed. This page provides practice ideas, not formal test questions or personal results.
+Listen to the weak final vowel in *Canada* and the strong last syllable in *Japan*. Compare the first sounds in *chair*, *share* and *job* with your tutor; listen and repeat in context, without phonetic symbols. These are different sound targets, not English spelling rules. Keep the first-meeting dialogue going with new information and role changes. After several meaningful turns, ask for two to four useful corrections, reformulate and carry on. Ask for repetition or simpler examples whenever needed. This page provides practice ideas, not formal test questions or personal results.
 
 ## 10. Quick reference
 

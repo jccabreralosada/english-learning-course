@@ -4,7 +4,7 @@ lesson_id: elementary.unit_01.lesson_c
 level: elementary
 unit: 1
 source_lesson: 1C
-content_version: 0.1.0
+content_version: 0.1.1
 editorial_status: published
 cefr_orientation: A1
 cefr_alignment: provisional_program_orientation
@@ -309,7 +309,7 @@ Follow the instruction exactly.
 7. Rewrite using a possessive adjective for two owners: **Leo and Nina have a classroom. The classroom is ready.** Begin with *Their…*
 8. Correct the word order: **This is notebook my.**
 9. Write a complete sentence from these words: **your / is / email address / on the form**.
-10. Complete using a word for an institution: **The school is new. ___ classroom is large.**
+10. Complete with a possessive adjective referring to the school: **The school is new. ___ classroom is large.**
 
 ### Stage C — Spot and explain an error (11–15)
 
@@ -435,7 +435,7 @@ Use these suggestions for a guided session with your interactive English Learnin
 | Speaking | Identify belongings and ask for classroom help. | Describe a fictional student's notebook with *his/her/their*, then request a repetition. |
 | Pronunciation | Practise the alphabet, vowel sounds and sentence stress. | Spell a fictional name and compare emphasis in *MY book* and *my BOOK*. |
 
-You can ask the tutor to speak more slowly or repeat a word. Formal evaluation is separate from these self-study suggestions.
+Listen to and compare the vowel sounds in *go*, *blue* and *car* with your tutor. The pronunciation of *car* and other words differs by accent; focus on understanding and being understood. Keep the classroom conversation going with fresh questions, instructions and fictional details. After several meaningful turns, ask for two to four useful corrections, reformulate and continue. You can ask the tutor to speak more slowly or repeat a word. Formal evaluation is separate from these self-study suggestions.
 
 ## 9. Quick reference — Elementary Unit 1
 
@@ -451,6 +451,8 @@ You can ask the tutor to speak more slowly or repeat a word. Formal evaluation i
 | Symbols | @ = at; . = dot | name at example dot com |
 
 **A short Unit 1 review:** Introduce yourself using *I'm…*; make a negative with *be*; ask someone *Are you from…?*; then identify a classroom object using *his, her, our* or *their*. These are practice prompts, not official test items.
+
+**Next:** [Practical English 1 — At the hotel](practical_english.md).
 
 **Keep learning:** [Elementary overview](../index.md) · [1A — Welcome to the class](lesson_a.md) · [1B — One world](lesson_b.md).
 

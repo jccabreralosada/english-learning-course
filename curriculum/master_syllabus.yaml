@@ -62,6 +62,20 @@ levels:
       topic: "checking in"
       vocabulary: "in a hotel"
       origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Practical English Episode 1, textbook page 12; checking in and hotel vocabulary"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_01.practical_english
+      prerequisites: ["elementary.unit_01.lesson_a", "elementary.unit_01.lesson_b", "elementary.unit_01.lesson_c"]
+      path: docs/elementary/unit_01/practical_english.md
+      tutor_protocol: governance/elementary_unit_01_practical_english_protocol.md
+      editorial_status: published
+      content_version: "0.1.0"
     lessons:
     - id: elementary.unit_01.lesson_a
       source_lesson: "1A"
@@ -120,7 +134,7 @@ levels:
         origin: program_extension
       writing_outcome: "Write three original affirmative sentences introducing people."
       review_tags: ["be_affirmative","subject_pronouns","days_of_week","numbers_0_20"]
-      content_version: "0.1.0"
+      content_version: "0.1.1"
       editorial_status: published
     - id: elementary.unit_01.lesson_b
       source_lesson: "1B"
@@ -142,7 +156,9 @@ levels:
       - name: "numbers 21–100"
         origin: source_index_confirmed
       source_pronunciation:
-      - name: "consonant sounds"
+      - name: "weak unstressed central vowel (schwa)"
+        origin: source_index_confirmed
+      - name: "consonant sounds (chair/share/job initial sounds)"
         origin: source_index_confirmed
       - name: "word stress"
         origin: source_index_confirmed
@@ -173,11 +189,11 @@ levels:
         outcome: "Recognize positive and negative answers to simple be questions."
         origin: program_extension
       - skill: pronunciation
-        outcome: "Deliver short questions and answers intelligibly with suitable sentence stress."
+        outcome: "Recognize the weak unstressed vowel and selected consonants; pronounce country names and numbers with intelligible word stress."
         origin: program_extension
       writing_outcome: "Write three original questions and answers about people's countries."
       review_tags: ["be_negative","be_questions","countries","numbers_21_100"]
-      content_version: "0.1.0"
+      content_version: "0.1.1"
       editorial_status: published
     - id: elementary.unit_01.lesson_c
       source_lesson: "1C"
@@ -197,7 +213,7 @@ levels:
       - name: "classroom language"
         origin: source_index_confirmed
       source_pronunciation:
-      - name: "vowel sounds"
+      - name: "vowel sounds (go, blue, car vowel groups)"
         origin: source_index_confirmed
       - name: "the alphabet"
         origin: source_index_confirmed
@@ -230,11 +246,11 @@ levels:
         outcome: "Identify familiar classroom instructions and simple contact details."
         origin: program_extension
       - skill: pronunciation
-        outcome: "Make letters and short classroom phrases intelligible when spelling simple information."
+        outcome: "Make letters and short classroom phrases intelligible, including the selected go/blue/car vowel groups and sentence stress."
         origin: program_extension
       writing_outcome: "Write a short original classroom dialogue using possessive adjectives."
       review_tags: ["possessive_adjectives","classroom_language","spelling"]
-      content_version: "0.1.0"
+      content_version: "0.1.1"
       editorial_status: published
   - number: 2
     grammar:
@@ -247,6 +263,139 @@ levels:
     - feelings
     status: source_index_confirmed
     source_note: ''
+    source_followup:
+      type: revise_and_check
+      page: 20
+      coverage: "Units 1–2"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Revise and Check 1–2, textbook page 20; position and label only"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_02.revise_and_check
+      prerequisites: ["elementary.unit_01.lesson_a", "elementary.unit_01.lesson_b", "elementary.unit_01.lesson_c", "elementary.unit_02.lesson_a", "elementary.unit_02.lesson_b", "elementary.unit_02.lesson_c"]
+      path: docs/elementary/unit_02/revise_and_check.md
+      tutor_protocol: governance/elementary_unit_02_revise_and_check_protocol.md
+      editorial_status: published
+      content_version: "0.1.0"
+    lessons:
+    - id: elementary.unit_02.lesson_a
+      source_lesson: "2A"
+      title: "Are you tidy or untidy?"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 2A; lesson begins on textbook page 14"
+        verified_against_user_image: true
+      grammar:
+      - {name: "singular and plural nouns", origin: source_index_confirmed}
+      - {name: "a/an and noun-be agreement in context", origin: program_extension}
+      vocabulary:
+      - {name: "things", origin: source_index_confirmed}
+      - {name: "in, on, under", origin: source_index_confirmed}
+      source_pronunciation:
+      - {name: "final -s and -es", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_01.lesson_c"]
+      skills: ["grammar", "vocabulary", "writing", "listening", "speaking", "pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Form common regular and irregular plurals and match singular or plural noun subjects with be.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Name familiar objects and describe their position using in, on and under.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a short original description of a room or workspace using singular and plural nouns.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify object number and location in short connected spoken descriptions.", origin: program_extension}
+      - {skill: speaking, outcome: "Ask and answer questions about missing objects in a familiar room.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Communicate singular and plural distinctions with intelligible final endings in context.", origin: program_extension}
+      writing_outcome: "Write a short original description of a workspace with singular and plural objects and location prepositions."
+      review_tags: ["singular_plural_nouns", "classroom_objects", "in_on_under", "plural_endings"]
+      content_version: "0.1.1"
+      editorial_status: published
+    - id: elementary.unit_02.lesson_b
+      source_lesson: "2B"
+      title: "Made in America"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 2B; lesson begins on textbook page 16"
+        verified_against_user_image: true
+      grammar:
+      - {name: "adjectives", origin: source_index_confirmed}
+      - {name: "adjective position, invariability and article choice in context", origin: program_extension}
+      vocabulary:
+      - {name: "colours", origin: source_index_confirmed}
+      - {name: "adjectives", origin: source_index_confirmed}
+      - {name: "modifiers: very, really, quite", origin: source_index_confirmed}
+      source_pronunciation:
+      - {name: "long and short vowel sounds", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_02.lesson_a"]
+      skills: ["grammar", "vocabulary", "writing", "listening", "speaking", "pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Use adjectives before nouns and after be, maintaining adjective form with singular and plural nouns.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Describe familiar objects using colours, common adjective combinations and suitable degree modifiers.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write an original description that helps a reader identify two objects.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify an item from spoken descriptions of colour, size, condition and intensity.", origin: program_extension}
+      - {skill: speaking, outcome: "Describe and distinguish objects in a shop or lost-property conversation.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Communicate meaningful vowel contrasts intelligibly in short descriptive utterances.", origin: program_extension}
+      writing_outcome: "Write a clear original lost-property description of two fictional objects using adjectives, colours and a degree modifier."
+      review_tags: ["adjectives", "adjective_position", "colours", "degree_modifiers", "vowel_contrasts"]
+      content_version: "0.1.1"
+      editorial_status: published
+    - id: elementary.unit_02.lesson_c
+      source_lesson: "2C"
+      title: "Slow down!"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 2C; lesson begins on textbook page 18"
+        verified_against_user_image: true
+      grammar:
+      - {name: "imperatives", origin: source_index_confirmed}
+      - {name: "let's", origin: source_index_confirmed}
+      - {name: "negative imperatives and negative shared suggestions; polite requests in context", origin: program_extension}
+      vocabulary:
+      - {name: "feelings", origin: source_index_confirmed}
+      - {name: "action chunks and common phrasal verbs in instructions", origin: program_extension}
+      source_pronunciation:
+      - {name: "linking", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_02.lesson_b"]
+      skills: ["grammar", "vocabulary", "writing", "listening", "speaking", "pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Distinguish and produce positive and negative imperatives and shared suggestions with let's.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Describe familiar feelings and physical states and use common helpful action chunks.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a fictional friendly message responding to a feeling with suitable instructions and suggestions.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify an instruction, suggestion or feeling in short connected spoken exchanges.", origin: program_extension}
+      - {skill: speaking, outcome: "Give polite instructions, describe feelings and negotiate shared plans in a familiar scenario.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Link familiar short phrases intelligibly while preserving positive and negative meaning.", origin: program_extension}
+      writing_outcome: "Write an original helpful message with feelings, polite positive and negative instructions and shared suggestions."
+      review_tags: ["imperatives", "negative_imperatives", "lets_suggestions", "feelings", "linking"]
+      content_version: "0.1.1"
+      editorial_status: published
   - number: 3
     grammar:
     - present simple affirmative/negative
@@ -257,7 +406,141 @@ levels:
     - jobs
     - question words
     status: source_index_confirmed
-    source_note: ''
+    source_note: "Unit 3A title, page, grammar, vocabulary and pronunciation checked directly against the original supplied Elementary contents page 2 on 2026-12-23; 3B and 3C checked directly on 2026-12-24. Practical English 2 (page 28, buying a coffee and telling the time) was also directly checked on 2026-12-24. No publisher exercises or text reproduced."
+    lesson_mapping_status: original_index_confirmed
+    source_followup:
+      type: practical_english
+      episode: 2
+      page: 28
+      topic: "buying a coffee"
+      vocabulary: "telling the time"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Practical English Episode 2 after Unit 3, textbook page 28; buying a coffee and telling the time"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_03.practical_english
+      prerequisites: ["elementary.unit_03.lesson_a", "elementary.unit_03.lesson_b", "elementary.unit_03.lesson_c"]
+      path: docs/elementary/unit_03/practical_english.md
+      tutor_protocol: governance/elementary_unit_03_practical_english_protocol.md
+      editorial_status: published
+      content_version: "0.1.1"
+    lessons:
+    - id: elementary.unit_03.lesson_a
+      source_lesson: "3A"
+      title: "Britain: the good and the bad"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 3A; lesson begins on textbook page 22"
+        verified_against_user_image: true
+      grammar:
+      - {name: "present simple affirmative and negative", origin: source_index_confirmed}
+      vocabulary:
+      - {name: "common verb phrases", origin: source_index_confirmed}
+      - {name: "routine and action phrasal-verb chunks", origin: program_extension}
+      source_pronunciation:
+      - {name: "third-person -s", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_02.lesson_c"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Describe habits, facts and preferences using present simple affirmative and negative structures with appropriate subject agreement.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Retrieve common verb phrases and use them naturally in everyday contexts.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a connected everyday-life profile contrasting routines and preferences with a fictional person.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify positive and negative habitual activities and their speakers in fresh spoken profiles.", origin: program_extension}
+      - {skill: speaking, outcome: "Compare personal and fictional daily activities and preferences with affirmative and negative clauses.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and use intelligible third-person endings in connected clauses.", origin: program_extension}
+      writing_outcome: "Write an original connected profile of everyday habits using affirmative and negative present simple forms for different subjects."
+      review_tags: ["present_simple_affirmative","present_simple_negative","third_person_singular","common_verb_phrases","third_person_s_pronunciation"]
+      content_version: "0.1.1"
+      editorial_status: published
+    - id: elementary.unit_03.lesson_b
+      source_lesson: "3B"
+      title: "9 to 5"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 3B; lesson begins on textbook page 24"
+        verified_against_user_image: true
+      grammar:
+      - {name: "present simple questions", origin: source_index_confirmed}
+      - {name: "short answers and contrast of do/does with be", origin: program_extension}
+      vocabulary:
+      - {name: "jobs", origin: source_index_confirmed}
+      - {name: "workplace and job collocations", origin: program_extension}
+      source_pronunciation:
+      - {name: "stressed central vowel (work/nurse vowel)", origin: source_index_confirmed}
+      - {name: "weak unstressed central vowel (schwa)", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_03.lesson_a"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Ask neutral present simple yes/no questions, use appropriate short answers and distinguish questions with be from those with do/does.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use familiar job names with a/an and common expressions for roles, employers, workplaces and schedules.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write an original respectful interview and short third-person profile with questions, answers and coherent details.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify the purpose of a spoken yes/no question, job or habit information, answer polarity and relevant details.", origin: program_extension}
+      - {skill: speaking, outcome: "Ask and respond to spontaneous job and everyday-life yes/no questions with follow-up details and role reversal.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Hear and produce the stressed central vowel and weak unstressed vowel intelligibly in familiar job-related words and phrases, accepting regional accent variation.", origin: program_extension}
+      writing_outcome: "Write a short original interview with yes/no questions, short answers and additional details, then summarize a fictional person's situation in third-person statements."
+      review_tags: ["present_simple_questions","auxiliary_do_does","short_answers_do","jobs","work_collocations","stressed_and_unstressed_vowels"]
+      content_version: "0.1.0"
+      editorial_status: published
+    - id: elementary.unit_03.lesson_c
+      source_lesson: "3C"
+      title: "Love me, love my dog"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 3C; lesson begins on textbook page 26"
+        verified_against_user_image: true
+      grammar:
+      - {name: "word order in questions", origin: source_index_confirmed}
+      - {name: "basic subject-question contrast and question-final prepositions", origin: program_extension}
+      vocabulary:
+      - {name: "question words", origin: source_index_confirmed}
+      - {name: "everyday interests, pets and conversational chunks", origin: program_extension}
+      source_pronunciation:
+      - {name: "sentence stress", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_03.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Form open questions using question words or phrases, do/does or be, and recognize neutral affirmative questions with who/what as subject.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Choose appropriate question words for people, places, times, reasons, methods and other familiar information; use common interest and conversational phrases.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a connected fictional interview with varied open questions, relevant responses, follow-ups and a third-person summary.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify the information requested and retrieve key details from fresh spoken open and yes/no questions and exchanges.", origin: program_extension}
+      - {skill: speaking, outcome: "Maintain a two-way conversation about familiar interests with accurate basic question order, relevant answers and spontaneous follow-ups.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and use intelligible sentence stress, including context-dependent focus, in familiar open questions.", origin: program_extension}
+      writing_outcome: "Write an original fictional interview with open and yes/no questions, meaningful follow-up answers and a brief coherent third-person summary."
+      review_tags: ["question_words","question_word_order","auxiliary_do_does","be_questions","subject_questions","sentence_stress"]
+      content_version: "0.1.1"
+      editorial_status: published
   - number: 4
     grammar:
     - possessive ’s and whose

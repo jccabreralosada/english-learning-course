@@ -44,3 +44,79 @@ Compact patterns for looking up a form. For explanations and practice, open the 
 | Origin question | Where + be + subject + from? | Where are you from? |
 
 **Learn the full concepts:** [1A — affirmative *be*](../elementary/unit_01/lesson_a.md) · [1B — questions and negatives](../elementary/unit_01/lesson_b.md) · [1C — possessive adjectives](../elementary/unit_01/lesson_c.md).
+
+## Singular and plural nouns
+
+| Pattern | Example |
+|---|---|
+| one countable thing: a/an + noun | a pen / an umbrella |
+| most plurals: noun + -s | books |
+| common endings -s/-sh/-ch/-x/-z: -es | boxes |
+| consonant + y: -ies | dictionaries |
+| some nouns: irregular plural | child → children |
+| singular/plural noun + be | The key is here. / The keys are here. |
+| place | in = inside; on = on a surface; under = below |
+
+See [Elementary 2A](../elementary/unit_02/lesson_a.md) for explanations and exceptions.
+
+## Descriptive adjectives
+
+| Pattern | Example |
+|---|---|
+| adjective before noun | a blue bag |
+| subject + be + adjective | The bag is blue. |
+| adjective unchanged with plural | two blue bags |
+| article chosen by next sound | an old bag / a new umbrella |
+| degree modifier + adjective | very cold / really useful / quite small |
+
+With ordinary adjectives, **quite** often means fairly in British English; its strength varies in context. See [Elementary 2B](../elementary/unit_02/lesson_b.md) for usage, exceptions and examples.
+
+## Imperatives and shared suggestions
+
+| Purpose | Pattern | Example |
+|---|---|---|
+| instruction | base verb | Open the window. |
+| negative instruction | don't + base verb | Don't open it. |
+| shared suggestion | let's + base verb | Let's sit down. |
+| negative shared suggestion | let's not + base verb | Let's not go there. |
+| describe feelings | subject + be + adjective | I'm thirsty. |
+
+Use **please** and a suitable tone for polite instructions. See [Elementary 2C](../elementary/unit_02/lesson_c.md) for meaning and practice.
+
+## Present simple statements (most verbs)
+
+| Subject | Affirmative | Negative |
+|---|---|---|
+| I / you / we / they | I work. | I don't work. |
+| he / she / it | She works. | She doesn't work. |
+| he / she / it (irregular) | He has a car. | He doesn't have a car. |
+
+Use the present simple for habits, repeated activities, general facts and preferences. Common third-person forms: read → reads; watch → watches; study → studies; play → plays; go → goes; do → does; have → has. Use the **base verb** after don't/doesn't. Be is different: *She isn't tired*, not *She doesn't be tired*.
+
+See [Elementary 3A](../elementary/unit_03/lesson_a.md) for meaning, spelling and practice.
+
+## Present simple questions and short answers
+
+| Question | Positive short answer | Negative short answer |
+|---|---|---|
+| Do you work here? | Yes, I do. | No, I don't. |
+| Does she work here? | Yes, she does. | No, she doesn't. |
+| Do they have a car? | Yes, they do. | No, they don't. |
+| Is she a doctor? | Yes, she is. | No, she isn't. |
+
+Use **do + I/you/we/they + base verb** or **does + he/she/it + base verb**. Do not repeat the third-person ending after does. With **be**, invert be and the subject instead. Match the pronoun and helper in the short answer.
+
+See [Elementary 3B](../elementary/unit_03/lesson_b.md) for question forms, explanations and practice.
+
+## Open questions (question words)
+
+| Pattern | Example |
+|---|---|
+| question phrase + do/does + subject + base verb? | Where does she live? |
+| question phrase + be + subject? | Where is she? |
+| who/what as unknown subject + verb? | Who lives here? |
+| question phrase + do/does + subject + verb + preposition? | What do you listen to? |
+
+Use the base verb after do/does; retain prepositions that belong to the phrase. Keep question phrases together, such as **how many pets**, **what time** and **how old**. In a neutral affirmative subject question, who/what normally takes the place of the unknown subject without a helper: *Who feeds the cat?* Compare *Who does she feed?*
+
+See [Elementary 3C](../elementary/unit_03/lesson_c.md) for detailed contrasts, common errors and practice.

@@ -43,6 +43,15 @@ nav:
           - 1A — Welcome to the class: elementary/unit_01/lesson_a.md
           - 1B — One world: elementary/unit_01/lesson_b.md
           - 1C — What's your email?: elementary/unit_01/lesson_c.md
+          - Practical English 1 — At the hotel: elementary/unit_01/practical_english.md
+          - 2A — Are you tidy or untidy?: elementary/unit_02/lesson_a.md
+          - 2B — Made in America: elementary/unit_02/lesson_b.md
+          - 2C — Slow down!: elementary/unit_02/lesson_c.md
+          - Revise and Check 1–2: elementary/unit_02/revise_and_check.md
+          - "3A — Britain: the good and the bad": elementary/unit_03/lesson_a.md
+          - "3B — 9 to 5": elementary/unit_03/lesson_b.md
+          - "3C — Love me, love my dog": elementary/unit_03/lesson_c.md
+          - "Practical English 2 — At a café": elementary/unit_03/practical_english.md
       - Pre-intermediate: pre_intermediate/index.md
       - Intermediate: intermediate/index.md
       - Intermediate Plus: intermediate_plus/index.md
@@ -59,3 +68,4 @@ nav:
       - Useful Expressions: reference/useful-expressions.md
       - Confusing Words: reference/confusing-words.md
       - Numbers & Dates: reference/numbers-dates.md
+

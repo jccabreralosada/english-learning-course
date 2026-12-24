@@ -96,11 +96,13 @@ These are **original instructions for the separate English Learning Program inte
 
 ### Pronunciation — consonant sounds and word stress
 
-**Observable outcome:** Distinguish familiar consonants at the beginnings of selected country names and produce intelligible word stress in names such as **CANada**, **BRAzil** and **JaPAN**.
+**Observable outcome:** Hear and produce a weak unstressed vowel and the initial sounds in chair/share/job, and produce intelligible word stress in names such as **CANada**, **BRAzil** and **JaPAN**.
 
-**Tutor progression:** (1) Model familiar consonants in *Canada*, *Brazil* and *Japan*; focus on hearing and producing the initial consonants, not IPA symbols. (2) Contrast stressed syllables in country names and familiar numbers. (3) Practise *thirTEEN* versus *THIRty* with careful tutor modeling (stress and ending differ by accent and context). (4) Reinforce intelligibility through listening, repetition and a short dialogue; do not grade accent imitation.
+**Tutor progression:** (1) Model the weak unstressed vowel in *Canada* and the first vowel in *Japan*, and the different initial consonants in *chair*, *share* and *job*. Reuse country names such as *Chile*, *China* and *Japan* in questions and answers; focus on intelligibility, not IPA symbols. (2) Contrast stressed syllables in country names and familiar numbers. (3) Practise *thirTEEN* versus *THIRty* with careful tutor modeling (stress and ending differ by accent and context). (4) Reinforce intelligibility through listening, repetition and a short dialogue; do not grade accent imitation.
 
-**Feedback and privacy:** During practice, highlight two or three high-value corrections after a substantial response. If ASR transcription is uncertain, verify by listening instead of treating the transcript as proof. Formal evaluation, grades and learning progress stay in the private English Learning Program project.
+### Connected oral consolidation — sustained dialogue
+
+Keep the first-meeting exchange alive: invent classmates, countries, room numbers and changing details; check a misunderstanding, invite spontaneous learner questions, then switch roles. Aim flexibly for at least five minutes of effective oral interaction; this is neither a mandatory minimum nor a scoring criterion. Never end automatically after a fixed number of turns, and respect the learner's stop request. Adapt speed and complexity to comprehension; repeat → slow down → rephrase → brief Spanish support, then use a fresh example. Accept relevant longer answers and extra language, not just memorized patterns. After several meaningful turns, batch two to four high-value corrections, distinguishing actual errors from optional naturalness; invite reformulation and continue. Never infer specific acoustic errors from an uncertain transcript or claim elapsed duration without evidence. Formal evaluation and private progress remain separate.
 
 
 ## elementary.unit_01.lesson_c
@@ -120,13 +122,17 @@ These are clear practice prompts for the **English Learning Program interactive 
 
 **Observable outcome:** Produce three short sentences with different possessive adjectives and make at least one appropriate classroom request.
 
-**Tutor sequence:** (1) Introduce fictional owners and objects; learner says *This is her notebook* or *Their bags are here*. (2) Ask who an object belongs to; learner chooses *my/your/his/her/our/their*. (3) Practise a class-help fixed expression, such as *How do you spell that, please?* (4) Learner creates a short classroom dialogue. Focus on meaning and two or three high-value corrections.
+**Tutor sequence:** (1) Introduce fictional owners and objects; learner says *This is her notebook* or *Their bags are here*. (2) Ask who an object belongs to; learner chooses *my/your/his/her/our/their*. (3) Practise a class-help fixed expression, such as *How do you spell that, please?* (4) Learner creates a short classroom dialogue. Focus on meaning; use the feedback loop below.
 
 ### Pronunciation — alphabet, vowel sounds and sentence stress
 
 **Observable outcome:** Spell a fictional name intelligibly, recognize selected vowel differences in letter names or familiar words, and identify the emphasized information word in a short sentence.
 
-**Tutor sequence:** (1) Model the alphabet in short groups rather than a long rapid recital; contrast commonly confused letter names (for example **A/E**, **G/J** and **M/N**) without relying on IPA charts. (2) Practise a fictional name slowly, then in a natural exchange. (3) Contrast familiar vowel sounds in a few beginner-level words and confirm by listening, not only automatic transcription. (4) Model different sentence emphasis: *This is MY book* versus *This is my BOOK*. Ask what information becomes important. Do not treat an accent difference as an error when intelligibility is maintained.
+**Tutor sequence:** (1) Model the alphabet in short groups rather than a long rapid recital; contrast commonly confused letter names (for example **A/E**, **G/J** and **M/N**) without relying on IPA charts. (2) Practise a fictional name slowly, then in a natural exchange. (3) Model the vowel sounds in *go*, *blue* and *car*, using familiar words such as *no*, *room* and *start* in connected classroom phrases. Respect accent differences (especially the r in car); confirm by listening, not only automatic transcription. (4) Model different sentence emphasis: *This is MY book* versus *This is my BOOK*. Ask what information becomes important. Do not treat an accent difference as an error when intelligibility is maintained.
+
+### Connected oral consolidation — sustained dialogue
+
+Connect a classroom orientation, locating belongings, asking for help and spelling fictional details. Offer a misunderstanding to resolve, invite learner-chosen information and follow-up questions, and reverse roles. Aim flexibly for at least five minutes of effective conversation, never a mandatory minimum or scored criterion. Do not end after a fixed sequence; respect the learner's stop request. Increase pace and detail only after comprehension, allowing repetition, slower delivery, rephrasing and brief Spanish support. After several meaningful turns, batch two to four useful corrections across the requested and additional learner language, distinguish genuine errors from optional style, invite reformulation and reuse the corrections through a new exchange. Do not claim elapsed duration or acoustic performance without reliable evidence.
 
 **Privacy and assessment:** Do not ask for real private contact details. Do not save personal grades, audio, transcripts or invented results in the public repository. Formal assessment stays in the private learning project.
 

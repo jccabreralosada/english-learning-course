@@ -38,3 +38,114 @@ Short English–Spanish vocabulary tables grouped by situation.
 | the United States | Estados Unidos |
 
 Country names and weekday names are capitalized in English. Longer explanations are in [1A](../elementary/unit_01/lesson_a.md), [1B](../elementary/unit_01/lesson_b.md) and [1C](../elementary/unit_01/lesson_c.md).
+
+## At the hotel
+
+| English | Español |
+|---|---|
+| front desk / reception | recepción |
+| receptionist | recepcionista |
+| guest | huésped |
+| reservation / booking | reserva |
+| room key / key card | llave / tarjeta de acceso |
+| lift (UK) / elevator (US) | ascensor |
+| check-in | registro de entrada |
+| check-out | salida del hotel |
+
+See [Practical English 1](../elementary/unit_01/practical_english.md) for examples and practice.
+
+## Colours and descriptions
+
+| English | Español |
+|---|---|
+| black / white | negro / blanco |
+| red / blue / green | rojo / azul / verde |
+| yellow / orange / pink | amarillo / naranja / rosado |
+| purple / brown / grey (gray) | morado / marrón / gris |
+| light blue / dark green | azul claro / verde oscuro |
+| big / small | grande / pequeño |
+| clean / dirty | limpio / sucio |
+| cheap / expensive | barato / caro |
+| heavy / light | pesado / ligero |
+| quiet / noisy | silencioso / ruidoso |
+
+See [Elementary 2B](../elementary/unit_02/lesson_b.md) for descriptions and natural combinations.
+
+## Feelings and physical states
+
+| English | Español |
+|---|---|
+| happy / sad | feliz / triste |
+| angry / worried | enojado/a / preocupado/a |
+| nervous / excited | nervioso/a / emocionado/a |
+| bored / tired | aburrido/a / cansado/a |
+| hungry / thirsty | con hambre / con sed |
+| hot / cold | con calor / con frío |
+
+Use **be**: *I'm hungry* (tengo hambre); *I'm cold* (tengo frío). See [Elementary 2C](../elementary/unit_02/lesson_c.md).
+
+## Everyday activities
+
+| English | Español |
+|---|---|
+| have breakfast / lunch | desayunar / almorzar |
+| cook dinner | preparar la cena |
+| take the bus | tomar el autobús |
+| go to work / class | ir al trabajo / a clase |
+| work from home | trabajar desde casa |
+| do the shopping | hacer las compras |
+| listen to music | escuchar música |
+| meet friends | quedar con amigos |
+
+See [Elementary 3A](../elementary/unit_03/lesson_a.md) for phrases in context and present simple practice.
+
+## Jobs and workplaces
+
+| English | Español |
+|---|---|
+| teacher | profesor/a |
+| nurse | enfermero/a |
+| doctor | médico/a |
+| receptionist | recepcionista |
+| shop assistant / sales associate | dependiente/a, vendedor/a |
+| waiter / waitress / server | camarero/a, mesero/a |
+| accountant | contador/a, contable |
+| engineer | ingeniero/a |
+| electrician | electricista |
+| software developer | desarrollador/a de software |
+| school / clinic | escuela / clínica |
+| workplace | lugar de trabajo |
+
+Say *a teacher*, *an engineer*, *a university teacher* (choose a/an by sound). See [Elementary 3B](../elementary/unit_03/lesson_b.md) for jobs, workplace phrases and useful regional alternatives.
+
+## Question words and everyday interests
+
+| English | Español |
+|---|---|
+| what / which | qué / cuál (which often signals a choice) |
+| who / whose | quién / de quién |
+| where / when | dónde / cuándo |
+| why / how | por qué / cómo |
+| what time / how old | a qué hora / qué edad |
+| how many / how often | cuántos/as / con qué frecuencia |
+| have a pet | tener una mascota |
+| walk the dog | pasear al perro |
+| go for a walk | salir a caminar |
+| spend time with friends | pasar tiempo con amigos |
+
+See [Elementary 3C](../elementary/unit_03/lesson_c.md) for meaning and questions in context.
+
+## At a café
+
+| English | Español |
+|---|---|
+| coffee / tea | café / té |
+| hot chocolate | chocolate caliente |
+| muffin / sandwich | magdalena / sándwich |
+| small / medium / large | pequeño / mediano / grande |
+| milk / sugar | leche / azúcar |
+| menu / total | menú / total |
+| receipt / change | recibo / cambio |
+| cash / card | efectivo / tarjeta |
+
+See [Practical English 2](../elementary/unit_03/practical_english.md) for café vocabulary, ordering and telling the time.
