@@ -726,7 +726,7 @@ levels:
     lessons:
     - id: elementary.unit_05.lesson_a
       source_lesson: "5A"
-      title: "A vote for me!"
+      title: "Vote for me!"
       source_verification: source_index_confirmed
       source_references:
       - type: user_supplied_index

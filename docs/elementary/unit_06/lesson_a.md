@@ -286,7 +286,7 @@ Complete the 20 original items before opening the answers.
 3. The teacher explains the rule to (they / them).
 4. Replace the repeated noun: I like this story. I read this story again.
 5. Replace both names: Ana helps Omar.
-6. Replace the underlined meaning by a pronoun: We are waiting for our friends.
+6. Replace *our friends* with an object pronoun: We are waiting for our friends.
 7. Choose: (Her / She) talks to (I / me).
 
 ### Build and correct

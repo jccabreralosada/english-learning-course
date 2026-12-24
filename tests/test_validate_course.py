@@ -195,12 +195,12 @@ class TestCourseValidation(unittest.TestCase):
                     self.assertRegex(section, r"(?m)^### " + skill + r"\b")
                 self.assertGreater(len(section.strip()), 350)
 
-    def test_elementary_first_batch_sustained_oral_guidance(self):
-        """Check the first batch's explicit formative conversation safeguards."""
+    def test_elementary_first_six_units_sustained_oral_guidance(self):
+        """Check explicit formative conversation safeguards in both authored batches."""
         import re
         syllabus = course.load_yaml(ROOT / "curriculum/master_syllabus.yaml")
-        units = syllabus["levels"][0]["units"][:3]
-        self.assertEqual([unit["number"] for unit in units], [1, 2, 3])
+        units = syllabus["levels"][0]["units"][:6]
+        self.assertEqual([unit["number"] for unit in units], [1, 2, 3, 4, 5, 6])
         count = 0
         for unit in units:
             number = unit["number"]
@@ -223,7 +223,7 @@ class TestCourseValidation(unittest.TestCase):
                     self.assertRegex(section, r"(?i)stop")
                     self.assertRegex(section, r"(?i)(?:not|never|neither|without).*?(?:mandatory|minimum|criterion|grading|scor)")
                     count += 1
-        self.assertEqual(count, 12)
+        self.assertEqual(count, 24)
 
     def test_supplementary_activity_metadata_and_protocol(self):
         syllabus = course.load_yaml(ROOT / "curriculum/master_syllabus.yaml")

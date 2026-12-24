@@ -1,5 +1,5 @@
 ---
-title: "Elementary 5A — A vote for me!"
+title: "Elementary 5A — Vote for me!"
 lesson_id: elementary.unit_05.lesson_a
 level: elementary
 unit: 5
@@ -24,7 +24,7 @@ review_tags:
   - sentence_stress
 ---
 
-# Elementary 5A — A vote for me!
+# Elementary 5A — Vote for me!
 
 **Elementary · Unit 5A** · A1 learning orientation
 

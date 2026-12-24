@@ -116,7 +116,7 @@ Compare the two building patterns:
 
 Compare:
 
-- *I don't always walk to work.* = On some days I walk, on other days I don't.
+- *I don't always walk to work.* = I do not walk on every relevant day. Often this suggests I walk on some days, but it does not promise that I do.
 - *I never walk to work.* = I do not walk to work on any relevant day.
 - *I'm not usually late.* = Being late is not my normal pattern.
 - *I'm never late.* = I say I am not late on any of these occasions.
@@ -285,7 +285,7 @@ Try first, then open the reasons. Use the usual neutral position unless the inst
 
 15. Ask whether Ben often visits his aunt.
 16. Ask whether the library is usually quiet.
-17. Which means the speaker walks on some days but not all? *I don't always walk to work* / *I never walk to work*.
+17. Which allows the speaker to walk on some days but not all? *I don't always walk to work* / *I never walk to work*.
 
 ### E. Produce new language (18–20)
 
@@ -310,7 +310,7 @@ Try first, then open the reasons. Use the usual neutral position unless the inst
     14. They often read books at home. Also *They read books at home often*.
     15. Does Ben often visit his aunt? Base verb after does.
     16. Is the library usually quiet? Move is before the subject.
-    17. I don't always walk to work. *Never* excludes walking on all relevant days.
+    17. I don't always walk to work. This leaves open the possibility of walking on some days. *Never* excludes walking on all relevant days.
     18. *Sometimes I take the bus. / I sometimes take the bus.* Both are natural.
     19. *Alex usually walks to the station.* Any natural habitual statement with the right agreement and position works.
     20. *The park is hardly ever empty.* Use be followed by hardly ever; many descriptions are possible.

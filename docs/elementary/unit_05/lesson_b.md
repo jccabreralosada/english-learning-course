@@ -334,7 +334,7 @@ Try first, then open the explanations. Use the ordinary present continuous patte
     16. **Are they moving chairs?** Do is not the helping verb in this tense.
     17. **They are playing chess now.** The other sentence describes a regular activity.
     18. *Maya is waiting for the bus. Ben isn't talking on the phone.* Other original situations work.
-    19. *What is Sam doing? Where is Sam working? — Sam is writing a message at reception.* Use be inversion and a clear location.
+    19. *What is Eva doing? Where is Eva? — Eva is writing a message at reception.* Use be inversion and a clear location.
     20. *I'm reading the instructions now. I know the answer.* Or *She's walking to work today. She usually drives.* Both contrasts separate an ongoing action from a state or routine.
 
 ## 7. Self-study — sound and action phrases (18 items)
@@ -452,7 +452,7 @@ Ask the tutor for a sustained exchange with new spoken details rather than a fix
 | perceptual sound | can hear + object | I can hear the phone. |
 | intentional listening | listen to + object | I'm listening to you. |
 
-**Previous:** [5A — A vote for me!](lesson_a.md).
+**Previous:** [5A — Vote for me!](lesson_a.md).
 
 **Next:** [5C — A city for all seasons](lesson_c.md).
 

@@ -35,7 +35,7 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 ## Unit 5 — Skills and everyday situations
 
-1. **[5A — A vote for me!](unit_05/lesson_a.md)** — can/can't, everyday verb phrases and sentence stress.
+1. **[5A — Vote for me!](unit_05/lesson_a.md)** — can/can't, everyday verb phrases and sentence stress.
 2. **[5B — A quiet life?](unit_05/lesson_b.md)** — present continuous, everyday sounds and the final ng sound.
 3. **[5C — A city for all seasons](unit_05/lesson_c.md)** — present simple versus continuous, weather, seasons and London place names.
 4. **[Practical English 3 — Buying clothes](unit_05/practical_english.md)** — shop requests, clothes, sizes, fit and prices.

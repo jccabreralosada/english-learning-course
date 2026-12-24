@@ -329,7 +329,7 @@ Use the expressions from the shop exchange, not a memorized script. These are un
 8. Can I try this jacket ___?
 9. It's warm in here. Take your coat ___.
 10. I usually ___ a coat in winter. (wear / put wearing)
-11. The shop has no size S shirts now. They're ___ of small.
+11. The shop has no size S shirts now. They're ___ of size S shirts.
 12. The assistant asks *What size do you need?* Reply with a natural size phrase.
 
 ### C. Use the display (13–16)

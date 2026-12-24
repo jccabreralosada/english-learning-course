@@ -395,7 +395,7 @@ Complete these 20 mixed review items before opening the answers.
 
 13. Complete: What do you think ___ this music?
 14. Complete: I like it ___ it's relaxing. Give a reason.
-15. Choose: I agree. (Me too / Me neither) — after someone says I like jazz.
+15. Respond to *I like jazz* to say you like jazz as well: (Me too / Me neither).
 16. Choose: (Me too / Me neither) — after someone says I don't like loud music.
 17. Reply politely to *I love rock music* with a different preference.
 18. Write an opinion, a reason and a follow-up question about an imaginary music club.

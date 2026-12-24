@@ -309,7 +309,7 @@ Choose the meaning before the form. For open answers, other grammatically correc
 
 1. You can see the sun clearly: (sunny / foggy).
 2. The wind is strong: (windy / dry).
-3. Water is falling from the sky: It's (raining / rainy) now.
+3. Choose the form that explicitly says rain is falling at this moment: It's (raining / rainy) now.
 4. It's not very cold or hot; the air feels pleasant: (warm / snowy).
 5. Choose the noun in *It's a lovely day with nice (weather / weathers)*.
 6. The season after summer in a four-season calendar is ___ (two possible names).
@@ -375,7 +375,7 @@ Choose the meaning before the form. For open answers, other grammatically correc
 
 1. **sunny** — clear sun rather than fog.
 2. **windy** — strong wind; dry refers to absence of moisture or rain.
-3. **raining** — rain is falling; rainy is an adjective (a rainy day).
+3. **raining** — rain is falling; rainy is an adjective that describes general conditions and does not necessarily mean rain is falling at this moment.
 4. **warm** — moderately pleasant temperature; cool can also be pleasant but is not offered here.
 5. **weather** — normally uncountable.
 6. **autumn / fall** — both standard; fall is particularly common in American English.
