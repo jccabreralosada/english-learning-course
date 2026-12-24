@@ -8,7 +8,9 @@ Start building sentences, asking simple questions and communicating in familiar 
 2. **[1B — One world](unit_01/lesson_b.md)** — negative and question forms of *be*, countries and numbers 21–100.
 3. **[1C — What's your email?](unit_01/lesson_c.md)** — possessive adjectives, classroom language and spelling.
 
-**Suggested study path:** 1A → 1B → 1C. Each lesson includes small comprehension checks, practice solutions, Writing tasks and suggestions for interactive speaking, listening and pronunciation.
+4. **[Practical English 1 — At the hotel](unit_01/practical_english.md)** — check in, confirm details and ask for help politely.
+
+**Suggested study path:** 1A → 1B → 1C → Practical English. Each lesson includes small comprehension checks, practice solutions, Writing tasks and suggestions for interactive speaking, listening and pronunciation.
 
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
