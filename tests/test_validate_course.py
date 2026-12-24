@@ -158,6 +158,22 @@ class TestCourseValidation(unittest.TestCase):
                 self.assertIn(skill, section, f"{lesson_id} missing {skill}")
             self.assertGreater(len(section.strip()), 350)
 
+    def test_supplementary_activity_metadata_and_protocol(self):
+        syllabus = course.load_yaml(ROOT / "curriculum/master_syllabus.yaml")
+        config = course.load_yaml(ROOT / "mkdocs.yml")
+        old_errors = list(course.ERRORS)
+        try:
+            course.ERRORS.clear()
+            course.check_supplementary_activities(syllabus, config)
+            self.assertEqual(course.ERRORS, [])
+            record = syllabus["levels"][0]["units"][0]["source_followup"]
+            record["editorial_status"] = "in_review"
+            course.ERRORS.clear()
+            course.check_supplementary_activities(syllabus, config, require_published=True)
+            self.assertTrue(any("release requires published supplementary status" in e for e in course.ERRORS))
+        finally:
+            course.ERRORS[:] = old_errors
+
     def test_external_link_is_not_local(self):
         self.assertIsNone(course.local_target(ROOT / "docs/index.md", "https://example.org/external"))
 
