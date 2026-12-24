@@ -94,3 +94,16 @@ Use **please** and a suitable tone for polite instructions. See [Elementary 2C](
 Use the present simple for habits, repeated activities, general facts and preferences. Common third-person forms: read → reads; watch → watches; study → studies; play → plays; go → goes; do → does; have → has. Use the **base verb** after don't/doesn't. Be is different: *She isn't tired*, not *She doesn't be tired*.
 
 See [Elementary 3A](../elementary/unit_03/lesson_a.md) for meaning, spelling and practice.
+
+## Present simple questions and short answers
+
+| Question | Positive short answer | Negative short answer |
+|---|---|---|
+| Do you work here? | Yes, I do. | No, I don't. |
+| Does she work here? | Yes, she does. | No, she doesn't. |
+| Do they have a car? | Yes, they do. | No, they don't. |
+| Is she a doctor? | Yes, she is. | No, she isn't. |
+
+Use **do + I/you/we/they + base verb** or **does + he/she/it + base verb**. Do not repeat the third-person ending after does. With **be**, invert be and the subject instead. Match the pronoun and helper in the short answer.
+
+See [Elementary 3B](../elementary/unit_03/lesson_b.md) for question forms, explanations and practice.

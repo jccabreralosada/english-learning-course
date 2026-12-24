@@ -98,3 +98,22 @@ Use **be**: *I'm hungry* (tengo hambre); *I'm cold* (tengo frío). See [Elementa
 | meet friends | quedar con amigos |
 
 See [Elementary 3A](../elementary/unit_03/lesson_a.md) for phrases in context and present simple practice.
+
+## Jobs and workplaces
+
+| English | Español |
+|---|---|
+| teacher | profesor/a |
+| nurse | enfermero/a |
+| doctor | médico/a |
+| receptionist | recepcionista |
+| shop assistant / sales associate | dependiente/a, vendedor/a |
+| waiter / waitress / server | camarero/a, mesero/a |
+| accountant | contador/a, contable |
+| engineer | ingeniero/a |
+| electrician | electricista |
+| software developer | desarrollador/a de software |
+| school / clinic | escuela / clínica |
+| workplace | lugar de trabajo |
+
+Say *a teacher*, *an engineer*, *a university teacher* (choose a/an by sound). See [Elementary 3B](../elementary/unit_03/lesson_b.md) for jobs, workplace phrases and useful regional alternatives.

@@ -28,3 +28,30 @@ Use the approved main branch and select the exact second-level heading for the r
 Aim flexibly for at least five minutes of effective oral interaction, never a required minimum or scoring criterion. Continue through spontaneous related turns, clarifications, comparisons and role reversal rather than stopping after a fixed number of questions. Respect the learner's stop request. After several meaningful turns, batch two to four high-value corrections (e.g. third-person -s, base form after doesn't, be versus do, missing subject, or verb phrase). Distinguish obligatory correction from optional naturalness or pronunciation coaching. Invite a meaningful reformulation, then keep the conversation going and check reuse in fresh contexts. Increase speed and complexity only as comprehension permits. Never claim time, mastery or acoustic performance without evidence. Keep assessment and progress separate.
 
 Source boundary: the supplied contents index confirms present simple affirmative and negative, common verb phrases and third-person -s pronunciation. All teaching scenarios, questions, collocations, contrasts and activities are independent program extensions.
+
+## elementary.unit_03.lesson_b
+
+### Listening — understand interview questions and answers
+
+- Outcome: identify whether a spoken question asks about a job identity or a usual activity, distinguish its positive/negative answer, and retrieve one or two specific details without seeing the transcript first.
+- Stage a fictional community class introduction. Deliver fresh short exchanges with be and do/does questions about work or study, mixing positive and negative short answers with natural additional details. Begin at an intelligible comfortable pace, one exchange at a time. Ask which person has a particular role, what they do, or whether a detail is true. Do not merely ask learners to name the helper without demonstrating meaning.
+- Increase to connected exchanges with two or three details when comprehension permits. Vary singular/plural subjects and contractions; include a person who is a student or is not in paid work. If misunderstood: repeat → slow down → rephrase → brief Spanish support; then check transfer with a new exchange. Never show the transcript before the attempt.
+
+### Speaking — a respectful two-way interview
+
+- Outcome: initiate and answer neutral yes/no questions in the present simple, with appropriate do/does or be, relevant job/work vocabulary, short answers and connected details.
+- Role-play meeting a new fictional colleague in a community class. First let the learner answer questions about habits, work/study location and preferences, then have them initiate spontaneous questions. Follow their actual answers; do not ask a fixed sequence unrelated to what they say. Switch roles; introduce a fictional third person so the learner naturally practises does and third-person statements.
+- Use a follow-up situation such as changing schedules, meeting someone at a library or comparing two coworkers' routines. Accept valid alternative wording, regional job names, natural fragments and expanded answers, including questions with familiar chunks. Elicit a standard complete question when needed to make the target observable. Accept if the learner prefers fictional roles and do not require personal employment information. Teach open-question chunks only as helpful scaffolding; systematic question-word patterns follow in 3C.
+- End a meaningful exchange with a brief spoken report of an invented person's routine, using third-person positive and negative statements from 3A.
+
+### Pronunciation — the stressed central vowel and weak vowel
+
+- Outcome: hear and produce intelligible stressed vowel quality in familiar words such as work, nurse and first, and a weak unstressed syllable in teacher, driver and worker.
+- Model these word pairs in clear natural phrases, with the first syllable in teacher/driver/worker stronger than the unstressed ending. In many British accents work, nurse and first share a stressed central vowel; in rhotic accents an r quality is natural. The final unstressed vowel in teacher, driver and worker may also be r-coloured depending on accent. No IPA by default; demonstrate and listen rather than demanding artificial spellings or absolute vowel length.
+- Ask the learner to identify which word or job was heard in a fresh sentence. Ask them to say an original question and a short answer using familiar target words. Coach stress and vowel quality if needed, then repeat in connected speech. Do not infer acoustic performance from uncertain transcripts; report limitations and accept intelligible accent variation.
+
+### Connected oral consolidation
+
+Aim flexibly for at least five minutes of meaningful interaction, not a mandatory minimum or scoring criterion. Do not end automatically after a handful of questions. Continue with relevant follow-ups, role reversal and an invented third-person report; respect the learner's stop request. After several meaningful turns, offer two to four high-value corrections (e.g. do vs does, base form after does, be vs do, missing article before a job, or intelligible stress). Separate genuine errors from optional naturalness and regional variants. Invite a meaningful reformulation, then continue the conversation and use a fresh question to check reuse. Adapt pace and complexity based on comprehension; never claim observed acoustic performance, duration or mastery without evidence. Formal assessment and private progress remain separate.
+
+Source boundary: the private contents index confirms present simple questions, jobs and the two stressed/unstressed vowel targets. The specific word models, interview scenarios, contrasts, vocabulary extensions and tasks are original program choices.

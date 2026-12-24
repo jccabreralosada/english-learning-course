@@ -21,3 +21,15 @@ See [Elementary 3A](../elementary/unit_03/lesson_a.md) to use these phrases in p
 
 **Note:** The expressions are quick-reference items; not all grammatical patterns in the examples have been taught in Unit 1.
 
+## Work and jobs
+
+| Combination | Español | Example |
+|---|---|---|
+| have a job | tener un empleo | She has a job at a school. |
+| work as a nurse | trabajar como enfermero/a | He works as a nurse. |
+| work for a company | trabajar para una empresa | I work for a small company. |
+| work with a team | trabajar con un equipo | Do you work with a team? |
+| start / finish work | empezar / terminar de trabajar | I start work at eight. |
+| look for a job | buscar un empleo | I look for jobs online. |
+
+See [Elementary 3B](../elementary/unit_03/lesson_b.md) for questions in everyday work contexts.

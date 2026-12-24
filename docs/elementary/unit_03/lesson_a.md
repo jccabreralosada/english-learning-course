@@ -396,6 +396,8 @@ Ask the tutor for a sustained conversation with fresh follow-ups and role change
 
 **Previous:** [Revise and Check 1–2](../unit_02/revise_and_check.md).
 
+**Next:** [3B — Questions and jobs](lesson_b.md).
+
 **Reference:** [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Collocations](../../reference/collocations.md) · [Phrasal Verbs](../../reference/phrasal-verbs.md) · [Elementary overview](../index.md).
 
 ---

@@ -394,7 +394,7 @@ levels:
     - jobs
     - question words
     status: source_index_confirmed
-    source_note: "Unit 3A title, page, grammar, vocabulary and pronunciation checked directly against the original supplied Elementary contents page 2 on 2026-12-23. Other Unit 3 lesson records will be confirmed individually; Practical English 2 follows Unit 3 (page 28). No publisher exercises or text reproduced."
+    source_note: "Unit 3A title, page, grammar, vocabulary and pronunciation checked directly against the original supplied Elementary contents page 2 on 2026-12-23; 3B checked directly on 2026-12-24. The remaining lesson record will be confirmed individually; Practical English 2 follows Unit 3 (page 28). No publisher exercises or text reproduced."
     lesson_mapping_status: original_index_confirmed
     lessons:
     - id: elementary.unit_03.lesson_a
@@ -431,6 +431,44 @@ levels:
       - {skill: pronunciation, outcome: "Recognize and use intelligible third-person endings in connected clauses.", origin: program_extension}
       writing_outcome: "Write an original connected profile of everyday habits using affirmative and negative present simple forms for different subjects."
       review_tags: ["present_simple_affirmative","present_simple_negative","third_person_singular","common_verb_phrases","third_person_s_pronunciation"]
+      content_version: "0.1.0"
+      editorial_status: in_review
+    - id: elementary.unit_03.lesson_b
+      source_lesson: "3B"
+      title: "9 to 5"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_1.png"
+        asset_sha256: "feb79ca86e82fd60e5d5eca9723f1b6db9fece12e00d7b58702c43d3b41d7b65"
+        scope: "Contents page 2, Unit 3B; lesson begins on textbook page 24"
+        verified_against_user_image: true
+      grammar:
+      - {name: "present simple questions", origin: source_index_confirmed}
+      - {name: "short answers and contrast of do/does with be", origin: program_extension}
+      vocabulary:
+      - {name: "jobs", origin: source_index_confirmed}
+      - {name: "workplace and job collocations", origin: program_extension}
+      source_pronunciation:
+      - {name: "stressed central vowel (work/nurse vowel)", origin: source_index_confirmed}
+      - {name: "weak unstressed central vowel (schwa)", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_03.lesson_a"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Ask neutral present simple yes/no questions, use appropriate short answers and distinguish questions with be from those with do/does.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use familiar job names with a/an and common expressions for roles, employers, workplaces and schedules.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write an original respectful interview and short third-person profile with questions, answers and coherent details.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify the purpose of a spoken yes/no question, job or habit information, answer polarity and relevant details.", origin: program_extension}
+      - {skill: speaking, outcome: "Ask and respond to spontaneous job and everyday-life yes/no questions with follow-up details and role reversal.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Hear and produce the stressed central vowel and weak unstressed vowel intelligibly in familiar job-related words and phrases, accepting regional accent variation.", origin: program_extension}
+      writing_outcome: "Write a short original interview with yes/no questions, short answers and additional details, then summarize a fictional person's situation in third-person statements."
+      review_tags: ["present_simple_questions","auxiliary_do_does","short_answers_do","jobs","work_collocations","stressed_and_unstressed_vowels"]
       content_version: "0.1.0"
       editorial_status: in_review
   - number: 4

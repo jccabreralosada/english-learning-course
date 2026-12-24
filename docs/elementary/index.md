@@ -22,6 +22,7 @@ Start building sentences, asking simple questions and communicating in familiar 
 ## Unit 3 — Everyday life
 
 1. **[3A — Britain: the good and the bad](unit_03/lesson_a.md)** — present simple affirmative and negative, everyday verb phrases and third-person endings.
+2. **[3B — 9 to 5](unit_03/lesson_b.md)** — yes/no questions, short answers and jobs.
 
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
