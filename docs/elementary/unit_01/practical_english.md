@@ -239,6 +239,8 @@ Your tutor will adapt speed and difficulty. You can use new expressions or longe
 | check a number | Is that sixteen or sixty? |
 | repair misunderstanding | Could you repeat that, please? |
 
+**Next:** [2A — Are you tidy or untidy?](../unit_02/lesson_a.md).
+
 **Review:** [Unit 1 overview](../index.md) · [1A](lesson_a.md) · [1B](lesson_b.md) · [1C](lesson_c.md) · [Everyday vocabulary](../../reference/everyday-vocabulary.md).
 
 ---
