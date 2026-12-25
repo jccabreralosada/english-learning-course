@@ -122,3 +122,15 @@ See [Elementary 6B](../elementary/unit_06/lesson_b.md).
 | think / thinking | I think it's fun. I'm thinking about the concert. |
 
 See [Elementary 6C](../elementary/unit_06/lesson_c.md).
+
+## Past be and word formation
+
+| Contrast | Examples |
+|---|---|
+| was / were | She was there. You were there. |
+| was / is | I was at work yesterday. I'm at home now. |
+| photograph / photographer | A photograph is a picture; a photographer is a person. |
+| cook / cooker | A cook prepares food; a cooker (UK) is an appliance. |
+| in the photo / on my phone | Leo is in the photo. It's on my phone. |
+
+See [Elementary 7A](../elementary/unit_07/lesson_a.md).

@@ -258,3 +258,12 @@ Like + -ing names the activity, not an action happening now. Like + to is also g
 | ability | Can she sing? |
 
 Use be directly for its questions and negatives, do/does + base verb for ordinary simple questions and negatives, and be + -ing for continuous. Can takes a base verb. Match the short answer to the question: *Yes, I am / Yes, I do / Yes, I can*. See [Elementary 6C](../elementary/unit_06/lesson_c.md).
+
+## Past simple of be
+
+| Subject | Positive | Negative | Question |
+|---|---|---|---|
+| I/he/she/it | was | wasn't | Was she ready? |
+| you/we/they | were | weren't | Were they ready? |
+
+Use was/were for a state, identity or location at a past time: *I was at home yesterday*. Invert past be and the subject in direct questions; do not add did. *Who was there?* asks about the unknown subject. Past facts do not automatically imply a different present situation. See [Elementary 7A](../elementary/unit_07/lesson_a.md).

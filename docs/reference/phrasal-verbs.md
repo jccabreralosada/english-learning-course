@@ -77,3 +77,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Music in everyday conversation
 
 *Put on some music* means start playing music. *Turn it down* means reduce the volume. Both are separable in these senses: put it on, turn it down. See [Elementary 6C](../elementary/unit_06/lesson_c.md).
+
+## Put things away
+
+*Put away* means return something to its usual place: *Put the camera away, please*. With an object pronoun, say *Put it away*. See [Elementary 7A](../elementary/unit_07/lesson_a.md).

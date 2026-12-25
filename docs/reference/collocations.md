@@ -157,3 +157,16 @@ See [Elementary 6B](../elementary/unit_06/lesson_b.md) for preference sentences 
 | play in a band | tocar en una banda |
 
 See [Elementary 6C](../elementary/unit_06/lesson_c.md).
+
+## Photos
+
+| Phrase | Meaning |
+|---|---|
+| take a photo / a selfie | tomar una foto / una selfie |
+| pose for a photo | posar para una foto |
+| in the photo | aparecer en la foto |
+| behind the camera | detrás de la cámara |
+| on my phone | en mi teléfono |
+| in the background | al fondo |
+
+See [Elementary 7A](../elementary/unit_07/lesson_a.md).

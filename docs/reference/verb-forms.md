@@ -12,4 +12,4 @@ Searchable mini-dictionary of verbs. The columns will support **base form**, **P
 
 **Key:** *Base form* = dictionary form; *Past Simple* = past-tense form; *past participle* = form used in several later constructions. Past forms are **quick-reference entries**, not topics taught in Elementary Unit 1.
 
-For present *be* and beginner explanations, see [Grammar Rules](grammar-rules.md) or [1A](../elementary/unit_01/lesson_a.md).
+For present *be* and beginner explanations, see [Grammar Rules](grammar-rules.md) or [1A](../elementary/unit_01/lesson_a.md). For past *be*, see [7A](../elementary/unit_07/lesson_a.md): I/he/she/it was, you/we/they were.

@@ -315,3 +315,19 @@ See [Elementary 6B](../elementary/unit_06/lesson_b.md) for preferences and dates
 | audience | público |
 
 Music is usually uncountable: some music, a song, two songs. See [Elementary 6C](../elementary/unit_06/lesson_c.md).
+
+## People and photos
+
+| Word family / word | Español |
+|---|---|
+| teach → teacher | enseñar → profesor/a |
+| write → writer | escribir → escritor/a |
+| drive → driver | conducir → conductor/a |
+| paint → painter | pintar → pintor/a |
+| act → actor | actuar → actor/actriz |
+| visit → visitor | visitar → visitante |
+| photograph → photographer | fotografiar → fotógrafo/a |
+| a selfie | autorretrato fotográfico |
+| a group photo | foto de grupo |
+
+Learn actual word families; not every verb takes -er or names a person. See [Elementary 7A](../elementary/unit_07/lesson_a.md).
