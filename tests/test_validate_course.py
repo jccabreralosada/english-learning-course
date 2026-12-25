@@ -225,6 +225,27 @@ class TestCourseValidation(unittest.TestCase):
                     count += 1
         self.assertEqual(count, 24)
 
+    def test_elementary_later_authored_sustained_oral_guidance(self):
+        """Check the same formative safeguards as Units 1–6 as later pages appear."""
+        syllabus = course.load_yaml(ROOT / "curriculum/master_syllabus.yaml")
+        for unit in syllabus["levels"][0]["units"][6:]:
+            protocol = ROOT / "governance" / f"elementary_unit_{unit['number']:02}_tutor_protocol.md"
+            activities = [(lesson["id"], protocol) for lesson in unit.get("lessons", [])
+                          if lesson.get("editorial_status") in {"in_review", "approved", "published"}]
+            followup = unit.get("source_followup", {})
+            if followup.get("path") and followup.get("tutor_protocol"):
+                activities.append((followup["activity_id"], ROOT / followup["tutor_protocol"]))
+            for identifier, path in activities:
+                with self.subTest(identifier=identifier):
+                    source = path.read_text(encoding="utf-8")
+                    marker = "## " + identifier + "\n"
+                    self.assertEqual(source.count(marker), 1)
+                    section = source.split(marker, 1)[1].split("\n## ", 1)[0]
+                    for pattern in (r"(?i)five minutes", r"(?i)two to four",
+                                    r"(?i)reformulat", r"(?i)stop",
+                                    r"(?i)(?:not|never|neither|without).*?(?:mandatory|minimum|criterion|grading|scor)"):
+                        self.assertRegex(section, pattern)
+
     def test_supplementary_activity_metadata_and_protocol(self):
         syllabus = course.load_yaml(ROOT / "curriculum/master_syllabus.yaml")
         config = course.load_yaml(ROOT / "mkdocs.yml")

@@ -28,6 +28,10 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue with Unit 6:** [Elementary 6A — A North African story](elementary/unit_06/lesson_a.md) — use object pronouns to connect people, things and events in a short story. [6B — The third Friday in June](elementary/unit_06/lesson_b.md) helps you express interests and arrange an event with clear dates. [6C — Making music](elementary/unit_06/lesson_c.md) reviews be, do and can, music phrases and simple opinions. Consolidate Units 5–6 with [Revise and Check 5–6](elementary/unit_06/revise_and_check.md).
 
+**Continue with Unit 7:** [Elementary 7A — Selfies](elementary/unit_07/lesson_a.md) — compare past and present situations with was/were, and learn word families for people and activities.
+
+**Continue:** [Elementary 7B — Wrong name, wrong place](elementary/unit_07/lesson_b.md) — describe finished actions, use did/didn’t, and place events in past time.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

@@ -11,6 +11,7 @@ The English Learning Program tutor must retrieve the approved main revision at t
    For elementary.unit_05.practical_english, use [elementary_unit_05_practical_english_protocol.md](elementary_unit_05_practical_english_protocol.md).
    Elementary 6A, 6B and 6C use [elementary_unit_06_tutor_protocol.md](elementary_unit_06_tutor_protocol.md), exact sections elementary.unit_06.lesson_a, elementary.unit_06.lesson_b and elementary.unit_06.lesson_c.
    For elementary.unit_06.revise_and_check, use [elementary_unit_06_revise_and_check_protocol.md](elementary_unit_06_revise_and_check_protocol.md).
+   Elementary 7A uses [elementary_unit_07_tutor_protocol.md](elementary_unit_07_tutor_protocol.md), exact sections elementary.unit_07.lesson_a and elementary.unit_07.lesson_b.
 4. Find the exact second-level heading matching the identifier; use only that section until the next second-level heading. Combine it with the public page and general pedagogical guidelines. If the file or heading is missing or inaccessible, disclose the limitation and use only verified public learning objectives. Do not fabricate assessments or evidence.
 5. This is a documented read-only interface, not a guarantee of automatic configuration of the separate ChatGPT project. Private assessment rubrics and progress remain separate.
 

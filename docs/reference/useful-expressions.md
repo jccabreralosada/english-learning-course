@@ -160,3 +160,25 @@ See [Elementary 6B](../elementary/unit_06/lesson_b.md).
 | I prefer something quieter. | politely express a different preference |
 
 See [Elementary 6C](../elementary/unit_06/lesson_c.md).
+
+## Ask about a past situation
+
+| Expression | Function |
+|---|---|
+| How was your weekend? | ask about an experience |
+| Were you there? | confirm presence |
+| Who was with you? | ask about a person |
+| Can you take a photo of us, please? | polite photo request |
+
+See [Elementary 7A](../elementary/unit_07/lesson_a.md).
+
+## Repair a mix-up
+
+| Expression | Function |
+|---|---|
+| Sorry, I checked the wrong address. | explain a mistake |
+| When did you arrive? | ask about past time |
+| Can you send the address again, please? | request clarification politely |
+| First … then … finally … | connect past events |
+
+See [Elementary 7B](../elementary/unit_07/lesson_b.md).

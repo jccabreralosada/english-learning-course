@@ -157,3 +157,28 @@ See [Elementary 6B](../elementary/unit_06/lesson_b.md) for preference sentences 
 | play in a band | tocar en una banda |
 
 See [Elementary 6C](../elementary/unit_06/lesson_c.md).
+
+## Photos
+
+| Phrase | Meaning |
+|---|---|
+| take a photo / a selfie | tomar una foto / una selfie |
+| pose for a photo | posar para una foto |
+| in the photo | aparecer en la foto |
+| behind the camera | detrás de la cámara |
+| on my phone | en mi teléfono |
+| in the background | al fondo |
+
+See [Elementary 7A](../elementary/unit_07/lesson_a.md).
+
+## Plans and repair
+
+| Phrase | Meaning |
+|---|---|
+| check the address | revisar la dirección |
+| call a friend | llamar a un amigo |
+| change a plan | cambiar un plan |
+| apologize for the mistake | disculparse por el error |
+| arrive at the wrong place | llegar al lugar equivocado |
+
+See [Elementary 7B](../elementary/unit_07/lesson_b.md).
