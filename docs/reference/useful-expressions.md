@@ -171,3 +171,14 @@ See [Elementary 6C](../elementary/unit_06/lesson_c.md).
 | Can you take a photo of us, please? | polite photo request |
 
 See [Elementary 7A](../elementary/unit_07/lesson_a.md).
+
+## Repair a mix-up
+
+| Expression | Function |
+|---|---|
+| Sorry, I checked the wrong address. | explain a mistake |
+| When did you arrive? | ask about past time |
+| Can you send the address again, please? | request clarification politely |
+| First … then … finally … | connect past events |
+
+See [Elementary 7B](../elementary/unit_07/lesson_b.md).

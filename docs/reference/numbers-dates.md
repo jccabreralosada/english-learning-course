@@ -87,3 +87,15 @@ Day–month and month–day conventions differ. Write the month as a word to avo
 
 
 Time phrases: **at 7:15**, **on Monday morning**, **in the evening**, **from nine to five**, **at night**, **every Monday** (no preposition). See [Elementary 4B](../elementary/unit_04/lesson_b.md).
+
+## Past-time expressions
+
+| Expression | Meaning |
+|---|---|
+| yesterday morning | ayer por la mañana |
+| last Friday | el viernes pasado |
+| two days ago | hace dos días |
+| in 2024 | en 2024 |
+| for twenty minutes | durante veinte minutos |
+
+Use no preposition before yesterday, last Friday or two days ago. Ago follows the duration and counts backwards from now; for describes an interval. See [Elementary 7B](../elementary/unit_07/lesson_b.md).

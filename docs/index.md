@@ -30,6 +30,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue with Unit 7:** [Elementary 7A — Selfies](elementary/unit_07/lesson_a.md) — compare past and present situations with was/were, and learn word families for people and activities.
 
+**Continue:** [Elementary 7B — Wrong name, wrong place](elementary/unit_07/lesson_b.md) — describe finished actions, use did/didn’t, and place events in past time.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

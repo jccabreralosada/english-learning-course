@@ -988,7 +988,7 @@ levels:
     - past time expressions
     - go, have, get
     status: source_index_confirmed
-    source_note: "Original supplied Elementary contents page 3 directly reopened on 2026-12-24; 7A page 54, past simple be (was/were), word formation and sentence stress confirmed. Later lesson records will be registered individually."
+    source_note: "Original supplied Elementary contents page 3 directly reopened on 2026-12-24; 7A page 54, past simple be (was/were), word formation and sentence stress; 7B page 56, past simple regular verbs, past-time expressions and -ed endings confirmed. Later lesson records will be registered individually."
     lesson_mapping_status: original_index_confirmed
     lessons:
     - id: elementary.unit_07.lesson_a
@@ -1026,6 +1026,43 @@ levels:
       - {skill: pronunciation, outcome: "Understand and produce intelligible sentence prominence indicating new or corrected information in past-be exchanges.", origin: program_extension}
       writing_outcome: "Write a fictional photo-album entry or message with past time reference, affirmative and negative past be, current contrast and meaningful questions."
       review_tags: ["past_simple_be","past_time_reference","was_were_questions","word_formation","sentence_stress"]
+      content_version: "0.1.0"
+      editorial_status: in_review
+    - id: elementary.unit_07.lesson_b
+      source_lesson: "7B"
+      title: "Wrong name, wrong place"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 7B; lesson begins on textbook page 56"
+        verified_against_user_image: true
+      grammar:
+      - {name: "past simple: regular verbs", origin: source_index_confirmed}
+      - {name: "regular past spelling, did/didn't with base verb, short answers and wh-questions; contrast with past be and present simple", origin: program_extension}
+      vocabulary:
+      - {name: "past-time expressions", origin: source_index_confirmed}
+      - {name: "event sequencing, plans, message mix-ups, travel and repair collocations", origin: program_extension}
+      source_pronunciation:
+      - {name: "regular past -ed endings", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_03.lesson_a","elementary.unit_03.lesson_b","elementary.unit_03.lesson_c","elementary.unit_04.lesson_b","elementary.unit_05.lesson_b","elementary.unit_07.lesson_a"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Describe completed regular past actions; use appropriate spelling, did/didn't plus base verb and direct questions, distinguishing past be.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use past-time expressions, duration and sequencing, and natural everyday repair and travel phrases.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a coherent fictional account of a mix-up with a past time, finished actions, negative, past state and question.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify completed actions, past times, event order and a mistaken detail in unfamiliar spoken scenarios.", origin: program_extension}
+      - {skill: speaking, outcome: "Retell a changing fictional past event, ask and answer did-questions, clarify and repair misunderstandings.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Distinguish and produce intelligible regular -ed endings in connected speech, including the extra-syllable pattern.", origin: program_extension}
+      writing_outcome: "Write a connected original fictional account of a past mix-up using regular past actions, negative or interrogative forms and clear time expressions."
+      review_tags: ["past_simple_regular","past_ed_spelling","did_questions_negatives","past_time_expressions","ed_endings"]
       content_version: "0.1.0"
       editorial_status: in_review
   - number: 8

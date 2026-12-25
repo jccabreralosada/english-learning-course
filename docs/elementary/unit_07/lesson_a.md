@@ -468,6 +468,8 @@ Ask for a connected conversation, not just a list of questions. Let the tutor va
 
 **Previous:** [Revise and Check 5–6](../unit_06/revise_and_check.md).
 
+**Next:** [7B — Wrong name, wrong place](lesson_b.md) — describe completed past actions with regular verbs.
+
 **Keep learning:** [Elementary overview](../index.md) · [Verb Forms](../../reference/verb-forms.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Collocations](../../reference/collocations.md).
 
 ---

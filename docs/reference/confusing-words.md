@@ -134,3 +134,13 @@ See [Elementary 6C](../elementary/unit_06/lesson_c.md).
 | in the photo / on my phone | Leo is in the photo. It's on my phone. |
 
 See [Elementary 7A](../elementary/unit_07/lesson_a.md).
+
+## Past actions and time
+
+| Contrast | Examples |
+|---|---|
+| did / past be | Did she wait? Was she there? |
+| ago / for | I called two days ago. I waited for an hour. |
+| wrong / different | Wrong means incorrect; different means not the same. |
+
+See [Elementary 7B](../elementary/unit_07/lesson_b.md).

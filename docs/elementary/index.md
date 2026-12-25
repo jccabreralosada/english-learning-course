@@ -54,6 +54,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 1. **[7A — Selfies](unit_07/lesson_a.md)** — past simple of be, past and present descriptions, word families and sentence stress.
 
+2. **[7B — Wrong name, wrong place](unit_07/lesson_b.md)** — regular past simple, past-time expressions and -ed endings.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

@@ -30,3 +30,29 @@ Use the exact lesson ID and approved main content. This is formative practice; d
 Aim flexibly for at least five minutes of effective oral interaction, not a scored threshold or a forced minimum. Continue through spontaneous follow-ups, role reversal, new photo details, uncertainty and changed contexts; allow the learner to pause or stop at any time. After several substantial turns, batch two to four high-value corrections (e.g. was/were agreement, question order, unnecessary did, natural role noun, time reference, or evidence-supported sentence prominence). Separate genuine language errors, missing or contradicted task information, and optional naturalness. Acknowledge correct spontaneous language, invite reformulation and reuse in a new exchange. Never claim elapsed duration, mastery or acoustic performance without reliable evidence. Official assessment and private progress remain separate.
 
 Source boundary: supplied contents page 3 confirms 7A, textbook page 54, past simple of be (was/were), word formation and sentence stress. All scenarios, activities, person nouns, contrasts and feedback procedures are original program design.
+
+## elementary.unit_07.lesson_b
+
+### Listening — follow an unfamiliar sequence of past events
+
+- Outcome: identify completed actions, past-time anchors, order and a mistaken detail in fresh spoken accounts.
+- Start with a fictional account of a changed appointment or library event (not the public story), three short connected sentences with regular verbs, one past be state and two clock times. Ask what happened first, when an action happened and why a location was wrong. Add a corrected time or place and invite a revised account. Do not assume missing events occurred.
+- Include did/didn't and a natural negative; ask whether an action happened, then distinguish duration from time ago. Vary subjects and contexts. Hide the transcript initially where possible; repeat → slow down → paraphrase → brief Spanish support → fresh spoken example. Do not infer listening performance from text.
+
+### Speaking — resolve a fictional mix-up
+
+- Outcome: tell a coherent sequence using regular past, form yes/no and open questions, use natural time and repair phrases, and distinguish past be from finished actions.
+- Let the learner invent an event and a harmless mix-up: a changed classroom, a café with a similar name, a wrong appointment time. Ask what they planned, where they arrived, who they called and what they did next. Switch roles so the learner asks did-questions, clarifies past times and gives meaningful negative answers. Introduce a new constraint, e.g. the original place was closed, and invite a revised plan and a short retelling.
+- Elicit regular past affirmative forms, did/didn't + base, when/where/why/who questions (subject question vs object question), past state with was/were, last/yesterday/ago/for, arrived at, waited for, looked at/for, asked for help. Accept correctly volunteered irregular forms without requiring the next lesson's objectives. Support fluent responses rather than restricting learner to a script.
+
+### Pronunciation — regular -ed endings
+
+- Outcome: perceive and produce intelligible contrasting regular past endings conditioned by the final sound of the base verb.
+- Model natural pairs in meaningful phrases: *walk to class / walked to class*, *call a friend / called a friend*, *wait outside / waited outside*. The ending is t-like after voiceless final sounds other than t (worked, watched, laughed), d-like after voiced sounds other than d (called, played, cleaned), and adds a syllable after t or d (wanted, needed, started). Avoid spelling-based rules and mandatory IPA; accent variation and intelligibility matter.
+- Use recognition before production: say one short phrase, ask whether it is a past action and whether the ending adds a syllable; then ask the learner to report the action in a new context. Model the difference between *walk* and *walked*, *play* and *played*, *wait* and *waited*. Do not imply every ending must be released strongly in natural connected speech. Increase speed gradually, with evidence-aware correction; do not diagnose acoustic details from uncertain ASR or text.
+
+### Connected oral consolidation
+
+Aim flexibly for at least five minutes of effective oral interaction, not a scored threshold or a forced minimum. Continue through spontaneous follow-ups, role reversal, changed details and retelling; respect requests to pause or stop. After meaningful turns, batch two to four high-value corrections (e.g. missing past marking, past form after did, confusion with be, time ordering or evidence-supported -ed intelligibility). Separate language errors, omitted task information and optional naturalness. Acknowledge valid spontaneous expressions, invite reformulation and reuse in a new scene. Never claim elapsed duration, acoustic performance or mastery without reliable evidence. Official assessment and private progress remain separate.
+
+Source boundary: supplied contents page 3, 7B page 56, confirms past simple regular verbs, past-time expressions and -ed endings. All examples, scenarios and feedback procedures are independent program design.
