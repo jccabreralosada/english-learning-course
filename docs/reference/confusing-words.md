@@ -152,3 +152,7 @@ See [Elementary 7B](../elementary/unit_07/lesson_b.md).
 ## Locations and movement
 
 A *library* lends books; a *bookshop/bookstore* sells them. *Go past* means move beyond; *go into* means enter. *Walk along* follows a street; *cross* goes to the other side. *Opposite* means across from, not next to. Left/right depend on your direction of travel. See [Practical English 4](../elementary/unit_07/practical_english.md).
+
+## Noticing and reporting
+
+*Hear* = notice sound; *listen to* = pay attention. *Look for* = try to find; *look at* = direct your eyes toward. *Lose* = no longer have/cannot find; *leave* can give a known location. *Bring* and *take* depend on viewpoint. *Say hello*, but *tell me the answer*. See [Elementary 8A](../elementary/unit_08/lesson_a.md).

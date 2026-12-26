@@ -85,3 +85,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Travel and past plans
 
 *Go out* (leave home/socialize), *go back* (return), *get on/off the bus* (board/leave), *get in/out of the car* (enter/leave). Use went/got in affirmative past statements: *We got off the bus.* See [Elementary 7C](../elementary/unit_07/lesson_c.md).
+
+## Finding and recording
+
+*Find out* = discover information; *write down* = record in writing; *pick up* = lift/collect; *put back* = return to a place. With an object pronoun: write it down, pick it up, put it back. See [Elementary 8A](../elementary/unit_08/lesson_a.md).

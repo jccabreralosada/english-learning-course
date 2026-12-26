@@ -36,6 +36,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Practical English 4:** [Asking the way](elementary/unit_07/practical_english.md) — ask for directions, explain routes and clarify a turn.
 
+**Continue with Unit 8:** [Elementary 8A — A murder mystery](elementary/unit_08/lesson_a.md) — combine regular and irregular past verbs and solve a fictional lost-object mystery.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

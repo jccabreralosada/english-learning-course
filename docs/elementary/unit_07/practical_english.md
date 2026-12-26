@@ -384,6 +384,8 @@ Ask for a sustained, flexible role-play. After meaningful turns, request two to 
 
 **Previous:** [7C — Happy New Year?](lesson_c.md).
 
+**Next:** [8A — A murder mystery](../unit_08/lesson_a.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Useful Expressions](../../reference/useful-expressions.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Collocations](../../reference/collocations.md).
 
 ---

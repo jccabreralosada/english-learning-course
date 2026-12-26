@@ -358,3 +358,16 @@ See [Elementary 7C](../elementary/unit_07/lesson_c.md).
 | opposite / across from | enfrente de |
 
 See [Practical English 4](../elementary/unit_07/practical_english.md).
+
+## Asking and reporting
+
+| Phrase | Español |
+|---|---|
+| hear a noise | oír un ruido |
+| bring a notebook | traer un cuaderno |
+| find a clue | encontrar una pista |
+| leave a bag | dejar un bolso |
+| ask a question | hacer una pregunta |
+| tell someone the time | decirle la hora a alguien |
+
+See [Elementary 8A](../elementary/unit_08/lesson_a.md).

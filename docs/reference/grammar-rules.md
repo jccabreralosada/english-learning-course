@@ -287,3 +287,7 @@ Use one irregular past affirmative form for all subjects: *I went, she went, the
 ## Directions and route questions
 
 *Where is the library?* (location), *How do I get to the library?* (route), *Can you help me?* (request). Use a base verb for imperatives: *Turn left. Go straight.* Use don't + base for a negative: *Don't cross here.* Turn left **at** the corner; the café is **on** your right. See [Practical English 4](../elementary/unit_07/practical_english.md).
+
+## Mixed past accounts and questions
+
+*The room was quiet. She opened the door and saw a box.* Mix past be, regular and irregular action forms. Use did/didn't + base for both kinds of action verb: *Did she open it? She didn't see it.* Compare *Who found it?* (subject) and *Who did she call?* (object). Use *I didn't see anything* or *I saw nothing* in ordinary standard English. See [Elementary 8A](../elementary/unit_08/lesson_a.md).

@@ -190,3 +190,7 @@ Go to the hall, go home, go shopping, go by bus; have dinner, have a meeting, ha
 ## Walking and finding a place
 
 Turn left at the corner; walk along the street; go past the café; cross the street; take the first right; get to the station; go on foot. See [Practical English 4](../elementary/unit_07/practical_english.md).
+
+## Finding and reporting
+
+Bring a book, catch the bus, hear a noise, write a note, send an email, tell someone the answer, say hello, leave a bag on the desk, check the time. Past forms include brought, caught, heard, wrote, sent, told, said and left. See [Elementary 8A](../elementary/unit_08/lesson_a.md).

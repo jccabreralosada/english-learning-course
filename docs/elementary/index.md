@@ -60,6 +60,10 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 **[Practical English 4 — Asking the way](unit_07/practical_english.md)** — places, directions, route instructions and clarification.
 
+## Unit 8 — Past inquiries and places
+
+1. **[8A — A murder mystery](unit_08/lesson_a.md)** — past simple regular and irregular verbs, irregular verb vocabulary and past verb pronunciation.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

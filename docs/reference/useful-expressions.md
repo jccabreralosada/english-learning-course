@@ -202,3 +202,13 @@ See [Elementary 7C](../elementary/unit_07/lesson_c.md).
 - *So I turn right at the lights?*
 
 See [Practical English 4](../elementary/unit_07/practical_english.md).
+
+## Clarify a past account
+
+- *What did you see?*
+- *Who found it?*
+- *Where did you look?*
+- *I'm not sure.*
+- *I don't know who moved it.*
+
+See [Elementary 8A](../elementary/unit_08/lesson_a.md).
