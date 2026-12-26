@@ -394,6 +394,8 @@ Aim for a sustained natural exchange; vary the story and ask spontaneous follow-
 
 **Previous:** [7B — Wrong name, wrong place](lesson_b.md).
 
+**Next:** [Practical English 4 — Asking the way](practical_english.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Verb Forms](../../reference/verb-forms.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Collocations](../../reference/collocations.md) · [Phrasal Verbs](../../reference/phrasal-verbs.md).
 
 ---

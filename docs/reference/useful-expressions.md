@@ -191,3 +191,14 @@ See [Elementary 7B](../elementary/unit_07/lesson_b.md).
 - *We got there in the end.*
 
 See [Elementary 7C](../elementary/unit_07/lesson_c.md).
+
+## Ask the way and check a route
+
+- *Excuse me, where's the library?*
+- *How do I get to the station?*
+- *Go straight, then turn left.*
+- *Is it far from here?*
+- *Did you say left or right?*
+- *So I turn right at the lights?*
+
+See [Practical English 4](../elementary/unit_07/practical_english.md).

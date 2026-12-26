@@ -148,3 +148,7 @@ See [Elementary 7B](../elementary/unit_07/lesson_b.md).
 ## Movement, arrival and change
 
 *Go home* expresses movement; *get home* emphasizes arrival. *Get tired* expresses a change, while *be tired* describes a state. *Have a good time* means enjoy an experience; use *be* for age. See [Elementary 7C](../elementary/unit_07/lesson_c.md).
+
+## Locations and movement
+
+A *library* lends books; a *bookshop/bookstore* sells them. *Go past* means move beyond; *go into* means enter. *Walk along* follows a street; *cross* goes to the other side. *Opposite* means across from, not next to. Left/right depend on your direction of travel. See [Practical English 4](../elementary/unit_07/practical_english.md).

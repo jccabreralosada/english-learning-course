@@ -99,3 +99,7 @@ Time phrases: **at 7:15**, **on Monday morning**, **in the evening**, **from nin
 | for twenty minutes | durante veinte minutos |
 
 Use no preposition before yesterday, last Friday or two days ago. Ago follows the duration and counts backwards from now; for describes an interval. See [Elementary 7B](../elementary/unit_07/lesson_b.md).
+
+## Approximate walking time and distance
+
+*It's about five minutes on foot.* / *It's about two hundred metres.* About means approximate; time and distance are not interchangeable without knowing speed. American spelling: meters. See [Practical English 4](../elementary/unit_07/practical_english.md).

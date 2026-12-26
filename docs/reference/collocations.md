@@ -186,3 +186,7 @@ See [Elementary 7B](../elementary/unit_07/lesson_b.md).
 ## Go, have and get
 
 Go to the hall, go home, go shopping, go by bus; have dinner, have a meeting, have a good time; get a ticket, get a message, get home, get tired. In the past: went, had, got. No to before home. See [Elementary 7C](../elementary/unit_07/lesson_c.md).
+
+## Walking and finding a place
+
+Turn left at the corner; walk along the street; go past the café; cross the street; take the first right; get to the station; go on foot. See [Practical English 4](../elementary/unit_07/practical_english.md).

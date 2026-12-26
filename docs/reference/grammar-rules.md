@@ -283,3 +283,7 @@ Add -ed (work → worked), -d after e, change consonant + y to ied (study → st
 ## Irregular past actions
 
 Use one irregular past affirmative form for all subjects: *I went, she went, they went*. Learn base/past pairs (go/went, have/had, get/got). Questions and negatives still use did/didn't + base: *Did she go? She didn't go.* A positive subject question usually uses no did: *Who went?* Contrast past be: *Was she there?* See [Elementary 7C](../elementary/unit_07/lesson_c.md).
+
+## Directions and route questions
+
+*Where is the library?* (location), *How do I get to the library?* (route), *Can you help me?* (request). Use a base verb for imperatives: *Turn left. Go straight.* Use don't + base for a negative: *Don't cross here.* Turn left **at** the corner; the café is **on** your right. See [Practical English 4](../elementary/unit_07/practical_english.md).

@@ -343,3 +343,18 @@ Learn actual word families; not every verb takes -er or names a person. See [Ele
 | have a meeting | tener una reunión |
 
 See [Elementary 7C](../elementary/unit_07/lesson_c.md).
+
+## Landmarks and directions
+
+| English | Español |
+|---|---|
+| junction / intersection | cruce |
+| pedestrian crossing | paso peatonal |
+| library | biblioteca |
+| pavement (UK) / sidewalk (US) | acera |
+| go straight | seguir recto |
+| turn left/right | girar a la izquierda/derecha |
+| go past | pasar de largo |
+| opposite / across from | enfrente de |
+
+See [Practical English 4](../elementary/unit_07/practical_english.md).

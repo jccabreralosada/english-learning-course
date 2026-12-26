@@ -988,8 +988,29 @@ levels:
     - past time expressions
     - go, have, get
     status: source_index_confirmed
-    source_note: "Original supplied Elementary contents page 3 directly reopened on 2026-12-24; 7A page 54, past simple be (was/were), word formation and sentence stress; 7B page 56, past simple regular verbs, past-time expressions and -ed endings confirmed. 7C page 58 directly checked on 2026-12-26: past simple irregular verbs, go/have/get and sentence stress."
+    source_note: "Original supplied Elementary contents page 3 directly reopened on 2026-12-24; 7A page 54, past simple be (was/were), word formation and sentence stress; 7B page 56, past simple regular verbs, past-time expressions and -ed endings confirmed. 7C page 58 directly checked on 2026-12-26: past simple irregular verbs, go/have/get and sentence stress. Practical English Episode 4 page 60: asking the way and directions; no pronunciation topic specified in index."
     lesson_mapping_status: original_index_confirmed
+    source_followup:
+      type: practical_english
+      episode: 4
+      page: 60
+      topic: "asking the way"
+      vocabulary: "directions"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Practical English Episode 4 after Unit 7, textbook page 60; asking the way and directions vocabulary"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_07.practical_english
+      prerequisites: ["elementary.unit_02.lesson_c", "elementary.unit_03.lesson_c", "elementary.unit_04.lesson_b", "elementary.unit_05.lesson_a", "elementary.unit_07.lesson_b", "elementary.unit_07.lesson_c"]
+      path: docs/elementary/unit_07/practical_english.md
+      tutor_protocol: governance/elementary_unit_07_practical_english_protocol.md
+      editorial_status: in_review
+      content_version: "0.1.0"
     lessons:
     - id: elementary.unit_07.lesson_a
       source_lesson: "7A"

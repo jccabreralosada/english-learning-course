@@ -34,6 +34,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue:** [Elementary 7C — Happy New Year?](elementary/unit_07/lesson_c.md) — tell past stories with irregular verbs and natural go, have and get phrases.
 
+**Practical English 4:** [Asking the way](elementary/unit_07/practical_english.md) — ask for directions, explain routes and clarify a turn.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

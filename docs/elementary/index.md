@@ -58,6 +58,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 3. **[7C — Happy New Year?](unit_07/lesson_c.md)** — irregular past simple, go/have/get phrases and sentence stress.
 
+**[Practical English 4 — Asking the way](unit_07/practical_english.md)** — places, directions, route instructions and clarification.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.
