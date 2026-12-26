@@ -66,6 +66,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 2. **[8B — A house with a history](unit_08/lesson_b.md)** — there is/are, some/any with plural nouns, house vocabulary and vowel contrasts.
 
+3. **[8C — Room 333](unit_08/lesson_c.md)** — there was/were, place and movement prepositions, and silent letters.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

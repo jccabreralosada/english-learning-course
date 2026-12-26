@@ -402,6 +402,8 @@ Request sustained, flexible conversation rather than a fixed script. Ask for two
 
 **Previous:** [8A — A murder mystery](lesson_a.md).
 
+**Next:** [8C — Room 333](lesson_c.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Collocations](../../reference/collocations.md) · [Phrasal Verbs](../../reference/phrasal-verbs.md).
 
 ---

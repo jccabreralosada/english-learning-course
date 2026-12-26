@@ -1133,7 +1133,7 @@ levels:
     - house
     - prepositions of place and movement
     status: source_index_confirmed
-    source_note: "Original supplied Elementary contents page 3 directly checked 2026-12-26; 8A page 62, past simple regular and irregular verbs, irregular verbs and pronunciation of past simple verbs. 8B page 64: there is/are, some/any with plural nouns, house and two vowel categories. Remaining lesson record pending individual development."
+    source_note: "Original supplied Elementary contents page 3 directly checked 2026-12-26; 8A page 62, past simple regular and irregular verbs, irregular verbs and pronunciation of past simple verbs. 8B page 64: there is/are, some/any with plural nouns, house and two vowel categories. 8C page 66: there was/there were, prepositions of place and movement, silent letters. Revise and Check 7–8 pending development."
     lesson_mapping_status: original_index_confirmed
     lessons:
     - id: elementary.unit_08.lesson_a
@@ -1208,6 +1208,43 @@ levels:
       - {skill: pronunciation, outcome: "Recognize and produce intelligible there/near, chair/cheer contrasts in contextual descriptions, respecting accent variation.", origin: program_extension}
       writing_outcome: "Write a coherent fictional house description with existence and location, singular/plural items, some/any, absence and an appropriate question."
       review_tags: ["there_is_are","some_any_plural","house_vocabulary","existence_vs_location","vowel_contrasts"]
+      content_version: "0.1.0"
+      editorial_status: in_review
+    - id: elementary.unit_08.lesson_c
+      source_lesson: "8C"
+      title: "Room 333"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 8C; lesson begins on textbook page 66"
+        verified_against_user_image: true
+      grammar:
+      - {name: "there was / there were", origin: source_index_confirmed}
+      - {name: "past vs present existence, singular/plural agreement, negatives, questions, short answers, quantity and known location vs movement", origin: program_extension}
+      vocabulary:
+      - {name: "prepositions of place and movement", origin: source_index_confirmed}
+      - {name: "room positions and paths, movement collocations, useful polite requests and phrasal verbs", origin: program_extension}
+      source_pronunciation:
+      - {name: "silent letters", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_04.lesson_b","elementary.unit_07.lesson_a","elementary.unit_07.lesson_b","elementary.unit_07.lesson_c","elementary.unit_08.lesson_a","elementary.unit_08.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Use there was/were with accurate agreement, negatives, questions and time anchors; distinguish past and present existence, location and action.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use place and movement prepositions, object movement phrases and natural room collocations in coherent paths and positions.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a coherent before-and-after room report with prior and current inventory, movements and a relevant question.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify past/current inventory, changed positions and a path in a fresh spoken report.", origin: program_extension}
+      - {skill: speaking, outcome: "Ask about prior and current room features, report movement and clarify changes in a flexible role-play.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and communicate frequent words with silent letters in connected speech, respecting accent variation.", origin: program_extension}
+      writing_outcome: "Write a coherent fictional before-and-after report using past and present existential forms, place/movement phrases, past actions, sequence and a question."
+      review_tags: ["there_was_were","present_past_existence","place_movement_prepositions","room_vocabulary","silent_letters"]
       content_version: "0.1.0"
       editorial_status: in_review
   - number: 9

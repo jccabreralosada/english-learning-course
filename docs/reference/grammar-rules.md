@@ -295,3 +295,7 @@ Use one irregular past affirmative form for all subjects: *I went, she went, the
 ## There is / there are and some / any
 
 *There is a lamp* introduces one item; *there are two lamps* introduces several. Questions invert be and there: *Is there a lamp? Are there any lamps?* Negatives: *There isn't a lamp; there aren't any lamps*. Use some for an unspecified nonzero quantity and any in many neutral questions/negatives. Some is natural in offers/requests. *There aren't any chairs* means zero; *there aren't two chairs* denies the stated count. Compare *There is a desk* (existence), *The desk is in the study* (known location) and *The house has a desk* (feature). See [Elementary 8B](../elementary/unit_08/lesson_b.md).
+
+## There was / there were
+
+*There was a lamp* introduces one item in the past; *there were two chairs* introduces several. Questions: *Was there a lamp? Were there any chairs?* Negatives: *There wasn't a lamp. There weren't any chairs.* Compare past existence (*There was a lamp*), known location (*The lamp was on the desk*) and action (*We moved the lamp*). Past existence alone does not establish current absence. See [Elementary 8C](../elementary/unit_08/lesson_c.md).

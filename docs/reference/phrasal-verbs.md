@@ -93,3 +93,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Home routines and moving
 
 *Tidy up* = make tidy; *put away* = return to storage; *move in* = start living in a new home; *move out* = leave a home permanently. With an object pronoun: *put it away; turn it off*. See [Elementary 8B](../elementary/unit_08/lesson_b.md).
+
+## Move and locate objects
+
+*Pick up* (lift/collect), *put down* (place on a surface), *put back* (return to its position). With a pronoun: *pick it up, put it down, put it back*. With a preposition, the object follows: *look under it, walk past it*. See [Elementary 8C](../elementary/unit_08/lesson_c.md).

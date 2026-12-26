@@ -388,3 +388,19 @@ See [Elementary 8A](../elementary/unit_08/lesson_a.md).
 | roof | cubierta exterior |
 
 See [Elementary 8B](../elementary/unit_08/lesson_b.md).
+
+## Positions and paths
+
+| English | Español |
+|---|---|
+| under | debajo de |
+| above | por encima de |
+| behind | detrás de |
+| in front of | delante de |
+| into / out of | hacia dentro / fuera de |
+| through | a través de (interior o abertura) |
+| across | de un lado al otro |
+| along | a lo largo de |
+| off | fuera de / separado de una superficie |
+
+See [Elementary 8C](../elementary/unit_08/lesson_c.md).

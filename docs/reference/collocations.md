@@ -198,3 +198,7 @@ Bring a book, catch the bus, hear a noise, write a note, send an email, tell som
 ## Home activities
 
 Make the bed; do/wash the dishes; set the table; work at a desk; sit on the sofa/in an armchair; close the curtains; put books on a shelf; turn the light on/off. See [Elementary 8B](../elementary/unit_08/lesson_b.md).
+
+## Room moves and locations
+
+Put a bag on/onto a shelf; take a box off a table; walk through a doorway; go into a room; walk along a corridor; move a chair away from the door; look under the bed; go upstairs/downstairs. See [Elementary 8C](../elementary/unit_08/lesson_c.md).

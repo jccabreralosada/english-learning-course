@@ -222,3 +222,13 @@ See [Elementary 8A](../elementary/unit_08/lesson_a.md).
 - *Would you like some cushions?*
 
 See [Elementary 8B](../elementary/unit_08/lesson_b.md).
+
+## Describe a change
+
+- *Was there a desk yesterday?*
+- *Were there any chairs?*
+- *How many chairs were there?*
+- *Could you move the chair, please?*
+- *There was a bed yesterday, but there is a desk now.*
+
+See [Elementary 8C](../elementary/unit_08/lesson_c.md).

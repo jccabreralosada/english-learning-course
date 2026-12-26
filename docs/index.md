@@ -40,6 +40,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue:** [Elementary 8B — A house with a history](elementary/unit_08/lesson_b.md) — describe rooms and furniture, and ask what is available with there is/are and some/any.
 
+**Continue:** [Elementary 8C — Room 333](elementary/unit_08/lesson_c.md) — compare what was there and what is there now, and describe movement and locations.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

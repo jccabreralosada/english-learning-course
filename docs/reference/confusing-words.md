@@ -160,3 +160,7 @@ A *library* lends books; a *bookshop/bookstore* sells them. *Go past* means move
 ## House terms and existence
 
 *House* often means the building; *home* emphasizes living/belonging. *Roof* is exterior; *ceiling* is the upper interior surface. *Flat* (common UK) and *apartment* (common US) describe similar housing. Floor numbering can differ: British ground floor = common US first floor. *Furniture* is generally uncountable; use *some furniture* or *a piece of furniture*. See [Elementary 8B](../elementary/unit_08/lesson_b.md).
+
+## Place and movement
+
+*In* describes interior position and can also express destination with put; *into* emphasizes entry. *On* or *onto* can express destination with put; onto highlights movement toward a surface. *Across* crosses a space, *along* follows its length, *through* passes via its interior/opening, *past* goes beyond. *There was a chair* (existence) differs from *The chair was there* (known location). See [Elementary 8C](../elementary/unit_08/lesson_c.md).

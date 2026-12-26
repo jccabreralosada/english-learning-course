@@ -56,3 +56,31 @@ Source boundary: supplied Elementary contents page 3 confirms 8A page 62, past s
 Aim flexibly for at least five minutes of effective oral interaction, not a scored threshold or a forced minimum. Continue through learner-led questions, new room inventories, clarification, role reversal and changed plans; respect the learner's request to stop or pause. After substantial turns, batch two to four high-value corrections (e.g. there is/are agreement, inverted questions, some/any, singular articles, natural furniture collocations or evidence-supported vowel contrast). Separate genuine errors, omitted or contradicted task information and optional naturalness. Acknowledge independent language, invite reformulation and reuse in a fresh context. Never claim measured duration, mastery or acoustic performance without reliable evidence. Official assessment and private progress remain separate.
 
 Source boundary: supplied Elementary contents page 3 confirms 8B page 64, there is/are, some/any with plural nouns, house vocabulary and two vowel categories. The there/near and chair/cheer word choices, inventories, all scenarios and oral procedures are independently developed teaching material.
+
+## elementary.unit_08.lesson_c
+
+### Listening — what was there and what moved?
+
+- Outcome: identify past and present inventories, singular/plural quantities, object locations and a path in unfamiliar spoken descriptions.
+- Invent a fictional room change different from the public Room 333 (e.g. a classroom becomes a meeting room). Give a short connected before-and-after report with a clear past time, there was/were, one absent feature and two movements. Ask what was present, what is present now, where a known item was and where someone moved it. Add a changed detail and let the learner clarify the difference between a past state and a current state. Do not assume that past existence implies present absence.
+- Use a simple verbal layout with defined reference objects; do not require the learner to see a map. Hide transcript initially when feasible. Repeat → slow down → paraphrase → brief Spanish support → fresh spoken example. Distinguish listening evidence from written answers.
+
+### Speaking — a changing room
+
+- Outcome: ask about old/current features, describe a coherent before-and-after inventory, and give a route or movement account with appropriate place/movement language.
+- Start with tutor as staff member at an imaginary hotel, library or classroom. Let the learner ask what was there yesterday, how many items, what wasn't there and what changed. Describe a moved object; let the learner check the position and route. Reverse roles so they invent a new room and give a report. Introduce a changed condition (a chair is still present but moved; a shelf is now empty) and invite a corrected account or alternative route.
+- Elicit there was/were, wasn't/weren't, inverted questions and full short answers; compare there is/are and known-location be, did/didn't + base for actions. Use some/any, familiar uncountable furniture as a lexical example, past time markers and sequence links. Elicit in/on/under/next to/behind, into/out of, on/onto, off, through/across/along/past and up/down in meaningful contexts. Accept both put it in and put it into, put it on and onto, when appropriate; explain the emphasis rather than imposing rigid rules.
+- Reuse pick it up, put it back, look under it and polite can/could chunks. Clarify relative positions and facing direction where needed. Invite longer natural turns and learner-led questions; no real hotel details, addresses or personal information.
+
+### Pronunciation — silent letters in useful phrases
+
+- Outcome: recognize frequent words with conventional silent letters and communicate them intelligibly in context, without relying on spelling alone.
+- Model *know/knee* (initial k is ordinarily silent), *write/wrong* (initial w silent), *listen* (t normally silent), *hour* (initial h silent), and *walk/talk* (l normally not pronounced in common models; accent variation exists). Use phrases such as *I know the room*, *Write the room number*, *Walk along the hall*, *Listen to the question*, *There was a chair there an hour ago*. Explain that spelling patterns are not universal (e.g. w is pronounced in wear; h in hotel).
+- Start with recognition (which word/meaning was heard?), model useful contrasts such as know/now and write/right (write/right are homophones in common accents; use context), then ask for a fresh report. Model natural rhythm and stress on the changed detail rather than emphasizing every letter. Do not require IPA, accent imitation or exaggerated pronunciation; prioritize intelligibility and appropriate variants.
+- If reliable acoustic evidence is absent, model the words and acknowledge the limitation instead of diagnosing sounds from uncertain ASR or text. Adjust pace to demonstrated comprehension.
+
+### Connected oral consolidation
+
+Aim flexibly for at least five minutes of effective oral interaction, not a scored threshold or a forced minimum. Continue through spontaneous follow-ups, changed inventories, role reversal and route clarification; respect the learner's request to stop or pause. After several substantive turns, batch two to four high-value corrections (e.g. existential agreement, inverted question order, past/present choice, preposition or evidence-supported silent-letter intelligibility). Distinguish genuine language errors, missing or contradicted information and optional naturalness. Invite reformulation and reuse in a fresh turn. Never claim measured duration, mastery or acoustic performance without reliable evidence. Official assessment and private progress remain separate.
+
+Source boundary: supplied Elementary contents page 3 confirms 8C page 66, there was/there were, prepositions of place and movement, and silent letters. The room scenarios, word choices, diagrams and oral procedures are independently developed program material.
