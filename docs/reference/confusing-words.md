@@ -144,3 +144,7 @@ See [Elementary 7A](../elementary/unit_07/lesson_a.md).
 | wrong / different | Wrong means incorrect; different means not the same. |
 
 See [Elementary 7B](../elementary/unit_07/lesson_b.md).
+
+## Movement, arrival and change
+
+*Go home* expresses movement; *get home* emphasizes arrival. *Get tired* expresses a change, while *be tired* describes a state. *Have a good time* means enjoy an experience; use *be* for age. See [Elementary 7C](../elementary/unit_07/lesson_c.md).

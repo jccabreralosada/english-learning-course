@@ -331,3 +331,15 @@ Music is usually uncountable: some music, a song, two songs. See [Elementary 6C]
 | a group photo | foto de grupo |
 
 Learn actual word families; not every verb takes -er or names a person. See [Elementary 7A](../elementary/unit_07/lesson_a.md).
+
+## Past events and changes of plan
+
+| Phrase | Español |
+|---|---|
+| get a message | recibir un mensaje |
+| get home | llegar a casa |
+| go for a walk | salir a caminar |
+| have a good time | pasarlo bien |
+| have a meeting | tener una reunión |
+
+See [Elementary 7C](../elementary/unit_07/lesson_c.md).

@@ -182,3 +182,12 @@ See [Elementary 7A](../elementary/unit_07/lesson_a.md).
 | First … then … finally … | connect past events |
 
 See [Elementary 7B](../elementary/unit_07/lesson_b.md).
+
+## Ask about a changed plan
+
+- *What did you do last night?*
+- *How did it go?*
+- *We had to change our plans.*
+- *We got there in the end.*
+
+See [Elementary 7C](../elementary/unit_07/lesson_c.md).

@@ -8,6 +8,23 @@ Searchable mini-dictionary of verbs. The columns will support **base form**, **P
 | do | did | done | hacer |
 | go | went | gone | ir |
 | have | had | had | tener / haber |
+| get | got | got / gotten | recibir / llegar / volverse |
+| come | came | come | venir |
+| see | saw | seen | ver |
+| eat | ate | eaten | comer |
+| drink | drank | drunk | beber |
+| take | took | taken | tomar / llevar |
+| make | made | made | hacer / preparar |
+| buy | bought | bought | comprar |
+| meet | met | met | conocer / reunirse |
+| find | found | found | encontrar |
+| think | thought | thought | pensar |
+| say | said | said | decir |
+| put | put | put | poner |
+| read | read | read | leer |
+| leave | left | left | salir / dejar |
+| give | gave | given | dar |
+| know | knew | known | saber / conocer |
 | work | worked | worked | trabajar |
 | check | checked | checked | revisar |
 | arrive | arrived | arrived | llegar |
@@ -20,3 +37,5 @@ Searchable mini-dictionary of verbs. The columns will support **base form**, **P
 For present *be* and beginner explanations, see [Grammar Rules](grammar-rules.md) or [1A](../elementary/unit_01/lesson_a.md). For past *be*, see [7A](../elementary/unit_07/lesson_a.md): I/he/she/it was, you/we/they were.
 
 For regular past action verbs, see [7B](../elementary/unit_07/lesson_b.md). In ordinary negatives and questions, use did/didn’t + base verb.
+
+For irregular past verbs, see [7C](../elementary/unit_07/lesson_c.md). The past is went, had, got; after did/didn’t use go, have, get. Read has different present and past sounds despite identical spelling. Gotten is a common American English past participle in several senses of get; participle usage is a later topic.

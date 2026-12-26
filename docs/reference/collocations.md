@@ -182,3 +182,7 @@ See [Elementary 7A](../elementary/unit_07/lesson_a.md).
 | arrive at the wrong place | llegar al lugar equivocado |
 
 See [Elementary 7B](../elementary/unit_07/lesson_b.md).
+
+## Go, have and get
+
+Go to the hall, go home, go shopping, go by bus; have dinner, have a meeting, have a good time; get a ticket, get a message, get home, get tired. In the past: went, had, got. No to before home. See [Elementary 7C](../elementary/unit_07/lesson_c.md).

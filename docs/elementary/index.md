@@ -56,6 +56,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 2. **[7B — Wrong name, wrong place](unit_07/lesson_b.md)** — regular past simple, past-time expressions and -ed endings.
 
+3. **[7C — Happy New Year?](unit_07/lesson_c.md)** — irregular past simple, go/have/get phrases and sentence stress.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

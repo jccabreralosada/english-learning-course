@@ -32,6 +32,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue:** [Elementary 7B — Wrong name, wrong place](elementary/unit_07/lesson_b.md) — describe finished actions, use did/didn’t, and place events in past time.
 
+**Continue:** [Elementary 7C — Happy New Year?](elementary/unit_07/lesson_c.md) — tell past stories with irregular verbs and natural go, have and get phrases.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

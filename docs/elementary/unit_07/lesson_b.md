@@ -387,6 +387,8 @@ Request a sustained natural exchange with changes to the details and role revers
 
 **Previous:** [7A — Selfies](lesson_a.md).
 
+**Next:** [7C — Happy New Year?](lesson_c.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Verb Forms](../../reference/verb-forms.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Numbers & Dates](../../reference/numbers-dates.md) · [Collocations](../../reference/collocations.md).
 
 ---

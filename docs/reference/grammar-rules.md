@@ -279,3 +279,7 @@ Use was/were for a state, identity or location at a past time: *I was at home ye
 | subject question | Who called? |
 
 Add -ed (work → worked), -d after e, change consonant + y to ied (study → studied), or double a suitable stressed final consonant (stop → stopped); vowel + y stays (play → played). Use the base after did/didn't. Past be does not use did: *Was she there?* See [Elementary 7B](../elementary/unit_07/lesson_b.md).
+
+## Irregular past actions
+
+Use one irregular past affirmative form for all subjects: *I went, she went, they went*. Learn base/past pairs (go/went, have/had, get/got). Questions and negatives still use did/didn't + base: *Did she go? She didn't go.* A positive subject question usually uses no did: *Who went?* Contrast past be: *Was she there?* See [Elementary 7C](../elementary/unit_07/lesson_c.md).

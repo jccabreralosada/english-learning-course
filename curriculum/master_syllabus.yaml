@@ -988,7 +988,7 @@ levels:
     - past time expressions
     - go, have, get
     status: source_index_confirmed
-    source_note: "Original supplied Elementary contents page 3 directly reopened on 2026-12-24; 7A page 54, past simple be (was/were), word formation and sentence stress; 7B page 56, past simple regular verbs, past-time expressions and -ed endings confirmed. Later lesson records will be registered individually."
+    source_note: "Original supplied Elementary contents page 3 directly reopened on 2026-12-24; 7A page 54, past simple be (was/were), word formation and sentence stress; 7B page 56, past simple regular verbs, past-time expressions and -ed endings confirmed. 7C page 58 directly checked on 2026-12-26: past simple irregular verbs, go/have/get and sentence stress."
     lesson_mapping_status: original_index_confirmed
     lessons:
     - id: elementary.unit_07.lesson_a
@@ -1063,6 +1063,43 @@ levels:
       - {skill: pronunciation, outcome: "Distinguish and produce intelligible regular -ed endings in connected speech, including the extra-syllable pattern.", origin: program_extension}
       writing_outcome: "Write a connected original fictional account of a past mix-up using regular past actions, negative or interrogative forms and clear time expressions."
       review_tags: ["past_simple_regular","past_ed_spelling","did_questions_negatives","past_time_expressions","ed_endings"]
+      content_version: "0.1.0"
+      editorial_status: in_review
+    - id: elementary.unit_07.lesson_c
+      source_lesson: "7C"
+      title: "Happy New Year?"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 7C; lesson begins on textbook page 58"
+        verified_against_user_image: true
+      grammar:
+      - {name: "past simple: irregular verbs", origin: source_index_confirmed}
+      - {name: "frequent base/past pairs, did/didn't plus base, subject questions and past be contrast", origin: program_extension}
+      vocabulary:
+      - {name: "go, have, get", origin: source_index_confirmed}
+      - {name: "movement, arrival, experience, change and event collocations; had to and couldn't chunks", origin: program_extension}
+      source_pronunciation:
+      - {name: "sentence stress", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_03.lesson_c","elementary.unit_04.lesson_b","elementary.unit_07.lesson_a","elementary.unit_07.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Describe past events with frequent irregular verbs, using did/didn't plus base and distinguishing past be.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use natural go, have and get expressions and distinguish movement, arrival, experience and change.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a connected fictional account of a changed plan, with time, regular and irregular actions, negative and result.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify past actions, time, sequence and changed plans in an unfamiliar spoken account.", origin: program_extension}
+      - {skill: speaking, outcome: "Tell and clarify a past story, ask follow-up questions and use go/have/get in natural combinations.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible sentence prominence for new or corrected information in connected past-tense speech.", origin: program_extension}
+      writing_outcome: "Write a coherent fictional account of a changed plan with regular and irregular actions, past state, negative and natural go/have/get phrases."
+      review_tags: ["past_simple_irregular","did_questions_negatives","go_have_get","past_time_expressions","sentence_stress"]
       content_version: "0.1.0"
       editorial_status: in_review
   - number: 8

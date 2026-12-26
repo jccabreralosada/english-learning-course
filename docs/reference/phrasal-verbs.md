@@ -81,3 +81,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Put things away
 
 *Put away* means return something to its usual place: *Put the camera away, please*. With an object pronoun, say *Put it away*. See [Elementary 7A](../elementary/unit_07/lesson_a.md).
+
+## Travel and past plans
+
+*Go out* (leave home/socialize), *go back* (return), *get on/off the bus* (board/leave), *get in/out of the car* (enter/leave). Use went/got in affirmative past statements: *We got off the bus.* See [Elementary 7C](../elementary/unit_07/lesson_c.md).

@@ -56,3 +56,29 @@ Source boundary: supplied contents page 3 confirms 7A, textbook page 54, past si
 Aim flexibly for at least five minutes of effective oral interaction, not a scored threshold or a forced minimum. Continue through spontaneous follow-ups, role reversal, changed details and retelling; respect requests to pause or stop. After meaningful turns, batch two to four high-value corrections (e.g. missing past marking, past form after did, confusion with be, time ordering or evidence-supported -ed intelligibility). Separate language errors, omitted task information and optional naturalness. Acknowledge valid spontaneous expressions, invite reformulation and reuse in a new scene. Never claim elapsed duration, acoustic performance or mastery without reliable evidence. Official assessment and private progress remain separate.
 
 Source boundary: supplied contents page 3, 7B page 56, confirms past simple regular verbs, past-time expressions and -ed endings. All examples, scenarios and feedback procedures are independent program design.
+
+## elementary.unit_07.lesson_c
+
+### Listening — an unfamiliar past story
+
+- Outcome: identify completed irregular and regular actions, time, event order and changed plans in connected spoken English.
+- Invent a new fictional event, not Maya's public story: a cancelled ferry trip, a closed exhibition or a late train. Start with three or four linked sentences in slow, natural speech. Include went, had, got in different senses, one regular action, a negative and a past state. Ask for the gist, then ask when an event happened, what did not happen and what changed. Change one detail and ask the learner to distinguish departure from arrival; do not require memorized responses.
+- Hide the transcript initially where possible. Follow repeat → slow down → paraphrase → brief Spanish support → fresh spoken example. Do not infer listening success from text alone.
+
+### Speaking — a story that changes
+
+- Outcome: recount a connected past event, use irregular and regular forms, ask did-questions, and use go/have/get naturally.
+- Let the learner invent a trip or celebration, select a time and destination, and explain a change of plan. Ask spontaneous follow-ups about how they travelled, what they ate, whom they met, when they got home and what they didn't do. Reverse roles; let the learner interview the tutor and clarify an unexpected detail. Introduce a new constraint and invite an updated account with a beginning, sequence and result.
+- Elicit went/had/got and several other high-frequency forms (e.g. saw, took, met, left); use did/didn't + base, subject questions, past be, time markers and natural go home, have a good time, get a message/get home. Distinguish go from get when describing departure versus arrival, and got tired from was tired. Welcome valid spontaneous forms, including had to and couldn't, without imposing an advanced structure or exact sentence count.
+
+### Pronunciation — sentence prominence and irregular forms
+
+- Outcome: recognize the key or corrected information in a past sentence and produce an intelligible contrast.
+- Model *We went to the HALL* in answer to Where did you go? Contrast *WE went to the hall* (not the other group) and *We WENT to the hall* (correcting a claim that nobody went). Capitals indicate intended prominence, not shouting; pitch, duration and clarity can signal it. Ask the learner to identify the corrected detail, then give a fresh contrast in the story. Model neutral prominence and natural unstressed did in questions; do not assign a rigid stress to every verb.
+- Model *I read every day* versus *I read the note yesterday* with distinct pronunciations, and common went/had/got in context. Use listening discrimination and reformulation, not a compulsory IPA table or accent imitation. Adjust speed; accept intelligible variants. If audio is unavailable, model and explain without diagnosing acoustic errors from text or uncertain ASR.
+
+### Connected oral consolidation
+
+Aim flexibly for at least five minutes of effective oral interaction, not a scored threshold or a forced minimum. Keep the exchange connected through spontaneous questions, role reversal, new facts and retelling; allow the learner to stop or pause. After several meaningful turns, batch two to four high-value corrections (e.g. went versus go after did, past be, get home, event sequence, evidence-supported sentence prominence). Separate genuine errors, missing or contradicted information and optional naturalness. Invite reformulation and reuse in a new turn. Never claim measured duration, mastery or acoustic performance without reliable evidence. Keep official assessment and private progress separate.
+
+Source boundary: supplied contents page 3 confirms 7C page 58, past simple irregular verbs, go/have/get, sentence stress. All examples and procedures are independent program design.
