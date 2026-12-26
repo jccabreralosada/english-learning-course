@@ -64,6 +64,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 1. **[8A — A murder mystery](unit_08/lesson_a.md)** — past simple regular and irregular verbs, irregular verb vocabulary and past verb pronunciation.
 
+2. **[8B — A house with a history](unit_08/lesson_b.md)** — there is/are, some/any with plural nouns, house vocabulary and vowel contrasts.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

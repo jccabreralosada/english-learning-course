@@ -38,6 +38,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue with Unit 8:** [Elementary 8A — A murder mystery](elementary/unit_08/lesson_a.md) — combine regular and irregular past verbs and solve a fictional lost-object mystery.
 
+**Continue:** [Elementary 8B — A house with a history](elementary/unit_08/lesson_b.md) — describe rooms and furniture, and ask what is available with there is/are and some/any.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

@@ -89,3 +89,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Finding and recording
 
 *Find out* = discover information; *write down* = record in writing; *pick up* = lift/collect; *put back* = return to a place. With an object pronoun: write it down, pick it up, put it back. See [Elementary 8A](../elementary/unit_08/lesson_a.md).
+
+## Home routines and moving
+
+*Tidy up* = make tidy; *put away* = return to storage; *move in* = start living in a new home; *move out* = leave a home permanently. With an object pronoun: *put it away; turn it off*. See [Elementary 8B](../elementary/unit_08/lesson_b.md).

@@ -291,3 +291,7 @@ Use one irregular past affirmative form for all subjects: *I went, she went, the
 ## Mixed past accounts and questions
 
 *The room was quiet. She opened the door and saw a box.* Mix past be, regular and irregular action forms. Use did/didn't + base for both kinds of action verb: *Did she open it? She didn't see it.* Compare *Who found it?* (subject) and *Who did she call?* (object). Use *I didn't see anything* or *I saw nothing* in ordinary standard English. See [Elementary 8A](../elementary/unit_08/lesson_a.md).
+
+## There is / there are and some / any
+
+*There is a lamp* introduces one item; *there are two lamps* introduces several. Questions invert be and there: *Is there a lamp? Are there any lamps?* Negatives: *There isn't a lamp; there aren't any lamps*. Use some for an unspecified nonzero quantity and any in many neutral questions/negatives. Some is natural in offers/requests. *There aren't any chairs* means zero; *there aren't two chairs* denies the stated count. Compare *There is a desk* (existence), *The desk is in the study* (known location) and *The house has a desk* (feature). See [Elementary 8B](../elementary/unit_08/lesson_b.md).

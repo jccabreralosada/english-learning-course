@@ -371,3 +371,20 @@ See [Practical English 4](../elementary/unit_07/practical_english.md).
 | tell someone the time | decirle la hora a alguien |
 
 See [Elementary 8A](../elementary/unit_08/lesson_a.md).
+
+## The house
+
+| English | Español |
+|---|---|
+| living room | sala de estar |
+| bedroom | dormitorio |
+| study | despacho / estudio |
+| hallway | pasillo / vestíbulo |
+| armchair | sillón |
+| cupboard | alacena / armario |
+| shelf / shelves | estante(s) |
+| fridge | nevera |
+| ceiling | techo interior |
+| roof | cubierta exterior |
+
+See [Elementary 8B](../elementary/unit_08/lesson_b.md).

@@ -393,6 +393,8 @@ Continue through connected turns and spontaneous follow-ups rather than a fixed 
 
 **Previous:** [Practical English 4 — Asking the way](../unit_07/practical_english.md).
 
+**Next:** [8B — A house with a history](lesson_b.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Verb Forms](../../reference/verb-forms.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Collocations](../../reference/collocations.md) · [Phrasal Verbs](../../reference/phrasal-verbs.md) · [Confusing Words](../../reference/confusing-words.md).
 
 ---

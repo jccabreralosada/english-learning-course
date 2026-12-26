@@ -156,3 +156,7 @@ A *library* lends books; a *bookshop/bookstore* sells them. *Go past* means move
 ## Noticing and reporting
 
 *Hear* = notice sound; *listen to* = pay attention. *Look for* = try to find; *look at* = direct your eyes toward. *Lose* = no longer have/cannot find; *leave* can give a known location. *Bring* and *take* depend on viewpoint. *Say hello*, but *tell me the answer*. See [Elementary 8A](../elementary/unit_08/lesson_a.md).
+
+## House terms and existence
+
+*House* often means the building; *home* emphasizes living/belonging. *Roof* is exterior; *ceiling* is the upper interior surface. *Flat* (common UK) and *apartment* (common US) describe similar housing. Floor numbering can differ: British ground floor = common US first floor. *Furniture* is generally uncountable; use *some furniture* or *a piece of furniture*. See [Elementary 8B](../elementary/unit_08/lesson_b.md).

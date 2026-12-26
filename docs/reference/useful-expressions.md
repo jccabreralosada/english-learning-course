@@ -212,3 +212,13 @@ See [Practical English 4](../elementary/unit_07/practical_english.md).
 - *I don't know who moved it.*
 
 See [Elementary 8A](../elementary/unit_08/lesson_a.md).
+
+## Ask about a room
+
+- *Is there a bathroom upstairs?*
+- *Are there any chairs?*
+- *How many rooms are there?*
+- *Can we use this room?*
+- *Would you like some cushions?*
+
+See [Elementary 8B](../elementary/unit_08/lesson_b.md).

@@ -194,3 +194,7 @@ Turn left at the corner; walk along the street; go past the café; cross the str
 ## Finding and reporting
 
 Bring a book, catch the bus, hear a noise, write a note, send an email, tell someone the answer, say hello, leave a bag on the desk, check the time. Past forms include brought, caught, heard, wrote, sent, told, said and left. See [Elementary 8A](../elementary/unit_08/lesson_a.md).
+
+## Home activities
+
+Make the bed; do/wash the dishes; set the table; work at a desk; sit on the sofa/in an armchair; close the curtains; put books on a shelf; turn the light on/off. See [Elementary 8B](../elementary/unit_08/lesson_b.md).
