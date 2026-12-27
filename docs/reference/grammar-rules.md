@@ -347,3 +347,7 @@ Use the when the listener can identify the referent, from earlier mention, share
 ## Transport questions and prepositions
 
 Use present simple for scheduled services (*What time does it leave? It leaves at nine*). Use base after does; ask *How long does it take?* for duration. Contrast *by bus* (means), *on the bus* (location), *in a taxi*, *arrive at the airport*, *arrive in a city*, *get to the airport* and *get home*. *Could I have a ticket, please?* is a polite request. See [Practical English 6](../elementary/unit_11/practical_english.md).
+
+## Present perfect — experience and present relevance
+
+Use have/has + past participle (*I've seen; she has done*). Negatives: *haven't/hasn't + participle*. Questions: *Have you seen it? Has he finished?* Short answers: *Yes, I have; No, he hasn't.* Use ever in experience questions, never for no experience, already/just before participle and yet commonly at the end of questions/negatives. Use past simple for a stated finished past occasion (*I saw it yesterday*). See [Elementary 12A](../elementary/unit_12/lesson_a.md).

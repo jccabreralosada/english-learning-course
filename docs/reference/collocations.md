@@ -246,3 +246,7 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 ## Travel by public transport
 
 *Take a bus/train*, *catch/miss a train*, *buy a ticket*, *change buses*, *wait for the bus*, *check the timetable*, *leave on time*, *get to the airport*. Catch emphasizes boarding in time. See [Practical English 6](../elementary/unit_11/practical_english.md).
+
+## Experience and completed activities
+
+*See a film*, *take a photo*, *write a message*, *do homework*, *make a decision*, *buy a ticket*, *finish a task*. Compare *I've made a poster* with *I've done my homework*. See [Elementary 12A](../elementary/unit_12/lesson_a.md).

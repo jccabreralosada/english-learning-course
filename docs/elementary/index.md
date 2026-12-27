@@ -100,6 +100,10 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 **[Practical English 6 — Getting to the airport](unit_11/practical_english.md)** — public transport, ticket requests, timetable questions and route clarification.
 
+## Unit 12 — Experiences and questions
+
+1. **[12A — I've seen it ten times!](unit_12/lesson_a.md)** — present perfect, irregular past participles and sentence stress.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

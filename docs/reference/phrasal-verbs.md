@@ -133,3 +133,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Board and leave transport
 
 *Get on/off* a bus, train or plane; *get in/out of* a car or taxi. Example: *Get off at Oak Park and change buses.* See [Practical English 6](../elementary/unit_11/practical_english.md).
+
+## Completed preparations
+
+*Set up* (prepare for use): *We've set up the table.* *Find out* (discover information): *I've found out the start time.* *Turn on*: *She's turned on the lights.* See [Elementary 12A](../elementary/unit_12/lesson_a.md).

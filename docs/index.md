@@ -68,6 +68,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Practical English 6:** [Getting to the airport](elementary/unit_11/practical_english.md) — understand a transport timetable, request tickets and confirm changes.
 
+**Continue with Unit 12:** [Elementary 12A — I've seen it ten times!](elementary/unit_12/lesson_a.md) — describe experiences, completed tasks and what remains to do with present perfect.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

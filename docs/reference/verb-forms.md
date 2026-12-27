@@ -64,3 +64,7 @@ For mixed regular and irregular past forms in a connected account, see [8A](../e
 ## Common to-infinitive patterns
 
 *Want to go; need to pay; hope to be; decide to stay; learn to cook; offer to help.* The infinitive remains to + base even when the first verb is past (*decided to go*) or follows does/did (*Does she want to go?*). Compare *enjoy going* and *can go*. See [Elementary 11B](../elementary/unit_11/lesson_b.md).
+
+## Present perfect: have/has + past participle
+
+*I have seen; she has written; we have done; they have bought.* Use the third form, not automatically the past simple: see/saw/seen, write/wrote/written, do/did/done, buy/bought/bought. Regular participles usually match the regular past form (*finished*). Read keeps its spelling but past and participle sound like red. See [Elementary 12A](../elementary/unit_12/lesson_a.md).

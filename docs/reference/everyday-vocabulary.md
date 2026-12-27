@@ -568,3 +568,7 @@ See [Elementary 11C](../elementary/unit_11/lesson_c.md).
 ## Public transport
 
 *Platform* = andén; *bus stop* = parada; *fare* = tarifa; *ticket* = billete; *timetable/schedule* = horario; *departure* = salida; *arrival* = llegada; *connection* = conexión; *delay* = retraso; *direct service* = servicio sin transbordo. See [Practical English 6](../elementary/unit_11/practical_english.md).
+
+## Experience and preparation
+
+*See a film, try an activity, take a photo, write a note, read a guide, buy paper, make a poster, do a task, send a file.* Report a completed task: *I've sent the file.* See [Elementary 12A](../elementary/unit_12/lesson_a.md).

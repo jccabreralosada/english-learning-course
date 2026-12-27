@@ -344,6 +344,8 @@ Ask the tutor to slow down, repeat or paraphrase when needed. Aim flexibly for f
 
 **Previous:** [11C — How smart is your phone?](lesson_c.md).
 
+**Next:** [12A — I've seen it ten times!](../unit_12/lesson_a.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Useful Expressions](../../reference/useful-expressions.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Phrasal Verbs](../../reference/phrasal-verbs.md) · [Collocations](../../reference/collocations.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Confusing Words](../../reference/confusing-words.md) · [Numbers & Dates](../../reference/numbers-dates.md).
 
 ---

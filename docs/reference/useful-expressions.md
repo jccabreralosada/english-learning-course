@@ -308,3 +308,7 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Ask about transport and tickets
 
 *How do I get to the airport?* · *What time does it leave?* · *How long does it take?* · *Do I need to change?* · *Two single tickets, please.* · *Did you say fifteen or fifty?* See [Practical English 6](../elementary/unit_11/practical_english.md).
+
+## Experience and progress
+
+*Have you ever tried it?* · *I've never tried it.* · *How many times have you seen it?* · *I've already finished.* · *I haven't sent it yet.* · *What have you done so far?* · *When did you see it?* See [Elementary 12A](../elementary/unit_12/lesson_a.md).

@@ -208,3 +208,7 @@ Download receives a file onto your device; upload sends it to another system. Em
 ## Fare, ticket and transport times
 
 A fare is the price; a ticket permits travel. Single/one-way covers one direction, return/round-trip covers both. Departure = when a service leaves, arrival = when it reaches a place; duration = how long the journey takes. *Before ten* excludes ten; *at ten* means ten exactly. See [Practical English 6](../elementary/unit_11/practical_english.md).
+
+## Past form versus past participle
+
+Saw and went belong to past simple; seen and gone follow have/has in present perfect. *She has a ticket* (possession) contrasts with *She has bought a ticket* (completed action). *Never* already expresses negation. *Twice* means two times; the second time means occasion number two. See [Elementary 12A](../elementary/unit_12/lesson_a.md).

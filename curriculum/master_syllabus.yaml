@@ -1708,7 +1708,46 @@ levels:
     - past participles
     - irregular verbs
     status: source_index_confirmed
-    source_note: ''
+    source_note: "Original supplied contents page 3 directly verified; 12A p. 94 present perfect, irregular past participles and sentence stress; 12B p. 96 and 12C p. 98 mapped in source plan, followed by Revise and Check 11–12 p. 100. Vocabulary and pronunciation not stated for 12C; review content not specified."
+    lesson_mapping_status: original_index_confirmed
+    lessons:
+    - id: elementary.unit_12.lesson_a
+      source_lesson: "12A"
+      title: "I've seen it ten times!"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 12A; lesson begins on textbook page 94"
+        verified_against_user_image: true
+      grammar:
+      - {name: "present perfect", origin: source_index_confirmed}
+      - {name: "experience up to now, repeated events, current relevance, have/has agreement and contractions, negatives, questions and short answers, ever/never/already/yet/just, introductory finished past time contrast", origin: program_extension}
+      vocabulary:
+      - {name: "irregular past participles", origin: source_index_confirmed}
+      - {name: "everyday experience and preparation combinations, regular and irregular verb families, set up, find out, turn on and natural task phrases", origin: program_extension}
+      source_pronunciation:
+      - {name: "sentence stress", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_01.lesson_a","elementary.unit_03.lesson_b","elementary.unit_06.lesson_b","elementary.unit_07.lesson_c","elementary.unit_08.lesson_a","elementary.unit_10.lesson_b","elementary.unit_11.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Form and interpret present perfect statements, negatives, questions and short answers with have/has and participles; describe experience, repetition and present relevance.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Recognize frequent irregular participles and use natural experience and preparation combinations.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a fictional progress message with completed and outstanding tasks, a question, appropriate verb forms and accurate facts.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify experience, completed and outstanding tasks, counts and missing facts in a fresh fictional spoken update.", origin: program_extension}
+      - {skill: speaking, outcome: "Sustain a fictional interview and report experience and preparation, change roles and clarify outstanding or unknown details.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible sentence stress for new or corrected details, contractions and selected irregular forms.", origin: program_extension}
+      writing_outcome: "Write a fictional preparation update with regular and irregular participles, negative with yet, a question and a short answer; optionally describe a specific past occasion."
+      review_tags: ["present_perfect","have_has_participle","irregular_past_participles","experience_and_current_result","ever_never","already_yet","sentence_stress"]
+      content_version: "0.1.0"
+      editorial_status: in_review
   lessons_per_unit:
   - A
   - B
