@@ -108,7 +108,9 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 3. **[12C — The English File interview](unit_12/lesson_c.md)** — question formation review, interview communication and clarification.
 
-Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
+**[Revise and Check 11–12](unit_12/revise_and_check.md)** — connect preparation, travel, experience and question formation.
+
+Need just a rule or word? Try [English Quick Reference](../reference/index.md). Revisit the six review activities for cumulative practice.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.
 

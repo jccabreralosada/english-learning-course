@@ -74,6 +74,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue:** [Elementary 12C — The English File interview](elementary/unit_12/lesson_c.md) — consolidate question formation through an original fictional interview and report.
 
+**Review Units 11–12:** [Revise and Check 11–12](elementary/unit_12/revise_and_check.md) — connect preparation, travel, experience and question formation.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

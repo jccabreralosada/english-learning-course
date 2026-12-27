@@ -460,6 +460,8 @@ Ask for repetition, slower speech, paraphrase or brief Spanish support. Aim flex
 
 **Previous:** [12B — He's been everywhere!](lesson_b.md).
 
+**Next:** [Revise and Check 11–12](revise_and_check.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Verb Forms](../../reference/verb-forms.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Collocations](../../reference/collocations.md) · [Phrasal Verbs](../../reference/phrasal-verbs.md) · [Useful Expressions](../../reference/useful-expressions.md) · [Confusing Words](../../reference/confusing-words.md).
 
 ---
