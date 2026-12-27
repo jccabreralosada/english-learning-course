@@ -202,3 +202,7 @@ Make the bed; do/wash the dishes; set the table; work at a desk; sit on the sofa
 ## Room moves and locations
 
 Put a bag on/onto a shelf; take a box off a table; walk through a doorway; go into a room; walk along a corridor; move a chair away from the door; look under the bed; go upstairs/downstairs. See [Elementary 8C](../elementary/unit_08/lesson_c.md).
+
+## Food and meals
+
+Have breakfast/lunch/dinner; have a snack; make a sandwich; make tea; cook rice; chop an onion; buy groceries; do the shopping; add some milk; drink water. See [Elementary 9A](../elementary/unit_09/lesson_a.md).

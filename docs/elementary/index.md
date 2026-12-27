@@ -70,6 +70,10 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 **[Revise and Check 7–8](unit_08/revise_and_check.md)** — connect past events, present and past existence, room changes and directions.
 
+## Unit 9 — Food and quantities
+
+1. **[9A — #mydinnerlastnight](unit_09/lesson_a.md)** — countable/uncountable nouns, a/an, some/any, food and drink, and the letters ea.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

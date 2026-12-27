@@ -44,6 +44,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Consolidate Units 7–8:** [Revise and Check 7–8](elementary/unit_08/revise_and_check.md) — combine past events, room inventories, directions and clarification.
 
+**Continue with Unit 9:** [Elementary 9A — #mydinnerlastnight](elementary/unit_09/lesson_a.md) — use countable and uncountable nouns, a/an, some/any and food vocabulary.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

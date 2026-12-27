@@ -234,3 +234,14 @@ See [Elementary 8B](../elementary/unit_08/lesson_b.md).
 See [Elementary 8C](../elementary/unit_08/lesson_c.md).
 
 For mixed retrieval in context, see [Revise and Check 7–8](../elementary/unit_08/revise_and_check.md).
+
+## Food availability, offers and requests
+
+- *Is there any bread?*
+- *Are there any eggs?*
+- *Would you like some tea?*
+- *Could I have some water, please?*
+- *Yes, please. / No, thanks.*
+- *We ran out of milk.*
+
+See [Elementary 9A](../elementary/unit_09/lesson_a.md).

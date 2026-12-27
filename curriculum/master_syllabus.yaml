@@ -1276,7 +1276,46 @@ levels:
     - food containers
     - high numbers
     status: source_index_confirmed
-    source_note: ''
+    source_note: "Original supplied Elementary contents page 3 directly checked 2026-12-26. 9A page 70: countable/uncountable nouns, a/an, some/any; food and drink; letters ea. 9B, 9C and Practical English Episode 5 await authoring."
+    lesson_mapping_status: original_index_confirmed
+    lessons:
+    - id: elementary.unit_09.lesson_a
+      source_lesson: "9A"
+      title: "#mydinnerlastnight"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 9A; lesson begins on textbook page 70"
+        verified_against_user_image: true
+      grammar:
+      - {name: "countable/uncountable nouns; a/an, some/any", origin: source_index_confirmed}
+      - {name: "context-dependent countability, plural and mass agreement, a/an sound rule, neutral questions versus offers/requests, bare nouns, zero quantity and serving meanings", origin: program_extension}
+      vocabulary:
+      - {name: "food and drink", origin: source_index_confirmed}
+      - {name: "meal and kitchen vocabulary, food collocations, run out of, heat up and polite offer/request chunks", origin: program_extension}
+      source_pronunciation:
+      - {name: "the letters ea", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_02.lesson_a","elementary.unit_03.lesson_a","elementary.unit_05.lesson_a","elementary.unit_07.lesson_c","elementary.unit_08.lesson_b","elementary.unit_08.lesson_c"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Distinguish countable and uncountable meanings and choose a/an, some/any, bare nouns, numbers and appropriate agreement in food contexts.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use everyday food, drink and meal vocabulary, natural collocations, frequent phrasal and polite request chunks.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a coherent fictional meal account and current inventory with past actions, appropriate determiner choices, an absence and a polite question.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify availability, count versus unspecified amount, past details and a changed request in an unfamiliar spoken meal or kitchen account.", origin: program_extension}
+      - {skill: speaking, outcome: "Ask about food availability, offer or request items, negotiate alternatives and retell a fictional meal in a flexible role-play.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible vowel patterns of frequent words spelled with ea in contextual phrases, allowing accent variation.", origin: program_extension}
+      writing_outcome: "Write an original fictional meal account with clear time/place, count and mass nouns, past and present inventory, a negative and a polite offer or request."
+      review_tags: ["countable_uncountable","a_an_some_any","food_drink","food_collocations","ea_spelling_sound"]
+      content_version: "0.1.0"
+      editorial_status: in_review
   - number: 10
     grammar:
     - superlative adjectives

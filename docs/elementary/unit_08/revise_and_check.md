@@ -274,6 +274,8 @@ Continue naturally with new details and your own questions. Ask for repetition, 
 
 **Previous:** [8C — Room 333](lesson_c.md).
 
+**Next:** [9A — #mydinnerlastnight](../unit_09/lesson_a.md) — describe food and drinks with countable and uncountable nouns.
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Verb Forms](../../reference/verb-forms.md) · [Collocations](../../reference/collocations.md) · [Useful Expressions](../../reference/useful-expressions.md).
 
 ---

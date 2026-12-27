@@ -301,3 +301,7 @@ Use one irregular past affirmative form for all subjects: *I went, she went, the
 *There was a lamp* introduces one item in the past; *there were two chairs* introduces several. Questions: *Was there a lamp? Were there any chairs?* Negatives: *There wasn't a lamp. There weren't any chairs.* Compare past existence (*There was a lamp*), known location (*The lamp was on the desk*) and action (*We moved the lamp*). Past existence alone does not establish current absence. See [Elementary 8C](../elementary/unit_08/lesson_c.md).
 
 For mixed retrieval in context, see [Revise and Check 7–8](../elementary/unit_08/revise_and_check.md).
+
+## Countable and uncountable nouns
+
+One apple, two apples (countable); some rice, some milk (uncountable as substances). A/an marks one non-specific countable item and depends on the following sound: *an egg, a useful recipe*. The same noun may change meaning: *some coffee* (drink), *two coffees* (servings). Use singular agreement with uncountable subjects (*The milk is cold; there is some milk*). Use some for an unspecified positive amount/number; any in many neutral questions/negatives. Offers and requests often use some: *Would you like some tea? Can I have some water?* Bare nouns are normal in general preferences: *I like apples; I like coffee*. See [Elementary 9A](../elementary/unit_09/lesson_a.md).

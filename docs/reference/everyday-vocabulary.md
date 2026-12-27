@@ -404,3 +404,22 @@ See [Elementary 8B](../elementary/unit_08/lesson_b.md).
 | off | fuera de / separado de una superficie |
 
 See [Elementary 8C](../elementary/unit_08/lesson_c.md).
+
+## Food and drink
+
+| English | Español |
+|---|---|
+| apple, orange | manzana, naranja |
+| tomato, onion | tomate, cebolla |
+| carrot, potato | zanahoria, papa |
+| beans, peas | fríjoles, arvejas |
+| rice, pasta | arroz, pasta |
+| bread, butter | pan, mantequilla |
+| egg, cheese | huevo, queso |
+| chicken, fish | pollo, pescado |
+| milk, juice | leche, jugo |
+| tea, coffee | té, café |
+| breakfast, lunch, dinner | desayuno, almuerzo, cena/comida principal |
+| recipe, ingredients | receta, ingredientes |
+
+See [Elementary 9A](../elementary/unit_09/lesson_a.md) for countability and meal descriptions.

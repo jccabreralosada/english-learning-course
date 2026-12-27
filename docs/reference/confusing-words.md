@@ -164,3 +164,7 @@ A *library* lends books; a *bookshop/bookstore* sells them. *Go past* means move
 ## Place and movement
 
 *In* describes interior position and can also express destination with put; *into* emphasizes entry. *On* or *onto* can express destination with put; onto highlights movement toward a surface. *Across* crosses a space, *along* follows its length, *through* passes via its interior/opening, *past* goes beyond. *There was a chair* (existence) differs from *The chair was there* (known location). See [Elementary 8C](../elementary/unit_08/lesson_c.md).
+
+## Food, meals and counting
+
+*Food* usually names what we eat as an amount; *a meal* is an eating occasion. *A chicken* can name one bird or whole chicken; *some chicken* usually means meat. *Some coffee* is an amount; *two coffees* means two servings in a café. *Have coffee* or *drink coffee* is the natural phrase for drinking it, while *take a coffee to work* means carry it there. *I'm hungry*, not *I have hungry*. See [Elementary 9A](../elementary/unit_09/lesson_a.md).
