@@ -117,3 +117,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Supplies and changes
 
 *Run out of* = use up a supply (*run out of paper*); *sell out* = all available items are sold (*the tickets are going to sell out*); *slow down* = become slower or make something slower; *turn off* = stop a light/device operating (*turn it off*). See [Elementary 10C](../elementary/unit_10/lesson_c.md).
+
+## Clarify pace and volume
+
+*Slow down* = reduce speed (*Could you slow down a little?*); *speak up* = speak louder in this context (*Could you speak up? I can't hear you*); *find out* = discover information (*find out how it works*). See [Elementary 11A](../elementary/unit_11/lesson_a.md).

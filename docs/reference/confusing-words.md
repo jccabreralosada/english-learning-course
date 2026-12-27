@@ -192,3 +192,7 @@ Travel is often uncountable or a verb (*I travel by train*); trip is countable (
 ## Miss, lose, win and earn
 
 *Miss the bus* (not catch it), *lose your keys / lose a game*, *win a game / win a prize*, *earn money* (receive it for work). *Get wet* describes a change; *be wet* describes a state. See [Elementary 10C](../elementary/unit_10/lesson_c.md).
+
+## Good, well, hard, hardly, quiet and quite
+
+Good describes quality (*a good singer*); well usually describes manner (*sing well*) and can describe health (*I'm well*). Hard means with effort in *work hard*; hardly means almost not. Quiet is an adjective, quietly describes manner, quite modifies degree (*quite quiet*). Very expresses high degree; too can express excess for a purpose; enough means sufficient. See [Elementary 11A](../elementary/unit_11/lesson_a.md).

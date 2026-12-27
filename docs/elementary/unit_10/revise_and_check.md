@@ -292,6 +292,8 @@ Continue with your own questions, new details and longer turns. Ask for slower s
 
 **Previous:** [10C — The fortune teller](lesson_c.md).
 
+**Next:** [11A — Culture shock](../unit_11/lesson_a.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Numbers & Dates](../../reference/numbers-dates.md) · [Useful Expressions](../../reference/useful-expressions.md) · [Collocations](../../reference/collocations.md).
 
 ---

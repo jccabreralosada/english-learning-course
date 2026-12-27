@@ -60,6 +60,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Review Units 9–10:** [Revise and Check 9–10](elementary/unit_10/revise_and_check.md) — combine quantities, comparisons, restaurant requests and changing plans.
 
+**Continue with Unit 11:** [Elementary 11A — Culture shock](elementary/unit_11/lesson_a.md) — describe unfamiliar routines, manner and degree, and ask politely for clarification.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

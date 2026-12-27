@@ -90,6 +90,10 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 **[Revise and Check 9–10](unit_10/revise_and_check.md)** — retrieve quantities, comparisons, ordering a meal, plans and predictions.
 
+## Unit 11 — Routines, experiences and technology
+
+1. **[11A — Culture shock](unit_11/lesson_a.md)** — manner adverbs, degree modifiers, common adverbs and connected speech.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

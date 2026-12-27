@@ -331,3 +331,7 @@ Use subject + am/is/are + going to + base verb for a future intention (*She's go
 The same form as for intentions expresses an expected future event, often based on present evidence: *It's going to rain because the sky is dark*. A prediction is not a guarantee. Use weather it, and be before an adjective (*It's going to be cold*). Use *There is going to be a queue / There are going to be more visitors* to predict existence. Ask *Is it going to rain?* and qualify with *I think, I'm not sure, it might rain*. Might/could take a base verb without to. See [Elementary 10C](../elementary/unit_10/lesson_c.md).
 
 For integrated practice with countability, comparisons, restaurant requests and future meaning, see [Revise and Check 9–10](../elementary/unit_10/revise_and_check.md).
+
+## Manner adverbs and degree modifiers
+
+An adjective describes a person or quality (*a careful driver; the soup smells good*); a manner adverb describes how an action happens (*she drives carefully; he speaks well*). Common forms: easy → easily, simple → simply, polite → politely, good → well; fast and hard stay the same. Hardly means almost not. A natural position is after an object (*read the notes carefully*), or before the verb (*carefully read the notes*). Use *very clear / really clearly*; use *too quickly* for an excessive speed, *slowly enough* for a sufficient pace and *enough time* for adequate quantity. Quite varies by context. See [Elementary 11A](../elementary/unit_11/lesson_a.md).

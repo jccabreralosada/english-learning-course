@@ -520,3 +520,18 @@ See [Elementary 10B](../elementary/unit_10/lesson_b.md).
 | get wet | mojarse |
 
 See [Elementary 10C](../elementary/unit_10/lesson_c.md).
+
+## Common manner adverbs and routines
+
+| English | Español |
+|---|---|
+| carefully | con cuidado |
+| clearly | con claridad |
+| politely | con cortesía |
+| quietly | en silencio / sin hacer ruido |
+| patiently | con paciencia |
+| comfortably | cómodamente |
+| warmly | con calidez |
+| a local custom | una costumbre local |
+
+See [Elementary 11A](../elementary/unit_11/lesson_a.md).

@@ -1563,7 +1563,45 @@ levels:
     - verbs followed by to-infinitive
     - phones and internet
     status: source_index_confirmed
-    source_note: ''
+    source_note: "Original supplied contents page 3 directly verified; 11A page 86 authored. 11B–C and Practical English 6 mapped in source plan, not yet authored."
+    lessons:
+    - id: elementary.unit_11.lesson_a
+      source_lesson: "11A"
+      title: "Culture shock"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 11A; lesson begins on textbook page 86"
+        verified_against_user_image: true
+      grammar:
+      - {name: "adverbs (manner and modifiers)", origin: source_index_confirmed}
+      - {name: "adjective versus manner, linking verb contrasts, spelling and exceptional forms, adverb position, frequency and time retrieval, degree and purpose with very, really, quite, too and enough", origin: program_extension}
+      vocabulary:
+      - {name: "common adverbs", origin: source_index_confirmed}
+      - {name: "natural verb-adverb combinations, respectful observation of routines, slow down, speak up, find out, get used to and polite clarification chunks", origin: program_extension}
+      source_pronunciation:
+      - {name: "connected speech", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_02.lesson_b","elementary.unit_03.lesson_a","elementary.unit_04.lesson_c","elementary.unit_05.lesson_a","elementary.unit_07.lesson_b","elementary.unit_10.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Choose and form natural manner adverbs and degree modifiers, distinguishing adjectives, action manner, frequency and sufficiency.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use common adverbs in natural combinations and ask respectfully for clarification of an unfamiliar routine.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a specific fictional orientation experience with descriptions, manner, degree and a polite clarification or revised action.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify description, manner, degree and a clarification in a fresh connected fictional scenario.", origin: program_extension}
+      - {skill: speaking, outcome: "Describe and adapt to a fictional routine through natural requests and sustained role-changing conversation.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible connected speech and meaningful prominence within everyday phrases.", origin: program_extension}
+      writing_outcome: "Write an original description of an unfamiliar fictional routine with manner and degree, a difficulty, polite repair and a future plan, avoiding stereotypes."
+      review_tags: ["manner_adverbs","degree_modifiers","adjective_adverb_contrast","adverb_spelling_position","common_adverbs","connected_speech"]
+      content_version: "0.1.0"
+      editorial_status: in_review
   - number: 12
     grammar:
     - present perfect

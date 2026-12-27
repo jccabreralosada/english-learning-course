@@ -292,3 +292,7 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Predict and clarify uncertainty
 
 *What's going to happen next?* · *I think it's going to rain.* · *I'm not sure.* · *I think so.* · *It might rain.* · *Let's find out.* See [Elementary 10C](../elementary/unit_10/lesson_c.md).
+
+## Ask for clarification of a routine
+
+*Could you say that again, please?* · *Could you speak more slowly?* · *Is this usual here?* · *How do people normally do this here?* · *I'm getting used to the new timetable.* See [Elementary 11A](../elementary/unit_11/lesson_a.md).

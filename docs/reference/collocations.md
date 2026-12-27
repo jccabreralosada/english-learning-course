@@ -230,3 +230,7 @@ Book a room; stay at a hotel / with a friend; buy a return ticket; catch a train
 ## Everyday events and predictions
 
 Miss/catch a bus; win/lose a game; make a mistake/decision; earn money; be late; get wet/better; have a problem; need more space; change a plan; take a break. See [Elementary 10C](../elementary/unit_10/lesson_c.md).
+
+## Describe how something happens
+
+Speak clearly/slowly/softly; listen carefully; answer politely; work hard; sleep well; wait patiently; arrive early/late; smile warmly; feel comfortable; check the details carefully. See [Elementary 11A](../elementary/unit_11/lesson_a.md).
