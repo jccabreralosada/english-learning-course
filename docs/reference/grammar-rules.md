@@ -313,3 +313,7 @@ One apple, two apples (countable); some rice, some milk (uncountable as substanc
 ## Comparative adjectives
 
 Use -er for many short adjectives (*tall → taller; big → bigger; easy → easier*) and more for many longer adjectives (*more expensive*). Good/bad → better/worse; far → farther/further. Some two-syllable adjectives allow both (*quieter/more quiet*). Use than to introduce the comparison: *This room is bigger than that one*. No double comparative (*more bigger*). *Much/a little cheaper* modifies the difference. *As tall as* expresses equal degree; *less expensive* lower degree. Comparatives express relative qualities, not absolute facts. See [Elementary 9C](../elementary/unit_09/lesson_c.md).
+
+## Polite restaurant requests
+
+*I'd like the soup, please* is a choice now; *I like soup* expresses a general preference. *Can/Could I have some water?* uses modal + base verb; *Would you like some tea?* offers a drink. *I'll have the sandwich* is a common choice chunk. *Does it come with salad?* uses does + base verb, and *How much does it cost?* asks price. See [Practical English 5](../elementary/unit_09/practical_english.md).

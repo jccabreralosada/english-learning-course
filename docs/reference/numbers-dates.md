@@ -130,3 +130,7 @@ British litre/millilitre and American liter/milliliter mean the same units. Keep
 | 12.5% | twelve point five percent |
 
 Exact numbers: *three thousand visitors*, no -s; vague quantities: *thousands of visitors*. British *two hundred and forty* and American *two hundred forty* are both natural. English numerical notation commonly uses a comma for thousands and a point for decimals; check the convention in a table. About/around marks approximation; over/under marks a bound. See [Elementary 9C](../elementary/unit_09/lesson_c.md).
+
+## Restaurant prices
+
+$5.50: *five dollars fifty* or *five dollars and fifty cents*; $7.00: *seven dollars*. *Five fifty* is natural when the currency is clear. Check whether a side or another item is included in the stated price. See [Practical English 5](../elementary/unit_09/practical_english.md).

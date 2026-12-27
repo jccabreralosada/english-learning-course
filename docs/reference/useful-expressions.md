@@ -267,3 +267,16 @@ See [Elementary 9B](../elementary/unit_09/lesson_b.md).
 - *We don't know which is quieter.*
 
 See [Elementary 9C](../elementary/unit_09/lesson_c.md).
+
+## At a restaurant
+
+- *Could we see the menu, please?*
+- *Does it come with salad?*
+- *I'd like the soup, please.*
+- *Could I have some water?*
+- *I'll have the sandwich instead.*
+- *That's all, thanks.*
+- *Could we have the bill, please?*
+- *Can we pay separately?*
+
+See [Practical English 5](../elementary/unit_09/practical_english.md).

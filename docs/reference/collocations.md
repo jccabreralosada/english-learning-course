@@ -214,3 +214,7 @@ A carton of milk; a jar of jam; a tin/can of tomatoes; a bag of rice; a packet o
 ## Comparisons and figures
 
 A population of 20,000; a price of ten dollars; recorded visits; annual membership; floor area; five kilometres from the station; about a thousand; work out the difference; round the number; much cheaper than. See [Elementary 9C](../elementary/unit_09/lesson_c.md).
+
+## Ordering and paying
+
+Order a meal; ask for the menu; a table for two; come with a side; served with salad; on the side; out of soup; check the order; ask for the bill; pay by card / in cash; pay separately; request a receipt. See [Practical English 5](../elementary/unit_09/practical_english.md).

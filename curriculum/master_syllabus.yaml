@@ -1276,8 +1276,29 @@ levels:
     - food containers
     - high numbers
     status: source_index_confirmed
-    source_note: "Original supplied Elementary contents page 3 directly checked 2026-12-26. 9A page 70: countable/uncountable nouns, a/an, some/any; food and drink; letters ea. 9B page 72: quantifiers including how much/many and a lot of; food containers; linking and s/sh sound contrast. 9C page 74: comparative adjectives, high numbers, weak vowel and sentence stress. Practical English Episode 5 awaits authoring."
+    source_note: "Original supplied Elementary contents page 3 directly checked 2026-12-26. 9A page 70: countable/uncountable nouns, a/an, some/any; food and drink; letters ea. 9B page 72: quantifiers including how much/many and a lot of; food containers; linking and s/sh sound contrast. 9C page 74: comparative adjectives, high numbers, weak vowel and sentence stress. Practical English Episode 5 page 76: ordering a meal and understanding a menu; no pronunciation topic stated in the index."
     lesson_mapping_status: original_index_confirmed
+    source_followup:
+      type: practical_english
+      episode: 5
+      page: 76
+      topic: "ordering a meal"
+      vocabulary: "understanding a menu"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Practical English Episode 5 after Unit 9, textbook page 76; ordering a meal and understanding a menu"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_09.practical_english
+      prerequisites: ["elementary.unit_03.lesson_c","elementary.unit_05.lesson_a","elementary.unit_07.lesson_c","elementary.unit_09.lesson_a","elementary.unit_09.lesson_b","elementary.unit_09.lesson_c"]
+      path: docs/elementary/unit_09/practical_english.md
+      tutor_protocol: governance/elementary_unit_09_practical_english_protocol.md
+      editorial_status: in_review
+      content_version: "0.1.0"
     lessons:
     - id: elementary.unit_09.lesson_a
       source_lesson: "9A"

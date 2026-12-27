@@ -50,6 +50,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue:** [Elementary 9C — Facts and figures](elementary/unit_09/lesson_c.md) — compare options and communicate high numbers accurately.
 
+**Practical English 5:** [Ordering a meal](elementary/unit_09/practical_english.md) — understand a menu, order politely, clarify changes and ask for the bill.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

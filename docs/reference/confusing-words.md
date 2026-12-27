@@ -176,3 +176,7 @@ A *library* lends books; a *bookshop/bookstore* sells them. *Go past* means move
 ## Comparative and numerical contrasts
 
 *Than* introduces a comparison (*bigger than*); *then* expresses sequence. *Better* depends on the purpose. *Bigger* does not necessarily mean big. *A visit* is one occurrence, not necessarily one distinct visitor. English *one billion* is 1,000,000,000 (one thousand million), not the traditional Spanish *un billón*. *About* marks approximation; *exactly* indicates precision. See [Elementary 9C](../elementary/unit_09/lesson_c.md).
+
+## Restaurant terms
+
+*I'd like* (choice/request now) differs from *I like* (general preference). *Order a sandwich* or *ask for a sandwich*, not ask a sandwich. *Bill/check* shows what is owed; a *receipt* records payment. *Starter/appetizer* is an earlier course; in many US menus *entrée* is the main course. *Still water* is not carbonated; *sparkling water* is. See [Practical English 5](../elementary/unit_09/practical_english.md).

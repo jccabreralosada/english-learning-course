@@ -78,6 +78,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 3. **[9C — Facts and figures](unit_09/lesson_c.md)** — comparative adjectives, high numbers, weak vowels and sentence stress.
 
+**[Practical English 5 — Ordering a meal](unit_09/practical_english.md)** — understand menus, make requests, confirm an order and ask for the bill.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

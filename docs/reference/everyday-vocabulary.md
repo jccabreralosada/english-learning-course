@@ -458,3 +458,19 @@ Use container/unit + of + contents: *two bottles of water, a loaf of bread*. A c
 | difference | diferencia |
 
 See [Elementary 9C](../elementary/unit_09/lesson_c.md).
+
+## Restaurant and menu
+
+| English | Español |
+|---|---|
+| menu | carta/menú |
+| starter / appetizer | entrada |
+| main course | plato principal |
+| side dish | acompañamiento |
+| dessert | postre |
+| still / sparkling water | agua sin gas / con gas |
+| bill / check | cuenta |
+| receipt | recibo / comprobante |
+| server | camarero/a |
+
+See [Practical English 5](../elementary/unit_09/practical_english.md).

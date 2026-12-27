@@ -446,6 +446,8 @@ Keep the interaction flexible and sustained. Ask for two to four high-value corr
 
 **Previous:** [9B — White gold](lesson_b.md).
 
+**Next:** [Practical English 5 — Ordering a meal](practical_english.md) — use food vocabulary and quantity language in a café.
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Numbers & Dates](../../reference/numbers-dates.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Collocations](../../reference/collocations.md) · [Confusing Words](../../reference/confusing-words.md).
 
 ---
