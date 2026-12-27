@@ -1439,7 +1439,7 @@ levels:
       prerequisites: ["elementary.unit_09.lesson_a","elementary.unit_09.lesson_b","elementary.unit_09.lesson_c","elementary.unit_10.lesson_a","elementary.unit_10.lesson_b","elementary.unit_10.lesson_c"]
       path: docs/elementary/unit_10/revise_and_check.md
       tutor_protocol: governance/elementary_unit_10_revise_and_check_protocol.md
-      editorial_status: in_review
+      editorial_status: published
       content_version: "0.1.0"
     lessons:
     - id: elementary.unit_10.lesson_a
@@ -1478,7 +1478,7 @@ levels:
       writing_outcome: "Write an original purposeful recommendation using a superlative, comparative, comparable facts and a clarification question."
       review_tags: ["superlative_adjectives","comparison_group","irregular_superlatives","places_and_buildings","consonant_groups"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_10.lesson_b
       source_lesson: "10B"
       title: "Five continents in a day"
@@ -1515,7 +1515,7 @@ levels:
       writing_outcome: "Write an original visit plan or changed plan with meaningful future time phrases, natural holiday combinations, sequence, negative intention and a clarification question."
       review_tags: ["going_to_plans","future_time_expressions","city_holiday","time_sequence","sentence_stress"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_10.lesson_c
       source_lesson: "10C"
       title: "The fortune teller"
@@ -1552,7 +1552,7 @@ levels:
       writing_outcome: "Write an original fictional event update linking current evidence to a prediction, distinguishing intentions and uncertainty, and revising a prediction after new information."
       review_tags: ["going_to_predictions","plan_prediction_contrast","evidence_and_uncertainty","verb_phrases","word_stress"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
   - number: 11
     grammar:
     - adverbs of manner and modifiers
@@ -1585,7 +1585,7 @@ levels:
       prerequisites: ["elementary.unit_03.lesson_c","elementary.unit_04.lesson_b","elementary.unit_05.lesson_a","elementary.unit_07.lesson_c","elementary.unit_08.lesson_c","elementary.unit_09.lesson_c","elementary.unit_10.lesson_b","elementary.unit_11.lesson_b","elementary.unit_11.lesson_c"]
       path: docs/elementary/unit_11/practical_english.md
       tutor_protocol: governance/elementary_unit_11_practical_english_protocol.md
-      editorial_status: in_review
+      editorial_status: published
       content_version: "0.1.0"
     lessons:
     - id: elementary.unit_11.lesson_a
@@ -1624,7 +1624,7 @@ levels:
       writing_outcome: "Write an original description of an unfamiliar fictional routine with manner and degree, a difficulty, polite repair and a future plan, avoiding stereotypes."
       review_tags: ["manner_adverbs","degree_modifiers","adjective_adverb_contrast","adverb_spelling_position","common_adverbs","connected_speech"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_11.lesson_b
       source_lesson: "11B"
       title: "Experiences or things?"
@@ -1661,7 +1661,7 @@ levels:
       writing_outcome: "Write an original fictional choice with common infinitive patterns, a general preference, a modal, coherent constraints, a polite offer and an unconfirmed detail."
       review_tags: ["verb_to_infinitive","verb_patterns","infinitive_vs_ing","modal_base_form","decisions_and_preferences","weak_to","sentence_stress"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_11.lesson_c
       source_lesson: "11C"
       title: "How smart is your phone?"
@@ -1698,7 +1698,7 @@ levels:
       writing_outcome: "Write an original fictional help message using article contrasts, a possessive, a fixed expression, an identified problem, polite request and a missing fact without personal or account details."
       review_tags: ["definite_article","zero_article","reference_and_countability","phones_and_internet","technology_collocations","the_pronunciation"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
   - number: 12
     grammar:
     - present perfect
@@ -1727,7 +1727,7 @@ levels:
       prerequisites: ["elementary.unit_11.lesson_a","elementary.unit_11.lesson_b","elementary.unit_11.lesson_c","elementary.unit_12.lesson_a","elementary.unit_12.lesson_b","elementary.unit_12.lesson_c"]
       path: docs/elementary/unit_12/revise_and_check.md
       tutor_protocol: governance/elementary_unit_12_revise_and_check_protocol.md
-      editorial_status: in_review
+      editorial_status: published
       content_version: "0.1.0"
     lessons:
     - id: elementary.unit_12.lesson_a
@@ -1766,7 +1766,7 @@ levels:
       writing_outcome: "Write a fictional preparation update with regular and irregular participles, negative with yet, a question and a short answer; optionally describe a specific past occasion."
       review_tags: ["present_perfect","have_has_participle","irregular_past_participles","experience_and_current_result","ever_never","already_yet","sentence_stress"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_12.lesson_b
       source_lesson: "12B"
       title: "He's been everywhere!"
@@ -1803,7 +1803,7 @@ levels:
       writing_outcome: "Write a fictional experience and past occasion account including a date, past actions, an opinion and experience/follow-up questions; optionally contrast continuing and finished situations."
       review_tags: ["present_perfect_vs_past_simple","finished_and_open_time","experience_follow_up","been_vs_gone","irregular_verb_families","participle_pronunciation"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_12.lesson_c
       source_lesson: "12C"
       title: "The English File interview"
@@ -1839,7 +1839,7 @@ levels:
       writing_outcome: "Write a fictional interview covering varied question types, relevant follow-ups and a clarification, and report facts in third person without inventing missing information."
       review_tags: ["question_formation","be_do_can_have","subject_object_questions","question_words","short_answers","interview_follow_up","clarification"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
   lessons_per_unit:
   - A
   - B

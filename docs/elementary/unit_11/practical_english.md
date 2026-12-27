@@ -4,7 +4,7 @@ activity_id: elementary.unit_11.practical_english
 level: elementary
 unit: 11
 content_version: 0.1.0
-editorial_status: in_review
+editorial_status: published
 source_origin: source_index_confirmed
 prerequisites:
   - elementary.unit_03.lesson_c
