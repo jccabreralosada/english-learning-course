@@ -232,3 +232,5 @@ See [Elementary 8B](../elementary/unit_08/lesson_b.md).
 - *There was a bed yesterday, but there is a desk now.*
 
 See [Elementary 8C](../elementary/unit_08/lesson_c.md).
+
+For mixed retrieval in context, see [Revise and Check 7–8](../elementary/unit_08/revise_and_check.md).

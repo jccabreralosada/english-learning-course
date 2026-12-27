@@ -393,6 +393,8 @@ Aim for sustained, flexible conversation, not a fixed script. After meaningful t
 
 **Previous:** [8B — A house with a history](lesson_b.md).
 
+**Next:** [Revise and Check 7–8](revise_and_check.md) — consolidate past events, room changes and directions.
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Collocations](../../reference/collocations.md) · [Phrasal Verbs](../../reference/phrasal-verbs.md).
 
 ---

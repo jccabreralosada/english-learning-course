@@ -42,6 +42,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue:** [Elementary 8C — Room 333](elementary/unit_08/lesson_c.md) — compare what was there and what is there now, and describe movement and locations.
 
+**Consolidate Units 7–8:** [Revise and Check 7–8](elementary/unit_08/revise_and_check.md) — combine past events, room inventories, directions and clarification.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

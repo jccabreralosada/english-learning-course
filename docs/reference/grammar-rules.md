@@ -299,3 +299,5 @@ Use one irregular past affirmative form for all subjects: *I went, she went, the
 ## There was / there were
 
 *There was a lamp* introduces one item in the past; *there were two chairs* introduces several. Questions: *Was there a lamp? Were there any chairs?* Negatives: *There wasn't a lamp. There weren't any chairs.* Compare past existence (*There was a lamp*), known location (*The lamp was on the desk*) and action (*We moved the lamp*). Past existence alone does not establish current absence. See [Elementary 8C](../elementary/unit_08/lesson_c.md).
+
+For mixed retrieval in context, see [Revise and Check 7–8](../elementary/unit_08/revise_and_check.md).

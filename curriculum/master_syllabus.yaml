@@ -1133,8 +1133,27 @@ levels:
     - house
     - prepositions of place and movement
     status: source_index_confirmed
-    source_note: "Original supplied Elementary contents page 3 directly checked 2026-12-26; 8A page 62, past simple regular and irregular verbs, irregular verbs and pronunciation of past simple verbs. 8B page 64: there is/are, some/any with plural nouns, house and two vowel categories. 8C page 66: there was/there were, prepositions of place and movement, silent letters. Revise and Check 7–8 pending development."
+    source_note: "Original supplied Elementary contents page 3 directly checked 2026-12-26; 8A page 62, past simple regular and irregular verbs, irregular verbs and pronunciation of past simple verbs. 8B page 64: there is/are, some/any with plural nouns, house and two vowel categories. 8C page 66: there was/there were, prepositions of place and movement, silent letters. Revise and Check 7–8 page 68: position and label confirmed; independent practice scope."
     lesson_mapping_status: original_index_confirmed
+    source_followup:
+      type: revise_and_check
+      page: 68
+      coverage: "Units 7–8"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Revise and Check 7–8, textbook page 68; position and label only"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_08.revise_and_check
+      prerequisites: ["elementary.unit_07.lesson_a","elementary.unit_07.lesson_b","elementary.unit_07.lesson_c","elementary.unit_08.lesson_a","elementary.unit_08.lesson_b","elementary.unit_08.lesson_c"]
+      path: docs/elementary/unit_08/revise_and_check.md
+      tutor_protocol: governance/elementary_unit_08_revise_and_check_protocol.md
+      editorial_status: in_review
+      content_version: "0.1.0"
     lessons:
     - id: elementary.unit_08.lesson_a
       source_lesson: "8A"

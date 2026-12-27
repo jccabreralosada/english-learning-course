@@ -68,6 +68,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 3. **[8C — Room 333](unit_08/lesson_c.md)** — there was/were, place and movement prepositions, and silent letters.
 
+**[Revise and Check 7–8](unit_08/revise_and_check.md)** — connect past events, present and past existence, room changes and directions.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.
