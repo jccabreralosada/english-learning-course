@@ -202,9 +202,11 @@ Mina and Alex are preparing a small festival in a fictional town. The festival o
 | Clue now | Possible prediction |
 |---|---|
 | Dark clouds; outdoor tables | The tables are going to get wet. |
-| Only three cups; ten guests expected | They're going to run out of cups. |
+| Only three cups; ten guests expected | They're going to run out of cups (if each guest needs one). |
 | Eight empty seats; six visitors waiting | There are going to be enough seats for these visitors. |
 | The printer is working again; signs are ready to print | They're going to print the signs. |
+
+The printer example could also describe an intention if the speakers are talking about a decision to print. Here, the working printer is the clue for a prediction.
 
 Mina says, “Look at the sky. I think it's going to rain. Let's move the tables inside.” Alex replies, “Good idea. I'm going to ask the volunteers for help. We aren't going to have enough cups if everyone wants a drink. I'll check the cupboard.” They find another box of cups. Alex says, “Great! Maybe we aren't going to run out after all.” Mina looks at the door. “Are more visitors going to arrive later?” Alex answers, “I'm not sure. Let's find out.”
 

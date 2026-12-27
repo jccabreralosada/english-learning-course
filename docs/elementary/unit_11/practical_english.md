@@ -259,7 +259,7 @@ Complete or rewrite each item. Use the board when the question refers to a servi
 
 ## 6. Practice — transport vocabulary
 
-1. Where trains stop to collect passengers: a ___.
+1. The boarding area beside the track at a train station: a ___.
 2. Place to buy a ticket from a member of staff: a ___.
 3. Price of a journey: a ___.
 4. List of scheduled service times: a ___.
@@ -304,7 +304,7 @@ Complete or rewrite each item. Use the board when the question refers to a servi
 
 Use the board and the changed plan in Section 4. Write 4–6 sentences to a fictional friend. State the problem, the new plan, departure and arrival times, the transfer, fare, and one question about missing information. A model:
 
-> Hi Sam! The train is cancelled. We're going to take B2 at 9:05 and change buses at Oak Park. We arrive at the airport at 9:55 and a single ticket costs $5. Which stop does C5 leave from at Oak Park? Let's ask at the ticket office.
+> Hi Sam! The train is cancelled. We're going to take B2 from Central Station at 9:05 and change buses at Oak Park. We arrive at the airport at 9:55 and a single ticket costs $5. Which stop does C5 leave from at Oak Park? Let's ask at the ticket office.
 
 The message uses the schedule in the present simple and the choice in *going to*. The question identifies a missing fact.
 

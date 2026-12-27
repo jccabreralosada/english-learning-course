@@ -117,7 +117,7 @@ See [Elementary 3B](../elementary/unit_03/lesson_b.md) for question forms, expla
 | who/what as unknown subject + verb? | Who lives here? |
 | question phrase + do/does + subject + verb + preposition? | What do you listen to? |
 
-Use the base verb after do/does; retain prepositions that belong to the phrase. Keep question phrases together, such as **how many pets**, **what time** and **how old**. In a neutral affirmative subject question, who/what normally takes the place of the unknown subject without a helper: *Who feeds the cat?* Compare *Who does she feed?*
+Use the base verb after do/does; retain prepositions that belong to the phrase. Keep question phrases together, such as **how many pets**, **what time** and **how old**. In a neutral affirmative subject question with an ordinary present simple verb, who/what takes the place of the unknown subject without adding do/does: *Who feeds the cat?* Compare *Who does she feed?* Keep any helper already required by the verb pattern: *Who can help? Who has finished?*
 
 See [Elementary 3C](../elementary/unit_03/lesson_c.md) for detailed contrasts, common errors and practice.
 

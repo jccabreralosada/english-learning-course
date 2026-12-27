@@ -216,7 +216,7 @@ Learn/learnt/learned: both *learned* and *learnt* are standard past and particip
 
 - *finish a job* — complete it: *I've finished the first job.*
 - *get ready* — prepare: *We need to get ready.*
-- *set up a table* — prepare it for use: *We've set up the table.* Set → set → set.
+- *set up a display table* — put it in place and prepare it for use: *We've set up the display table.* Compare *set the table* (put plates and cutlery on it for a meal). Set → set → set.
 - *find out* — learn information: *I've found out the start time.* Find → found → found.
 - *turn on the lights* — make them work: *She's turned on the lights.*
 - *send a file* — transmit it: *I've sent the file.* Send → sent → sent.
@@ -345,7 +345,7 @@ Notice the difference between *hasn't read* (confirmed absence up to now) and *w
 13. Choose: I've (done / made) my homework.
 14. Choose: We've (done / made) a decision.
 15. Choose: She's (taken / written) a photo.
-16. Complete: We've set ___ the table for the event.
+16. Complete: We've set ___ the display table for the event. (put it in place and prepared it for use)
 17. Complete: I've found ___ the start time. (learned the information)
 18. Choose the suitable combination and explain: *I've sent / checked the file, but it is still only on my computer and I haven't shared it.*
 

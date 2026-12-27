@@ -136,7 +136,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 
 ## Completed preparations
 
-*Set up* (prepare for use): *We've set up the table.* *Find out* (discover information): *I've found out the start time.* *Turn on*: *She's turned on the lights.* See [Elementary 12A](../elementary/unit_12/lesson_a.md).
+*Set up* (put in place and prepare for use): *We've set up the display table.* Compare *set the table* (lay out plates and cutlery for a meal). *Find out* (discover information): *I've found out the start time.* *Turn on*: *She's turned on the lights.* See [Elementary 12A](../elementary/unit_12/lesson_a.md).
 
 ## Return and explore
 

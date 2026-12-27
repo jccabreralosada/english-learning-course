@@ -114,7 +114,7 @@ All people, transport details and events below are invented for practice.
 | Visitor | airport arrival 10:20 |
 | Train R4 | departs 11:05 |
 | Train fare | unknown |
-| Volunteer | joined last March |
+| Volunteer Lina | joined last March |
 
 It's Thursday morning. Lina is helping with a small exhibition. She has made three posters this week and has sent two photos to the organizer. She hasn't sent the last photo yet. Last night she took a picture of a model bridge, but the file is too large to send. She wants to find a smaller version. Her friend Ravi explains the instructions slowly and clearly.
 
@@ -157,7 +157,7 @@ Ravi asks Lina, “Have you ever helped at an exhibition before?” “Yes, I ha
 6. Lina wants ___ (send) the photo.
 7. She enjoys ___ (make) posters.
 8. Can you ___ (show) me the file?
-9. Complete: I need ___ charger. ___ charger on the desk is mine. (a / the / no article)
+9. Complete: Ravi needs ___ charger (any suitable one). ___ charger on the desk is Lina's. (a / the / no article)
 10. Complete for a general preference: I like ___ trains, and I usually travel by ___ train.
 
 ??? success "Answers and reasons"
@@ -169,7 +169,7 @@ Ravi asks Lina, “Have you ever helped at an exhibition before?” “Yes, I ha
     6. To send — want + to-infinitive.
     7. Making — enjoy + -ing.
     8. Show — modal can + base.
-    9. A; the. One unspecified charger; then an identifiable charger described by its location. *My charger* could replace the second whole noun phrase.
+    9. A; the. One unspecified charger; then an identifiable charger described by its location. The context identifies the charger on the desk, not every charger.
     10. No article in both places — general plural trains and the mode expression by train.
 
 ### B. Correct, ask and communicate
@@ -242,7 +242,7 @@ Ravi asks Lina, “Have you ever helped at an exhibition before?” “Yes, I ha
     14. *Could you say that again, more slowly, please?* / *Can you repeat the instructions, please?*
     15. *Ten twenty; eleven oh five.* Also *twenty past ten; five past eleven*. Clarify morning if needed.
     16. *Can I use this ticket on a later train?* / *Is this ticket valid on the next train?*
-    17. Been to usually describes a completed visit/experience; gone to normally indicates she has left for that place and is away. The context decides whether she is travelling or already there.
+    17. Been to usually describes a completed visit/experience; in this context gone to suggests she has left for that place and is away. She may be travelling or already there. Gone can also describe repeated visits (*She has gone there many times*); see 12B.
     18. *I'm not sure how much it costs. I can look it up.* / *I don't know yet, but I'll ask.* Unconfirmed is not the same as free.
 
 ## 5. Writing — a useful update
@@ -262,7 +262,7 @@ Write a message to the fictional exhibition visitor. Use the board in section 2.
 - Ask a transport question and identify a missing fact.
 
 ??? example "One possible message"
-    Hi Mei! We've made three posters this week and I've sent two photos. I haven't sent the last photo yet. I took the picture last night. Ravi explains the instructions clearly, but the file is too large, so I want to find a smaller version. Train R4 leaves at 11:05. Can you use the ticket on a later train? We don't know the fare yet. I'll ask about both details.
+    Hi Mei! We've made three posters this week and I've sent two photos. I haven't sent the last photo yet. I took the picture last night. Ravi explains the instructions clearly, but the file is too large, so I want to find a smaller version. Train R4 leaves at 11:05. I don't know if you can use the ticket on a later train. We don't know the fare yet. Would you like me to ask about both details?
 
 ### Free task
 

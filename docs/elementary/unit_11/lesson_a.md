@@ -305,7 +305,7 @@ At the end, Jo writes a message to a friend: “I really like the workshop. Some
 ### A. Choose the word
 
 1. Please listen ___ to the instructions. (carefully / loudly)
-2. She closed the door ___ so nobody heard it. (quietly / quickly)
+2. She closed the door ___, without making a sound. (quietly / loudly)
 3. He arrived before the class started. He arrived ___. (early / late)
 4. The guide smiled in a warm way. She smiled ___. (warmly / warm)
 5. I can't hear you. Could you speak ___? (up / down)
@@ -317,7 +317,7 @@ At the end, Jo writes a message to a friend: “I really like the workshop. Some
 
 ??? success "Answers and reasons"
     1. Carefully — attention rather than volume.
-    2. Quietly — the clue is the absence of noise. Quickly describes speed and does not imply silence.
+    2. Quietly — the clue is the absence of noise. Loudly describes the opposite volume; quickly would describe speed, not volume.
     3. Early — before the expected time.
     4. Warmly — adverb for the action.
     5. Up — speak louder.

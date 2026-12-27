@@ -290,7 +290,7 @@ Later, Luca says, “There are no places left in the music workshop on Sunday.�
     15. The first denies that a decision to go was made (perhaps no decision yet). The second reports a decision against going.
     16. The first marks the infinitive to walk; the second introduces the destination the park.
     17. Both. The first often describes enjoyment, the second can describe a habit or preference; meanings may overlap.
-    18. *She tried to open the box* emphasizes an effort. *She tried opening the box to see whether the key inside was the right one* is a possible experimental action. Context can allow overlap; do not treat try + -ing as automatically incorrect.
+    18. *She tried to open the box* emphasizes an effort. *The box was too big for the bag. She tried opening the box and carrying the items separately.* Here, opening the box is part of an alternative method she tests. Context can allow overlap; do not treat try + -ing as automatically incorrect.
     19. *You don't need to buy a ticket.* / *You don't have to buy a ticket.* The absence of necessity means it is optional.
     20. *What do you want to do? — I hope to visit the museum. — I can help you find the opening times.* Other natural exchanges are fine; a modal takes a base verb, and hope takes to + base.
 
