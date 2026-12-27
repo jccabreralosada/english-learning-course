@@ -216,3 +216,7 @@ Saw and went belong to past simple; seen and gone follow have/has in present per
 ## Been to, gone to and visit
 
 *I've been to the lake* commonly describes a visit with return. *She's gone to the shop* often explains an absence. Context matters: *I've gone there many times* can be natural for repeated trips. *Been in* can describe location over time. Say *visit the town*, not *visit to the town*. See [Elementary 12B](../elementary/unit_12/lesson_b.md).
+
+## Ask, answer, say, tell and question words
+
+Ask a question, answer a question, reply to a question. *Say that again*, *tell me the time*. *How often?* frequency; *How many?* count; *How long?* duration; *What time?* clock time. Subject *Who helped you?* versus object *Who did you help?*. See [Elementary 12C](../elementary/unit_12/lesson_c.md).

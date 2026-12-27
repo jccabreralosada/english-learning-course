@@ -254,3 +254,7 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 ## Trip and memory combinations
 
 *Visit a town* (no to), *go to a town*, *go sightseeing*, *see the sights*, *spend a weekend*, *take photos*, *miss a train*, *have a great time*. See [Elementary 12B](../elementary/unit_12/lesson_b.md).
+
+## Interview and collaboration
+
+*Ask a question*, *answer a question*, *reply to a question*, *tell someone a detail*, *say something to someone*, *join a club*, *take part in an activity*, *help someone with a task*. See [Elementary 12C](../elementary/unit_12/lesson_c.md).

@@ -101,8 +101,17 @@ def validate_curriculum():
                                and src.get("asset") and re.fullmatch(r"[a-f0-9]{64}", src.get("asset_sha256", ""))
                                for src in record.get("source_references", [])):
                         fail(f"{lid}: direct original-index verification requires a private asset fingerprint")
-                    if not record.get("source_pronunciation"):
-                        fail(f"{lid}: directly verified source lesson must record its pronunciation topics")
+                    gaps = set(record.get("source_topic_gaps", []))
+                    source_pronunciation = record.get("source_pronunciation")
+                    if "pronunciation" in gaps:
+                        if source_pronunciation != []:
+                            fail(f"{lid}: verified blank pronunciation field requires an explicit empty source list")
+                    elif not source_pronunciation:
+                        fail(f"{lid}: directly verified source lesson must record its pronunciation topics or a verified blank field")
+                    confirmed_vocabulary = any(item.get("origin") == "source_index_confirmed"
+                                               for item in record.get("vocabulary", []))
+                    if confirmed_vocabulary == ("vocabulary" in gaps):
+                        fail(f"{lid}: source vocabulary topics contradict the documented source gap or are missing")
                 if verification in {"external_index_confirmed", "source_index_confirmed"}:
                     if not record.get("source_references"):
                         fail(f"{lid}: confirmed source needs provenance")

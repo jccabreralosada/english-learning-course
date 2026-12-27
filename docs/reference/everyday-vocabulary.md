@@ -576,3 +576,7 @@ See [Elementary 11C](../elementary/unit_11/lesson_c.md).
 ## Travel experiences
 
 *Go on a trip, visit a town, go sightseeing, take a boat trip, ride a bike, catch a train, spend a weekend, get back, have a great time.* Use a combination with an experience or past time: *Have you ever taken a boat trip? We took one last year.* See [Elementary 12B](../elementary/unit_12/lesson_b.md).
+
+## Interview communication
+
+*Ask a question, answer a question, reply to a question, join a club, take part in an activity, learn a skill, help someone with a task, solve a problem, check a file.* See [Elementary 12C](../elementary/unit_12/lesson_c.md).

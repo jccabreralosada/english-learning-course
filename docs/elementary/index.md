@@ -106,6 +106,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 2. **[12B — He's been everywhere!](unit_12/lesson_b.md)** — present perfect versus past simple, learning irregular verbs and participle pronunciation.
 
+3. **[12C — The English File interview](unit_12/lesson_c.md)** — question formation review, interview communication and clarification.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

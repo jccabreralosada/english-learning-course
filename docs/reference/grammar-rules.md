@@ -355,3 +355,7 @@ Use have/has + past participle (*I've seen; she has done*). Negatives: *haven't/
 ## Present perfect versus past simple
 
 *Have you ever been there?* asks about experience; *When did you go?* asks about a specific completed occasion. *I went last May* locates it in finished time. *I've taken two trips so far* counts up to now. Open periods can also take past simple for completed events; speaker viewpoint matters. Many American speakers use past simple with just/already/yet where British speakers often use present perfect. See [Elementary 12B](../elementary/unit_12/lesson_b.md).
+
+## Question formation — review
+
+Choose meaning first. Invert be or an existing helper (*Are you ready? Can you help? Have you finished?*); use do/does/did for ordinary simple-tense verbs (*Where does she work? When did you start?*). Subject question *Who helped Lina?* needs no neutral did; object question *Who did Lina help?* does. In polite embedded questions use statement order (*Could you tell me where it is?*). See [Elementary 12C](../elementary/unit_12/lesson_c.md).

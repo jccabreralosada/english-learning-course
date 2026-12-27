@@ -316,3 +316,7 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## From experience to a past memory
 
 *Have you ever been there?* · *Yes, I have. / No, I haven't.* · *When did you last go?* · *What did you do there?* · *How was it?* · *Would you like to go again?* See [Elementary 12B](../elementary/unit_12/lesson_b.md).
+
+## Interview follow-ups and clarification
+
+*Can I ask you a few questions?* · *Can you tell me more?* · *Could you say that again, please?* · *Do you mean next Saturday?* · *I'm not sure.* · *Thanks for your time.* See [Elementary 12C](../elementary/unit_12/lesson_c.md).

@@ -72,3 +72,7 @@ For mixed regular and irregular past forms in a connected account, see [8A](../e
 ## Irregular families — practice in context
 
 Group identical forms (*put/put/put*), equal past/participle (*catch/caught/caught, meet/met/met*), different forms (*drive/drove/driven, ride/rode/ridden, fly/flew/flown, swim/swam/swum, sing/sang/sung*) and base/participle matches (*come/came/come, run/ran/run*). Use base after did, participle after have/has. See [Elementary 12B](../elementary/unit_12/lesson_b.md).
+
+## Questions: choose the helper
+
+*Is she working? Does she work? Did she work? Can she work? Has she worked?* With do/does/did and can use the base form. With have/has in present perfect use the participle. Neutral subject question: *Who worked yesterday?* See [Elementary 12C](../elementary/unit_12/lesson_c.md).

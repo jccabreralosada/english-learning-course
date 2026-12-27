@@ -438,6 +438,8 @@ Ask for repetition, slower speech, paraphrase or brief Spanish support when need
 
 **Previous:** [12A — I've seen it ten times!](lesson_a.md).
 
+**Next:** [12C — The English File interview](lesson_c.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Verb Forms](../../reference/verb-forms.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Collocations](../../reference/collocations.md) · [Phrasal Verbs](../../reference/phrasal-verbs.md) · [Useful Expressions](../../reference/useful-expressions.md) · [Confusing Words](../../reference/confusing-words.md) · [Numbers & Dates](../../reference/numbers-dates.md).
 
 ---

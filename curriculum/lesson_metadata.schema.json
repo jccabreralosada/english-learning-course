@@ -168,6 +168,18 @@
       "items": {
         "$ref": "#/$defs/topic"
       }
+    },
+    "source_topic_gaps": {
+      "type": "array",
+      "uniqueItems": true,
+      "minItems": 1,
+      "items": {
+        "enum": [
+          "vocabulary",
+          "pronunciation"
+        ]
+      },
+      "description": "Fields directly checked and blank in the original index; not a waiver of six-skill instruction or of source provenance."
     }
   },
   "allOf": [
@@ -277,6 +289,131 @@
             "minContains": 1
           }
         }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "source_verification": {
+            "const": "source_index_confirmed"
+          }
+        },
+        "required": [
+          "source_verification"
+        ]
+      },
+      "then": {
+        "required": [
+          "source_pronunciation"
+        ],
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "source_topic_gaps": {
+                  "contains": {
+                    "const": "pronunciation"
+                  }
+                }
+              },
+              "required": [
+                "source_topic_gaps"
+              ]
+            },
+            "then": {
+              "properties": {
+                "source_pronunciation": {
+                  "maxItems": 0
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "source_pronunciation": {
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "origin": {
+                        "const": "source_index_confirmed"
+                      }
+                    },
+                    "required": [
+                      "origin"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "source_topic_gaps": {
+                  "contains": {
+                    "const": "vocabulary"
+                  }
+                }
+              },
+              "required": [
+                "source_topic_gaps"
+              ]
+            },
+            "then": {
+              "properties": {
+                "vocabulary": {
+                  "not": {
+                    "contains": {
+                      "type": "object",
+                      "properties": {
+                        "origin": {
+                          "const": "source_index_confirmed"
+                        }
+                      },
+                      "required": [
+                        "origin"
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "else": {
+              "properties": {
+                "vocabulary": {
+                  "contains": {
+                    "type": "object",
+                    "properties": {
+                      "origin": {
+                        "const": "source_index_confirmed"
+                      }
+                    },
+                    "required": [
+                      "origin"
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "if": {
+        "required": [
+          "source_topic_gaps"
+        ]
+      },
+      "then": {
+        "properties": {
+          "source_verification": {
+            "const": "source_index_confirmed"
+          }
+        },
+        "required": [
+          "source_verification"
+        ]
       }
     }
   ],

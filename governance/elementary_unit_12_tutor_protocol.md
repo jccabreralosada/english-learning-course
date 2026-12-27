@@ -54,3 +54,29 @@ Source boundary: private contents page 3 confirms textbook p. 94 present perfect
 Aim flexibly for five minutes of effective interaction, never a mandatory minimum or grading criterion. Sustain changing roles, natural follow-ups and an optional extended story; respect requests to pause or stop. After meaningful turns select two to four high-value corrections (helper/participle, did + base, finished-time reference, collocation or evidence-supported pronunciation); explain briefly, invite reformulation and reuse with new facts. Revisit 12A or 7C/8A when prerequisites need reinforcement. Never claim actual mastery, duration, or a formal score without evidence. No private progress changes.
 
 Source boundary: private contents page 3 confirms textbook p. 96 present perfect or past simple, learning irregular verbs, irregular past participles as pronunciation topic. All explanatory contexts, detailed practice and procedures are independent program extensions.
+
+## elementary.unit_12.lesson_c
+
+### Listening — identify question purposes and confirmed details
+
+- Outcome: identify question meaning and answer details in a fresh spoken interview, distinguish state, routine, ability, ongoing action, completed past, experience and plan; identify corrected or unknown details.
+- Invent a different fictional role and facts from Willow Workshop. Use a short connected exchange with three or four varied questions, one missing fact and one correction. Keep written dialogue hidden initially where possible. Ask the learner which information each question requests and what the answer confirms. Avoid questions requiring personal or sensitive details.
+- Present a fresh question with a different helper and invite a relevant reply or clarification. Use repeat → slower speech → paraphrase → brief Spanish support → a fresh prompt. Do not treat reading as evidence of listening.
+
+### Speaking — adaptive interview and third-person report
+
+- Outcome: sustain a connected interview using be, do/does/did, can and have/has; ask open, yes/no, subject and object questions and follow up on actual answers.
+- Start with permission and a fictional role (community member, hobby group or simple workplace setting). Let the learner lead with natural questions. Provide coherent answers and a real reason to clarify a detail. If an answer is negative, allow a future-interest or topic-change question instead of forcing a false past premise.
+- Reverse roles: the learner answers and asks a question back. Invite a brief third-person report with confirmed facts, plans and uncertain information distinguished. Use question patterns flexibly; accept natural alternatives and extended responses, distinguish linguistic errors, optional naturalness and contradicted facts.
+
+### Pronunciation — meaningful question rhythm
+
+- Outcome: produce and recognize intelligible question-word chunks, helper combinations, contractions and prominence for corrected details. These are independent program extensions; no separate source pronunciation topic was stated for 12C.
+- Model natural versions of *Where do you work?*, *When did you start?*, *Have you ever tried it?* and clarification alternatives with contrastive prominence. Use different communicative intents to show that rising/falling patterns vary; do not enforce a universal intonation rule. Ask the learner to identify a stressed detail, repeat a fresh question, then use it spontaneously.
+- Accept intelligible accent variation. No compulsory IPA or diagnosis from uncertain transcription. If voice is unavailable, offer a text rehearsal and explicitly defer acoustic/listening feedback.
+
+### Connected oral consolidation
+
+Aim flexibly for five minutes of effective interaction, never a mandatory minimum or grading criterion. Keep the interview evolving through natural follow-ups, changing roles, clarification and longer turns. Respect requests to pause or stop. After meaningful turns, provide two to four high-value corrections (question order, helper choice, base/participle, subject/object contrast, natural expression or evidence-supported pronunciation); acknowledge accurate language, invite reformulation and reuse in a new interview. Return to 3B–C, 5A–B, 6C, 8A or 12A–B if needed. Never claim actual duration, mastery, acoustic performance or official scores without evidence. No private progress edits.
+
+Source boundary: private contents page 3 confirms textbook p. 98 revision of question formation. Separate vocabulary and pronunciation fields are not specified; the interview communication vocabulary and all oral targets are independently developed program extensions.
