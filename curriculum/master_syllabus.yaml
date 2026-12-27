@@ -1414,14 +1414,52 @@ levels:
   - number: 10
     grammar:
     - superlative adjectives
-    - 'be going to: plans'
+    - 'be going to: plans and future time expressions'
     - 'be going to: predictions'
     vocabulary:
     - places and buildings
     - city holidays
     - verb phrases
     status: source_index_confirmed
-    source_note: ''
+    source_note: "Original contents page 3 directly verified: 10A authored; 10B–C and Review 9–10 mapped in the editorial source plan, not yet authored."
+    lessons:
+    - id: elementary.unit_10.lesson_a
+      source_lesson: "10A"
+      title: "The most dangerous place..."
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 10A; lesson begins on textbook page 78"
+        verified_against_user_image: true
+      grammar:
+      - {name: "superlative adjectives", origin: source_index_confirmed}
+      - {name: "est/most formation, spelling, irregular forms, comparison group, ties, possessives, one of plus plural and lower degree", origin: program_extension}
+      vocabulary:
+      - {name: "places and buildings", origin: source_index_confirmed}
+      - {name: "building purposes, location and visit phrases, regional variants and clarification", origin: program_extension}
+      source_pronunciation:
+      - {name: "consonant groups", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_02.lesson_b","elementary.unit_03.lesson_c","elementary.unit_07.lesson_a","elementary.unit_08.lesson_b","elementary.unit_09.lesson_c"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Form and use natural superlative adjectives in statements and questions, with a clear comparison group and appropriate determiner.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Identify places and buildings by purpose and use natural location and visit phrases.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Recommend a fictional place using consistent comparative facts and one question about missing information.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify superlatives, comparable facts, ties and missing details in fresh spoken descriptions of fictional places.", origin: program_extension}
+      - {skill: speaking, outcome: "Compare a fictional group, ask spontaneous questions and recommend a place for a purpose.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible consonant groups in meaningful phrases and comparisons.", origin: program_extension}
+      writing_outcome: "Write an original purposeful recommendation using a superlative, comparative, comparable facts and a clarification question."
+      review_tags: ["superlative_adjectives","comparison_group","irregular_superlatives","places_and_buildings","consonant_groups"]
+      content_version: "0.1.0"
+      editorial_status: in_review
   - number: 11
     grammar:
     - adverbs of manner and modifiers

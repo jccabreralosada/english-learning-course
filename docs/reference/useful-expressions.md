@@ -280,3 +280,7 @@ See [Elementary 9C](../elementary/unit_09/lesson_c.md).
 - *Can we pay separately?*
 
 See [Practical English 5](../elementary/unit_09/practical_english.md).
+
+## Compare and choose a place
+
+*Which is the nearest to the station?* · *It's one of the oldest buildings.* · *Could we visit the museum first?* · *What time does it open?* · *Let's find out.* See [Elementary 10A](../elementary/unit_10/lesson_a.md).

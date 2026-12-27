@@ -317,3 +317,7 @@ Use -er for many short adjectives (*tall → taller; big → bigger; easy → ea
 ## Polite restaurant requests
 
 *I'd like the soup, please* is a choice now; *I like soup* expresses a general preference. *Can/Could I have some water?* uses modal + base verb; *Would you like some tea?* offers a drink. *I'll have the sandwich* is a common choice chunk. *Does it come with salad?* uses does + base verb, and *How much does it cost?* asks price. See [Practical English 5](../elementary/unit_09/practical_english.md).
+
+## Superlative adjectives
+
+Use -est with many short adjectives (*tallest, biggest, busiest*) and most with many longer adjectives (*most expensive*). Good/bad → best/worst; far → farthest/furthest. Use the with a superlative noun phrase (*the tallest building in town*), or a possessive (*my best option*), not both. Compare within an explicit or understood group: *the cheapest of the three*, *one of the oldest buildings* (plural). Least + adjective expresses the lowest degree (*the least expensive ticket*). A tie is possible; a relative extreme is not an absolute quality. See [Elementary 10A](../elementary/unit_10/lesson_a.md).

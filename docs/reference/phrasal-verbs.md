@@ -105,3 +105,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Numerical change and calculation
 
 *Go up* = increase; *go down* = decrease: *The number of visits went up yesterday*. *Work out* = calculate or solve in context: *Work out the difference; work it out*. See [Elementary 9C](../elementary/unit_09/lesson_c.md).
+
+## Exploring places
+
+*Look around* = explore or look at different parts of a place (*Let's look around the gallery*). *Find out* = discover information (*Let's find out when it opens*). See [Elementary 10A](../elementary/unit_10/lesson_a.md).

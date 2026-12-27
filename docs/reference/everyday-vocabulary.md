@@ -474,3 +474,20 @@ See [Elementary 9C](../elementary/unit_09/lesson_c.md).
 | server | camarero/a |
 
 See [Practical English 5](../elementary/unit_09/practical_english.md).
+
+## Places and buildings
+
+| English | Spanish |
+|---|---|
+| library | biblioteca |
+| bookshop / bookstore | librería |
+| gallery | galería |
+| town hall | ayuntamiento / alcaldía |
+| square | plaza |
+| bridge | puente |
+| tower | torre |
+| theatre / theater | teatro |
+| car park / parking lot | estacionamiento |
+| entrance / exit | entrada / salida |
+
+See [Elementary 10A](../elementary/unit_10/lesson_a.md).

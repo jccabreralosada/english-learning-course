@@ -180,3 +180,7 @@ A *library* lends books; a *bookshop/bookstore* sells them. *Go past* means move
 ## Restaurant terms
 
 *I'd like* (choice/request now) differs from *I like* (general preference). *Order a sandwich* or *ask for a sandwich*, not ask a sandwich. *Bill/check* shows what is owed; a *receipt* records payment. *Starter/appetizer* is an earlier course; in many US menus *entrée* is the main course. *Still water* is not carbonated; *sparkling water* is. See [Practical English 5](../elementary/unit_09/practical_english.md).
+
+## Library and bookshop
+
+A library lends books or provides reading space; a bookshop/bookstore sells books. Spanish *librería* normally corresponds to bookshop/bookstore. *Ground floor* in British English is usually the street level; in American English, *first floor* usually means the street level. Clarify if needed. See [Elementary 10A](../elementary/unit_10/lesson_a.md).

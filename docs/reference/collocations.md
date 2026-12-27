@@ -218,3 +218,7 @@ A population of 20,000; a price of ten dollars; recorded visits; annual membersh
 ## Ordering and paying
 
 Order a meal; ask for the menu; a table for two; come with a side; served with salad; on the side; out of soup; check the order; ask for the bill; pay by card / in cash; pay separately; request a receipt. See [Practical English 5](../elementary/unit_09/practical_english.md).
+
+## Visiting places
+
+Visit a museum; borrow a book from the library; go sightseeing; take a photo; meet in the square; walk across a bridge; on the second floor; at the main entrance; close to the station; worth a visit. See [Elementary 10A](../elementary/unit_10/lesson_a.md).

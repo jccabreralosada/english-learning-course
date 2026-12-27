@@ -80,6 +80,10 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 **[Practical English 5 — Ordering a meal](unit_09/practical_english.md)** — understand menus, make requests, confirm an order and ask for the bill.
 
+## Unit 10 — Places and plans
+
+1. **[10A — The most dangerous place...](unit_10/lesson_a.md)** — superlative adjectives, places and buildings, consonant groups.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.
