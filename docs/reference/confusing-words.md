@@ -172,3 +172,7 @@ A *library* lends books; a *bookshop/bookstore* sells them. *Go past* means move
 ## Quantity and packaging
 
 *How many* asks for count; *how much* for an amount or a price depending on context. *A few/a little* presents some quantity; *few/little* emphasizes the limited quantity. *A lot of* is not necessarily *too much/many*. A *carton* is a cardboard-style container; a *can/tin* is usually metal. *Two bottles of juice* counts containers, not exact volume. See [Elementary 9B](../elementary/unit_09/lesson_b.md).
+
+## Comparative and numerical contrasts
+
+*Than* introduces a comparison (*bigger than*); *then* expresses sequence. *Better* depends on the purpose. *Bigger* does not necessarily mean big. *A visit* is one occurrence, not necessarily one distinct visitor. English *one billion* is 1,000,000,000 (one thousand million), not the traditional Spanish *un billón*. *About* marks approximation; *exactly* indicates precision. See [Elementary 9C](../elementary/unit_09/lesson_c.md).

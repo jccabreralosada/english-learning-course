@@ -426,6 +426,8 @@ Use flexible, sustained interaction with fresh details and spontaneous follow-up
 
 **Previous:** [9A — #mydinnerlastnight](lesson_a.md).
 
+**Next:** [9C — Facts and figures](lesson_c.md) — compare options and use high numbers.
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Collocations](../../reference/collocations.md) · [Useful Expressions](../../reference/useful-expressions.md) · [Numbers & Dates](../../reference/numbers-dates.md).
 
 ---

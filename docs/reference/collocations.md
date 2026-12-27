@@ -210,3 +210,7 @@ Have breakfast/lunch/dinner; have a snack; make a sandwich; make tea; cook rice;
 ## Containers and supplies
 
 A carton of milk; a jar of jam; a tin/can of tomatoes; a bag of rice; a packet of biscuits; a slice of bread; a kilo of pasta; check the label; have enough cups; need more supplies. See [Elementary 9B](../elementary/unit_09/lesson_b.md).
+
+## Comparisons and figures
+
+A population of 20,000; a price of ten dollars; recorded visits; annual membership; floor area; five kilometres from the station; about a thousand; work out the difference; round the number; much cheaper than. See [Elementary 9C](../elementary/unit_09/lesson_c.md).

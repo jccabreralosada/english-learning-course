@@ -55,3 +55,32 @@ Source boundary: user-supplied private contents page 3 confirms 9A page 70, coun
 Aim flexibly for at least five minutes of effective interaction, never a pass/fail criterion or forced minimum. Keep questions, roles and quantities evolving; encourage the learner's own questions and longer turns. Respect a request to pause or stop. After meaningful turns, batch two to four high-value corrections (e.g. how much/many, agreement, quantifier of, plural units, natural collocation, evidence-supported linking or sound contrast). Invite reformulation and reuse in a fresh context. Acknowledge correct spontaneous language and distinguish error from optional naturalness. Return to 9A or 8B if a prerequisite is missing. Never claim verified duration, acoustic performance, mastery or grade without evidence; no changes to official scoring or private progress.
 
 Source boundary: supplied private contents page 3 confirms 9B page 72, quantifiers how much/many, a lot of etc., food containers, linking and s/sh contrast. Examples, other quantifiers and activities are independent program extensions.
+
+## elementary.unit_09.lesson_c
+
+### Listening — compare numerical information
+
+- Outcome: identify high numbers, units, reference period, exact/approximate information and relative characteristics from fresh spoken comparisons.
+- Invent a small two-option scenario distinct from the public library table (e.g. two exhibition halls or fictional daily dashboard counts). Give a few connected details with consistent units and periods. Include one approximate number, one unknown characteristic and one correction to a previously stated figure. Ask what was heard and which comparison is justified.
+- Introduce useful number contrasts such as fourteen/forty thousand, fifteen/fifty, hundreds/thousands. Use context and ask for clarification rather than testing isolated sound recognition alone. Where possible keep the transcript initially hidden. Never equate reading with demonstrated listening.
+- Adjust speed and amount of detail: repeat → slower speech → paraphrase → brief Spanish support → fresh example.
+
+### Speaking — choose and compare
+
+- Outcome: compare alternatives using -er/more and irregular adjective forms, accurate than constructions, clear reference and meaningful numerical details.
+- Let the learner ask about two invented options. Give data and one missing fact; ask the learner to compare them for a specific purpose, not make a universal ranking. Offer a different purpose or change a number, then reverse roles and invite a new comparison.
+- Elicit direct comparative questions, a precise or approximate number and a natural clarification request. If useful, compare equal/lower degree and small/large difference, or use a phrase such as went up, went down or work it out. Do not require advanced mathematics, personal information or every target in one exchange.
+- Accept genuine alternative comparatives (e.g. quieter/more quiet, farther/further), regional number reading and valid spontaneous language. Distinguish linguistic error, optional style and contradicted or unknown facts.
+
+### Pronunciation — weak vowel and sentence stress
+
+- Outcome: communicate meaningful contrasts using intelligible unstressed vowels, prominent words and numbers in connected speech.
+- Model natural weak vowel examples in context (e.g. than, the -er ending of bigger, first unstressed syllable of about), noting accent and stress variation. Model both clear slow and conversational speech without insisting on a single vowel realization. Choose two or three needs based on evidence; IPA is optional only if explicitly useful.
+- Compare prominence for new/corrected information: "The EAST hall is nearer" versus "The East hall is NEARER." Contrast spoken numbers in context, e.g. fourteen/forty, and acknowledge that sentence position and surrounding rhythm affect stress. Use a fresh discrimination prompt followed by communicative production, not accent imitation.
+- If actual audio evidence is missing, acknowledge that limitation and model the intended contrast without asserting a diagnosis from ASR or spelling.
+
+### Connected oral consolidation
+
+Aim flexibly for at least five minutes of effective interaction, never a pass/fail criterion or forced minimum. Extend the exchange with spontaneous follow-up questions, changed values, role reversals and longer turns; respect a request to pause or stop. After several meaningful turns, batch two to four high-value corrections (e.g. comparative formation, than, reference, plural multiplier, numerical contrast, evidence-supported stress). Acknowledge correct spontaneous language, distinguish error from optional naturalness and missing information, invite reformulation and reuse in a new comparison. Do not infer mastery, acoustic performance, actual duration or formal score without evidence. Return to 2B, 3C or 9B as needed. No official assessment or private progress changes.
+
+Source boundary: the supplied private contents page 3 confirms 9C page 74, comparative adjectives, high numbers, weak vowel and sentence stress. Additional contrasts, example data and all tasks are original program extensions.

@@ -76,6 +76,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 2. **[9B — White gold](unit_09/lesson_b.md)** — how much/many, quantity expressions, food containers, linking and s/sh.
 
+3. **[9C — Facts and figures](unit_09/lesson_c.md)** — comparative adjectives, high numbers, weak vowels and sentence stress.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

@@ -101,3 +101,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Food and kitchen
 
 *Run out of* = have none left (*We ran out of milk; we ran out of it*). *Heat up* = make hot (*Heat up the soup; heat it up*). See [Elementary 9A](../elementary/unit_09/lesson_a.md).
+
+## Numerical change and calculation
+
+*Go up* = increase; *go down* = decrease: *The number of visits went up yesterday*. *Work out* = calculate or solve in context: *Work out the difference; work it out*. See [Elementary 9C](../elementary/unit_09/lesson_c.md).

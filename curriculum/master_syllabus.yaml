@@ -1276,7 +1276,7 @@ levels:
     - food containers
     - high numbers
     status: source_index_confirmed
-    source_note: "Original supplied Elementary contents page 3 directly checked 2026-12-26. 9A page 70: countable/uncountable nouns, a/an, some/any; food and drink; letters ea. 9B page 72: quantifiers including how much/many and a lot of; food containers; linking and s/sh sound contrast. 9C and Practical English Episode 5 await authoring."
+    source_note: "Original supplied Elementary contents page 3 directly checked 2026-12-26. 9A page 70: countable/uncountable nouns, a/an, some/any; food and drink; letters ea. 9B page 72: quantifiers including how much/many and a lot of; food containers; linking and s/sh sound contrast. 9C page 74: comparative adjectives, high numbers, weak vowel and sentence stress. Practical English Episode 5 awaits authoring."
     lesson_mapping_status: original_index_confirmed
     lessons:
     - id: elementary.unit_09.lesson_a
@@ -1351,6 +1351,43 @@ levels:
       - {skill: pronunciation, outcome: "Recognize and communicate intelligible linking and s/sh distinctions in short contextual phrases.", origin: program_extension}
       writing_outcome: "Write an original fictional stock note with consistent counts and amounts, missing and unknown facts, quantity questions and a polite request."
       review_tags: ["how_much_many","quantity_expressions","food_containers","container_agreement","linking","s_sh_contrast"]
+      content_version: "0.1.0"
+      editorial_status: in_review
+    - id: elementary.unit_09.lesson_c
+      source_lesson: "9C"
+      title: "Facts and figures"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 9C; lesson begins on textbook page 74"
+        verified_against_user_image: true
+      grammar:
+      - {name: "comparative adjectives", origin: source_index_confirmed}
+      - {name: "er/more formation and spelling, irregular and variable forms, than and be questions, relative meaning, equality/lower degree, comparative modifiers and comparable quantity", origin: program_extension}
+      vocabulary:
+      - {name: "high numbers", origin: source_index_confirmed}
+      - {name: "place-value groups, regional readings, decimals, percentages and approximation, comparable numerical facts and change/clarification phrases", origin: program_extension}
+      source_pronunciation:
+      - {name: "weak vowel and sentence stress", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_02.lesson_a","elementary.unit_02.lesson_b","elementary.unit_03.lesson_c","elementary.unit_07.lesson_a","elementary.unit_09.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Form and use comparative adjectives in clear meaningful statements and questions, including common irregular forms and relative degree.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Read, write and communicate high numbers, simple decimals and approximations, and compare consistently defined numerical facts using natural phrases.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a short evidence-consistent comparison and reasoned preference, with a clear priority, numerical information and one missing fact.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify high numbers, units, exact and approximate details and justified comparisons in fresh spoken scenarios.", origin: program_extension}
+      - {skill: speaking, outcome: "Clarify figures and compare fictional options with spontaneous questions and a purpose-based preference.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and use intelligible weak vowels and sentence prominence in natural comparisons and contextual number contrasts.", origin: program_extension}
+      writing_outcome: "Write an original short comparison of two fictional options based on coherent units and figures, with meaningful comparatives, a reasoned preference and clarification of an unknown fact."
+      review_tags: ["comparative_adjectives","comparative_spelling","irregular_comparatives","high_numbers","data_comparisons","weak_vowel","sentence_stress"]
       content_version: "0.1.0"
       editorial_status: in_review
   - number: 10

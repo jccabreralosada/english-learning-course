@@ -442,3 +442,19 @@ See [Elementary 9A](../elementary/unit_09/lesson_a.md) for countability and meal
 | kilogram / kilo | kilogramo/kilo |
 
 Use container/unit + of + contents: *two bottles of water, a loaf of bread*. A container count alone does not establish the amount inside. See [Elementary 9B](../elementary/unit_09/lesson_b.md).
+
+## Facts and figures
+
+| English | Español |
+|---|---|
+| figure / number | cifra / número |
+| population | población |
+| visit / visitor | visita / visitante |
+| distance | distancia |
+| area | área / superficie |
+| square metre / meter | metro cuadrado |
+| membership | afiliación / membresía |
+| estimate | estimación |
+| difference | diferencia |
+
+See [Elementary 9C](../elementary/unit_09/lesson_c.md).

@@ -256,3 +256,14 @@ See [Elementary 9A](../elementary/unit_09/lesson_a.md).
 - *We need two more boxes.*
 
 See [Elementary 9B](../elementary/unit_09/lesson_b.md).
+
+## Compare and clarify figures
+
+- *Which option is cheaper?*
+- *This room is a little bigger than that one.*
+- *Do you mean fourteen or forty thousand?*
+- *Could you say that number again, please?*
+- *Could you work out the difference?*
+- *We don't know which is quieter.*
+
+See [Elementary 9C](../elementary/unit_09/lesson_c.md).

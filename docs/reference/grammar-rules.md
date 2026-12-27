@@ -309,3 +309,7 @@ One apple, two apples (countable); some rice, some milk (uncountable as substanc
 ## Quantity questions and quantifiers
 
 *How many bottles are there?* asks for a count (plural noun); *How much water is there?* asks for an amount (mass noun). *How much does the bottle cost?* asks about price. Use *a lot of* with both noun types; *many* with plural countable nouns and *much* with mass nouns, especially common in questions and negatives. *A few cups / a little water* presents a small positive quantity; *few cups / little water* emphasizes the smallness, not necessarily zero. *Enough* meets a purpose, *too many/too much* exceeds it. In *two bottles of water are available*, bottles controls agreement. See [Elementary 9B](../elementary/unit_09/lesson_b.md).
+
+## Comparative adjectives
+
+Use -er for many short adjectives (*tall → taller; big → bigger; easy → easier*) and more for many longer adjectives (*more expensive*). Good/bad → better/worse; far → farther/further. Some two-syllable adjectives allow both (*quieter/more quiet*). Use than to introduce the comparison: *This room is bigger than that one*. No double comparative (*more bigger*). *Much/a little cheaper* modifies the difference. *As tall as* expresses equal degree; *less expensive* lower degree. Comparatives express relative qualities, not absolute facts. See [Elementary 9C](../elementary/unit_09/lesson_c.md).

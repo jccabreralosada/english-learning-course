@@ -115,3 +115,18 @@ Use no preposition before yesterday, last Friday or two days ago. Ago follows th
 | two one-litre cartons | dos envases de un litro cada uno |
 
 British litre/millilitre and American liter/milliliter mean the same units. Keep a number of packages distinct from their contents: two full 500 mL bottles contain 1 litre; partly empty bottles may contain less. See [Elementary 9B](../elementary/unit_09/lesson_b.md).
+
+## High numbers and figures
+
+| Number | English |
+|---|---|
+| 100 | one hundred |
+| 1,000 | one thousand |
+| 12,500 | twelve thousand five hundred |
+| 100,000 | one hundred thousand |
+| 1,000,000 | one million |
+| 1,000,000,000 | one billion |
+| 2.5 | two point five |
+| 12.5% | twelve point five percent |
+
+Exact numbers: *three thousand visitors*, no -s; vague quantities: *thousands of visitors*. British *two hundred and forty* and American *two hundred forty* are both natural. English numerical notation commonly uses a comma for thousands and a point for decimals; check the convention in a table. About/around marks approximation; over/under marks a bound. See [Elementary 9C](../elementary/unit_09/lesson_c.md).
