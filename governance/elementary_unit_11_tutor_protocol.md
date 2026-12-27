@@ -53,3 +53,30 @@ Source boundary: supplied private contents page 3 confirms 11A page 86, adverbs 
 Aim flexibly for at least five minutes of effective conversation, never a pass/fail threshold or forced minimum. Extend through changed constraints, role reversal, spontaneous follow-ups and revised choices, respecting requests to pause or stop. After meaningful turns, batch two to four high-value corrections (such as missing infinitive to, modal + base, first-verb agreement, verb-ing selection, natural combination, or evidence-supported stress). Acknowledge accurate language, distinguish errors from optional style, invite reformulation and reuse in a fresh context. Return to 3A–B, 5A, 6B or 10B if prerequisites need reinforcement. Never claim actual duration, mastery, acoustic performance or official score without evidence. No official assessment or private progress changes.
 
 Source boundary: supplied private contents page 3 confirms 11B page 88, verb + to-infinitive, verbs that take the infinitive, weak to and sentence stress. The choice scenarios, explanations, extensions and activities are original.
+
+## elementary.unit_11.lesson_c
+
+### Listening — identify the intended object
+
+- Outcome: distinguish a newly introduced item, a previously identified or situationally clear item, and a general idea in a fresh spoken device or file description; identify a location, difficulty and missing detail.
+- Invent a new fictional help desk or classroom task distinct from the film notice. Give two or three devices/files with comparable descriptions and one unclear reference. Introduce an item with a/an, refer to it with the and use a general plural/mass noun without the. Give one changed or unknown detail. Ask what is identified, where the object is, what is unknown and which clarification is needed. Use entirely fictional data and file names.
+- Where possible keep text hidden initially. Adjust speed and detail by repeating, slowing, paraphrasing, offering brief Spanish support then using a fresh example. Never infer listening from reading. Clarify when two items fit the same description.
+
+### Speaking — clarify a fictional digital task
+
+- Outcome: use the, a/an and zero article with appropriate noun phrases, natural phone/internet combinations and specific questions in sustained communication.
+- Role-play a fictional helper and a new volunteer. Create an information gap about two or three devices, files, names or locations. Invite the learner to introduce an object, ask which item is meant, give a general fact, describe a difficulty and request or explain an everyday action. Change a detail (a battery is low, two files have nearly the same name, a time is unknown) and reverse roles so the learner invents the next data and asks spontaneous questions.
+- Elicit general plural/mass versus identifiable reference, shared situation or defining detail, a/an first mention, possessive/demonstrative alternatives, the internet and fixed expressions such as at home, at work and by bus. Retrieve countability, superlatives, degree and to-infinitives where meaningful. Accept legitimate regional usage (mobile/cell phone, in hospital/in the hospital) and genuinely ambiguous article choices when context supports them. Distinguish grammar, unclear reference, factual error and optional style.
+- Practise natural phrases such as charge a phone, send a message, open/save a file, download/upload, turn it off, plug it in, connect to Wi-Fi and look up information. Do not request actual accounts, personal files, real passwords, verification codes, real devices or account access; use fictional examples only. The goal is language, not an operational support session.
+
+### Pronunciation — the in connected speech
+
+- Outcome: recognize common pronunciation variation before consonant and vowel sounds, produce intelligible the + noun phrases and use contrastive prominence to clarify reference.
+- Model *the phone, the screen, the app, the email, the university, the hour* with slow clear and natural connected versions. Contrast the following sound rather than letter; explain that a weak vowel before consonant sounds and a different common vowel before vowel sounds are useful tendencies, not compulsory rules across accents. Use emphasis in *the ONE next to the notebook* to repair an unclear reference.
+- Select two or three targets from actual evidence. Let the learner hear fresh examples before using them in a meaningful question/request. No compulsory IPA, fixed accent imitation or forced linking. If audio is unavailable or transcription ambiguous, disclose the limitation and model rather than diagnose.
+
+### Connected consolidation
+
+Aim flexibly for at least five minutes of effective conversation, never a pass/fail threshold or forced minimum. Extend through spontaneous clarification, changed details, longer turns and role reversal; respect requests to pause or stop. After meaningful turns, batch two to four high-value corrections (reference/article choice, countability, determiner, natural device verb, phrasal verb position or evidence-supported pronunciation). Acknowledge successful communication, distinguish errors from optional alternatives, coach reformulation and reuse in a fresh scenario. Refer to 1C, 2A, 8B, 9A, 10A or 11B for persistent prerequisite gaps. Never claim actual duration, mastery, acoustic performance or official score without evidence. No official assessment or private progress changes.
+
+Source boundary: supplied private contents page 3 confirms 11C page 90, definite article the or no the, phones and the internet, and pronunciation of the. The fictional notice, explanations, examples, extensions and activities are original.

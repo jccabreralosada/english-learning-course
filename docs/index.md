@@ -64,6 +64,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue:** [Elementary 11B — Experiences or things?](elementary/unit_11/lesson_b.md) — discuss wishes, needs, preferences and decisions with common infinitive patterns.
 
+**Continue:** [Elementary 11C — How smart is your phone?](elementary/unit_11/lesson_c.md) — use articles for clear reference and discuss everyday digital tasks.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

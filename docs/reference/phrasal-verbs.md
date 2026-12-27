@@ -125,3 +125,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Choosing and saving
 
 *Save up* = accumulate money for a purpose (*save up for a gift*). *Pick out* = select from available options (*pick out a present; pick it out*). *Look up* = search for information (*look up the price*). See [Elementary 11B](../elementary/unit_11/lesson_b.md).
+
+## Devices and sessions
+
+*Turn on/off* = start/stop a device (*turn it off*); *plug in* = connect to power (*plug it in*); *log in/out* = enter/leave a signed-in session (*log in to a service*). *Sign in/out* are common alternatives. Use fictional examples for language practice, never share actual passwords or codes. See [Elementary 11C](../elementary/unit_11/lesson_c.md).

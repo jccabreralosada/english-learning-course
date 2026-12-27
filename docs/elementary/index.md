@@ -96,6 +96,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 2. **[11B — Experiences or things?](unit_11/lesson_b.md)** — verb + to-infinitive, common verb patterns, weak to and sentence stress.
 
+3. **[11C — How smart is your phone?](unit_11/lesson_c.md)** — the or no article, phones and the internet, pronunciation of the.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

@@ -1563,7 +1563,7 @@ levels:
     - verbs followed by to-infinitive
     - phones and internet
     status: source_index_confirmed
-    source_note: "Original supplied contents page 3 directly verified; 11A page 86 and 11B page 88 authored. 11C and Practical English 6 mapped in source plan, not yet authored."
+    source_note: "Original supplied contents page 3 directly verified; 11A–C pages 86, 88 and 90 authored. Practical English 6 mapped in source plan, not yet authored."
     lessons:
     - id: elementary.unit_11.lesson_a
       source_lesson: "11A"
@@ -1637,6 +1637,43 @@ levels:
       - {skill: pronunciation, outcome: "Recognize weak to and use intelligible sentence stress in connected speech about choices.", origin: program_extension}
       writing_outcome: "Write an original fictional choice with common infinitive patterns, a general preference, a modal, coherent constraints, a polite offer and an unconfirmed detail."
       review_tags: ["verb_to_infinitive","verb_patterns","infinitive_vs_ing","modal_base_form","decisions_and_preferences","weak_to","sentence_stress"]
+      content_version: "0.1.0"
+      editorial_status: in_review
+    - id: elementary.unit_11.lesson_c
+      source_lesson: "11C"
+      title: "How smart is your phone?"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 11C; lesson begins on textbook page 90"
+        verified_against_user_image: true
+      grammar:
+      - {name: "definite article: the or no the", origin: source_index_confirmed}
+      - {name: "identifiable versus general reference, review of a/an and countability, shared situation, defining detail, possessives and demonstratives, fixed expressions and selected name/institutional contrasts", origin: program_extension}
+      vocabulary:
+      - {name: "phones and the internet", origin: source_index_confirmed}
+      - {name: "device parts, file and connection words, natural digital task combinations, turn on/off, plug in, log in/out and polite reference clarification", origin: program_extension}
+      source_pronunciation:
+      - {name: "pronunciation of the", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_01.lesson_c","elementary.unit_02.lesson_a","elementary.unit_03.lesson_c","elementary.unit_08.lesson_b","elementary.unit_09.lesson_a","elementary.unit_10.lesson_a","elementary.unit_11.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Choose the, zero article or a/an according to identifiability, countability and common fixed expressions.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use common device and internet words and natural task phrases to identify and clarify fictional objects and files.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a concise fictional digital help request with clear noun reference, a problem and missing information.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Distinguish newly introduced, general and identifiable references, locations and missing details in fresh fictional digital tasks.", origin: program_extension}
+      - {skill: speaking, outcome: "Clarify which fictional device or file is intended through natural questions, requests and sustained role-changing interaction.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize common pronunciation variation of the and produce intelligible noun phrases and meaningful prominence.", origin: program_extension}
+      writing_outcome: "Write an original fictional help message using article contrasts, a possessive, a fixed expression, an identified problem, polite request and a missing fact without personal or account details."
+      review_tags: ["definite_article","zero_article","reference_and_countability","phones_and_internet","technology_collocations","the_pronunciation"]
       content_version: "0.1.0"
       editorial_status: in_review
   - number: 12

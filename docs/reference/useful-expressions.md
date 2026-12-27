@@ -300,3 +300,7 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Discuss decisions and wishes
 
 *What do you want to do?* · *I'd like to join.* · *We need to check the price.* · *Could we compare the options?* · *I can't make up my mind yet.* · *I can help.* See [Elementary 11B](../elementary/unit_11/lesson_b.md).
+
+## Clarify digital reference
+
+*Which file do you mean?* · *Do you mean the blue folder?* · *The battery is low.* · *Could you send me the link?* · *Can you show me how to open the file?* See [Elementary 11C](../elementary/unit_11/lesson_c.md).

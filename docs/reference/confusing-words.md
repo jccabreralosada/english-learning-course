@@ -200,3 +200,7 @@ Good describes quality (*a good singer*); well usually describes manner (*sing w
 ## Hope, expect, want and decide
 
 Hope to expresses a desired result; expect to expresses a likely result; want to expresses a wish; decide to reports a choice (not proof it happened). *Agree to help* = accept an action; *agree with someone* = share their opinion. *Don't need to* = not necessary, not forbidden. See [Elementary 11B](../elementary/unit_11/lesson_b.md).
+
+## Download, upload, email and an email
+
+Download receives a file onto your device; upload sends it to another system. Email can mean the communication method, an email one message, and the email an identified message. Click is common with a mouse; tap with a touch screen. Information and news normally take singular agreement in ordinary use (*the information is clear; the news is good*). See [Elementary 11C](../elementary/unit_11/lesson_c.md).

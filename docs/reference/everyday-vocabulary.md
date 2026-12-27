@@ -548,3 +548,19 @@ See [Elementary 11A](../elementary/unit_11/lesson_a.md).
 | make up your mind | decidirte |
 
 See [Elementary 11B](../elementary/unit_11/lesson_b.md).
+
+## Phones and the internet
+
+| English | Español |
+|---|---|
+| phone / mobile phone / cell phone | teléfono / celular |
+| screen | pantalla |
+| keyboard | teclado |
+| charger / cable | cargador / cable |
+| battery | batería |
+| headphones | audífonos / auriculares |
+| app / browser | aplicación / navegador |
+| file / folder | archivo / carpeta |
+| link | enlace |
+
+See [Elementary 11C](../elementary/unit_11/lesson_c.md).

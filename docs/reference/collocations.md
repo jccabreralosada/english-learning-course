@@ -238,3 +238,7 @@ Speak clearly/slowly/softly; listen carefully; answer politely; work hard; sleep
 ## Choices and activities
 
 Buy a gift; book a workshop; take a class; learn to draw; spend time together; spend money on materials; pay for a place; make a decision; offer to help; promise to call. See [Elementary 11B](../elementary/unit_11/lesson_b.md).
+
+## Everyday digital tasks
+
+Charge a phone; make/answer a call; send a message/text/email; take a photo; open/save a file; click a link; tap an icon; connect to Wi-Fi; search for information; browse the web; upload/download a file. See [Elementary 11C](../elementary/unit_11/lesson_c.md).
