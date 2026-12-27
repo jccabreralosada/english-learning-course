@@ -343,3 +343,7 @@ Common verbs such as want, need, hope, plan, decide, learn, try, offer and agree
 ## The definite article and zero article
 
 Use the when the listener can identify the referent, from earlier mention, shared situation or defining details (*a file → the file; the phone on the desk*). Use no article for many general plural/mass nouns (*Phones are useful; information is useful*), most personal/city/country names and fixed expressions (*at home, at work, go to school, have lunch, by train*). Contrast *the phones on the shelf* and *the information in the notice*. Use a/an for an unspecified singular countable noun (*a useful app, an email*); no extra article before a possessive or demonstrative (*my phone, this file*). Learn *the internet* and *online* as common expressions. See [Elementary 11C](../elementary/unit_11/lesson_c.md).
+
+## Transport questions and prepositions
+
+Use present simple for scheduled services (*What time does it leave? It leaves at nine*). Use base after does; ask *How long does it take?* for duration. Contrast *by bus* (means), *on the bus* (location), *in a taxi*, *arrive at the airport*, *arrive in a city*, *get to the airport* and *get home*. *Could I have a ticket, please?* is a polite request. See [Practical English 6](../elementary/unit_11/practical_english.md).

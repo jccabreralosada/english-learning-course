@@ -204,3 +204,7 @@ Hope to expresses a desired result; expect to expresses a likely result; want to
 ## Download, upload, email and an email
 
 Download receives a file onto your device; upload sends it to another system. Email can mean the communication method, an email one message, and the email an identified message. Click is common with a mouse; tap with a touch screen. Information and news normally take singular agreement in ordinary use (*the information is clear; the news is good*). See [Elementary 11C](../elementary/unit_11/lesson_c.md).
+
+## Fare, ticket and transport times
+
+A fare is the price; a ticket permits travel. Single/one-way covers one direction, return/round-trip covers both. Departure = when a service leaves, arrival = when it reaches a place; duration = how long the journey takes. *Before ten* excludes ten; *at ten* means ten exactly. See [Practical English 6](../elementary/unit_11/practical_english.md).

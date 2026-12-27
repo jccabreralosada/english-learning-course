@@ -564,3 +564,7 @@ See [Elementary 11B](../elementary/unit_11/lesson_b.md).
 | link | enlace |
 
 See [Elementary 11C](../elementary/unit_11/lesson_c.md).
+
+## Public transport
+
+*Platform* = andén; *bus stop* = parada; *fare* = tarifa; *ticket* = billete; *timetable/schedule* = horario; *departure* = salida; *arrival* = llegada; *connection* = conexión; *delay* = retraso; *direct service* = servicio sin transbordo. See [Practical English 6](../elementary/unit_11/practical_english.md).

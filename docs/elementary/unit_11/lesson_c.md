@@ -428,6 +428,8 @@ Continue with new details and questions. Ask for slower speech, repetition, para
 
 **Previous:** [11B — Experiences or things?](lesson_b.md).
 
+**Next:** [Practical English 6 — Getting to the airport](practical_english.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Collocations](../../reference/collocations.md) · [Phrasal Verbs](../../reference/phrasal-verbs.md) · [Useful Expressions](../../reference/useful-expressions.md) · [Confusing Words](../../reference/confusing-words.md).
 
 ---

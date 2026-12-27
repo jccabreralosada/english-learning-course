@@ -129,3 +129,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Devices and sessions
 
 *Turn on/off* = start/stop a device (*turn it off*); *plug in* = connect to power (*plug it in*); *log in/out* = enter/leave a signed-in session (*log in to a service*). *Sign in/out* are common alternatives. Use fictional examples for language practice, never share actual passwords or codes. See [Elementary 11C](../elementary/unit_11/lesson_c.md).
+
+## Board and leave transport
+
+*Get on/off* a bus, train or plane; *get in/out of* a car or taxi. Example: *Get off at Oak Park and change buses.* See [Practical English 6](../elementary/unit_11/practical_english.md).

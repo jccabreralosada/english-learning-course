@@ -304,3 +304,7 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Clarify digital reference
 
 *Which file do you mean?* · *Do you mean the blue folder?* · *The battery is low.* · *Could you send me the link?* · *Can you show me how to open the file?* See [Elementary 11C](../elementary/unit_11/lesson_c.md).
+
+## Ask about transport and tickets
+
+*How do I get to the airport?* · *What time does it leave?* · *How long does it take?* · *Do I need to change?* · *Two single tickets, please.* · *Did you say fifteen or fifty?* See [Practical English 6](../elementary/unit_11/practical_english.md).

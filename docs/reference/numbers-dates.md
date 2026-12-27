@@ -138,3 +138,7 @@ $5.50: *five dollars fifty* or *five dollars and fifty cents*; $7.00: *seven dol
 ## Future time phrases
 
 *Tomorrow morning*, *tonight*, *next weekend* (no preposition); *on Sunday morning*; *at nine*; *in the afternoon*. *Around ten* = approximately ten o'clock. *In two days* = two days from now; *for two days* = duration. See [Elementary 10B](../elementary/unit_10/lesson_b.md).
+
+## Transport times and duration
+
+09:20 = *nine twenty*; 09:45 = *nine forty-five* or *quarter to ten* in a morning context. 09:20 → 09:45 = twenty-five minutes. Confirm easily confused times: *Did you say nine fifteen or nine fifty?* A fare of $8 for one person is $16 for two at the same price. See [Practical English 6](../elementary/unit_11/practical_english.md).

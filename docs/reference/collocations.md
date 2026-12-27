@@ -242,3 +242,7 @@ Buy a gift; book a workshop; take a class; learn to draw; spend time together; s
 ## Everyday digital tasks
 
 Charge a phone; make/answer a call; send a message/text/email; take a photo; open/save a file; click a link; tap an icon; connect to Wi-Fi; search for information; browse the web; upload/download a file. See [Elementary 11C](../elementary/unit_11/lesson_c.md).
+
+## Travel by public transport
+
+*Take a bus/train*, *catch/miss a train*, *buy a ticket*, *change buses*, *wait for the bus*, *check the timetable*, *leave on time*, *get to the airport*. Catch emphasizes boarding in time. See [Practical English 6](../elementary/unit_11/practical_english.md).

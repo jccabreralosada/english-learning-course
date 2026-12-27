@@ -66,6 +66,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue:** [Elementary 11C — How smart is your phone?](elementary/unit_11/lesson_c.md) — use articles for clear reference and discuss everyday digital tasks.
 
+**Practical English 6:** [Getting to the airport](elementary/unit_11/practical_english.md) — understand a transport timetable, request tickets and confirm changes.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

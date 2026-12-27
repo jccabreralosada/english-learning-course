@@ -1563,7 +1563,30 @@ levels:
     - verbs followed by to-infinitive
     - phones and internet
     status: source_index_confirmed
-    source_note: "Original supplied contents page 3 directly verified; 11A–C pages 86, 88 and 90 authored. Practical English 6 mapped in source plan, not yet authored."
+    source_note: "Original supplied contents page 3 directly verified; 11A–C pages 86, 88 and 90. Practical English Episode 6 page 92: getting to the airport and public transport; no pronunciation topic stated in the index."
+    lesson_mapping_status: original_index_confirmed
+    source_followup:
+      type: practical_english
+      episode: 6
+      page: 92
+      topic: "getting to the airport"
+      vocabulary: "public transport"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Practical English Episode 6 after Unit 11, textbook page 92; getting to the airport and public transport"
+        verified_against_user_image: true
+      source_pronunciation: []
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_11.practical_english
+      prerequisites: ["elementary.unit_03.lesson_c","elementary.unit_04.lesson_b","elementary.unit_05.lesson_a","elementary.unit_07.lesson_c","elementary.unit_08.lesson_c","elementary.unit_09.lesson_c","elementary.unit_10.lesson_b","elementary.unit_11.lesson_b","elementary.unit_11.lesson_c"]
+      path: docs/elementary/unit_11/practical_english.md
+      tutor_protocol: governance/elementary_unit_11_practical_english_protocol.md
+      editorial_status: in_review
+      content_version: "0.1.0"
     lessons:
     - id: elementary.unit_11.lesson_a
       source_lesson: "11A"

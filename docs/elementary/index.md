@@ -98,6 +98,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 3. **[11C — How smart is your phone?](unit_11/lesson_c.md)** — the or no article, phones and the internet, pronunciation of the.
 
+**[Practical English 6 — Getting to the airport](unit_11/practical_english.md)** — public transport, ticket requests, timetable questions and route clarification.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.
