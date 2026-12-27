@@ -375,6 +375,8 @@ Return to the chosen topic in a fresh context the next time you study. The goal 
 
 **Previous:** [6C — Making music](lesson_c.md).
 
+**Next:** [7A — Selfies](../unit_07/lesson_a.md) — describe past states and locations with was/were.
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Numbers & Dates](../../reference/numbers-dates.md) · [Useful Expressions](../../reference/useful-expressions.md).
 
 ---

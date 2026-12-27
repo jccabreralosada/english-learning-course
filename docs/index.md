@@ -28,6 +28,30 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue with Unit 6:** [Elementary 6A — A North African story](elementary/unit_06/lesson_a.md) — use object pronouns to connect people, things and events in a short story. [6B — The third Friday in June](elementary/unit_06/lesson_b.md) helps you express interests and arrange an event with clear dates. [6C — Making music](elementary/unit_06/lesson_c.md) reviews be, do and can, music phrases and simple opinions. Consolidate Units 5–6 with [Revise and Check 5–6](elementary/unit_06/revise_and_check.md).
 
+**Continue with Unit 7:** [Elementary 7A — Selfies](elementary/unit_07/lesson_a.md) — compare past and present situations with was/were, and learn word families for people and activities.
+
+**Continue:** [Elementary 7B — Wrong name, wrong place](elementary/unit_07/lesson_b.md) — describe finished actions, use did/didn’t, and place events in past time.
+
+**Continue:** [Elementary 7C — Happy New Year?](elementary/unit_07/lesson_c.md) — tell past stories with irregular verbs and natural go, have and get phrases.
+
+**Practical English 4:** [Asking the way](elementary/unit_07/practical_english.md) — ask for directions, explain routes and clarify a turn.
+
+**Continue with Unit 8:** [Elementary 8A — A murder mystery](elementary/unit_08/lesson_a.md) — combine regular and irregular past verbs and solve a fictional lost-object mystery.
+
+**Continue:** [Elementary 8B — A house with a history](elementary/unit_08/lesson_b.md) — describe rooms and furniture, and ask what is available with there is/are and some/any.
+
+**Continue:** [Elementary 8C — Room 333](elementary/unit_08/lesson_c.md) — compare what was there and what is there now, and describe movement and locations.
+
+**Consolidate Units 7–8:** [Revise and Check 7–8](elementary/unit_08/revise_and_check.md) — combine past events, room inventories, directions and clarification.
+
+**Continue with Unit 9:** [Elementary 9A — #mydinnerlastnight](elementary/unit_09/lesson_a.md) — use countable and uncountable nouns, a/an, some/any and food vocabulary.
+
+**Continue:** [Elementary 9B — White gold](elementary/unit_09/lesson_b.md) — ask about quantities, containers, and what is available.
+
+**Continue:** [Elementary 9C — Facts and figures](elementary/unit_09/lesson_c.md) — compare options and communicate high numbers accurately.
+
+**Practical English 5:** [Ordering a meal](elementary/unit_09/practical_english.md) — understand a menu, order politely, clarify changes and ask for the bill.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

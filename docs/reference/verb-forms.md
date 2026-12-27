@@ -8,8 +8,47 @@ Searchable mini-dictionary of verbs. The columns will support **base form**, **P
 | do | did | done | hacer |
 | go | went | gone | ir |
 | have | had | had | tener / haber |
+| get | got | got / gotten | recibir / llegar / volverse |
+| come | came | come | venir |
+| see | saw | seen | ver |
+| eat | ate | eaten | comer |
+| drink | drank | drunk | beber |
+| take | took | taken | tomar / llevar |
+| make | made | made | hacer / preparar |
+| buy | bought | bought | comprar |
+| meet | met | met | conocer / reunirse |
+| find | found | found | encontrar |
+| think | thought | thought | pensar |
+| say | said | said | decir |
+| put | put | put | poner |
+| read | read | read | leer |
+| leave | left | left | salir / dejar |
+| give | gave | given | dar |
+| know | knew | known | saber / conocer |
+| bring | brought | brought | traer |
+| catch | caught | caught | atrapar / alcanzar |
+| hear | heard | heard | oír |
+| tell | told | told | decir / contar |
+| forget | forgot | forgotten | olvidar |
+| lose | lost | lost | perder |
+| keep | kept | kept | guardar / conservar |
+| feel | felt | felt | sentir |
+| speak | spoke | spoken | hablar |
+| write | wrote | written | escribir |
+| send | sent | sent | enviar |
 | work | worked | worked | trabajar |
+| check | checked | checked | revisar |
+| arrive | arrived | arrived | llegar |
+| study | studied | studied | estudiar |
+| stop | stopped | stopped | detener(se) |
+| play | played | played | jugar / tocar |
 
 **Key:** *Base form* = dictionary form; *Past Simple* = past-tense form; *past participle* = form used in several later constructions. Past forms are **quick-reference entries**, not topics taught in Elementary Unit 1.
 
-For present *be* and beginner explanations, see [Grammar Rules](grammar-rules.md) or [1A](../elementary/unit_01/lesson_a.md).
+For present *be* and beginner explanations, see [Grammar Rules](grammar-rules.md) or [1A](../elementary/unit_01/lesson_a.md). For past *be*, see [7A](../elementary/unit_07/lesson_a.md): I/he/she/it was, you/we/they were.
+
+For regular past action verbs, see [7B](../elementary/unit_07/lesson_b.md). In ordinary negatives and questions, use did/didn’t + base verb.
+
+For irregular past verbs, see [7C](../elementary/unit_07/lesson_c.md). The past is went, had, got; after did/didn’t use go, have, get. Read has different present and past sounds despite identical spelling. Gotten is a common American English past participle in several senses of get; participle usage is a later topic.
+
+For mixed regular and irregular past forms in a connected account, see [8A](../elementary/unit_08/lesson_a.md). Learn phrases: bring/brought a book, hear/heard a noise, write/wrote a note, send/sent an email. Recognize present/past read in speech, not just spelling.

@@ -258,3 +258,62 @@ Like + -ing names the activity, not an action happening now. Like + to is also g
 | ability | Can she sing? |
 
 Use be directly for its questions and negatives, do/does + base verb for ordinary simple questions and negatives, and be + -ing for continuous. Can takes a base verb. Match the short answer to the question: *Yes, I am / Yes, I do / Yes, I can*. See [Elementary 6C](../elementary/unit_06/lesson_c.md).
+
+## Past simple of be
+
+| Subject | Positive | Negative | Question |
+|---|---|---|---|
+| I/he/she/it | was | wasn't | Was she ready? |
+| you/we/they | were | weren't | Were they ready? |
+
+Use was/were for a state, identity or location at a past time: *I was at home yesterday*. Invert past be and the subject in direct questions; do not add did. *Who was there?* asks about the unknown subject. Past facts do not automatically imply a different present situation. See [Elementary 7A](../elementary/unit_07/lesson_a.md).
+
+## Past simple — regular action verbs
+
+| Need | Pattern |
+|---|---|
+| affirmative | She checked. / They checked. |
+| negative | She didn't check. |
+| question | Did she check? |
+| open question | Where did she wait? |
+| subject question | Who called? |
+
+Add -ed (work → worked), -d after e, change consonant + y to ied (study → studied), or double a suitable stressed final consonant (stop → stopped); vowel + y stays (play → played). Use the base after did/didn't. Past be does not use did: *Was she there?* See [Elementary 7B](../elementary/unit_07/lesson_b.md).
+
+## Irregular past actions
+
+Use one irregular past affirmative form for all subjects: *I went, she went, they went*. Learn base/past pairs (go/went, have/had, get/got). Questions and negatives still use did/didn't + base: *Did she go? She didn't go.* A positive subject question usually uses no did: *Who went?* Contrast past be: *Was she there?* See [Elementary 7C](../elementary/unit_07/lesson_c.md).
+
+## Directions and route questions
+
+*Where is the library?* (location), *How do I get to the library?* (route), *Can you help me?* (request). Use a base verb for imperatives: *Turn left. Go straight.* Use don't + base for a negative: *Don't cross here.* Turn left **at** the corner; the café is **on** your right. See [Practical English 4](../elementary/unit_07/practical_english.md).
+
+## Mixed past accounts and questions
+
+*The room was quiet. She opened the door and saw a box.* Mix past be, regular and irregular action forms. Use did/didn't + base for both kinds of action verb: *Did she open it? She didn't see it.* Compare *Who found it?* (subject) and *Who did she call?* (object). Use *I didn't see anything* or *I saw nothing* in ordinary standard English. See [Elementary 8A](../elementary/unit_08/lesson_a.md).
+
+## There is / there are and some / any
+
+*There is a lamp* introduces one item; *there are two lamps* introduces several. Questions invert be and there: *Is there a lamp? Are there any lamps?* Negatives: *There isn't a lamp; there aren't any lamps*. Use some for an unspecified nonzero quantity and any in many neutral questions/negatives. Some is natural in offers/requests. *There aren't any chairs* means zero; *there aren't two chairs* denies the stated count. Compare *There is a desk* (existence), *The desk is in the study* (known location) and *The house has a desk* (feature). See [Elementary 8B](../elementary/unit_08/lesson_b.md).
+
+## There was / there were
+
+*There was a lamp* introduces one item in the past; *there were two chairs* introduces several. Questions: *Was there a lamp? Were there any chairs?* Negatives: *There wasn't a lamp. There weren't any chairs.* Compare past existence (*There was a lamp*), known location (*The lamp was on the desk*) and action (*We moved the lamp*). Past existence alone does not establish current absence. See [Elementary 8C](../elementary/unit_08/lesson_c.md).
+
+For mixed retrieval in context, see [Revise and Check 7–8](../elementary/unit_08/revise_and_check.md).
+
+## Countable and uncountable nouns
+
+One apple, two apples (countable); some rice, some milk (uncountable as substances). A/an marks one singular countable item not presented as already identified to the listener and depends on the following sound: *an egg, a useful recipe*. The same noun may change meaning: *some coffee* (drink), *two coffees* (servings). Use singular agreement with uncountable subjects (*The milk is cold; there is some milk*). Use some for an unspecified positive amount/number; any in many neutral questions/negatives. Offers and requests often use some: *Would you like some tea? Can I have some water?* Bare nouns are normal in general preferences: *I like apples; I like coffee*. See [Elementary 9A](../elementary/unit_09/lesson_a.md).
+
+## Quantity questions and quantifiers
+
+*How many bottles are there?* asks for a count (plural noun); *How much water is there?* asks for an amount (mass noun). *How much does the bottle cost?* asks about price. Use *a lot of* with both noun types; *many* with plural countable nouns and *much* with mass nouns, especially common in questions and negatives. *A few cups / a little water* presents a small positive quantity; *few cups / little water* emphasizes the smallness, not necessarily zero. *Enough* meets a purpose, *too many/too much* exceeds it. In *two bottles of water are available*, bottles controls agreement. See [Elementary 9B](../elementary/unit_09/lesson_b.md).
+
+## Comparative adjectives
+
+Use -er for many short adjectives (*tall → taller; big → bigger; easy → easier*) and more for many longer adjectives (*more expensive*). Good/bad → better/worse; far → farther/further. Some two-syllable adjectives allow both (*quieter/more quiet*). Use than to introduce the comparison: *This room is bigger than that one*. No double comparative (*more bigger*). *Much/a little cheaper* modifies the difference. *As tall as* expresses equal degree; *less expensive* lower degree. Comparatives express relative qualities, not absolute facts. See [Elementary 9C](../elementary/unit_09/lesson_c.md).
+
+## Polite restaurant requests
+
+*I'd like the soup, please* is a choice now; *I like soup* expresses a general preference. *Can/Could I have some water?* uses modal + base verb; *Would you like some tea?* offers a drink. *I'll have the sandwich* is a common choice chunk. *Does it come with salad?* uses does + base verb, and *How much does it cost?* asks price. See [Practical English 5](../elementary/unit_09/practical_english.md).

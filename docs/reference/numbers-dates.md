@@ -87,3 +87,50 @@ Day–month and month–day conventions differ. Write the month as a word to avo
 
 
 Time phrases: **at 7:15**, **on Monday morning**, **in the evening**, **from nine to five**, **at night**, **every Monday** (no preposition). See [Elementary 4B](../elementary/unit_04/lesson_b.md).
+
+## Past-time expressions
+
+| Expression | Meaning |
+|---|---|
+| yesterday morning | ayer por la mañana |
+| last Friday | el viernes pasado |
+| two days ago | hace dos días |
+| in 2024 | en 2024 |
+| for twenty minutes | durante veinte minutos |
+
+Use no preposition before yesterday, last Friday or two days ago. Ago follows the duration and counts backwards from now; for describes an interval. See [Elementary 7B](../elementary/unit_07/lesson_b.md).
+
+## Approximate walking time and distance
+
+*It's about five minutes on foot.* / *It's about two hundred metres.* About means approximate; time and distance are not interchangeable without knowing speed. American spelling: meters. See [Practical English 4](../elementary/unit_07/practical_english.md).
+
+## Measured amounts and container counts
+
+| English expression | Meaning |
+|---|---|
+| 500 mL (five hundred millilitres) | 500 mililitros |
+| 1 L (one litre) | un litro |
+| 500 g (five hundred grams) | 500 gramos |
+| 1 kg (one kilogram / one kilo) | un kilogramo |
+| two one-litre cartons | dos envases de un litro cada uno |
+
+British litre/millilitre and American liter/milliliter mean the same units. Keep a number of packages distinct from their contents: two full 500 mL bottles contain 1 litre; partly empty bottles may contain less. See [Elementary 9B](../elementary/unit_09/lesson_b.md).
+
+## High numbers and figures
+
+| Number | English |
+|---|---|
+| 100 | one hundred |
+| 1,000 | one thousand |
+| 12,500 | twelve thousand five hundred |
+| 100,000 | one hundred thousand |
+| 1,000,000 | one million |
+| 1,000,000,000 | one billion |
+| 2.5 | two point five |
+| 12.5% | twelve point five percent |
+
+Exact numbers: *three thousand visitors*, no -s; vague quantities: *thousands of visitors*. British *two hundred and forty* and American *two hundred forty* are both natural. English numerical notation commonly uses a comma for thousands and a point for decimals; check the convention in a table. About/around marks approximation; over/under marks a bound. See [Elementary 9C](../elementary/unit_09/lesson_c.md).
+
+## Restaurant prices
+
+$5.50: *five dollars fifty* or *five dollars and fifty cents*; $7.00: *seven dollars*. *Five fifty* is natural when the currency is clear. Check whether a side or another item is included in the stated price. See [Practical English 5](../elementary/unit_09/practical_english.md).

@@ -988,7 +988,141 @@ levels:
     - past time expressions
     - go, have, get
     status: source_index_confirmed
-    source_note: ''
+    source_note: "Original supplied Elementary contents page 3 directly reopened on 2026-12-24; 7A page 54, past simple be (was/were), word formation and sentence stress; 7B page 56, past simple regular verbs, past-time expressions and -ed endings confirmed. 7C page 58 directly checked on 2026-12-26: past simple irregular verbs, go/have/get and sentence stress. Practical English Episode 4 page 60: asking the way and directions; no pronunciation topic specified in index."
+    lesson_mapping_status: original_index_confirmed
+    source_followup:
+      type: practical_english
+      episode: 4
+      page: 60
+      topic: "asking the way"
+      vocabulary: "directions"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Practical English Episode 4 after Unit 7, textbook page 60; asking the way and directions vocabulary"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_07.practical_english
+      prerequisites: ["elementary.unit_02.lesson_c", "elementary.unit_03.lesson_c", "elementary.unit_04.lesson_b", "elementary.unit_05.lesson_a", "elementary.unit_07.lesson_b", "elementary.unit_07.lesson_c"]
+      path: docs/elementary/unit_07/practical_english.md
+      tutor_protocol: governance/elementary_unit_07_practical_english_protocol.md
+      editorial_status: published
+      content_version: "0.1.0"
+    lessons:
+    - id: elementary.unit_07.lesson_a
+      source_lesson: "7A"
+      title: "Selfies"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 7A; lesson begins on textbook page 54"
+        verified_against_user_image: true
+      grammar:
+      - {name: "past simple of be: was/were", origin: source_index_confirmed}
+      - {name: "past versus present states, time anchors, subject agreement, negative and question forms, short answers and distinction from ordinary action verbs", origin: program_extension}
+      vocabulary:
+      - {name: "word formation", origin: source_index_confirmed}
+      - {name: "activity/person word families, jobs and roles, photo descriptions and natural collocations", origin: program_extension}
+      source_pronunciation:
+      - {name: "sentence stress", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_01.lesson_a","elementary.unit_01.lesson_b","elementary.unit_03.lesson_b","elementary.unit_03.lesson_c","elementary.unit_04.lesson_b","elementary.unit_06.lesson_c"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Use was/were in past states, negatives, yes/no and open questions and short answers; contrast past and present meaning.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Recognize established verb/person word families and use natural photo and role collocations.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a connected fictional caption or message comparing a past situation and the present, with natural questions.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify past-time descriptions, roles, locations and conditions in fresh spoken scenarios; distinguish them from current information.", origin: program_extension}
+      - {skill: speaking, outcome: "Describe fictional past and current snapshots, ask follow-up questions, clarify information and give appropriate short answers.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Understand and produce intelligible sentence prominence indicating new or corrected information in past-be exchanges.", origin: program_extension}
+      writing_outcome: "Write a fictional photo-album entry or message with past time reference, affirmative and negative past be, current contrast and meaningful questions."
+      review_tags: ["past_simple_be","past_time_reference","was_were_questions","word_formation","sentence_stress"]
+      content_version: "0.1.0"
+      editorial_status: published
+    - id: elementary.unit_07.lesson_b
+      source_lesson: "7B"
+      title: "Wrong name, wrong place"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 7B; lesson begins on textbook page 56"
+        verified_against_user_image: true
+      grammar:
+      - {name: "past simple: regular verbs", origin: source_index_confirmed}
+      - {name: "regular past spelling, did/didn't with base verb, short answers and wh-questions; contrast with past be and present simple", origin: program_extension}
+      vocabulary:
+      - {name: "past-time expressions", origin: source_index_confirmed}
+      - {name: "event sequencing, plans, message mix-ups, travel and repair collocations", origin: program_extension}
+      source_pronunciation:
+      - {name: "regular past -ed endings", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_03.lesson_a","elementary.unit_03.lesson_b","elementary.unit_03.lesson_c","elementary.unit_04.lesson_b","elementary.unit_05.lesson_b","elementary.unit_07.lesson_a"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Describe completed regular past actions; use appropriate spelling, did/didn't plus base verb and direct questions, distinguishing past be.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use past-time expressions, duration and sequencing, and natural everyday repair and travel phrases.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a coherent fictional account of a mix-up with a past time, finished actions, negative, past state and question.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify completed actions, past times, event order and a mistaken detail in unfamiliar spoken scenarios.", origin: program_extension}
+      - {skill: speaking, outcome: "Retell a changing fictional past event, ask and answer did-questions, clarify and repair misunderstandings.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Distinguish and produce intelligible regular -ed endings in connected speech, including the extra-syllable pattern.", origin: program_extension}
+      writing_outcome: "Write a connected original fictional account of a past mix-up using regular past actions, negative or interrogative forms and clear time expressions."
+      review_tags: ["past_simple_regular","past_ed_spelling","did_questions_negatives","past_time_expressions","ed_endings"]
+      content_version: "0.1.0"
+      editorial_status: published
+    - id: elementary.unit_07.lesson_c
+      source_lesson: "7C"
+      title: "Happy New Year?"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 7C; lesson begins on textbook page 58"
+        verified_against_user_image: true
+      grammar:
+      - {name: "past simple: irregular verbs", origin: source_index_confirmed}
+      - {name: "frequent base/past pairs, did/didn't plus base, subject questions and past be contrast", origin: program_extension}
+      vocabulary:
+      - {name: "go, have, get", origin: source_index_confirmed}
+      - {name: "movement, arrival, experience, change and event collocations; had to and couldn't chunks", origin: program_extension}
+      source_pronunciation:
+      - {name: "sentence stress", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_03.lesson_c","elementary.unit_04.lesson_b","elementary.unit_07.lesson_a","elementary.unit_07.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Describe past events with frequent irregular verbs, using did/didn't plus base and distinguishing past be.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use natural go, have and get expressions and distinguish movement, arrival, experience and change.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a connected fictional account of a changed plan, with time, regular and irregular actions, negative and result.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify past actions, time, sequence and changed plans in an unfamiliar spoken account.", origin: program_extension}
+      - {skill: speaking, outcome: "Tell and clarify a past story, ask follow-up questions and use go/have/get in natural combinations.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible sentence prominence for new or corrected information in connected past-tense speech.", origin: program_extension}
+      writing_outcome: "Write a coherent fictional account of a changed plan with regular and irregular actions, past state, negative and natural go/have/get phrases."
+      review_tags: ["past_simple_irregular","did_questions_negatives","go_have_get","past_time_expressions","sentence_stress"]
+      content_version: "0.1.0"
+      editorial_status: published
   - number: 8
     grammar:
     - past simple regular and irregular verbs
@@ -999,7 +1133,139 @@ levels:
     - house
     - prepositions of place and movement
     status: source_index_confirmed
-    source_note: ''
+    source_note: "Original supplied Elementary contents page 3 directly checked 2026-12-26; 8A page 62, past simple regular and irregular verbs, irregular verbs and pronunciation of past simple verbs. 8B page 64: there is/are, some/any with plural nouns, house and two vowel categories. 8C page 66: there was/there were, prepositions of place and movement, silent letters. Revise and Check 7–8 page 68: position and label confirmed; independent practice scope."
+    lesson_mapping_status: original_index_confirmed
+    source_followup:
+      type: revise_and_check
+      page: 68
+      coverage: "Units 7–8"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Revise and Check 7–8, textbook page 68; position and label only"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_08.revise_and_check
+      prerequisites: ["elementary.unit_07.lesson_a","elementary.unit_07.lesson_b","elementary.unit_07.lesson_c","elementary.unit_08.lesson_a","elementary.unit_08.lesson_b","elementary.unit_08.lesson_c"]
+      path: docs/elementary/unit_08/revise_and_check.md
+      tutor_protocol: governance/elementary_unit_08_revise_and_check_protocol.md
+      editorial_status: published
+      content_version: "0.1.0"
+    lessons:
+    - id: elementary.unit_08.lesson_a
+      source_lesson: "8A"
+      title: "A murder mystery"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 8A; lesson begins on textbook page 62"
+        verified_against_user_image: true
+      grammar:
+      - {name: "past simple: regular and irregular verbs", origin: source_index_confirmed}
+      - {name: "mixed affirmative, negative and question forms, past be, subject/object questions, connected past narrative and ordinary standard negative patterns", origin: program_extension}
+      vocabulary:
+      - {name: "irregular verbs", origin: source_index_confirmed}
+      - {name: "noticing, communicating, remembering, finding and reporting; evidence and uncertainty phrases", origin: program_extension}
+      source_pronunciation:
+      - {name: "past simple verbs", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_03.lesson_c","elementary.unit_04.lesson_b","elementary.unit_07.lesson_a","elementary.unit_07.lesson_b","elementary.unit_07.lesson_c"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Combine regular and irregular past actions with past be, use did/didn't plus base and ask subject and object questions accurately.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use frequent irregular forms with natural verb phrases, distinguish noticing from looking and knowledge from belief.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a coherent fictional lost-object inquiry using past time, evidence, actions and result or uncertainty.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify past actions, time, locations and an uncertain detail in fresh spoken accounts.", origin: program_extension}
+      - {skill: speaking, outcome: "Ask and answer past questions, clarify and retell a fictional inquiry while distinguishing observations from beliefs.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible frequent irregular past forms and regular -ed patterns in connected speech.", origin: program_extension}
+      writing_outcome: "Write a coherent fictional inquiry combining regular and irregular past actions, past state, negative, question, time sequence and clear evidence or uncertainty."
+      review_tags: ["past_simple_mixed","irregular_verbs","did_questions_negatives","past_event_evidence","past_verb_pronunciation"]
+      content_version: "0.1.0"
+      editorial_status: published
+    - id: elementary.unit_08.lesson_b
+      source_lesson: "8B"
+      title: "A house with a history"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 8B; lesson begins on textbook page 64"
+        verified_against_user_image: true
+      grammar:
+      - {name: "there is/are; some/any + plural nouns", origin: source_index_confirmed}
+      - {name: "existential agreement, negatives, questions and short answers, number contrasts, existence vs location and possession, offers/requests and furniture preview", origin: program_extension}
+      vocabulary:
+      - {name: "house", origin: source_index_confirmed}
+      - {name: "rooms, furniture, fixtures, house collocations, regional floor and housing terms", origin: program_extension}
+      source_pronunciation:
+      - {name: "two vowel categories represented in common pronunciation models by there/near", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_02.lesson_a","elementary.unit_02.lesson_b","elementary.unit_04.lesson_b","elementary.unit_05.lesson_a","elementary.unit_07.lesson_a","elementary.unit_08.lesson_a"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Use there is/are, negatives and inverted questions with singular/plural nouns, some/any and number distinctions; distinguish existence and location.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Name rooms, home features and furniture and use natural household collocations and regional alternatives.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a clear fictional house description with present and absent features, quantities and an appropriate question.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify rooms, present and absent items, quantities and changes in unfamiliar spoken descriptions.", origin: program_extension}
+      - {skill: speaking, outcome: "Ask and answer about fictional rooms and availability, describe an inventory and clarify a changed detail.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible there/near, chair/cheer contrasts in contextual descriptions, respecting accent variation.", origin: program_extension}
+      writing_outcome: "Write a coherent fictional house description with existence and location, singular/plural items, some/any, absence and an appropriate question."
+      review_tags: ["there_is_are","some_any_plural","house_vocabulary","existence_vs_location","vowel_contrasts"]
+      content_version: "0.1.0"
+      editorial_status: published
+    - id: elementary.unit_08.lesson_c
+      source_lesson: "8C"
+      title: "Room 333"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 8C; lesson begins on textbook page 66"
+        verified_against_user_image: true
+      grammar:
+      - {name: "there was / there were", origin: source_index_confirmed}
+      - {name: "past vs present existence, singular/plural agreement, negatives, questions, short answers, quantity and known location vs movement", origin: program_extension}
+      vocabulary:
+      - {name: "prepositions of place and movement", origin: source_index_confirmed}
+      - {name: "room positions and paths, movement collocations, useful polite requests and phrasal verbs", origin: program_extension}
+      source_pronunciation:
+      - {name: "silent letters", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_04.lesson_b","elementary.unit_07.lesson_a","elementary.unit_07.lesson_b","elementary.unit_07.lesson_c","elementary.unit_08.lesson_a","elementary.unit_08.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Use there was/were with accurate agreement, negatives, questions and time anchors; distinguish past and present existence, location and action.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use place and movement prepositions, object movement phrases and natural room collocations in coherent paths and positions.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a coherent before-and-after room report with prior and current inventory, movements and a relevant question.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify past/current inventory, changed positions and a path in a fresh spoken report.", origin: program_extension}
+      - {skill: speaking, outcome: "Ask about prior and current room features, report movement and clarify changes in a flexible role-play.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and communicate frequent words with silent letters in connected speech, respecting accent variation.", origin: program_extension}
+      writing_outcome: "Write a coherent fictional before-and-after report using past and present existential forms, place/movement phrases, past actions, sequence and a question."
+      review_tags: ["there_was_were","present_past_existence","place_movement_prepositions","room_vocabulary","silent_letters"]
+      content_version: "0.1.0"
+      editorial_status: published
   - number: 9
     grammar:
     - countable/uncountable nouns; a/an, some/any
@@ -1010,7 +1276,141 @@ levels:
     - food containers
     - high numbers
     status: source_index_confirmed
-    source_note: ''
+    source_note: "Original supplied Elementary contents page 3 directly checked 2026-12-26. 9A page 70: countable/uncountable nouns, a/an, some/any; food and drink; letters ea. 9B page 72: quantifiers including how much/many and a lot of; food containers; linking and s/sh sound contrast. 9C page 74: comparative adjectives, high numbers, weak vowel and sentence stress. Practical English Episode 5 page 76: ordering a meal and understanding a menu; no pronunciation topic stated in the index."
+    lesson_mapping_status: original_index_confirmed
+    source_followup:
+      type: practical_english
+      episode: 5
+      page: 76
+      topic: "ordering a meal"
+      vocabulary: "understanding a menu"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Practical English Episode 5 after Unit 9, textbook page 76; ordering a meal and understanding a menu"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_09.practical_english
+      prerequisites: ["elementary.unit_03.lesson_c","elementary.unit_05.lesson_a","elementary.unit_07.lesson_c","elementary.unit_09.lesson_a","elementary.unit_09.lesson_b","elementary.unit_09.lesson_c"]
+      path: docs/elementary/unit_09/practical_english.md
+      tutor_protocol: governance/elementary_unit_09_practical_english_protocol.md
+      editorial_status: published
+      content_version: "0.1.0"
+    lessons:
+    - id: elementary.unit_09.lesson_a
+      source_lesson: "9A"
+      title: "#mydinnerlastnight"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 9A; lesson begins on textbook page 70"
+        verified_against_user_image: true
+      grammar:
+      - {name: "countable/uncountable nouns; a/an, some/any", origin: source_index_confirmed}
+      - {name: "context-dependent countability, plural and mass agreement, a/an sound rule, neutral questions versus offers/requests, bare nouns, zero quantity and serving meanings", origin: program_extension}
+      vocabulary:
+      - {name: "food and drink", origin: source_index_confirmed}
+      - {name: "meal and kitchen vocabulary, food collocations, run out of, heat up and polite offer/request chunks", origin: program_extension}
+      source_pronunciation:
+      - {name: "the letters ea", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_02.lesson_a","elementary.unit_03.lesson_a","elementary.unit_05.lesson_a","elementary.unit_07.lesson_c","elementary.unit_08.lesson_b","elementary.unit_08.lesson_c"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Distinguish countable and uncountable meanings and choose a/an, some/any, bare nouns, numbers and appropriate agreement in food contexts.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use everyday food, drink and meal vocabulary, natural collocations, frequent phrasal and polite request chunks.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a coherent fictional meal account and current inventory with past actions, appropriate determiner choices, an absence and a polite question.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify availability, count versus unspecified amount, past details and a changed request in an unfamiliar spoken meal or kitchen account.", origin: program_extension}
+      - {skill: speaking, outcome: "Ask about food availability, offer or request items, negotiate alternatives and retell a fictional meal in a flexible role-play.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible vowel patterns of frequent words spelled with ea in contextual phrases, allowing accent variation.", origin: program_extension}
+      writing_outcome: "Write an original fictional meal account with clear time/place, count and mass nouns, past and present inventory, a negative and a polite offer or request."
+      review_tags: ["countable_uncountable","a_an_some_any","food_drink","food_collocations","ea_spelling_sound"]
+      content_version: "0.1.0"
+      editorial_status: published
+    - id: elementary.unit_09.lesson_b
+      source_lesson: "9B"
+      title: "White gold"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 9B; lesson begins on textbook page 72"
+        verified_against_user_image: true
+      grammar:
+      - {name: "quantifiers: how much/many, a lot of, etc.", origin: source_index_confirmed}
+      - {name: "quantity versus price, question order, much/many, a few/few, a little/little, enough, more, too much/many, zero and container agreement", origin: program_extension}
+      vocabulary:
+      - {name: "food containers", origin: source_index_confirmed}
+      - {name: "container versus content, serving and measured units, packaging variants, stockroom phrases and polite clarification", origin: program_extension}
+      source_pronunciation:
+      - {name: "linking; s/sh sound contrast", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_02.lesson_a","elementary.unit_03.lesson_c","elementary.unit_05.lesson_a","elementary.unit_08.lesson_b","elementary.unit_09.lesson_a"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Ask how much/many and choose natural quantifiers and agreement according to countability, purpose and known quantity.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use container, serving and measure expressions, distinguish count from amount and clarify unknown package contents.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a clear fictional supply message with quantities, uncertainty, availability, questions and a polite request.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Retrieve count, amount, price and unknown details from fresh spoken quantities and inventory changes.", origin: program_extension}
+      - {skill: speaking, outcome: "Ask and answer quantity questions, clarify package contents and negotiate a changed supply plan.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and communicate intelligible linking and s/sh distinctions in short contextual phrases.", origin: program_extension}
+      writing_outcome: "Write an original fictional stock note with consistent counts and amounts, missing and unknown facts, quantity questions and a polite request."
+      review_tags: ["how_much_many","quantity_expressions","food_containers","container_agreement","linking","s_sh_contrast"]
+      content_version: "0.1.0"
+      editorial_status: published
+    - id: elementary.unit_09.lesson_c
+      source_lesson: "9C"
+      title: "Facts and figures"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 9C; lesson begins on textbook page 74"
+        verified_against_user_image: true
+      grammar:
+      - {name: "comparative adjectives", origin: source_index_confirmed}
+      - {name: "er/more formation and spelling, irregular and variable forms, than and be questions, relative meaning, equality/lower degree, comparative modifiers and comparable quantity", origin: program_extension}
+      vocabulary:
+      - {name: "high numbers", origin: source_index_confirmed}
+      - {name: "place-value groups, regional readings, decimals, percentages and approximation, comparable numerical facts and change/clarification phrases", origin: program_extension}
+      source_pronunciation:
+      - {name: "weak vowel and sentence stress", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_02.lesson_a","elementary.unit_02.lesson_b","elementary.unit_03.lesson_c","elementary.unit_07.lesson_a","elementary.unit_09.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Form and use comparative adjectives in clear meaningful statements and questions, including common irregular forms and relative degree.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Read, write and communicate high numbers, simple decimals and approximations, and compare consistently defined numerical facts using natural phrases.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a short evidence-consistent comparison and reasoned preference, with a clear priority, numerical information and one missing fact.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify high numbers, units, exact and approximate details and justified comparisons in fresh spoken scenarios.", origin: program_extension}
+      - {skill: speaking, outcome: "Clarify figures and compare fictional options with spontaneous questions and a purpose-based preference.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and use intelligible weak vowels and sentence prominence in natural comparisons and contextual number contrasts.", origin: program_extension}
+      writing_outcome: "Write an original short comparison of two fictional options based on coherent units and figures, with meaningful comparatives, a reasoned preference and clarification of an unknown fact."
+      review_tags: ["comparative_adjectives","comparative_spelling","irregular_comparatives","high_numbers","data_comparisons","weak_vowel","sentence_stress"]
+      content_version: "0.1.0"
+      editorial_status: published
   - number: 10
     grammar:
     - superlative adjectives

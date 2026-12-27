@@ -122,3 +122,61 @@ See [Elementary 6B](../elementary/unit_06/lesson_b.md).
 | think / thinking | I think it's fun. I'm thinking about the concert. |
 
 See [Elementary 6C](../elementary/unit_06/lesson_c.md).
+
+## Past be and word formation
+
+| Contrast | Examples |
+|---|---|
+| was / were | She was there. You were there. |
+| was / is | I was at work yesterday. I'm at home now. |
+| photograph / photographer | A photograph is a picture; a photographer is a person. |
+| cook / cooker | A cook prepares food; a cooker (UK) is an appliance. |
+| in the photo / on my phone | Leo is in the photo. It's on my phone. |
+
+See [Elementary 7A](../elementary/unit_07/lesson_a.md).
+
+## Past actions and time
+
+| Contrast | Examples |
+|---|---|
+| did / past be | Did she wait? Was she there? |
+| ago / for | I called two days ago. I waited for an hour. |
+| wrong / different | Wrong means incorrect; different means not the same. |
+
+See [Elementary 7B](../elementary/unit_07/lesson_b.md).
+
+## Movement, arrival and change
+
+*Go home* expresses movement; *get home* emphasizes arrival. *Get tired* expresses a change, while *be tired* describes a state. *Have a good time* means enjoy an experience; use *be* for age. See [Elementary 7C](../elementary/unit_07/lesson_c.md).
+
+## Locations and movement
+
+A *library* lends books; a *bookshop/bookstore* sells them. *Go past* means move beyond; *go into* means enter. *Walk along* follows a street; *cross* goes to the other side. *Opposite* means across from, not next to. Left/right depend on your direction of travel. See [Practical English 4](../elementary/unit_07/practical_english.md).
+
+## Noticing and reporting
+
+*Hear* = notice sound; *listen to* = pay attention. *Look for* = try to find; *look at* = direct your eyes toward. *Lose* = no longer have/cannot find; *leave* can give a known location. *Bring* and *take* depend on viewpoint. *Say hello*, but *tell me the answer*. See [Elementary 8A](../elementary/unit_08/lesson_a.md).
+
+## House terms and existence
+
+*House* often means the building; *home* emphasizes living/belonging. *Roof* is exterior; *ceiling* is the upper interior surface. *Flat* (common UK) and *apartment* (common US) describe similar housing. Floor numbering can differ: British ground floor = common US first floor. *Furniture* is generally uncountable; use *some furniture* or *a piece of furniture*. See [Elementary 8B](../elementary/unit_08/lesson_b.md).
+
+## Place and movement
+
+*In* describes interior position and can also express destination with put; *into* emphasizes entry. *On* or *onto* can express destination with put; onto highlights movement toward a surface. *Across* crosses a space, *along* follows its length, *through* passes via its interior/opening, *past* goes beyond. *There was a chair* (existence) differs from *The chair was there* (known location). See [Elementary 8C](../elementary/unit_08/lesson_c.md).
+
+## Food, meals and counting
+
+*Food* usually names what we eat as an amount; *a meal* is an eating occasion. *A chicken* can name one bird or whole chicken; *some chicken* usually means meat. *Some coffee* is an amount; *two coffees* means two servings in a café. *Have coffee* or *drink coffee* is the natural phrase for drinking it, while *take a coffee to work* means carry it there. *I'm hungry*, not *I have hungry*. See [Elementary 9A](../elementary/unit_09/lesson_a.md).
+
+## Quantity and packaging
+
+*How many* asks for count; *how much* for an amount or a price depending on context. *A few/a little* presents some quantity; *few/little* emphasizes the limited quantity. *A lot of* is not necessarily *too much/many*. A *carton* is a cardboard-style container; a *can/tin* is usually metal. *Two bottles of juice* counts containers, not exact volume. See [Elementary 9B](../elementary/unit_09/lesson_b.md).
+
+## Comparative and numerical contrasts
+
+*Than* introduces a comparison (*bigger than*); *then* expresses sequence. *Better* depends on the purpose. *Bigger* does not necessarily mean big. *A visit* is one occurrence, not necessarily one distinct visitor. English *one billion* is 1,000,000,000 (one thousand million), not the traditional Spanish *un billón*. *About* marks approximation; *exactly* indicates precision. See [Elementary 9C](../elementary/unit_09/lesson_c.md).
+
+## Restaurant terms
+
+*I'd like* (choice/request now) differs from *I like* (general preference). *Order a sandwich* or *ask for a sandwich*, not ask a sandwich. *Bill/check* shows what is owed; a *receipt* records payment. *Starter/appetizer* is an earlier course; in many US menus *entrée* is the main course. *Still water* is not carbonated; *sparkling water* is. See [Practical English 5](../elementary/unit_09/practical_english.md).

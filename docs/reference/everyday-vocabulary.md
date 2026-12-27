@@ -315,3 +315,162 @@ See [Elementary 6B](../elementary/unit_06/lesson_b.md) for preferences and dates
 | audience | público |
 
 Music is usually uncountable: some music, a song, two songs. See [Elementary 6C](../elementary/unit_06/lesson_c.md).
+
+## People and photos
+
+| Word family / word | Español |
+|---|---|
+| teach → teacher | enseñar → profesor/a |
+| write → writer | escribir → escritor/a |
+| drive → driver | conducir → conductor/a |
+| paint → painter | pintar → pintor/a |
+| act → actor | actuar → actor/actriz |
+| visit → visitor | visitar → visitante |
+| photograph → photographer | fotografiar → fotógrafo/a |
+| a selfie | autorretrato fotográfico |
+| a group photo | foto de grupo |
+
+Learn actual word families; not every verb takes -er or names a person. See [Elementary 7A](../elementary/unit_07/lesson_a.md).
+
+## Past events and changes of plan
+
+| Phrase | Español |
+|---|---|
+| get a message | recibir un mensaje |
+| get home | llegar a casa |
+| go for a walk | salir a caminar |
+| have a good time | pasarlo bien |
+| have a meeting | tener una reunión |
+
+See [Elementary 7C](../elementary/unit_07/lesson_c.md).
+
+## Landmarks and directions
+
+| English | Español |
+|---|---|
+| junction / intersection | cruce |
+| pedestrian crossing | paso peatonal |
+| library | biblioteca |
+| pavement (UK) / sidewalk (US) | acera |
+| go straight | seguir recto |
+| turn left/right | girar a la izquierda/derecha |
+| go past | pasar de largo |
+| opposite / across from | enfrente de |
+
+See [Practical English 4](../elementary/unit_07/practical_english.md).
+
+## Asking and reporting
+
+| Phrase | Español |
+|---|---|
+| hear a noise | oír un ruido |
+| bring a notebook | traer un cuaderno |
+| find a clue | encontrar una pista |
+| leave a bag | dejar un bolso |
+| ask a question | hacer una pregunta |
+| tell someone the time | decirle la hora a alguien |
+
+See [Elementary 8A](../elementary/unit_08/lesson_a.md).
+
+## The house
+
+| English | Español |
+|---|---|
+| living room | sala de estar |
+| bedroom | dormitorio |
+| study | despacho / estudio |
+| hallway | pasillo / vestíbulo |
+| armchair | sillón |
+| cupboard | alacena / armario |
+| shelf / shelves | estante(s) |
+| fridge | nevera |
+| ceiling | techo interior |
+| roof | cubierta exterior |
+
+See [Elementary 8B](../elementary/unit_08/lesson_b.md).
+
+## Positions and paths
+
+| English | Español |
+|---|---|
+| under | debajo de |
+| above | por encima de |
+| behind | detrás de |
+| in front of | delante de |
+| into / out of | hacia dentro / fuera de |
+| through | a través de (interior o abertura) |
+| across | de un lado al otro |
+| along | a lo largo de |
+| off | fuera de / separado de una superficie |
+
+See [Elementary 8C](../elementary/unit_08/lesson_c.md).
+
+## Food and drink
+
+| English | Español |
+|---|---|
+| apple, orange | manzana, naranja |
+| tomato, onion | tomate, cebolla |
+| carrot, potato | zanahoria, papa |
+| beans, peas | fríjoles, arvejas |
+| rice, pasta | arroz, pasta |
+| bread, butter | pan, mantequilla |
+| egg, cheese | huevo, queso |
+| chicken, fish | pollo, pescado |
+| milk, juice | leche, jugo |
+| tea, coffee | té, café |
+| breakfast, lunch, dinner | desayuno, almuerzo, cena/comida principal |
+| recipe, ingredients | receta, ingredientes |
+
+See [Elementary 9A](../elementary/unit_09/lesson_a.md) for countability and meal descriptions.
+
+## Containers and units
+
+| English | Español |
+|---|---|
+| bottle | botella |
+| carton | envase de cartón |
+| jar | frasco |
+| tin / can | lata |
+| packet / pack | paquete |
+| bag, box | bolsa, caja |
+| tub | tarrina/envase |
+| slice, piece | rebanada, trozo |
+| loaf (plural loaves) | pieza/pan entero |
+| cup, glass, bowl | taza, vaso, tazón |
+| litre / liter | litro |
+| kilogram / kilo | kilogramo/kilo |
+
+Use container/unit + of + contents: *two bottles of water, a loaf of bread*. A container count alone does not establish the amount inside. See [Elementary 9B](../elementary/unit_09/lesson_b.md).
+
+## Facts and figures
+
+| English | Español |
+|---|---|
+| figure / number | cifra / número |
+| population | población |
+| visit / visitor | visita / visitante |
+| distance | distancia |
+| area | área / superficie |
+| square metre / meter | metro cuadrado |
+| membership | afiliación / membresía |
+| estimate | estimación |
+| difference | diferencia |
+
+See [Elementary 9C](../elementary/unit_09/lesson_c.md).
+
+## Restaurant and menu
+
+| English | Español |
+|---|---|
+| menu | carta/menú |
+| starter / appetizer | entrada |
+| main course | plato principal |
+| side dish | acompañamiento |
+| dessert | postre |
+| still / sparkling water | agua sin gas / con gas |
+| bill / check | cuenta |
+| receipt | recibo / comprobante |
+| server | camarero/a |
+
+See [Practical English 5](../elementary/unit_09/practical_english.md).

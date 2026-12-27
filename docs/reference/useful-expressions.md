@@ -160,3 +160,123 @@ See [Elementary 6B](../elementary/unit_06/lesson_b.md).
 | I prefer something quieter. | politely express a different preference |
 
 See [Elementary 6C](../elementary/unit_06/lesson_c.md).
+
+## Ask about a past situation
+
+| Expression | Function |
+|---|---|
+| How was your weekend? | ask about an experience |
+| Were you there? | confirm presence |
+| Who was with you? | ask about a person |
+| Can you take a photo of us, please? | polite photo request |
+
+See [Elementary 7A](../elementary/unit_07/lesson_a.md).
+
+## Repair a mix-up
+
+| Expression | Function |
+|---|---|
+| Sorry, I checked the wrong address. | explain a mistake |
+| When did you arrive? | ask about past time |
+| Can you send the address again, please? | request clarification politely |
+| First … then … finally … | connect past events |
+
+See [Elementary 7B](../elementary/unit_07/lesson_b.md).
+
+## Ask about a changed plan
+
+- *What did you do last night?*
+- *How did it go?*
+- *We had to change our plans.*
+- *We got there in the end.*
+
+See [Elementary 7C](../elementary/unit_07/lesson_c.md).
+
+## Ask the way and check a route
+
+- *Excuse me, where's the library?*
+- *How do I get to the station?*
+- *Go straight, then turn left.*
+- *Is it far from here?*
+- *Did you say left or right?*
+- *So I turn right at the lights?*
+
+See [Practical English 4](../elementary/unit_07/practical_english.md).
+
+## Clarify a past account
+
+- *What did you see?*
+- *Who found it?*
+- *Where did you look?*
+- *I'm not sure.*
+- *I don't know who moved it.*
+
+See [Elementary 8A](../elementary/unit_08/lesson_a.md).
+
+## Ask about a room
+
+- *Is there a bathroom upstairs?*
+- *Are there any chairs?*
+- *How many rooms are there?*
+- *Can we use this room?*
+- *Would you like some cushions?*
+
+See [Elementary 8B](../elementary/unit_08/lesson_b.md).
+
+## Describe a change
+
+- *Was there a desk yesterday?*
+- *Were there any chairs?*
+- *How many chairs were there?*
+- *Could you move the chair, please?*
+- *There was a bed yesterday, but there is a desk now.*
+
+See [Elementary 8C](../elementary/unit_08/lesson_c.md).
+
+For mixed retrieval in context, see [Revise and Check 7–8](../elementary/unit_08/revise_and_check.md).
+
+## Food availability, offers and requests
+
+- *Is there any bread?*
+- *Are there any eggs?*
+- *Would you like some tea?*
+- *Could I have some water, please?*
+- *Yes, please. / No, thanks.*
+- *We ran out of milk.*
+
+See [Elementary 9A](../elementary/unit_09/lesson_a.md).
+
+## Ask about quantity
+
+- *How many bottles are left?*
+- *How much juice is in each bottle?*
+- *How much does the carton cost?*
+- *There aren't enough cups for the plan.*
+- *Could you check how much tea is left?*
+- *We need two more boxes.*
+
+See [Elementary 9B](../elementary/unit_09/lesson_b.md).
+
+## Compare and clarify figures
+
+- *Which option is cheaper?*
+- *This room is a little bigger than that one.*
+- *Do you mean fourteen or forty thousand?*
+- *Could you say that number again, please?*
+- *Could you work out the difference?*
+- *We don't know which is quieter.*
+
+See [Elementary 9C](../elementary/unit_09/lesson_c.md).
+
+## At a restaurant
+
+- *Could we see the menu, please?*
+- *Does it come with salad?*
+- *I'd like the soup, please.*
+- *Could I have some water?*
+- *I'll have the sandwich instead.*
+- *That's all, thanks.*
+- *Could we have the bill, please?*
+- *Can we pay separately?*
+
+See [Practical English 5](../elementary/unit_09/practical_english.md).

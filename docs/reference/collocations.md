@@ -157,3 +157,64 @@ See [Elementary 6B](../elementary/unit_06/lesson_b.md) for preference sentences 
 | play in a band | tocar en una banda |
 
 See [Elementary 6C](../elementary/unit_06/lesson_c.md).
+
+## Photos
+
+| Phrase | Meaning |
+|---|---|
+| take a photo / a selfie | tomar una foto / una selfie |
+| pose for a photo | posar para una foto |
+| in the photo | aparecer en la foto |
+| behind the camera | detrás de la cámara |
+| on my phone | en mi teléfono |
+| in the background | al fondo |
+
+See [Elementary 7A](../elementary/unit_07/lesson_a.md).
+
+## Plans and repair
+
+| Phrase | Meaning |
+|---|---|
+| check the address | revisar la dirección |
+| call a friend | llamar a un amigo |
+| change a plan | cambiar un plan |
+| apologize for the mistake | disculparse por el error |
+| arrive at the wrong place | llegar al lugar equivocado |
+
+See [Elementary 7B](../elementary/unit_07/lesson_b.md).
+
+## Go, have and get
+
+Go to the hall, go home, go shopping, go by bus; have dinner, have a meeting, have a good time; get a ticket, get a message, get home, get tired. In the past: went, had, got. No to before home. See [Elementary 7C](../elementary/unit_07/lesson_c.md).
+
+## Walking and finding a place
+
+Turn left at the corner; walk along the street; go past the café; cross the street; take the first right; get to the station; go on foot. See [Practical English 4](../elementary/unit_07/practical_english.md).
+
+## Finding and reporting
+
+Bring a book, catch the bus, hear a noise, write a note, send an email, tell someone the answer, say hello, leave a bag on the desk, check the time. Past forms include brought, caught, heard, wrote, sent, told, said and left. See [Elementary 8A](../elementary/unit_08/lesson_a.md).
+
+## Home activities
+
+Make the bed; do/wash the dishes; set the table; work at a desk; sit on the sofa/in an armchair; close the curtains; put books on a shelf; turn the light on/off. See [Elementary 8B](../elementary/unit_08/lesson_b.md).
+
+## Room moves and locations
+
+Put a bag on/onto a shelf; take a box off a table; walk through a doorway; go into a room; walk along a corridor; move a chair away from the door; look under the bed; go upstairs/downstairs. See [Elementary 8C](../elementary/unit_08/lesson_c.md).
+
+## Food and meals
+
+Have breakfast/lunch/dinner; have a snack; make a sandwich; make tea; cook rice; chop an onion; buy groceries; do the shopping; add some milk; drink water. See [Elementary 9A](../elementary/unit_09/lesson_a.md).
+
+## Containers and supplies
+
+A carton of milk; a jar of jam; a tin/can of tomatoes; a bag of rice; a packet of biscuits; a slice of bread; a kilo of pasta; check the label; have enough cups; need more supplies. See [Elementary 9B](../elementary/unit_09/lesson_b.md).
+
+## Comparisons and figures
+
+A population of 20,000; a price of ten dollars; recorded visits; annual membership; floor area; five kilometres from the station; about a thousand; work out the difference; round the number; much cheaper than. See [Elementary 9C](../elementary/unit_09/lesson_c.md).
+
+## Ordering and paying
+
+Order a meal; ask for the menu; a table for two; come with a side; served with salad; on the side; out of soup; check the order; ask for the bill; pay by card / in cash; pay separately; request a receipt. See [Practical English 5](../elementary/unit_09/practical_english.md).

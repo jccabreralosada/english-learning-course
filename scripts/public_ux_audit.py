@@ -18,6 +18,9 @@ PAGES = [
     "elementary/unit_04/revise_and_check/", "elementary/unit_05/lesson_a/",
     "elementary/unit_05/lesson_b/", "elementary/unit_05/lesson_c/",
     "elementary/unit_05/practical_english/", "elementary/unit_06/lesson_a/", "elementary/unit_06/lesson_b/", "elementary/unit_06/lesson_c/", "elementary/unit_06/revise_and_check/",
+    "elementary/unit_07/lesson_a/", "elementary/unit_07/lesson_b/", "elementary/unit_07/lesson_c/", "elementary/unit_07/practical_english/",
+    "elementary/unit_08/lesson_a/", "elementary/unit_08/lesson_b/", "elementary/unit_08/lesson_c/", "elementary/unit_08/revise_and_check/",
+    "elementary/unit_09/lesson_a/", "elementary/unit_09/lesson_b/", "elementary/unit_09/lesson_c/", "elementary/unit_09/practical_english/",
     "pre_intermediate/", "intermediate/", "intermediate_plus/",
     "upper_intermediate/", "advanced/", "advanced_plus/", "reference/",
     "reference/verb-forms/", "reference/everyday-vocabulary/",
@@ -25,7 +28,7 @@ PAGES = [
     "reference/collocations/", "reference/useful-expressions/",
     "reference/confusing-words/", "reference/numbers-dates/",
 ]
-CAPTURE = {"elementary/unit_06/revise_and_check/", "elementary/unit_06/lesson_c/", "elementary/unit_06/lesson_b/", "elementary/unit_06/lesson_a/", "elementary/unit_05/practical_english/", "elementary/unit_05/lesson_c/", "elementary/unit_05/lesson_b/", "elementary/unit_05/lesson_a/", "elementary/unit_04/revise_and_check/", "elementary/unit_04/lesson_c/", "elementary/unit_04/lesson_b/", "elementary/unit_04/lesson_a/", "elementary/unit_01/lesson_a/", "elementary/unit_01/lesson_b/", "elementary/unit_01/lesson_c/", "", "curriculum/", "elementary/", "reference/", "reference/grammar-rules/", "intermediate/", "elementary/unit_01/practical_english/", "elementary/unit_02/lesson_a/", "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/", "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/", "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/", "elementary/unit_03/practical_english/"}
+CAPTURE = {"elementary/unit_09/practical_english/", "elementary/unit_09/lesson_c/", "elementary/unit_09/lesson_b/", "elementary/unit_09/lesson_a/", "elementary/unit_08/revise_and_check/", "elementary/unit_08/lesson_c/", "elementary/unit_08/lesson_b/", "elementary/unit_08/lesson_a/", "elementary/unit_07/practical_english/", "elementary/unit_07/lesson_c/", "elementary/unit_07/lesson_b/", "elementary/unit_07/lesson_a/", "elementary/unit_06/revise_and_check/", "elementary/unit_06/lesson_c/", "elementary/unit_06/lesson_b/", "elementary/unit_06/lesson_a/", "elementary/unit_05/practical_english/", "elementary/unit_05/lesson_c/", "elementary/unit_05/lesson_b/", "elementary/unit_05/lesson_a/", "elementary/unit_04/revise_and_check/", "elementary/unit_04/lesson_c/", "elementary/unit_04/lesson_b/", "elementary/unit_04/lesson_a/", "elementary/unit_01/lesson_a/", "elementary/unit_01/lesson_b/", "elementary/unit_01/lesson_c/", "", "curriculum/", "elementary/", "reference/", "reference/grammar-rules/", "intermediate/", "elementary/unit_01/practical_english/", "elementary/unit_02/lesson_a/", "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/", "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/", "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/", "elementary/unit_03/practical_english/"}
 SIZES = [("desktop-light", 1440, 900, "default"),
          ("desktop-dark", 1440, 900, "slate"),
          ("mobile-light", 390, 844, "default"),
@@ -191,6 +194,150 @@ def main():
                             problems.append(f"{label} {path}: be/do meaning chart not fully visible")
                         else:
                             chart.screenshot(path=str(output/f"be-do-meaning-chart-{label}.png"))
+                if path == "elementary/unit_07/practical_english/":
+                    route = page.locator('article img[src*="directions_map.svg"]')
+                    if route.count() != 1:
+                        problems.append(f"{label} {path}: expected one walking map")
+                    else:
+                        route.evaluate("(img) => img.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})")
+                        page.wait_for_timeout(350)
+                        fits = route.evaluate("(img) => { const r = img.getBoundingClientRect(); return img.complete && img.naturalWidth > 0 && r.left >= -1 && r.right <= innerWidth + 1 && r.top >= 56 && r.bottom <= innerHeight + 1; }")
+                        if not fits:
+                            problems.append(f"{label} {path}: walking map not fully visible")
+                        else:
+                            route.screenshot(path=str(output/f"directions-map-{label}.png"))
+                if path == "elementary/unit_09/practical_english/":
+                    chart = page.locator("article table").filter(has_text="Mushroom rice").filter(has_text="Apple cake").filter(has_text="$9.50")
+                    if chart.count() != 1:
+                        problems.append(f"{label} {path}: expected one original menu")
+                    else:
+                        chart.evaluate("(table) => table.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})")
+                        page.wait_for_timeout(350)
+                        fits = chart.evaluate("(table) => { const r = table.getBoundingClientRect(); return r.left >= -1 && r.right <= innerWidth + 1 && r.top >= 56 && r.bottom <= innerHeight + 1; }")
+                        if not fits:
+                            problems.append(f"{label} {path}: original menu not fully visible")
+                        else:
+                            chart.screenshot(path=str(output/f"restaurant-menu-{label}.png"))
+                if path == "elementary/unit_09/lesson_c/":
+                    chart = page.locator("article table").filter(has_text="East Library").filter(has_text="West Library").filter(has_text="12,500")
+                    if chart.count() != 1:
+                        problems.append(f"{label} {path}: expected one comparative data table")
+                    else:
+                        chart.evaluate("(table) => table.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})")
+                        page.wait_for_timeout(350)
+                        fits = chart.evaluate("(table) => { const r = table.getBoundingClientRect(); return r.left >= -1 && r.right <= innerWidth + 1 && r.top >= 56 && r.bottom <= innerHeight + 1; }")
+                        if not fits:
+                            problems.append(f"{label} {path}: comparative data table not fully visible")
+                        else:
+                            chart.screenshot(path=str(output/f"comparative-data-{label}.png"))
+                if path == "elementary/unit_09/lesson_b/":
+                    chart = page.locator("article table").filter(has_text="Four 500 mL bottles").filter(has_text="One open box")
+                    if chart.count() != 1:
+                        problems.append(f"{label} {path}: expected one stock inventory")
+                    else:
+                        chart.evaluate("(table) => table.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})")
+                        page.wait_for_timeout(350)
+                        fits = chart.evaluate("(table) => { const r = table.getBoundingClientRect(); return r.left >= -1 && r.right <= innerWidth + 1 && r.top >= 56 && r.bottom <= innerHeight + 1; }")
+                        if not fits:
+                            problems.append(f"{label} {path}: stock inventory not fully visible")
+                        else:
+                            chart.screenshot(path=str(output/f"stock-inventory-{label}.png"))
+                if path == "elementary/unit_09/lesson_a/":
+                    chart = page.locator("article table").filter(has_text="Two apples").filter(has_text="No milk")
+                    if chart.count() != 1:
+                        problems.append(f"{label} {path}: expected one food inventory")
+                    else:
+                        chart.evaluate("(table) => table.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})")
+                        page.wait_for_timeout(350)
+                        fits = chart.evaluate("(table) => { const r = table.getBoundingClientRect(); return r.left >= -1 && r.right <= innerWidth + 1 && r.top >= 56 && r.bottom <= innerHeight + 1; }")
+                        if not fits:
+                            problems.append(f"{label} {path}: food inventory not fully visible")
+                        else:
+                            chart.screenshot(path=str(output/f"food-inventory-{label}.png"))
+                if path == "elementary/unit_08/revise_and_check/":
+                    chart = page.locator("article table").filter(has_text="Six chairs").filter(has_text="Three posters")
+                    if chart.count() != 1:
+                        problems.append(f"{label} {path}: expected one before/after inventory")
+                    else:
+                        chart.evaluate("(table) => table.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})")
+                        page.wait_for_timeout(350)
+                        fits = chart.evaluate("(table) => { const r = table.getBoundingClientRect(); return r.left >= -1 && r.right <= innerWidth + 1 && r.top >= 56 && r.bottom <= innerHeight + 1; }")
+                        if not fits:
+                            problems.append(f"{label} {path}: before/after inventory not fully visible")
+                        else:
+                            chart.screenshot(path=str(output/f"review-7-8-inventory-{label}.png"))
+                if path == "elementary/unit_08/lesson_c/":
+                    diagram = page.locator('article img[src*="room_position_movement.svg"]')
+                    if diagram.count() != 1:
+                        problems.append(f"{label} {path}: expected one position/movement diagram")
+                    else:
+                        diagram.evaluate("(img) => img.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})")
+                        page.wait_for_timeout(350)
+                        fits = diagram.evaluate("(img) => { const r = img.getBoundingClientRect(); return img.complete && img.naturalWidth > 0 && r.left >= -1 && r.right <= innerWidth + 1 && r.top >= 56 && r.bottom <= innerHeight + 1; }")
+                        if not fits:
+                            problems.append(f"{label} {path}: position/movement diagram not fully visible")
+                        else:
+                            diagram.screenshot(path=str(output/f"room-position-movement-{label}.png"))
+                if path == "elementary/unit_08/lesson_b/":
+                    chart = page.locator("article table").filter(has_text="One sofa, two armchairs").filter(has_text="One desk, zero chairs")
+                    if chart.count() != 1:
+                        problems.append(f"{label} {path}: expected one room inventory")
+                    else:
+                        chart.evaluate("(table) => table.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})")
+                        page.wait_for_timeout(350)
+                        fits = chart.evaluate("(table) => { const r = table.getBoundingClientRect(); return r.left >= -1 && r.right <= innerWidth + 1 && r.top >= 56 && r.bottom <= innerHeight + 1; }")
+                        if not fits:
+                            problems.append(f"{label} {path}: room inventory not fully visible")
+                        else:
+                            chart.screenshot(path=str(output/f"room-inventory-{label}.png"))
+                if path == "elementary/unit_08/lesson_a/":
+                    chart = page.locator("article table").filter(has_text="Lina remembers it on the desk.").filter(has_text="The group finds it on the shelf.")
+                    if chart.count() != 1:
+                        problems.append(f"{label} {path}: expected one inquiry evidence timeline")
+                    else:
+                        chart.evaluate("(table) => table.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})")
+                        page.wait_for_timeout(350)
+                        fits = chart.evaluate("(table) => { const r = table.getBoundingClientRect(); return r.left >= -1 && r.right <= innerWidth + 1 && r.top >= 56 && r.bottom <= innerHeight + 1; }")
+                        if not fits:
+                            problems.append(f"{label} {path}: inquiry evidence timeline not fully visible")
+                        else:
+                            chart.screenshot(path=str(output/f"inquiry-evidence-timeline-{label}.png"))
+                if path == "elementary/unit_07/lesson_c/":
+                    chart = page.locator("article table").filter(has_text="Maya got a message.").filter(has_text="She got home.")
+                    if chart.count() != 1:
+                        problems.append(f"{label} {path}: expected one irregular-event timeline")
+                    else:
+                        chart.evaluate("(table) => table.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})")
+                        page.wait_for_timeout(350)
+                        fits = chart.evaluate("(table) => { const r = table.getBoundingClientRect(); return r.left >= -1 && r.right <= innerWidth + 1 && r.top >= 56 && r.bottom <= innerHeight + 1; }")
+                        if not fits:
+                            problems.append(f"{label} {path}: irregular-event timeline not fully visible")
+                        else:
+                            chart.screenshot(path=str(output/f"irregular-event-timeline-{label}.png"))
+                if path == "elementary/unit_07/lesson_b/":
+                    chart = page.locator("article table").filter(has_text="Ana checked the message.").filter(has_text="She arrived at the correct place.")
+                    if chart.count() != 1:
+                        problems.append(f"{label} {path}: expected one past-event timeline")
+                    else:
+                        chart.evaluate("(table) => table.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})")
+                        page.wait_for_timeout(350)
+                        fits = chart.evaluate("(table) => { const r = table.getBoundingClientRect(); return r.left >= -1 && r.right <= innerWidth + 1 && r.top >= 56 && r.bottom <= innerHeight + 1; }")
+                        if not fits:
+                            problems.append(f"{label} {path}: past-event timeline not fully visible")
+                        else:
+                            chart.screenshot(path=str(output/f"past-event-timeline-{label}.png"))
+                if path == "elementary/unit_07/lesson_a/":
+                    chart = page.locator("article table").filter(has_text="Lina was at the club.").filter(has_text="Lina is at home.")
+                    if chart.count() != 1:
+                        problems.append(f"{label} {path}: expected one past-present snapshot comparison")
+                    else:
+                        chart.evaluate("(table) => table.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})")
+                        page.wait_for_timeout(350)
+                        fits = chart.evaluate("(table) => { const r = table.getBoundingClientRect(); return r.left >= -1 && r.right <= innerWidth + 1 && r.top >= 56 && r.bottom <= innerHeight + 1; }")
+                        if not fits:
+                            problems.append(f"{label} {path}: past-present snapshot display not fully visible")
+                        else:
+                            chart.screenshot(path=str(output/f"past-present-snapshot-{label}.png"))
                 if path == "elementary/unit_06/revise_and_check/":
                     chart = page.locator("article table").filter(has_text="Fri 5 June, 5 p.m.").filter(has_text="Chess club")
                     if chart.count() != 1:

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="330" viewBox="0 0 340 330" role="img" aria-labelledby="title desc">
+  <title id="title">Position and movement in two fictional room scenes</title>
+  <desc id="desc">Top: a blue bag is on a table, a green box is under the table, and a chair is next to the table. Bottom: a dashed arrow leads from the hall through the doorway into the room.</desc>
+  <rect x="1" y="1" width="338" height="328" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
+  <g font-family="Arial,sans-serif" fill="#0f172a">
+    <text x="17" y="23" font-size="15" font-weight="bold">Position — where?</text>
+    <rect x="37" y="69" width="140" height="10" rx="2" fill="#95623e"/>
+    <path d="M46 79 V140 M168 79 V140" stroke="#95623e" stroke-width="7"/>
+    <rect x="84" y="43" width="45" height="25" rx="5" fill="#dbeafe" stroke="#1d4e89" stroke-width="2"/>
+    <path d="M95 43 V36 H118 V43" fill="none" stroke="#1d4e89" stroke-width="2"/>
+    <text x="106" y="59" font-size="12" text-anchor="middle">Bag</text>
+    <rect x="85" y="108" width="46" height="30" rx="3" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+    <text x="108" y="127" font-size="12" text-anchor="middle">Box</text>
+    <path d="M223 87 V119 H265 V142 M226 119 V142" fill="none" stroke="#475569" stroke-width="6" stroke-linecap="round"/>
+    <text x="244" y="76" font-size="13" text-anchor="middle">Chair</text>
+    <text x="107" y="96" font-size="12" text-anchor="middle">Table</text>
+    <text x="17" y="162" font-size="13">Bag on · Box under · Chair next to table</text>
+    <path d="M16 175 H324" stroke="#cbd5e1"/>
+    <text x="17" y="196" font-size="15" font-weight="bold">Movement — where to?</text>
+    <rect x="18" y="210" width="125" height="94" rx="4" fill="#fff" stroke="#64748b"/>
+    <rect x="195" y="210" width="127" height="94" rx="4" fill="#eaf2ff" stroke="#64748b"/>
+    <rect x="143" y="243" width="52" height="33" fill="#fff" stroke="#64748b"/>
+    <text x="80" y="233" font-size="13" text-anchor="middle">Hall</text>
+    <text x="257" y="233" font-size="13" text-anchor="middle">Room</text>
+    <text x="169" y="290" font-size="11" text-anchor="middle">Doorway</text>
+    <path d="M76 259 H252" stroke="#1559a2" stroke-width="5" stroke-linecap="round" stroke-dasharray="8 5"/>
+    <path d="M252 252 L264 259 L252 266 Z" fill="#1559a2"/>
+    <circle cx="76" cy="259" r="6" fill="#1559a2"/>
+    <text x="17" y="320" font-size="13">Walk through the doorway into the room.</text>
+  </g>
+</svg>

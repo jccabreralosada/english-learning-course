@@ -77,3 +77,31 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Music in everyday conversation
 
 *Put on some music* means start playing music. *Turn it down* means reduce the volume. Both are separable in these senses: put it on, turn it down. See [Elementary 6C](../elementary/unit_06/lesson_c.md).
+
+## Put things away
+
+*Put away* means return something to its usual place: *Put the camera away, please*. With an object pronoun, say *Put it away*. See [Elementary 7A](../elementary/unit_07/lesson_a.md).
+
+## Travel and past plans
+
+*Go out* (leave home/socialize), *go back* (return), *get on/off the bus* (board/leave), *get in/out of the car* (enter/leave). Use went/got in affirmative past statements: *We got off the bus.* See [Elementary 7C](../elementary/unit_07/lesson_c.md).
+
+## Finding and recording
+
+*Find out* = discover information; *write down* = record in writing; *pick up* = lift/collect; *put back* = return to a place. With an object pronoun: write it down, pick it up, put it back. See [Elementary 8A](../elementary/unit_08/lesson_a.md).
+
+## Home routines and moving
+
+*Tidy up* = make tidy; *put away* = return to storage; *move in* = start living in a new home; *move out* = leave a home permanently. With an object pronoun: *put it away; turn it off*. See [Elementary 8B](../elementary/unit_08/lesson_b.md).
+
+## Move and locate objects
+
+*Pick up* (lift/collect), *put down* (place on a surface), *put back* (return to its position). With a pronoun: *pick it up, put it down, put it back*. With a preposition, the object follows: *look under it, walk past it*. See [Elementary 8C](../elementary/unit_08/lesson_c.md).
+
+## Food and kitchen
+
+*Run out of* = have none left (*We ran out of milk; we ran out of it*). *Heat up* = make hot (*Heat up the soup; heat it up*). See [Elementary 9A](../elementary/unit_09/lesson_a.md).
+
+## Numerical change and calculation
+
+*Go up* = increase; *go down* = decrease: *The number of visits went up yesterday*. *Work out* = calculate or solve in context: *Work out the difference; work it out*. See [Elementary 9C](../elementary/unit_09/lesson_c.md).

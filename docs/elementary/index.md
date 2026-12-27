@@ -50,6 +50,36 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 4. **[Revise and Check 5–6](unit_06/revise_and_check.md)** — connected practice with present forms, preferences, object pronouns, dates and everyday conversation.
 
+## Unit 7 — Past situations and events
+
+1. **[7A — Selfies](unit_07/lesson_a.md)** — past simple of be, past and present descriptions, word families and sentence stress.
+
+2. **[7B — Wrong name, wrong place](unit_07/lesson_b.md)** — regular past simple, past-time expressions and -ed endings.
+
+3. **[7C — Happy New Year?](unit_07/lesson_c.md)** — irregular past simple, go/have/get phrases and sentence stress.
+
+**[Practical English 4 — Asking the way](unit_07/practical_english.md)** — places, directions, route instructions and clarification.
+
+## Unit 8 — Past inquiries and places
+
+1. **[8A — A murder mystery](unit_08/lesson_a.md)** — past simple regular and irregular verbs, irregular verb vocabulary and past verb pronunciation.
+
+2. **[8B — A house with a history](unit_08/lesson_b.md)** — there is/are, some/any with plural nouns, house vocabulary and vowel contrasts.
+
+3. **[8C — Room 333](unit_08/lesson_c.md)** — there was/were, place and movement prepositions, and silent letters.
+
+**[Revise and Check 7–8](unit_08/revise_and_check.md)** — connect past events, present and past existence, room changes and directions.
+
+## Unit 9 — Food and quantities
+
+1. **[9A — #mydinnerlastnight](unit_09/lesson_a.md)** — countable/uncountable nouns, a/an, some/any, food and drink, and the letters ea.
+
+2. **[9B — White gold](unit_09/lesson_b.md)** — how much/many, quantity expressions, food containers, linking and s/sh.
+
+3. **[9C — Facts and figures](unit_09/lesson_c.md)** — comparative adjectives, high numbers, weak vowels and sentence stress.
+
+**[Practical English 5 — Ordering a meal](unit_09/practical_english.md)** — understand menus, make requests, confirm an order and ask for the bill.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.
