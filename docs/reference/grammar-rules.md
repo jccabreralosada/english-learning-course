@@ -305,3 +305,7 @@ For mixed retrieval in context, see [Revise and Check 7–8](../elementary/unit_
 ## Countable and uncountable nouns
 
 One apple, two apples (countable); some rice, some milk (uncountable as substances). A/an marks one non-specific countable item and depends on the following sound: *an egg, a useful recipe*. The same noun may change meaning: *some coffee* (drink), *two coffees* (servings). Use singular agreement with uncountable subjects (*The milk is cold; there is some milk*). Use some for an unspecified positive amount/number; any in many neutral questions/negatives. Offers and requests often use some: *Would you like some tea? Can I have some water?* Bare nouns are normal in general preferences: *I like apples; I like coffee*. See [Elementary 9A](../elementary/unit_09/lesson_a.md).
+
+## Quantity questions and quantifiers
+
+*How many bottles are there?* asks for a count (plural noun); *How much water is there?* asks for an amount (mass noun). *How much does the bottle cost?* asks about price. Use *a lot of* with both noun types; *many* with plural countable nouns and *much* with mass nouns, especially common in questions and negatives. *A few cups / a little water* presents a small positive quantity; *few cups / little water* emphasizes the smallness, not necessarily zero. *Enough* meets a purpose, *too many/too much* exceeds it. In *two bottles of water are available*, bottles controls agreement. See [Elementary 9B](../elementary/unit_09/lesson_b.md).

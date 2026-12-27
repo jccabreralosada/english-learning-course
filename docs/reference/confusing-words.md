@@ -168,3 +168,7 @@ A *library* lends books; a *bookshop/bookstore* sells them. *Go past* means move
 ## Food, meals and counting
 
 *Food* usually names what we eat as an amount; *a meal* is an eating occasion. *A chicken* can name one bird or whole chicken; *some chicken* usually means meat. *Some coffee* is an amount; *two coffees* means two servings in a café. *Have coffee* or *drink coffee* is the natural phrase for drinking it, while *take a coffee to work* means carry it there. *I'm hungry*, not *I have hungry*. See [Elementary 9A](../elementary/unit_09/lesson_a.md).
+
+## Quantity and packaging
+
+*How many* asks for count; *how much* for an amount or a price depending on context. *A few/a little* presents some quantity; *few/little* emphasizes the limited quantity. *A lot of* is not necessarily *too much/many*. A *carton* is a cardboard-style container; a *can/tin* is usually metal. *Two bottles of juice* counts containers, not exact volume. See [Elementary 9B](../elementary/unit_09/lesson_b.md).

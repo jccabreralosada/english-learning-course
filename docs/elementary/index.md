@@ -74,6 +74,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 1. **[9A — #mydinnerlastnight](unit_09/lesson_a.md)** — countable/uncountable nouns, a/an, some/any, food and drink, and the letters ea.
 
+2. **[9B — White gold](unit_09/lesson_b.md)** — how much/many, quantity expressions, food containers, linking and s/sh.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

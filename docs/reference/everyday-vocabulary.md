@@ -423,3 +423,22 @@ See [Elementary 8C](../elementary/unit_08/lesson_c.md).
 | recipe, ingredients | receta, ingredientes |
 
 See [Elementary 9A](../elementary/unit_09/lesson_a.md) for countability and meal descriptions.
+
+## Containers and units
+
+| English | Español |
+|---|---|
+| bottle | botella |
+| carton | envase de cartón |
+| jar | frasco |
+| tin / can | lata |
+| packet / pack | paquete |
+| bag, box | bolsa, caja |
+| tub | tarrina/envase |
+| slice, piece | rebanada, trozo |
+| loaf (plural loaves) | pieza/pan entero |
+| cup, glass, bowl | taza, vaso, tazón |
+| litre / liter | litro |
+| kilogram / kilo | kilogramo/kilo |
+
+Use container/unit + of + contents: *two bottles of water, a loaf of bread*. A container count alone does not establish the amount inside. See [Elementary 9B](../elementary/unit_09/lesson_b.md).

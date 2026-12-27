@@ -103,3 +103,15 @@ Use no preposition before yesterday, last Friday or two days ago. Ago follows th
 ## Approximate walking time and distance
 
 *It's about five minutes on foot.* / *It's about two hundred metres.* About means approximate; time and distance are not interchangeable without knowing speed. American spelling: meters. See [Practical English 4](../elementary/unit_07/practical_english.md).
+
+## Measured amounts and container counts
+
+| English expression | Meaning |
+|---|---|
+| 500 mL (five hundred millilitres) | 500 mililitros |
+| 1 L (one litre) | un litro |
+| 500 g (five hundred grams) | 500 gramos |
+| 1 kg (one kilogram / one kilo) | un kilogramo |
+| two one-litre cartons | dos envases de un litro cada uno |
+
+British litre/millilitre and American liter/milliliter mean the same units. Keep a number of packages distinct from their contents: two full 500 mL bottles contain 1 litre; partly empty bottles may contain less. See [Elementary 9B](../elementary/unit_09/lesson_b.md).

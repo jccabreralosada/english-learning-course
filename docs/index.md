@@ -46,6 +46,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue with Unit 9:** [Elementary 9A — #mydinnerlastnight](elementary/unit_09/lesson_a.md) — use countable and uncountable nouns, a/an, some/any and food vocabulary.
 
+**Continue:** [Elementary 9B — White gold](elementary/unit_09/lesson_b.md) — ask about quantities, containers, and what is available.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

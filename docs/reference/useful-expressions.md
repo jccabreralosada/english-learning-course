@@ -245,3 +245,14 @@ For mixed retrieval in context, see [Revise and Check 7–8](../elementary/unit_
 - *We ran out of milk.*
 
 See [Elementary 9A](../elementary/unit_09/lesson_a.md).
+
+## Ask about quantity
+
+- *How many bottles are left?*
+- *How much juice is in each bottle?*
+- *How much does the carton cost?*
+- *There aren't enough cups for the plan.*
+- *Could you check how much tea is left?*
+- *We need two more boxes.*
+
+See [Elementary 9B](../elementary/unit_09/lesson_b.md).

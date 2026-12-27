@@ -419,6 +419,8 @@ Request sustained flexible conversation, fresh prompts and two to four high-valu
 
 **Previous:** [Revise and Check 7–8](../unit_08/revise_and_check.md).
 
+**Next:** [9B — White gold](lesson_b.md) — ask about amounts, counts and containers.
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Collocations](../../reference/collocations.md) · [Useful Expressions](../../reference/useful-expressions.md) · [Confusing Words](../../reference/confusing-words.md).
 
 ---

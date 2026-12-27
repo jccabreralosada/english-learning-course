@@ -206,3 +206,7 @@ Put a bag on/onto a shelf; take a box off a table; walk through a doorway; go in
 ## Food and meals
 
 Have breakfast/lunch/dinner; have a snack; make a sandwich; make tea; cook rice; chop an onion; buy groceries; do the shopping; add some milk; drink water. See [Elementary 9A](../elementary/unit_09/lesson_a.md).
+
+## Containers and supplies
+
+A carton of milk; a jar of jam; a tin/can of tomatoes; a bag of rice; a packet of biscuits; a slice of bread; a kilo of pasta; check the label; have enough cups; need more supplies. See [Elementary 9B](../elementary/unit_09/lesson_b.md).
