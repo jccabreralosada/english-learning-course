@@ -134,3 +134,7 @@ Exact numbers: *three thousand visitors*, no -s; vague quantities: *thousands of
 ## Restaurant prices
 
 $5.50: *five dollars fifty* or *five dollars and fifty cents*; $7.00: *seven dollars*. *Five fifty* is natural when the currency is clear. Check whether a side or another item is included in the stated price. See [Practical English 5](../elementary/unit_09/practical_english.md).
+
+## Future time phrases
+
+*Tomorrow morning*, *tonight*, *next weekend* (no preposition); *on Sunday morning*; *at nine*; *in the afternoon*. *Around ten* = approximately ten o'clock. *In two days* = two days from now; *for two days* = duration. See [Elementary 10B](../elementary/unit_10/lesson_b.md).

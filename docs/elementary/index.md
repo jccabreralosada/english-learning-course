@@ -84,6 +84,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 1. **[10A — The most dangerous place...](unit_10/lesson_a.md)** — superlative adjectives, places and buildings, consonant groups.
 
+2. **[10B — Five continents in a day](unit_10/lesson_b.md)** — be going to for plans, future time expressions, city holidays and sentence stress.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

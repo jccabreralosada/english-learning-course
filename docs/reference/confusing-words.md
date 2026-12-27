@@ -184,3 +184,7 @@ A *library* lends books; a *bookshop/bookstore* sells them. *Go past* means move
 ## Library and bookshop
 
 A library lends books or provides reading space; a bookshop/bookstore sells books. Spanish *librería* normally corresponds to bookshop/bookstore. *Ground floor* in British English is usually the street level; in American English, *first floor* usually means the street level. Clarify if needed. See [Elementary 10A](../elementary/unit_10/lesson_a.md).
+
+## Travel, trip and journey
+
+Travel is often uncountable or a verb (*I travel by train*); trip is countable (*a weekend trip*); journey emphasizes movement from one place to another (*a two-hour journey*). A holiday (UK) or vacation (US) is time away from usual routines. *In two days* describes a future time from now; *for two days* describes duration; *two days ago* describes a past time. See [Elementary 10B](../elementary/unit_10/lesson_b.md).

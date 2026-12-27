@@ -218,16 +218,15 @@ Use visit + place directly (*visit the museum*), but go to + place (*go to the m
 
 ## 5. Reading — three fictional buildings
 
-A school group has an afternoon to visit one building. They start at the fictional Central Station. All information below is invented for language practice. The group can ask for any detail the table does not give. The column names Cedar, River and Maple stand for Cedar Hall, River Museum and Maple Tower.
+A school group has an afternoon to visit one building. They start at the fictional Central Station. All information below is invented for language practice. The group can ask for any detail the table does not give. 
 
-| Fact | Cedar | River | Maple |
-|---|---:|---:|---:|
-| Height | 14 m | 18 m | 32 m |
-| Built in | 1925 | 1980 | 1925 |
-| Distance | 600 m | 200 m | 900 m |
-| Entry ticket | $4 | $7 | $4 |
+| Building | Facts in the same order |
+|---|---|
+| Cedar Hall | Height: 14 m; built in 1925; distance: 600 m; ticket: $4 |
+| River Museum | Height: 18 m; built in 1980; distance: 200 m; ticket: $7 |
+| Maple Tower | Height: 32 m; built in 1925; distance: 900 m; ticket: $4 |
 
-The four rows compare the same measures for all three buildings. Distance is measured from the station. A shorter distance does not necessarily mean a shorter journey time: the route and transport also matter. No opening hours, popularity or visitor facilities are given.
+Each row gives the same four measures: height, year built, distance and ticket price. Read down the rows to compare one measure at a time. Distance is measured from the station. A shorter distance does not necessarily mean a shorter journey time: the route and transport also matter. No opening hours, popularity or visitor facilities are given.
 
 Mia says, "Maple Tower is the tallest, but River Museum is the nearest to the station. Cedar Hall and Maple Tower are both the cheapest. I want to visit a building near the station." Leo says, "I want to see one of the oldest buildings. Let's find out if Cedar Hall is open."
 
@@ -421,6 +420,8 @@ Continue with a flexible sustained exchange. Ask for two to four important corre
 | visit | visit the museum / go to the museum |
 
 **Previous:** [Practical English 5 — Ordering a meal](../unit_09/practical_english.md).
+
+**Next:** [10B — Five continents in a day](lesson_b.md).
 
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Collocations](../../reference/collocations.md) · [Phrasal Verbs](../../reference/phrasal-verbs.md).
 

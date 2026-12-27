@@ -109,3 +109,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Exploring places
 
 *Look around* = explore or look at different parts of a place (*Let's look around the gallery*). *Find out* = discover information (*Let's find out when it opens*). See [Elementary 10A](../elementary/unit_10/lesson_a.md).
+
+## City visit and hotel
+
+*Check in* = register on arrival (*check in at a hotel*); *check out* = complete departure (*check out of a hotel*). *Look up* = search for information (*look up the opening hours; look them up*). *Get back* = return (*get back to the hotel*). *Get around* = move from place to place (*get around the city*). See [Elementary 10B](../elementary/unit_10/lesson_b.md).

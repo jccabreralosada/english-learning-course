@@ -491,3 +491,18 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 | entrance / exit | entrada / salida |
 
 See [Elementary 10A](../elementary/unit_10/lesson_a.md).
+
+## City holidays
+
+| English | Spanish |
+|---|---|
+| city break | escapada urbana |
+| trip | viaje |
+| accommodation | alojamiento |
+| guided tour | visita guiada |
+| return ticket / round-trip ticket | billete de ida y vuelta |
+| hotel booking | reserva de hotel |
+| sightseeing | turismo / visitas turísticas |
+| opening hours | horario de apertura |
+
+See [Elementary 10B](../elementary/unit_10/lesson_b.md).

@@ -28,3 +28,30 @@ Use the exact activity ID below with the public page and general pedagogical gui
 Aim flexibly for at least five minutes of effective interaction, never a pass/fail criterion or forced minimum. Extend the exchange with changing groups, priorities, roles and spontaneous follow-up questions; respect a request to pause or stop. After meaningful turns, batch two to four high-value corrections (such as superlative form, determiner, of/in, plural after one of, collocations or evidence-supported consonant groups). Acknowledge accurate communication, distinguish error from optional naturalness, prompt reformulation and reuse in a fresh scenario. Return to 9C or 2B if a prerequisite needs reinforcement. Never claim mastery, acoustic performance, actual duration or official score without evidence. No official assessment changes or private progress edits.
 
 Source boundary: supplied private contents page 3 confirms 10A page 78, superlative adjectives, places and buildings, consonant groups. The comparison table, scenarios, examples, extensions and oral activities are original.
+
+## elementary.unit_10.lesson_b
+
+### Listening — identify an intention and a time
+
+- Outcome: understand connected short descriptions of fictional city plans, identify activity, time, transport and a negative intention, and distinguish confirmed information from a proposed action.
+- Invent a one-day visit distinct from Lakebridge. Say a few connected intentions (e.g. a morning museum visit, transport, lunch), one negative plan and one detail still unknown. Add a revised time after a meaningful exchange. Where possible keep text hidden initially; do not confuse reading with listening. Ask for a summary and clarification, not just repetition.
+- Adjust speech speed and information density: repeat → slower model → paraphrase → brief Spanish support → fresh scenario. Recognize casual going to reductions without requiring the learner to imitate them.
+
+### Speaking — plan, negotiate and change
+
+- Outcome: form be going to + base with appropriate subject, negatives/questions, time phrases and natural city holiday combinations in a sustained conversation.
+- Begin with a fictional weekend and preferences. Invite the learner to ask about times, transport and places, and agree on a plan; change a detail (e.g. imagined gallery closure) and invite another option. Make the distinction between a plan and confirmed availability. Reverse roles and let the learner propose a new location and purpose.
+- Elicit What/Where/When/How + be questions and short answers; invite a negative intention, natural invitation and time expression (in two days, for two days, next weekend) as meaningful. Don't require all forms in every turn. Distinguish movement to a place from going to + base and accept genuinely valid arranged-future present continuous when appropriate, while practising the target.
+- Accept regional vocabulary (holiday/vacation, return/round-trip ticket), natural alternatives and polite clarification. No personal travel arrangements, actual reservations or claims about real routes.
+
+### Pronunciation — sentence stress
+
+- Outcome: recognize and convey the informative part of a spoken plan, a time or a correction through understandable sentence stress.
+- Model *We're going to VISIT the museum*, *We're going to visit the MUSEUM*, *We're going to visit on SATURDAY* in contrasting contexts; explain that prominence depends on the meaning and new information. Include a clear slow model and natural connected speech; going to may be reduced before a base verb, but do not require reduced pronunciation or one accent.
+- Use a fresh listening contrast followed by spontaneous meaningful production, such as correcting a changed activity or time. Choose two or three targets based on actual evidence. No compulsory IPA. If audio is unavailable or transcription ambiguous, disclose the evidence limitation and model rather than diagnose.
+
+### Connected oral consolidation
+
+Aim flexibly for at least five minutes of effective interaction, never a pass/fail criterion or forced minimum. Extend the exchange through spontaneous questions, changed plans, role reversal and longer turns; respect a request to pause or stop. After meaningful interaction, batch two to four high-value corrections (such as missing be, main verb form, negative/question order, future time preposition, natural chunks or evidence-supported prominence). Acknowledge accurate spontaneous speech, separate error from optional style, invite reformulation and reuse in a new plan. Return to the relevant previous lesson for be, time expressions or question formation if needed. Never claim actual duration, mastery, acoustic performance or official score without evidence. No official assessment or private progress changes.
+
+Source boundary: supplied private contents page 3 confirms 10B page 80, be going to (plans), future time expressions, city holidays and sentence stress. The fictional plan and all instructional examples, extensions and activities are original.

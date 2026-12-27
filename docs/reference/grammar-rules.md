@@ -321,3 +321,7 @@ Use -er for many short adjectives (*tall → taller; big → bigger; easy → ea
 ## Superlative adjectives
 
 Use -est with many short adjectives (*tallest, biggest, busiest*) and most with many longer adjectives (*most expensive*). Good/bad → best/worst; far → farthest/furthest. Use the with a superlative noun phrase (*the tallest building in town*), or a possessive (*my best option*), not both. Compare within an explicit or understood group: *the cheapest of the three*, *one of the oldest buildings* (plural). Least + adjective expresses the lowest degree (*the least expensive ticket*). A tie is possible; a relative extreme is not an absolute quality. See [Elementary 10A](../elementary/unit_10/lesson_a.md).
+
+## Be going to — plans
+
+Use subject + am/is/are + going to + base verb for a future intention (*She's going to visit the gallery*). Put not after be (*She isn't going to visit*) and invert be for questions (*Is she going to visit?*). In direct detail questions: *Where are you going to stay?* A positive short answer uses full be (*Yes, I am*). Compare *I'm going to the station* (go + destination) with *I'm going to buy a ticket* (future intention). A plan is not a guarantee. No preposition before *tomorrow* or *next weekend*; *in two days* is a time from now, *for two days* a duration. See [Elementary 10B](../elementary/unit_10/lesson_b.md).

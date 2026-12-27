@@ -52,3 +52,7 @@ For regular past action verbs, see [7B](../elementary/unit_07/lesson_b.md). In o
 For irregular past verbs, see [7C](../elementary/unit_07/lesson_c.md). The past is went, had, got; after did/didn’t use go, have, get. Read has different present and past sounds despite identical spelling. Gotten is a common American English past participle in several senses of get; participle usage is a later topic.
 
 For mixed regular and irregular past forms in a connected account, see [8A](../elementary/unit_08/lesson_a.md). Learn phrases: bring/brought a book, hear/heard a noise, write/wrote a note, send/sent an email. Recognize present/past read in speech, not just spelling.
+
+## Future intention: be going to + base form
+
+*I'm going to go; she's going to have lunch; we're going to be at the station.* Change be for the subject; the main verb stays in the base form. *Are you going to visit? — Yes, I am.* See [Elementary 10B](../elementary/unit_10/lesson_b.md).

@@ -222,3 +222,7 @@ Order a meal; ask for the menu; a table for two; come with a side; served with s
 ## Visiting places
 
 Visit a museum; borrow a book from the library; go sightseeing; take a photo; meet in the square; walk across a bridge; on the second floor; at the main entrance; close to the station; worth a visit. See [Elementary 10A](../elementary/unit_10/lesson_a.md).
+
+## Planning a city visit
+
+Book a room; stay at a hotel / with a friend; buy a return ticket; catch a train; go sightseeing; take a guided tour; try a local dish; take a break; spend the afternoon; pack a bag. See [Elementary 10B](../elementary/unit_10/lesson_b.md).
