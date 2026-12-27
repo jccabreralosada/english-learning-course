@@ -391,6 +391,8 @@ Continue in an adaptable conversation. Ask for two to four helpful corrections a
 
 **Previous:** [10B — Five continents in a day](lesson_b.md).
 
+**Next:** [Revise and Check 9–10](revise_and_check.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Verb Forms](../../reference/verb-forms.md) · [Collocations](../../reference/collocations.md) · [Phrasal Verbs](../../reference/phrasal-verbs.md) · [Useful Expressions](../../reference/useful-expressions.md).
 
 ---

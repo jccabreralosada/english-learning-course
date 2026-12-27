@@ -329,3 +329,5 @@ Use subject + am/is/are + going to + base verb for a future intention (*She's go
 ## Be going to — predictions
 
 The same form as for intentions expresses an expected future event, often based on present evidence: *It's going to rain because the sky is dark*. A prediction is not a guarantee. Use weather it, and be before an adjective (*It's going to be cold*). Use *There is going to be a queue / There are going to be more visitors* to predict existence. Ask *Is it going to rain?* and qualify with *I think, I'm not sure, it might rain*. Might/could take a base verb without to. See [Elementary 10C](../elementary/unit_10/lesson_c.md).
+
+For integrated practice with countability, comparisons, restaurant requests and future meaning, see [Revise and Check 9–10](../elementary/unit_10/revise_and_check.md).

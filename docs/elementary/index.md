@@ -88,6 +88,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 3. **[10C — The fortune teller](unit_10/lesson_c.md)** — be going to for predictions, verb phrases and word stress.
 
+**[Revise and Check 9–10](unit_10/revise_and_check.md)** — retrieve quantities, comparisons, ordering a meal, plans and predictions.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

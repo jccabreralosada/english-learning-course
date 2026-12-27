@@ -58,6 +58,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue:** [Elementary 10C — The fortune teller](elementary/unit_10/lesson_c.md) — make and revise predictions from current clues.
 
+**Review Units 9–10:** [Revise and Check 9–10](elementary/unit_10/revise_and_check.md) — combine quantities, comparisons, restaurant requests and changing plans.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

@@ -1421,7 +1421,26 @@ levels:
     - city holidays
     - verb phrases
     status: source_index_confirmed
-    source_note: "Original contents page 3 directly verified: 10A–C authored; Review 9–10 mapped in the editorial source plan, not yet authored."
+    source_note: "Original contents page 3 directly verified: 10A–C authored; Revise and Check 9–10 page 84 confirms position and label only, with original program-extension practice."
+    source_followup:
+      type: revise_and_check
+      page: 84
+      coverage: "Units 9–10"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Revise and Check 9–10, textbook page 84; position and label only"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_10.revise_and_check
+      prerequisites: ["elementary.unit_09.lesson_a","elementary.unit_09.lesson_b","elementary.unit_09.lesson_c","elementary.unit_10.lesson_a","elementary.unit_10.lesson_b","elementary.unit_10.lesson_c"]
+      path: docs/elementary/unit_10/revise_and_check.md
+      tutor_protocol: governance/elementary_unit_10_revise_and_check_protocol.md
+      editorial_status: in_review
+      content_version: "0.1.0"
     lessons:
     - id: elementary.unit_10.lesson_a
       source_lesson: "10A"
