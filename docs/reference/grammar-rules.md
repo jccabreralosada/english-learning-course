@@ -359,3 +359,7 @@ Use have/has + past participle (*I've seen; she has done*). Negatives: *haven't/
 ## Question formation — review
 
 Choose meaning first. Invert be or an existing helper (*Are you ready? Can you help? Have you finished?*); use do/does/did for ordinary simple-tense verbs (*Where does she work? When did you start?*). Subject question *Who helped Lina?* needs no neutral did; object question *Who did Lina help?* does. In polite embedded questions use statement order (*Could you tell me where it is?*). See [Elementary 12C](../elementary/unit_12/lesson_c.md).
+
+## Direct questions and prepositions
+
+Choose be for state or ongoing action, can for ability, and do/does/did for ordinary simple-tense verbs. If the question word is the subject, do not add do in a neutral affirmative question: *Who called us?* versus *Who did we call?* In everyday questions, keep the correct preposition: *Who are you waiting for? What did you talk about?* See [Pre-intermediate 1A](../pre_intermediate/unit_01/lesson_a.md).

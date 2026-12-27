@@ -76,6 +76,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Review Units 11–12:** [Revise and Check 11–12](elementary/unit_12/revise_and_check.md) — connect preparation, travel, experience and question formation.
 
+**Start Pre-intermediate:** [1A — Are you? Can you? Do you? Did you?](pre_intermediate/unit_01/lesson_a.md) — choose the right question pattern and ask useful follow-up questions.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

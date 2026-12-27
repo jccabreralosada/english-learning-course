@@ -258,3 +258,7 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 ## Interview and collaboration
 
 *Ask a question*, *answer a question*, *reply to a question*, *tell someone a detail*, *say something to someone*, *join a club*, *take part in an activity*, *help someone with a task*. See [Elementary 12C](../elementary/unit_12/lesson_c.md).
+
+## Questions and everyday actions
+
+*Make a decision*, *do a job*, *give someone a hand*, *catch a bus*, *miss a bus*, *keep in touch*, and *spend time* are useful chunks. Compare *look for a key* (search) and *find out the time* (discover information). See [Pre-intermediate 1A](../pre_intermediate/unit_01/lesson_a.md).

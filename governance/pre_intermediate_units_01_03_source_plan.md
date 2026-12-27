@@ -1,0 +1,40 @@
+# Pre-intermediate Units 1–3 — source map and editorial plan
+
+## Release boundary and evidence
+
+27 December 2026: Elementary complete (36 main lessons and 12 companion pages). [PR #11](https://github.com/jccabreralosada/english-learning-course/pull/11) squash main `814c60f0916be9ae08fda442d67edd1865c755ca`; [Pages](https://github.com/jccabreralosada/english-learning-course/actions/runs/52182434916) and [main quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52182434877) succeeded on that SHA. All 12 latest lesson/companion paths and four navigation paths returned HTTP 200 and matched expected headings.
+
+Both original private user-supplied *English File Pre-intermediate Fourth Edition* contents images retrieved and visually checked today. Fingerprints match the master syllabus:
+- Contents p. 2, `image.png`: `c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9`.
+- Contents p. 3, `image(1).png`: `493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831`.
+
+Unit 1–3 material is on contents p. 2. These confirm topic labels and page locations, not underlying copyrighted lessons or CEFR descriptors. The source images remain private. The supplementary bank pages have not been directly reviewed during this run; do not attribute any examples, procedures or detailed teaching to them. No verified CEFR descriptor mapping is claimed.
+
+## Verified scope and order
+
+| Section | Start page | Grammar or practical function | Vocabulary | Pronunciation focus (tutor) |
+|---|---:|---|---|---|
+| 1A | 6 | Word order in questions | Common verb phrases | Alphabet |
+| 1B | 8 | Present simple | Appearance and personality | Final -s/-es |
+| 1C | 10 | Present continuous | Clothes and prepositions of place | Schwa and the long stressed vowel in words like *bird* (accent variation) |
+| Practical English 1 | 12 | Calling reception | No separate topic shown | No separate topic shown |
+| 2A | 14 | Past simple: regular and irregular verbs | Holidays | Regular -ed endings |
+| 2B | 16 | Past continuous | At, in, on (time and place) | Weak was/were |
+| 2C | 18 | Time sequencers and connectors | Verb phrases | Word stress |
+| Revise and Check 1–2 | 20 | Cumulative review label only | No separate topic shown | No separate topic shown |
+| 3A | 22 | Be going to (plans and predictions) | Airports | Letter g |
+| 3B | 24 | Present continuous (future arrangements) | Verbs + prepositions | Linking |
+| 3C | 26 | Defining relative clauses | Paraphrasing | Silent e |
+| Practical English 2 | 28 | At the restaurant | Restaurants | No separate topic shown |
+
+The blank cells are not evidence of extra source topics. Companions' detailed teaching and all writing activities are independent extensions.
+
+## Independent development
+
+- 1A consolidates and extends Elementary 12C with decision-making across be, modal and do auxiliaries, subject/object questions and preposition placement; common verb phrases and repair of misunderstandings in a fictional community orientation. Alphabet practice uses invented codes, never personal details.
+- 1B deepens habits, third-person agreement, adverb positions and state verbs; respectful appearance descriptions and personality as behavior rather than stereotypes. 1C contrasts actions around now with habits and temporary situations; clothing and spatial reference, with tutor-led vowel intelligibility.
+- Practical 1: fictional guest calls reception, explains a problem, confirms a proposed action and clarifies room/location; original polite request language.
+- 2A distinguishes completed past actions from current questions; fictional trip with irregular forms and -ed practice. 2B contrasts past activity/background and event, clarifies overlap and time/place prepositions. 2C builds a coherent narrative, connectors and punctuation. Review 1–2 combines question formation and present/past narrative without public grading.
+- 3A distinguishes plans from predictions based on clues and introduces airport collocations. 3B distinguishes arrangements from intentions, teaches verb/preposition patterns and meaningful oral linking. 3C teaches defining clauses, subject/object relative choices, introductory omission and paraphrasing as a communication repair strategy. Practical 2 uses a fictional restaurant menu, specific requests, clarification and resolution.
+- For every page: original bilingual core concept, meaningful form and use, contrasts, Spanish-speaker errors, ungraded practice with reasons and valid alternatives, guided/free Writing, six skills, public prompts and exact-ID tutor retrieval. Progressive Quick Reference, navigation, metadata, prerequisites, accessible purposeful visuals and UX tests must be updated.
+- Final academic/technical gate covers all 9 main lessons and 3 companions. Stage in draft, not main; promote all twelve statuses together only after whole-batch review. No changes to official assessment or private progress.
