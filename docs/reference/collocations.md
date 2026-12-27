@@ -226,3 +226,7 @@ Visit a museum; borrow a book from the library; go sightseeing; take a photo; me
 ## Planning a city visit
 
 Book a room; stay at a hotel / with a friend; buy a return ticket; catch a train; go sightseeing; take a guided tour; try a local dish; take a break; spend the afternoon; pack a bag. See [Elementary 10B](../elementary/unit_10/lesson_b.md).
+
+## Everyday events and predictions
+
+Miss/catch a bus; win/lose a game; make a mistake/decision; earn money; be late; get wet/better; have a problem; need more space; change a plan; take a break. See [Elementary 10C](../elementary/unit_10/lesson_c.md).

@@ -325,3 +325,7 @@ Use -est with many short adjectives (*tallest, biggest, busiest*) and most with 
 ## Be going to — plans
 
 Use subject + am/is/are + going to + base verb for a future intention (*She's going to visit the gallery*). Put not after be (*She isn't going to visit*) and invert be for questions (*Is she going to visit?*). In direct detail questions: *Where are you going to stay?* A positive short answer uses full be (*Yes, I am*). Compare *I'm going to the station* (go + destination) with *I'm going to buy a ticket* (future intention). A plan is not a guarantee. No preposition before *tomorrow* or *next weekend*; *in two days* is a time from now, *for two days* a duration. See [Elementary 10B](../elementary/unit_10/lesson_b.md).
+
+## Be going to — predictions
+
+The same form as for intentions expresses an expected future event, often based on present evidence: *It's going to rain because the sky is dark*. A prediction is not a guarantee. Use weather it, and be before an adjective (*It's going to be cold*). Use *There is going to be a queue / There are going to be more visitors* to predict existence. Ask *Is it going to rain?* and qualify with *I think, I'm not sure, it might rain*. Might/could take a base verb without to. See [Elementary 10C](../elementary/unit_10/lesson_c.md).

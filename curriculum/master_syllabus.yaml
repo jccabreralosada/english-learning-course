@@ -1421,7 +1421,7 @@ levels:
     - city holidays
     - verb phrases
     status: source_index_confirmed
-    source_note: "Original contents page 3 directly verified: 10A–B authored; 10C and Review 9–10 mapped in the editorial source plan, not yet authored."
+    source_note: "Original contents page 3 directly verified: 10A–C authored; Review 9–10 mapped in the editorial source plan, not yet authored."
     lessons:
     - id: elementary.unit_10.lesson_a
       source_lesson: "10A"
@@ -1495,6 +1495,43 @@ levels:
       - {skill: pronunciation, outcome: "Recognize and use meaningful sentence prominence in future plans and corrections.", origin: program_extension}
       writing_outcome: "Write an original visit plan or changed plan with meaningful future time phrases, natural holiday combinations, sequence, negative intention and a clarification question."
       review_tags: ["going_to_plans","future_time_expressions","city_holiday","time_sequence","sentence_stress"]
+      content_version: "0.1.0"
+      editorial_status: in_review
+    - id: elementary.unit_10.lesson_c
+      source_lesson: "10C"
+      title: "The fortune teller"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 10C; lesson begins on textbook page 82"
+        verified_against_user_image: true
+      grammar:
+      - {name: "be going to (predictions)", origin: source_index_confirmed}
+      - {name: "present clue versus prediction, intentions versus predictions, affirmative and negative forms, questions, existential there, weather it, uncertainty chunks and recognition of will", origin: program_extension}
+      vocabulary:
+      - {name: "verb phrases", origin: source_index_confirmed}
+      - {name: "everyday event and result collocations, miss/lose and win/earn contrasts, get plus adjective, run out of, sell out, slow down, turn off and find out", origin: program_extension}
+      source_pronunciation:
+      - {name: "word stress", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_03.lesson_c","elementary.unit_05.lesson_a","elementary.unit_05.lesson_c","elementary.unit_09.lesson_b","elementary.unit_10.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Form predictions with be going to, distinguish them from intentions and give present clues without claiming certainty.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use common everyday verb phrases and simple uncertainty expressions in context.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a fictional event update with observations, justified predictions, a plan and a revision.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify clues, predictions, intentions and revised information in a fresh spoken description.", origin: program_extension}
+      - {skill: speaking, outcome: "Make, question and revise predictions in sustained low-stakes fictional conversation.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce understandable lexical stress in common multisyllable words.", origin: program_extension}
+      writing_outcome: "Write an original fictional event update linking current evidence to a prediction, distinguishing intentions and uncertainty, and revising a prediction after new information."
+      review_tags: ["going_to_predictions","plan_prediction_contrast","evidence_and_uncertainty","verb_phrases","word_stress"]
       content_version: "0.1.0"
       editorial_status: in_review
   - number: 11

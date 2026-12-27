@@ -188,3 +188,7 @@ A library lends books or provides reading space; a bookshop/bookstore sells book
 ## Travel, trip and journey
 
 Travel is often uncountable or a verb (*I travel by train*); trip is countable (*a weekend trip*); journey emphasizes movement from one place to another (*a two-hour journey*). A holiday (UK) or vacation (US) is time away from usual routines. *In two days* describes a future time from now; *for two days* describes duration; *two days ago* describes a past time. See [Elementary 10B](../elementary/unit_10/lesson_b.md).
+
+## Miss, lose, win and earn
+
+*Miss the bus* (not catch it), *lose your keys / lose a game*, *win a game / win a prize*, *earn money* (receive it for work). *Get wet* describes a change; *be wet* describes a state. See [Elementary 10C](../elementary/unit_10/lesson_c.md).

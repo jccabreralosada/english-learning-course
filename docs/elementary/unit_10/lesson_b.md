@@ -438,6 +438,8 @@ Continue with an adaptable exchange. After several meaningful turns, ask for two
 
 **Previous:** [10A — The most dangerous place...](lesson_a.md).
 
+**Next:** [10C — The fortune teller](lesson_c.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Verb Forms](../../reference/verb-forms.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Collocations](../../reference/collocations.md) · [Phrasal Verbs](../../reference/phrasal-verbs.md) · [Numbers & Dates](../../reference/numbers-dates.md).
 
 ---

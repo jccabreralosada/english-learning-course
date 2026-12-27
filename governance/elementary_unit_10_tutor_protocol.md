@@ -55,3 +55,30 @@ Source boundary: supplied private contents page 3 confirms 10A page 78, superlat
 Aim flexibly for at least five minutes of effective interaction, never a pass/fail criterion or forced minimum. Extend the exchange through spontaneous questions, changed plans, role reversal and longer turns; respect a request to pause or stop. After meaningful interaction, batch two to four high-value corrections (such as missing be, main verb form, negative/question order, future time preposition, natural chunks or evidence-supported prominence). Acknowledge accurate spontaneous speech, separate error from optional style, invite reformulation and reuse in a new plan. Return to the relevant previous lesson for be, time expressions or question formation if needed. Never claim actual duration, mastery, acoustic performance or official score without evidence. No official assessment or private progress changes.
 
 Source boundary: supplied private contents page 3 confirms 10B page 80, be going to (plans), future time expressions, city holidays and sentence stress. The fictional plan and all instructional examples, extensions and activities are original.
+
+## elementary.unit_10.lesson_c
+
+### Listening — infer a future event from a current clue
+
+- Outcome: distinguish an observable fact, a predicted result and an intended action in a short connected spoken account; recognize uncertainty and adjust an interpretation after new information.
+- Create a new fictional low-stakes event distinct from the community festival. Offer two or three present clues, an intention, a going to prediction and an uncertain detail. Initially keep text hidden where possible; ask the learner to identify the reason for a prediction and summarize what is still unknown. Introduce new information (e.g. an extra box of supplies) after a response, ask what changes, and elicit a revised expectation. Never infer listening from reading.
+- Adapt speech density with repeat → slower model → paraphrase → brief Spanish support → fresh example. Provide a natural connected model and avoid treating future predictions as verified facts.
+
+### Speaking — predict, explain and revise
+
+- Outcome: use be going to + base for predictions, distinguish from intentions, ask and answer meaningful questions, give a reason and communicate uncertainty using natural verb phrases.
+- Role-play two volunteers preparing a fictional event. Offer clues about limited supplies, weather or a room; invite the learner to ask for missing information, predict a result and choose an action. Change one clue, invite a revised prediction and reverse roles. Let the learner introduce their own fictional clues, questions and alternative outcomes.
+- Elicit subject agreement (including weather it and existential there), negatives, inversion, short answers, because, and useful chunks (I think, I'm not sure, might/could + base) only when meaningful. Accept will where natural while offering additional opportunities for the lesson target; never claim the distinction between will and going to is absolute.
+- Distinguish linguistic accuracy from strength of evidence. Invite natural collocations (miss the bus, make a mistake, run out of cups) and legitimate variants. Avoid fortune-telling claims as factual, predictions about real people or high-stakes circumstances, and requests for personal information.
+
+### Pronunciation — word stress
+
+- Outcome: hear and produce the prominent syllable of common multisyllable words in context.
+- Model PROB-lem, de-CI-sion, VIS-i-tor, WEA-ther, um-BREL-la in slow clear and natural connected versions. Let the learner identify the prominent syllable by listening, then use two or three chosen words in spontaneous sentences. Contrast misplaced and natural prominence only as useful for intelligibility; no compulsory IPA, no requirement to imitate a particular accent.
+- Choose actual correction targets from audio evidence. If audio is unavailable or a transcription is ambiguous, disclose the limitation and model rather than diagnose. Distinguish lexical stress from sentence prominence from 10B.
+
+### Connected oral consolidation
+
+Aim flexibly for at least five minutes of effective conversation, not a pass/fail requirement or forced minimum. Extend through new clues, changed information, questions and longer turns, respecting requests to pause or stop. After meaningful interaction, batch two to four high-value corrections (such as missing be or it, base form, question order, natural verb phrases, uncertainty or evidence-supported stress). Acknowledge accurate communication, separate errors from optional style, ask for reformulation and reuse with a fresh example. Refer to 10B, 5C or 9B if prerequisites need reinforcement. Never claim actual duration, mastery, acoustic performance or official score without evidence. No official assessment or private progress changes.
+
+Source boundary: supplied private contents page 3 confirms 10C page 82, be going to (predictions), verb phrases and word stress. The fictional scenarios, evidence distinctions, examples, extensions and oral activities are original.

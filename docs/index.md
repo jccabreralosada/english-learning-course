@@ -56,6 +56,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue:** [Elementary 10B — Five continents in a day](elementary/unit_10/lesson_b.md) — make and discuss future city visit plans.
 
+**Continue:** [Elementary 10C — The fortune teller](elementary/unit_10/lesson_c.md) — make and revise predictions from current clues.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

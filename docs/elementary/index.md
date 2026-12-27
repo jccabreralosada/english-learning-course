@@ -86,6 +86,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 2. **[10B — Five continents in a day](unit_10/lesson_b.md)** — be going to for plans, future time expressions, city holidays and sentence stress.
 
+3. **[10C — The fortune teller](unit_10/lesson_c.md)** — be going to for predictions, verb phrases and word stress.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

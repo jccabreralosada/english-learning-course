@@ -506,3 +506,17 @@ See [Elementary 10A](../elementary/unit_10/lesson_a.md).
 | opening hours | horario de apertura |
 
 See [Elementary 10B](../elementary/unit_10/lesson_b.md).
+
+## Evidence and everyday changes
+
+| English | Español |
+|---|---|
+| clue | indicio |
+| prediction | predicción |
+| queue / line | fila |
+| supply | suministro |
+| be late | llegar tarde |
+| run out of | quedarse sin |
+| get wet | mojarse |
+
+See [Elementary 10C](../elementary/unit_10/lesson_c.md).

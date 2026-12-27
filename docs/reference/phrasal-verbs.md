@@ -113,3 +113,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## City visit and hotel
 
 *Check in* = register on arrival (*check in at a hotel*); *check out* = complete departure (*check out of a hotel*). *Look up* = search for information (*look up the opening hours; look them up*). *Get back* = return (*get back to the hotel*). *Get around* = move from place to place (*get around the city*). See [Elementary 10B](../elementary/unit_10/lesson_b.md).
+
+## Supplies and changes
+
+*Run out of* = use up a supply (*run out of paper*); *sell out* = all available items are sold (*the tickets are going to sell out*); *slow down* = become slower or make something slower; *turn off* = stop a light/device operating (*turn it off*). See [Elementary 10C](../elementary/unit_10/lesson_c.md).

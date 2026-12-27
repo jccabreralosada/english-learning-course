@@ -288,3 +288,7 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Discuss plans
 
 *What are you going to do tomorrow?* · *We're going to stay near the station.* · *Would you like to join us?* · *Could we visit the museum first?* · *Let's go after lunch.* · *We need to check the opening hours.* See [Elementary 10B](../elementary/unit_10/lesson_b.md).
+
+## Predict and clarify uncertainty
+
+*What's going to happen next?* · *I think it's going to rain.* · *I'm not sure.* · *I think so.* · *It might rain.* · *Let's find out.* See [Elementary 10C](../elementary/unit_10/lesson_c.md).

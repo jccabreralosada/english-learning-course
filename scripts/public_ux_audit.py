@@ -21,7 +21,7 @@ PAGES = [
     "elementary/unit_07/lesson_a/", "elementary/unit_07/lesson_b/", "elementary/unit_07/lesson_c/", "elementary/unit_07/practical_english/",
     "elementary/unit_08/lesson_a/", "elementary/unit_08/lesson_b/", "elementary/unit_08/lesson_c/", "elementary/unit_08/revise_and_check/",
     "elementary/unit_09/lesson_a/", "elementary/unit_09/lesson_b/", "elementary/unit_09/lesson_c/", "elementary/unit_09/practical_english/",
-    "elementary/unit_10/lesson_a/", "elementary/unit_10/lesson_b/",
+    "elementary/unit_10/lesson_a/", "elementary/unit_10/lesson_b/", "elementary/unit_10/lesson_c/",
     "pre_intermediate/", "intermediate/", "intermediate_plus/",
     "upper_intermediate/", "advanced/", "advanced_plus/", "reference/",
     "reference/verb-forms/", "reference/everyday-vocabulary/",
@@ -29,7 +29,7 @@ PAGES = [
     "reference/collocations/", "reference/useful-expressions/",
     "reference/confusing-words/", "reference/numbers-dates/",
 ]
-CAPTURE = {"elementary/unit_10/lesson_b/", "elementary/unit_10/lesson_a/", "elementary/unit_09/practical_english/", "elementary/unit_09/lesson_c/", "elementary/unit_09/lesson_b/", "elementary/unit_09/lesson_a/", "elementary/unit_08/revise_and_check/", "elementary/unit_08/lesson_c/", "elementary/unit_08/lesson_b/", "elementary/unit_08/lesson_a/", "elementary/unit_07/practical_english/", "elementary/unit_07/lesson_c/", "elementary/unit_07/lesson_b/", "elementary/unit_07/lesson_a/", "elementary/unit_06/revise_and_check/", "elementary/unit_06/lesson_c/", "elementary/unit_06/lesson_b/", "elementary/unit_06/lesson_a/", "elementary/unit_05/practical_english/", "elementary/unit_05/lesson_c/", "elementary/unit_05/lesson_b/", "elementary/unit_05/lesson_a/", "elementary/unit_04/revise_and_check/", "elementary/unit_04/lesson_c/", "elementary/unit_04/lesson_b/", "elementary/unit_04/lesson_a/", "elementary/unit_01/lesson_a/", "elementary/unit_01/lesson_b/", "elementary/unit_01/lesson_c/", "", "curriculum/", "elementary/", "reference/", "reference/grammar-rules/", "intermediate/", "elementary/unit_01/practical_english/", "elementary/unit_02/lesson_a/", "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/", "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/", "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/", "elementary/unit_03/practical_english/"}
+CAPTURE = {"elementary/unit_10/lesson_c/", "elementary/unit_10/lesson_b/", "elementary/unit_10/lesson_a/", "elementary/unit_09/practical_english/", "elementary/unit_09/lesson_c/", "elementary/unit_09/lesson_b/", "elementary/unit_09/lesson_a/", "elementary/unit_08/revise_and_check/", "elementary/unit_08/lesson_c/", "elementary/unit_08/lesson_b/", "elementary/unit_08/lesson_a/", "elementary/unit_07/practical_english/", "elementary/unit_07/lesson_c/", "elementary/unit_07/lesson_b/", "elementary/unit_07/lesson_a/", "elementary/unit_06/revise_and_check/", "elementary/unit_06/lesson_c/", "elementary/unit_06/lesson_b/", "elementary/unit_06/lesson_a/", "elementary/unit_05/practical_english/", "elementary/unit_05/lesson_c/", "elementary/unit_05/lesson_b/", "elementary/unit_05/lesson_a/", "elementary/unit_04/revise_and_check/", "elementary/unit_04/lesson_c/", "elementary/unit_04/lesson_b/", "elementary/unit_04/lesson_a/", "elementary/unit_01/lesson_a/", "elementary/unit_01/lesson_b/", "elementary/unit_01/lesson_c/", "", "curriculum/", "elementary/", "reference/", "reference/grammar-rules/", "intermediate/", "elementary/unit_01/practical_english/", "elementary/unit_02/lesson_a/", "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/", "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/", "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/", "elementary/unit_03/practical_english/"}
 SIZES = [("desktop-light", 1440, 900, "default"),
          ("desktop-dark", 1440, 900, "slate"),
          ("mobile-light", 390, 844, "default"),
@@ -207,6 +207,18 @@ def main():
                             problems.append(f"{label} {path}: walking map not fully visible")
                         else:
                             route.screenshot(path=str(output/f"directions-map-{label}.png"))
+                if path == "elementary/unit_10/lesson_c/":
+                    chart = page.locator("article table").filter(has_text="Possible prediction").filter(has_text="Only three cups")
+                    if chart.count() != 1:
+                        problems.append(f"{label} {path}: expected one prediction evidence table")
+                    else:
+                        chart.evaluate("(table) => table.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})")
+                        page.wait_for_timeout(350)
+                        fits = chart.evaluate("(table) => { const r = table.getBoundingClientRect(); return r.left >= -1 && r.right <= innerWidth + 1 && r.top >= 56 && r.bottom <= innerHeight + 1; }")
+                        if not fits:
+                            problems.append(f"{label} {path}: prediction evidence table not fully visible")
+                        else:
+                            chart.screenshot(path=str(output/f"prediction-evidence-{label}.png"))
                 if path == "elementary/unit_10/lesson_b/":
                     chart = page.locator("article table").filter(has_text="Proposed activities").filter(has_text="17:00 train")
                     if chart.count() != 1:

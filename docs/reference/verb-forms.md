@@ -56,3 +56,7 @@ For mixed regular and irregular past forms in a connected account, see [8A](../e
 ## Future intention: be going to + base form
 
 *I'm going to go; she's going to have lunch; we're going to be at the station.* Change be for the subject; the main verb stays in the base form. *Are you going to visit? — Yes, I am.* See [Elementary 10B](../elementary/unit_10/lesson_b.md).
+
+## Future prediction: be going to + base form
+
+*It's going to rain; the tickets are going to sell out; we're going to run out of cups.* The same formation as for plans; context distinguishes the meaning. *It might rain* expresses possibility with modal + base. See [Elementary 10C](../elementary/unit_10/lesson_c.md).
