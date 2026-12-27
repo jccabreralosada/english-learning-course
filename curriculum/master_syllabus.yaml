@@ -1414,14 +1414,145 @@ levels:
   - number: 10
     grammar:
     - superlative adjectives
-    - 'be going to: plans'
+    - 'be going to: plans and future time expressions'
     - 'be going to: predictions'
     vocabulary:
     - places and buildings
     - city holidays
     - verb phrases
     status: source_index_confirmed
-    source_note: ''
+    source_note: "Original contents page 3 directly verified: 10A–C authored; Revise and Check 9–10 page 84 confirms position and label only, with original program-extension practice."
+    source_followup:
+      type: revise_and_check
+      page: 84
+      coverage: "Units 9–10"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Revise and Check 9–10, textbook page 84; position and label only"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_10.revise_and_check
+      prerequisites: ["elementary.unit_09.lesson_a","elementary.unit_09.lesson_b","elementary.unit_09.lesson_c","elementary.unit_10.lesson_a","elementary.unit_10.lesson_b","elementary.unit_10.lesson_c"]
+      path: docs/elementary/unit_10/revise_and_check.md
+      tutor_protocol: governance/elementary_unit_10_revise_and_check_protocol.md
+      editorial_status: published
+      content_version: "0.1.0"
+    lessons:
+    - id: elementary.unit_10.lesson_a
+      source_lesson: "10A"
+      title: "The most dangerous place..."
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 10A; lesson begins on textbook page 78"
+        verified_against_user_image: true
+      grammar:
+      - {name: "superlative adjectives", origin: source_index_confirmed}
+      - {name: "est/most formation, spelling, irregular forms, comparison group, ties, possessives, one of plus plural and lower degree", origin: program_extension}
+      vocabulary:
+      - {name: "places and buildings", origin: source_index_confirmed}
+      - {name: "building purposes, location and visit phrases, regional variants and clarification", origin: program_extension}
+      source_pronunciation:
+      - {name: "consonant groups", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_02.lesson_b","elementary.unit_03.lesson_c","elementary.unit_07.lesson_a","elementary.unit_08.lesson_b","elementary.unit_09.lesson_c"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Form and use natural superlative adjectives in statements and questions, with a clear comparison group and appropriate determiner.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Identify places and buildings by purpose and use natural location and visit phrases.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Recommend a fictional place using consistent comparative facts and one question about missing information.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify superlatives, comparable facts, ties and missing details in fresh spoken descriptions of fictional places.", origin: program_extension}
+      - {skill: speaking, outcome: "Compare a fictional group, ask spontaneous questions and recommend a place for a purpose.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible consonant groups in meaningful phrases and comparisons.", origin: program_extension}
+      writing_outcome: "Write an original purposeful recommendation using a superlative, comparative, comparable facts and a clarification question."
+      review_tags: ["superlative_adjectives","comparison_group","irregular_superlatives","places_and_buildings","consonant_groups"]
+      content_version: "0.1.0"
+      editorial_status: published
+    - id: elementary.unit_10.lesson_b
+      source_lesson: "10B"
+      title: "Five continents in a day"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 10B; lesson begins on textbook page 80"
+        verified_against_user_image: true
+      grammar:
+      - {name: "be going to (plans), future time expressions", origin: source_index_confirmed}
+      - {name: "affirmatives, negatives, questions, short answers, subject questions, destination versus intention, time point versus duration, sequencing and recognition of future arrangements", origin: program_extension}
+      vocabulary:
+      - {name: "city holidays", origin: source_index_confirmed}
+      - {name: "transport, accommodation, sightseeing, travel and trip contrasts, visit collocations and check-in/out, look up and get back phrases", origin: program_extension}
+      source_pronunciation:
+      - {name: "sentence stress", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_01.lesson_a","elementary.unit_03.lesson_c","elementary.unit_04.lesson_b","elementary.unit_05.lesson_b","elementary.unit_07.lesson_c","elementary.unit_10.lesson_a"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Form and use be going to plus base verb in future-intention statements and questions, choosing appropriate time expressions.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use city holiday, transport and accommodation phrases to describe a fictional visit.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a coherent short visit plan with time, sequence, a negative intention and an unconfirmed detail.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify future intentions, time phrases, changes and unconfirmed details in a fresh spoken plan.", origin: program_extension}
+      - {skill: speaking, outcome: "Negotiate and revise a fictional city visit through meaningful questions, invitations and alternatives.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and use meaningful sentence prominence in future plans and corrections.", origin: program_extension}
+      writing_outcome: "Write an original visit plan or changed plan with meaningful future time phrases, natural holiday combinations, sequence, negative intention and a clarification question."
+      review_tags: ["going_to_plans","future_time_expressions","city_holiday","time_sequence","sentence_stress"]
+      content_version: "0.1.0"
+      editorial_status: published
+    - id: elementary.unit_10.lesson_c
+      source_lesson: "10C"
+      title: "The fortune teller"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 10C; lesson begins on textbook page 82"
+        verified_against_user_image: true
+      grammar:
+      - {name: "be going to (predictions)", origin: source_index_confirmed}
+      - {name: "present clue versus prediction, intentions versus predictions, affirmative and negative forms, questions, existential there, weather it, uncertainty chunks and recognition of will", origin: program_extension}
+      vocabulary:
+      - {name: "verb phrases", origin: source_index_confirmed}
+      - {name: "everyday event and result collocations, miss/lose and win/earn contrasts, get plus adjective, run out of, sell out, slow down, turn off and find out", origin: program_extension}
+      source_pronunciation:
+      - {name: "word stress", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_03.lesson_c","elementary.unit_05.lesson_a","elementary.unit_05.lesson_c","elementary.unit_09.lesson_b","elementary.unit_10.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Form predictions with be going to, distinguish them from intentions and give present clues without claiming certainty.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use common everyday verb phrases and simple uncertainty expressions in context.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a fictional event update with observations, justified predictions, a plan and a revision.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify clues, predictions, intentions and revised information in a fresh spoken description.", origin: program_extension}
+      - {skill: speaking, outcome: "Make, question and revise predictions in sustained low-stakes fictional conversation.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce understandable lexical stress in common multisyllable words.", origin: program_extension}
+      writing_outcome: "Write an original fictional event update linking current evidence to a prediction, distinguishing intentions and uncertainty, and revising a prediction after new information."
+      review_tags: ["going_to_predictions","plan_prediction_contrast","evidence_and_uncertainty","verb_phrases","word_stress"]
+      content_version: "0.1.0"
+      editorial_status: published
   - number: 11
     grammar:
     - adverbs of manner and modifiers
@@ -1432,7 +1563,142 @@ levels:
     - verbs followed by to-infinitive
     - phones and internet
     status: source_index_confirmed
-    source_note: ''
+    source_note: "Original supplied contents page 3 directly verified; 11A–C pages 86, 88 and 90. Practical English Episode 6 page 92: getting to the airport and public transport; no pronunciation topic stated in the index."
+    lesson_mapping_status: original_index_confirmed
+    source_followup:
+      type: practical_english
+      episode: 6
+      page: 92
+      topic: "getting to the airport"
+      vocabulary: "public transport"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Practical English Episode 6 after Unit 11, textbook page 92; getting to the airport and public transport"
+        verified_against_user_image: true
+      source_pronunciation: []
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_11.practical_english
+      prerequisites: ["elementary.unit_03.lesson_c","elementary.unit_04.lesson_b","elementary.unit_05.lesson_a","elementary.unit_07.lesson_c","elementary.unit_08.lesson_c","elementary.unit_09.lesson_c","elementary.unit_10.lesson_b","elementary.unit_11.lesson_b","elementary.unit_11.lesson_c"]
+      path: docs/elementary/unit_11/practical_english.md
+      tutor_protocol: governance/elementary_unit_11_practical_english_protocol.md
+      editorial_status: published
+      content_version: "0.1.0"
+    lessons:
+    - id: elementary.unit_11.lesson_a
+      source_lesson: "11A"
+      title: "Culture shock"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 11A; lesson begins on textbook page 86"
+        verified_against_user_image: true
+      grammar:
+      - {name: "adverbs (manner and modifiers)", origin: source_index_confirmed}
+      - {name: "adjective versus manner, linking verb contrasts, spelling and exceptional forms, adverb position, frequency and time retrieval, degree and purpose with very, really, quite, too and enough", origin: program_extension}
+      vocabulary:
+      - {name: "common adverbs", origin: source_index_confirmed}
+      - {name: "natural verb-adverb combinations, respectful observation of routines, slow down, speak up, find out, get used to and polite clarification chunks", origin: program_extension}
+      source_pronunciation:
+      - {name: "connected speech", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_02.lesson_b","elementary.unit_03.lesson_a","elementary.unit_04.lesson_c","elementary.unit_05.lesson_a","elementary.unit_07.lesson_b","elementary.unit_10.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Choose and form natural manner adverbs and degree modifiers, distinguishing adjectives, action manner, frequency and sufficiency.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use common adverbs in natural combinations and ask respectfully for clarification of an unfamiliar routine.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a specific fictional orientation experience with descriptions, manner, degree and a polite clarification or revised action.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify description, manner, degree and a clarification in a fresh connected fictional scenario.", origin: program_extension}
+      - {skill: speaking, outcome: "Describe and adapt to a fictional routine through natural requests and sustained role-changing conversation.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible connected speech and meaningful prominence within everyday phrases.", origin: program_extension}
+      writing_outcome: "Write an original description of an unfamiliar fictional routine with manner and degree, a difficulty, polite repair and a future plan, avoiding stereotypes."
+      review_tags: ["manner_adverbs","degree_modifiers","adjective_adverb_contrast","adverb_spelling_position","common_adverbs","connected_speech"]
+      content_version: "0.1.0"
+      editorial_status: published
+    - id: elementary.unit_11.lesson_b
+      source_lesson: "11B"
+      title: "Experiences or things?"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 11B; lesson begins on textbook page 88"
+        verified_against_user_image: true
+      grammar:
+      - {name: "verb + to-infinitive", origin: source_index_confirmed}
+      - {name: "first-verb agreement and tense, questions and negatives, not to, infinitive versus destination or purpose, selected verb-ing and modal-base contrasts and recognition of variable patterns", origin: program_extension}
+      vocabulary:
+      - {name: "verbs that take the infinitive", origin: source_index_confirmed}
+      - {name: "wish, expectation, need, plan, decision, offer and commitment phrases, gift/activity collocations, save up, pick out, look up, make up your mind", origin: program_extension}
+      source_pronunciation:
+      - {name: "weak to, sentence stress", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_03.lesson_a","elementary.unit_03.lesson_b","elementary.unit_05.lesson_a","elementary.unit_06.lesson_b","elementary.unit_07.lesson_c","elementary.unit_10.lesson_b","elementary.unit_11.lesson_a"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Use common verb + to-infinitive patterns in statements, negatives and questions, distinguishing them from selected verb-ing and modal patterns.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use common infinitive-taking verbs and natural decision, gift and activity phrases to discuss alternatives and constraints.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a fictional choice or plan with a preference, need, offer, reason and unconfirmed detail.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify wishes, needs, offers, decisions and changed information in fresh spoken choices.", origin: program_extension}
+      - {skill: speaking, outcome: "Negotiate and revise a fictional choice through sustained questions, reasons, offers and polite alternatives.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize weak to and use intelligible sentence stress in connected speech about choices.", origin: program_extension}
+      writing_outcome: "Write an original fictional choice with common infinitive patterns, a general preference, a modal, coherent constraints, a polite offer and an unconfirmed detail."
+      review_tags: ["verb_to_infinitive","verb_patterns","infinitive_vs_ing","modal_base_form","decisions_and_preferences","weak_to","sentence_stress"]
+      content_version: "0.1.0"
+      editorial_status: published
+    - id: elementary.unit_11.lesson_c
+      source_lesson: "11C"
+      title: "How smart is your phone?"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 11C; lesson begins on textbook page 90"
+        verified_against_user_image: true
+      grammar:
+      - {name: "definite article: the or no the", origin: source_index_confirmed}
+      - {name: "identifiable versus general reference, review of a/an and countability, shared situation, defining detail, possessives and demonstratives, fixed expressions and selected name/institutional contrasts", origin: program_extension}
+      vocabulary:
+      - {name: "phones and the internet", origin: source_index_confirmed}
+      - {name: "device parts, file and connection words, natural digital task combinations, turn on/off, plug in, log in/out and polite reference clarification", origin: program_extension}
+      source_pronunciation:
+      - {name: "pronunciation of the", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_01.lesson_c","elementary.unit_02.lesson_a","elementary.unit_03.lesson_c","elementary.unit_08.lesson_b","elementary.unit_09.lesson_a","elementary.unit_10.lesson_a","elementary.unit_11.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Choose the, zero article or a/an according to identifiability, countability and common fixed expressions.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use common device and internet words and natural task phrases to identify and clarify fictional objects and files.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a concise fictional digital help request with clear noun reference, a problem and missing information.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Distinguish newly introduced, general and identifiable references, locations and missing details in fresh fictional digital tasks.", origin: program_extension}
+      - {skill: speaking, outcome: "Clarify which fictional device or file is intended through natural questions, requests and sustained role-changing interaction.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize common pronunciation variation of the and produce intelligible noun phrases and meaningful prominence.", origin: program_extension}
+      writing_outcome: "Write an original fictional help message using article contrasts, a possessive, a fixed expression, an identified problem, polite request and a missing fact without personal or account details."
+      review_tags: ["definite_article","zero_article","reference_and_countability","phones_and_internet","technology_collocations","the_pronunciation"]
+      content_version: "0.1.0"
+      editorial_status: published
   - number: 12
     grammar:
     - present perfect
@@ -1442,7 +1708,138 @@ levels:
     - past participles
     - irregular verbs
     status: source_index_confirmed
-    source_note: ''
+    source_note: "Original supplied contents page 3 directly verified; 12A p. 94 present perfect, irregular past participles and sentence stress; 12B p. 96 present perfect or past simple, learning irregular verbs and irregular past participles as pronunciation topic; 12C p. 98 revision of question formation, followed by Revise and Check 11–12 p. 100. Vocabulary and pronunciation not stated for 12C; review content not specified."
+    lesson_mapping_status: original_index_confirmed
+    source_followup:
+      type: revise_and_check
+      page: 100
+      coverage: "Units 11–12"
+      origin: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Revise and Check 11–12, textbook page 100; position and label only"
+        verified_against_user_image: true
+      practice_scope_origin: program_extension
+      activity_id: elementary.unit_12.revise_and_check
+      prerequisites: ["elementary.unit_11.lesson_a","elementary.unit_11.lesson_b","elementary.unit_11.lesson_c","elementary.unit_12.lesson_a","elementary.unit_12.lesson_b","elementary.unit_12.lesson_c"]
+      path: docs/elementary/unit_12/revise_and_check.md
+      tutor_protocol: governance/elementary_unit_12_revise_and_check_protocol.md
+      editorial_status: published
+      content_version: "0.1.0"
+    lessons:
+    - id: elementary.unit_12.lesson_a
+      source_lesson: "12A"
+      title: "I've seen it ten times!"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 12A; lesson begins on textbook page 94"
+        verified_against_user_image: true
+      grammar:
+      - {name: "present perfect", origin: source_index_confirmed}
+      - {name: "experience up to now, repeated events, current relevance, have/has agreement and contractions, negatives, questions and short answers, ever/never/already/yet/just, introductory finished past time contrast", origin: program_extension}
+      vocabulary:
+      - {name: "irregular past participles", origin: source_index_confirmed}
+      - {name: "everyday experience and preparation combinations, regular and irregular verb families, set up, find out, turn on and natural task phrases", origin: program_extension}
+      source_pronunciation:
+      - {name: "sentence stress", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_01.lesson_a","elementary.unit_03.lesson_b","elementary.unit_06.lesson_b","elementary.unit_07.lesson_c","elementary.unit_08.lesson_a","elementary.unit_10.lesson_b","elementary.unit_11.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Form and interpret present perfect statements, negatives, questions and short answers with have/has and participles; describe experience, repetition and present relevance.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Recognize frequent irregular participles and use natural experience and preparation combinations.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a fictional progress message with completed and outstanding tasks, a question, appropriate verb forms and accurate facts.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify experience, completed and outstanding tasks, counts and missing facts in a fresh fictional spoken update.", origin: program_extension}
+      - {skill: speaking, outcome: "Sustain a fictional interview and report experience and preparation, change roles and clarify outstanding or unknown details.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and produce intelligible sentence stress for new or corrected details, contractions and selected irregular forms.", origin: program_extension}
+      writing_outcome: "Write a fictional preparation update with regular and irregular participles, negative with yet, a question and a short answer; optionally describe a specific past occasion."
+      review_tags: ["present_perfect","have_has_participle","irregular_past_participles","experience_and_current_result","ever_never","already_yet","sentence_stress"]
+      content_version: "0.1.0"
+      editorial_status: published
+    - id: elementary.unit_12.lesson_b
+      source_lesson: "12B"
+      title: "He's been everywhere!"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 12B; lesson begins on textbook page 96"
+        verified_against_user_image: true
+      grammar:
+      - {name: "present perfect or past simple?", origin: source_index_confirmed}
+      - {name: "experience versus specific past occasion, form contrasts, open and finished time, continuing versus completed duration, been to and gone to, experience follow-ups and regional variation", origin: program_extension}
+      vocabulary:
+      - {name: "learning irregular verbs", origin: source_index_confirmed}
+      - {name: "three-form verb families, retrieval routine, travel and experience combinations, go sightseeing, get back, look around, find out and pick up", origin: program_extension}
+      source_pronunciation:
+      - {name: "irregular past participles", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_03.lesson_c","elementary.unit_04.lesson_b","elementary.unit_07.lesson_b","elementary.unit_07.lesson_c","elementary.unit_08.lesson_a","elementary.unit_10.lesson_b","elementary.unit_12.lesson_a"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Choose present perfect or past simple according to experience, current relevance, completed time and speaker focus; ask an experience question and a specific past follow-up.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Retrieve common irregular verb families in meaningful clauses and use natural travel and experience combinations.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a fictional experience account and specific past narrative with accurate time reference, verb forms and factual consistency.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify general experience, specific past occasions, counts, dates and changed or unknown details in fresh spoken accounts.", origin: program_extension}
+      - {skill: speaking, outcome: "Sustain a fictional experience interview, ask past follow-ups, respond to changes and tell a brief connected past account.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Discriminate and produce intelligible irregular past and participle forms in meaningful phrases, with natural prominence.", origin: program_extension}
+      writing_outcome: "Write a fictional experience and past occasion account including a date, past actions, an opinion and experience/follow-up questions; optionally contrast continuing and finished situations."
+      review_tags: ["present_perfect_vs_past_simple","finished_and_open_time","experience_follow_up","been_vs_gone","irregular_verb_families","participle_pronunciation"]
+      content_version: "0.1.0"
+      editorial_status: published
+    - id: elementary.unit_12.lesson_c
+      source_lesson: "12C"
+      title: "The English File interview"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 12C; lesson begins on textbook page 98; grammar revision: question formation; separate vocabulary and pronunciation cells are blank"
+        verified_against_user_image: true
+      grammar:
+      - {name: "revision: question formation", origin: source_index_confirmed}
+      - {name: "be, ordinary verbs with do/does/did, can and present perfect have/has, question words, short answers, subject and object questions, follow-ups, clarification and introductory polite embedded questions", origin: program_extension}
+      vocabulary:
+      - {name: "interview openings, follow-up and clarification expressions, club and simple workplace combinations, look for, find out, write down, look after and set up", origin: program_extension}
+      source_pronunciation: []
+      source_topic_gaps: [vocabulary, pronunciation]
+      prerequisites: ["elementary.unit_01.lesson_b","elementary.unit_03.lesson_b","elementary.unit_03.lesson_c","elementary.unit_05.lesson_a","elementary.unit_05.lesson_b","elementary.unit_06.lesson_c","elementary.unit_08.lesson_a","elementary.unit_10.lesson_b","elementary.unit_12.lesson_a","elementary.unit_12.lesson_b"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Form direct yes/no and open questions using appropriate be, do, modal and have structures, distinguish subject/object questions, and ask relevant follow-ups.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use independently developed interview expressions, clarification and club or workplace combinations naturally.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a fictional interview with varied questions and coherent replies, followed by an accurate third-person report.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify question purposes and confirmed, corrected or missing details in a fresh fictional interview.", origin: program_extension}
+      - {skill: speaking, outcome: "Sustain a flexible fictional interview, choose meaningful follow-ups, change roles and report confirmed facts.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize and use intelligible question rhythm and meaningful prominence without a compulsory intonation rule.", origin: program_extension}
+      writing_outcome: "Write a fictional interview covering varied question types, relevant follow-ups and a clarification, and report facts in third person without inventing missing information."
+      review_tags: ["question_formation","be_do_can_have","subject_object_questions","question_words","short_answers","interview_follow_up","clarification"]
+      content_version: "0.1.0"
+      editorial_status: published
   lessons_per_unit:
   - A
   - B

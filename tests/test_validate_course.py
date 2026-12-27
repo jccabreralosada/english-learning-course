@@ -60,6 +60,24 @@ class TestCourseValidation(unittest.TestCase):
         ]}
         self.assertFalse(list(VALIDATOR.iter_errors(candidate)))
 
+    def test_blank_index_pronunciation_requires_explicit_gap(self):
+        candidate = {**self.record, "source_pronunciation": []}
+        self.assertTrue(list(VALIDATOR.iter_errors(candidate)))
+        candidate["source_topic_gaps"] = ["pronunciation"]
+        self.assertFalse(list(VALIDATOR.iter_errors(candidate)))
+        candidate.pop("source_pronunciation")
+        self.assertTrue(list(VALIDATOR.iter_errors(candidate)))
+
+    def test_verified_gap_cannot_claim_source_topic(self):
+        candidate = {**self.record, "source_topic_gaps": ["pronunciation"]}
+        self.assertTrue(list(VALIDATOR.iter_errors(candidate)))
+        candidate = {**self.record, "source_topic_gaps": ["vocabulary"]}
+        self.assertTrue(list(VALIDATOR.iter_errors(candidate)))
+        candidate["vocabulary"] = [{"name": "independent interview phrases", "origin": "program_extension"}]
+        self.assertFalse(list(VALIDATOR.iter_errors(candidate)))
+        candidate.pop("source_topic_gaps")
+        self.assertTrue(list(VALIDATOR.iter_errors(candidate)))
+
     def test_invalid_editorial_status_is_rejected(self):
         candidate = {**self.record, "editorial_status": "mastered"}
         self.assertTrue(list(VALIDATOR.iter_errors(candidate)))

@@ -280,3 +280,43 @@ See [Elementary 9C](../elementary/unit_09/lesson_c.md).
 - *Can we pay separately?*
 
 See [Practical English 5](../elementary/unit_09/practical_english.md).
+
+## Compare and choose a place
+
+*Which is the nearest to the station?* · *It's one of the oldest buildings.* · *Could we visit the museum first?* · *What time does it open?* · *Let's find out.* See [Elementary 10A](../elementary/unit_10/lesson_a.md).
+
+## Discuss plans
+
+*What are you going to do tomorrow?* · *We're going to stay near the station.* · *Would you like to join us?* · *Could we visit the museum first?* · *Let's go after lunch.* · *We need to check the opening hours.* See [Elementary 10B](../elementary/unit_10/lesson_b.md).
+
+## Predict and clarify uncertainty
+
+*What's going to happen next?* · *I think it's going to rain.* · *I'm not sure.* · *I think so.* · *It might rain.* · *Let's find out.* See [Elementary 10C](../elementary/unit_10/lesson_c.md).
+
+## Ask for clarification of a routine
+
+*Could you say that again, please?* · *Could you speak more slowly?* · *Is this usual here?* · *How do people normally do this here?* · *I'm getting used to the new timetable.* See [Elementary 11A](../elementary/unit_11/lesson_a.md).
+
+## Discuss decisions and wishes
+
+*What do you want to do?* · *I'd like to join.* · *We need to check the price.* · *Could we compare the options?* · *I can't make up my mind yet.* · *I can help.* See [Elementary 11B](../elementary/unit_11/lesson_b.md).
+
+## Clarify digital reference
+
+*Which file do you mean?* · *Do you mean the blue folder?* · *The battery is low.* · *Could you send me the link?* · *Can you show me how to open the file?* See [Elementary 11C](../elementary/unit_11/lesson_c.md).
+
+## Ask about transport and tickets
+
+*How do I get to the airport?* · *What time does it leave?* · *How long does it take?* · *Do I need to change?* · *Two single tickets, please.* · *Did you say fifteen or fifty?* See [Practical English 6](../elementary/unit_11/practical_english.md).
+
+## Experience and progress
+
+*Have you ever tried it?* · *I've never tried it.* · *How many times have you seen it?* · *I've already finished.* · *I haven't sent it yet.* · *What have you done so far?* · *When did you see it?* See [Elementary 12A](../elementary/unit_12/lesson_a.md).
+
+## From experience to a past memory
+
+*Have you ever been there?* · *Yes, I have. / No, I haven't.* · *When did you last go?* · *What did you do there?* · *How was it?* · *Would you like to go again?* See [Elementary 12B](../elementary/unit_12/lesson_b.md).
+
+## Interview follow-ups and clarification
+
+*Can I ask you a few questions?* · *Can you tell me more?* · *Could you say that again, please?* · *Do you mean next Saturday?* · *I'm not sure.* · *Thanks for your time.* See [Elementary 12C](../elementary/unit_12/lesson_c.md).

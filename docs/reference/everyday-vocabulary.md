@@ -474,3 +474,109 @@ See [Elementary 9C](../elementary/unit_09/lesson_c.md).
 | server | camarero/a |
 
 See [Practical English 5](../elementary/unit_09/practical_english.md).
+
+## Places and buildings
+
+| English | Spanish |
+|---|---|
+| library | biblioteca |
+| bookshop / bookstore | librería |
+| gallery | galería |
+| town hall | ayuntamiento / alcaldía |
+| square | plaza |
+| bridge | puente |
+| tower | torre |
+| theatre / theater | teatro |
+| car park / parking lot | estacionamiento |
+| entrance / exit | entrada / salida |
+
+See [Elementary 10A](../elementary/unit_10/lesson_a.md).
+
+## City holidays
+
+| English | Spanish |
+|---|---|
+| city break | escapada urbana |
+| trip | viaje |
+| accommodation | alojamiento |
+| guided tour | visita guiada |
+| return ticket / round-trip ticket | billete de ida y vuelta |
+| hotel booking | reserva de hotel |
+| sightseeing | turismo / visitas turísticas |
+| opening hours | horario de apertura |
+
+See [Elementary 10B](../elementary/unit_10/lesson_b.md).
+
+## Evidence and everyday changes
+
+| English | Español |
+|---|---|
+| clue | indicio |
+| prediction | predicción |
+| queue / line | fila |
+| supply | suministro |
+| be late | llegar tarde |
+| run out of | quedarse sin |
+| get wet | mojarse |
+
+See [Elementary 10C](../elementary/unit_10/lesson_c.md).
+
+## Common manner adverbs and routines
+
+| English | Español |
+|---|---|
+| carefully | con cuidado |
+| clearly | con claridad |
+| politely | con cortesía |
+| quietly | en silencio / sin hacer ruido |
+| patiently | con paciencia |
+| comfortably | cómodamente |
+| warmly | con calidez |
+| a local custom | una costumbre local |
+
+See [Elementary 11A](../elementary/unit_11/lesson_a.md).
+
+## Experiences and things
+
+| English | Español |
+|---|---|
+| workshop | taller |
+| shared gift | regalo compartido |
+| choice / option | elección / opción |
+| availability | disponibilidad |
+| materials | materiales |
+| make up your mind | decidirte |
+
+See [Elementary 11B](../elementary/unit_11/lesson_b.md).
+
+## Phones and the internet
+
+| English | Español |
+|---|---|
+| phone / mobile phone / cell phone | teléfono / celular |
+| screen | pantalla |
+| keyboard | teclado |
+| charger / cable | cargador / cable |
+| battery | batería |
+| headphones | audífonos / auriculares |
+| app / browser | aplicación / navegador |
+| file / folder | archivo / carpeta |
+| link | enlace |
+
+See [Elementary 11C](../elementary/unit_11/lesson_c.md).
+
+## Public transport
+
+*Platform* = andén; *bus stop* = parada; *fare* = tarifa; *ticket* = billete; *timetable/schedule* = horario; *departure* = salida; *arrival* = llegada; *connection* = conexión; *delay* = retraso; *direct service* = servicio sin transbordo. See [Practical English 6](../elementary/unit_11/practical_english.md).
+
+## Experience and preparation
+
+*See a film, try an activity, take a photo, write a note, read a guide, buy paper, make a poster, do a task, send a file.* Report a completed task: *I've sent the file.* See [Elementary 12A](../elementary/unit_12/lesson_a.md).
+
+## Travel experiences
+
+*Go on a trip, visit a town, go sightseeing, take a boat trip, ride a bike, catch a train, spend a weekend, get back, have a great time.* Use a combination with an experience or past time: *Have you ever taken a boat trip? We took one last year.* See [Elementary 12B](../elementary/unit_12/lesson_b.md).
+
+## Interview communication
+
+*Ask a question, answer a question, reply to a question, join a club, take part in an activity, learn a skill, help someone with a task, solve a problem, check a file.* See [Elementary 12C](../elementary/unit_12/lesson_c.md).

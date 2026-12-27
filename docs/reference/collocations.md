@@ -218,3 +218,43 @@ A population of 20,000; a price of ten dollars; recorded visits; annual membersh
 ## Ordering and paying
 
 Order a meal; ask for the menu; a table for two; come with a side; served with salad; on the side; out of soup; check the order; ask for the bill; pay by card / in cash; pay separately; request a receipt. See [Practical English 5](../elementary/unit_09/practical_english.md).
+
+## Visiting places
+
+Visit a museum; borrow a book from the library; go sightseeing; take a photo; meet in the square; walk across a bridge; on the second floor; at the main entrance; close to the station; worth a visit. See [Elementary 10A](../elementary/unit_10/lesson_a.md).
+
+## Planning a city visit
+
+Book a room; stay at a hotel / with a friend; buy a return ticket; catch a train; go sightseeing; take a guided tour; try a local dish; take a break; spend the afternoon; pack a bag. See [Elementary 10B](../elementary/unit_10/lesson_b.md).
+
+## Everyday events and predictions
+
+Miss/catch a bus; win/lose a game; make a mistake/decision; earn money; be late; get wet/better; have a problem; need more space; change a plan; take a break. See [Elementary 10C](../elementary/unit_10/lesson_c.md).
+
+## Describe how something happens
+
+Speak clearly/slowly/softly; listen carefully; answer politely; work hard; sleep well; wait patiently; arrive early/late; smile warmly; feel comfortable; check the details carefully. See [Elementary 11A](../elementary/unit_11/lesson_a.md).
+
+## Choices and activities
+
+Buy a gift; book a workshop; take a class; learn to draw; spend time together; spend money on materials; pay for a place; make a decision; offer to help; promise to call. See [Elementary 11B](../elementary/unit_11/lesson_b.md).
+
+## Everyday digital tasks
+
+Charge a phone; make/answer a call; send a message/text/email; take a photo; open/save a file; click a link; tap an icon; connect to Wi-Fi; search for information; browse the web; upload/download a file. See [Elementary 11C](../elementary/unit_11/lesson_c.md).
+
+## Travel by public transport
+
+*Take a bus/train*, *catch/miss a train*, *buy a ticket*, *change buses*, *wait for the bus*, *check the timetable*, *leave on time*, *get to the airport*. Catch emphasizes boarding in time. See [Practical English 6](../elementary/unit_11/practical_english.md).
+
+## Experience and completed activities
+
+*See a film*, *take a photo*, *write a message*, *do homework*, *make a decision*, *buy a ticket*, *finish a task*. Compare *I've made a poster* with *I've done my homework*. See [Elementary 12A](../elementary/unit_12/lesson_a.md).
+
+## Trip and memory combinations
+
+*Visit a town* (no to), *go to a town*, *go sightseeing*, *see the sights*, *spend a weekend*, *take photos*, *miss a train*, *have a great time*. See [Elementary 12B](../elementary/unit_12/lesson_b.md).
+
+## Interview and collaboration
+
+*Ask a question*, *answer a question*, *reply to a question*, *tell someone a detail*, *say something to someone*, *join a club*, *take part in an activity*, *help someone with a task*. See [Elementary 12C](../elementary/unit_12/lesson_c.md).

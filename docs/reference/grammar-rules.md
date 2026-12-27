@@ -117,7 +117,7 @@ See [Elementary 3B](../elementary/unit_03/lesson_b.md) for question forms, expla
 | who/what as unknown subject + verb? | Who lives here? |
 | question phrase + do/does + subject + verb + preposition? | What do you listen to? |
 
-Use the base verb after do/does; retain prepositions that belong to the phrase. Keep question phrases together, such as **how many pets**, **what time** and **how old**. In a neutral affirmative subject question, who/what normally takes the place of the unknown subject without a helper: *Who feeds the cat?* Compare *Who does she feed?*
+Use the base verb after do/does; retain prepositions that belong to the phrase. Keep question phrases together, such as **how many pets**, **what time** and **how old**. In a neutral affirmative subject question with an ordinary present simple verb, who/what takes the place of the unknown subject without adding do/does: *Who feeds the cat?* Compare *Who does she feed?* Keep any helper already required by the verb pattern: *Who can help? Who has finished?*
 
 See [Elementary 3C](../elementary/unit_03/lesson_c.md) for detailed contrasts, common errors and practice.
 
@@ -317,3 +317,45 @@ Use -er for many short adjectives (*tall → taller; big → bigger; easy → ea
 ## Polite restaurant requests
 
 *I'd like the soup, please* is a choice now; *I like soup* expresses a general preference. *Can/Could I have some water?* uses modal + base verb; *Would you like some tea?* offers a drink. *I'll have the sandwich* is a common choice chunk. *Does it come with salad?* uses does + base verb, and *How much does it cost?* asks price. See [Practical English 5](../elementary/unit_09/practical_english.md).
+
+## Superlative adjectives
+
+Use -est with many short adjectives (*tallest, biggest, busiest*) and most with many longer adjectives (*most expensive*). Good/bad → best/worst; far → farthest/furthest. Use the with a superlative noun phrase (*the tallest building in town*), or a possessive (*my best option*), not both. Compare within an explicit or understood group: *the cheapest of the three*, *one of the oldest buildings* (plural). Least + adjective expresses the lowest degree (*the least expensive ticket*). A tie is possible; a relative extreme is not an absolute quality. See [Elementary 10A](../elementary/unit_10/lesson_a.md).
+
+## Be going to — plans
+
+Use subject + am/is/are + going to + base verb for a future intention (*She's going to visit the gallery*). Put not after be (*She isn't going to visit*) and invert be for questions (*Is she going to visit?*). In direct detail questions: *Where are you going to stay?* A positive short answer uses full be (*Yes, I am*). Compare *I'm going to the station* (go + destination) with *I'm going to buy a ticket* (future intention). A plan is not a guarantee. No preposition before *tomorrow* or *next weekend*; *in two days* is a time from now, *for two days* a duration. See [Elementary 10B](../elementary/unit_10/lesson_b.md).
+
+## Be going to — predictions
+
+The same form as for intentions expresses an expected future event, often based on present evidence: *It's going to rain because the sky is dark*. A prediction is not a guarantee. Use weather it, and be before an adjective (*It's going to be cold*). Use *There is going to be a queue / There are going to be more visitors* to predict existence. Ask *Is it going to rain?* and qualify with *I think, I'm not sure, it might rain*. Might/could take a base verb without to. See [Elementary 10C](../elementary/unit_10/lesson_c.md).
+
+For integrated practice with countability, comparisons, restaurant requests and future meaning, see [Revise and Check 9–10](../elementary/unit_10/revise_and_check.md).
+
+## Manner adverbs and degree modifiers
+
+An adjective describes a person or quality (*a careful driver; the soup smells good*); a manner adverb describes how an action happens (*she drives carefully; he speaks well*). Common forms: easy → easily, simple → simply, polite → politely, good → well; fast and hard stay the same. Hardly means almost not. A natural position is after an object (*read the notes carefully*), or before the verb (*carefully read the notes*). Use *very clear / really clearly*; use *too quickly* for an excessive speed, *slowly enough* for a sufficient pace and *enough time* for adequate quantity. Quite varies by context. See [Elementary 11A](../elementary/unit_11/lesson_a.md).
+
+## Verb + to-infinitive
+
+Common verbs such as want, need, hope, plan, decide, learn, try, offer and agree take to + base in the relevant meaning (*She wants to join; they decided to go*). The finite verb carries agreement and time; after does/did use the base first verb (*Does she want to join?*). Compare *I didn't decide to go* with *I decided not to go*. Enjoy/finish normally take -ing; like/love/prefer can take either in many contexts. Would like + to + base expresses a polite wish; can/could/must + base have no to. Try to means make an effort; try -ing can mean test a method. Distinguish destination to + noun and purpose to + base. See [Elementary 11B](../elementary/unit_11/lesson_b.md).
+
+## The definite article and zero article
+
+Use the when the listener can identify the referent, from earlier mention, shared situation or defining details (*a file → the file; the phone on the desk*). Use no article for many general plural/mass nouns (*Phones are useful; information is useful*), most personal/city/country names and fixed expressions (*at home, at work, go to school, have lunch, by train*). Contrast *the phones on the shelf* and *the information in the notice*. Use a/an for an unspecified singular countable noun (*a useful app, an email*); no extra article before a possessive or demonstrative (*my phone, this file*). Learn *the internet* and *online* as common expressions. See [Elementary 11C](../elementary/unit_11/lesson_c.md).
+
+## Transport questions and prepositions
+
+Use present simple for scheduled services (*What time does it leave? It leaves at nine*). Use base after does; ask *How long does it take?* for duration. Contrast *by bus* (means), *on the bus* (location), *in a taxi*, *arrive at the airport*, *arrive in a city*, *get to the airport* and *get home*. *Could I have a ticket, please?* is a polite request. See [Practical English 6](../elementary/unit_11/practical_english.md).
+
+## Present perfect — experience and present relevance
+
+Use have/has + past participle (*I've seen; she has done*). Negatives: *haven't/hasn't + participle*. Questions: *Have you seen it? Has he finished?* Short answers: *Yes, I have; No, he hasn't.* Use ever in experience questions, never for no experience, already/just before participle and yet commonly at the end of questions/negatives. Use past simple for a stated finished past occasion (*I saw it yesterday*). See [Elementary 12A](../elementary/unit_12/lesson_a.md).
+
+## Present perfect versus past simple
+
+*Have you ever been there?* asks about experience; *When did you go?* asks about a specific completed occasion. *I went last May* locates it in finished time. *I've taken two trips so far* counts up to now. Open periods can also take past simple for completed events; speaker viewpoint matters. Many American speakers use past simple with just/already/yet where British speakers often use present perfect. See [Elementary 12B](../elementary/unit_12/lesson_b.md).
+
+## Question formation — review
+
+Choose meaning first. Invert be or an existing helper (*Are you ready? Can you help? Have you finished?*); use do/does/did for ordinary simple-tense verbs (*Where does she work? When did you start?*). Subject question *Who helped Lina?* needs no neutral did; object question *Who did Lina help?* does. In polite embedded questions use statement order (*Could you tell me where it is?*). See [Elementary 12C](../elementary/unit_12/lesson_c.md).

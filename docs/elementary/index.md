@@ -80,7 +80,37 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 **[Practical English 5 — Ordering a meal](unit_09/practical_english.md)** — understand menus, make requests, confirm an order and ask for the bill.
 
-Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
+## Unit 10 — Places and plans
+
+1. **[10A — The most dangerous place...](unit_10/lesson_a.md)** — superlative adjectives, places and buildings, consonant groups.
+
+2. **[10B — Five continents in a day](unit_10/lesson_b.md)** — be going to for plans, future time expressions, city holidays and sentence stress.
+
+3. **[10C — The fortune teller](unit_10/lesson_c.md)** — be going to for predictions, verb phrases and word stress.
+
+**[Revise and Check 9–10](unit_10/revise_and_check.md)** — retrieve quantities, comparisons, ordering a meal, plans and predictions.
+
+## Unit 11 — Routines, experiences and technology
+
+1. **[11A — Culture shock](unit_11/lesson_a.md)** — manner adverbs, degree modifiers, common adverbs and connected speech.
+
+2. **[11B — Experiences or things?](unit_11/lesson_b.md)** — verb + to-infinitive, common verb patterns, weak to and sentence stress.
+
+3. **[11C — How smart is your phone?](unit_11/lesson_c.md)** — the or no article, phones and the internet, pronunciation of the.
+
+**[Practical English 6 — Getting to the airport](unit_11/practical_english.md)** — public transport, ticket requests, timetable questions and route clarification.
+
+## Unit 12 — Experiences and questions
+
+1. **[12A — I've seen it ten times!](unit_12/lesson_a.md)** — present perfect, irregular past participles and sentence stress.
+
+2. **[12B — He's been everywhere!](unit_12/lesson_b.md)** — present perfect versus past simple, learning irregular verbs and participle pronunciation.
+
+3. **[12C — The English File interview](unit_12/lesson_c.md)** — question formation review, interview communication and clarification.
+
+**[Revise and Check 11–12](unit_12/revise_and_check.md)** — connect preparation, travel, experience and question formation.
+
+Need just a rule or word? Try [English Quick Reference](../reference/index.md). Revisit the six review activities for cumulative practice.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.
 

@@ -6,6 +6,7 @@
 - Stable ID: `<level>.unit_<NN>.lesson_<letter>`
 - Book crosswalk: edition, unit, A/B/C, source URL/location and whether the original user-provided index was directly verified
 - Origin per topic: `source_index_confirmed`, `program_extension` or `pending_source`
+- If a directly checked original index has blank vocabulary or pronunciation cells, describe the gap in the private-reference scope, record the precise field(s) in `source_topic_gaps`, keep `source_pronunciation: []` for a blank pronunciation cell and label independent vocabulary as `program_extension`. Do not invent source topics. All six skill outcomes and source fingerprint remain required.
 - Editorial status and content revision
 - Prerequisite IDs and review tags
 - CEFR: provisional band or exact descriptor citation only when verified; this is not certification

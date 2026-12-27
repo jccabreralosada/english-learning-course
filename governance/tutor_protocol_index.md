@@ -17,6 +17,12 @@ The English Learning Program tutor must retrieve the approved main revision at t
    For elementary.unit_08.revise_and_check, use [elementary_unit_08_revise_and_check_protocol.md](elementary_unit_08_revise_and_check_protocol.md).
    Elementary 9A, 9B and 9C use [elementary_unit_09_tutor_protocol.md](elementary_unit_09_tutor_protocol.md), exact sections elementary.unit_09.lesson_a, elementary.unit_09.lesson_b and elementary.unit_09.lesson_c.
    For elementary.unit_09.practical_english, use [elementary_unit_09_practical_english_protocol.md](elementary_unit_09_practical_english_protocol.md).
+   Elementary 10A–C use [elementary_unit_10_tutor_protocol.md](elementary_unit_10_tutor_protocol.md), exact sections elementary.unit_10.lesson_a, elementary.unit_10.lesson_b and elementary.unit_10.lesson_c.
+   For elementary.unit_10.revise_and_check, use [elementary_unit_10_revise_and_check_protocol.md](elementary_unit_10_revise_and_check_protocol.md).
+   Elementary 11A–C use [elementary_unit_11_tutor_protocol.md](elementary_unit_11_tutor_protocol.md), exact sections elementary.unit_11.lesson_a, elementary.unit_11.lesson_b and elementary.unit_11.lesson_c.
+   For elementary.unit_11.practical_english, use [elementary_unit_11_practical_english_protocol.md](elementary_unit_11_practical_english_protocol.md).
+   Elementary 12A–C use [elementary_unit_12_tutor_protocol.md](elementary_unit_12_tutor_protocol.md), exact sections elementary.unit_12.lesson_a, elementary.unit_12.lesson_b and elementary.unit_12.lesson_c.
+   For elementary.unit_12.revise_and_check, use [elementary_unit_12_revise_and_check_protocol.md](elementary_unit_12_revise_and_check_protocol.md).
 4. Find the exact second-level heading matching the identifier; use only that section until the next second-level heading. Combine it with the public page and general pedagogical guidelines. If the file or heading is missing or inaccessible, disclose the limitation and use only verified public learning objectives. Do not fabricate assessments or evidence.
 5. This is a documented read-only interface, not a guarantee of automatic configuration of the separate ChatGPT project. Private assessment rubrics and progress remain separate.
 

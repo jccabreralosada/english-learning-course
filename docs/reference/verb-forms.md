@@ -52,3 +52,27 @@ For regular past action verbs, see [7B](../elementary/unit_07/lesson_b.md). In o
 For irregular past verbs, see [7C](../elementary/unit_07/lesson_c.md). The past is went, had, got; after did/didn’t use go, have, get. Read has different present and past sounds despite identical spelling. Gotten is a common American English past participle in several senses of get; participle usage is a later topic.
 
 For mixed regular and irregular past forms in a connected account, see [8A](../elementary/unit_08/lesson_a.md). Learn phrases: bring/brought a book, hear/heard a noise, write/wrote a note, send/sent an email. Recognize present/past read in speech, not just spelling.
+
+## Future intention: be going to + base form
+
+*I'm going to go; she's going to have lunch; we're going to be at the station.* Change be for the subject; the main verb stays in the base form. *Are you going to visit? — Yes, I am.* See [Elementary 10B](../elementary/unit_10/lesson_b.md).
+
+## Future prediction: be going to + base form
+
+*It's going to rain; the tickets are going to sell out; we're going to run out of cups.* The same formation as for plans; context distinguishes the meaning. *It might rain* expresses possibility with modal + base. See [Elementary 10C](../elementary/unit_10/lesson_c.md).
+
+## Common to-infinitive patterns
+
+*Want to go; need to pay; hope to be; decide to stay; learn to cook; offer to help.* The infinitive remains to + base even when the first verb is past (*decided to go*) or follows does/did (*Does she want to go?*). Compare *enjoy going* and *can go*. See [Elementary 11B](../elementary/unit_11/lesson_b.md).
+
+## Present perfect: have/has + past participle
+
+*I have seen; she has written; we have done; they have bought.* Use the third form, not automatically the past simple: see/saw/seen, write/wrote/written, do/did/done, buy/bought/bought. Regular participles usually match the regular past form (*finished*). Read keeps its spelling but past and participle sound like red. See [Elementary 12A](../elementary/unit_12/lesson_a.md).
+
+## Irregular families — practice in context
+
+Group identical forms (*put/put/put*), equal past/participle (*catch/caught/caught, meet/met/met*), different forms (*drive/drove/driven, ride/rode/ridden, fly/flew/flown, swim/swam/swum, sing/sang/sung*) and base/participle matches (*come/came/come, run/ran/run*). Use base after did, participle after have/has. See [Elementary 12B](../elementary/unit_12/lesson_b.md).
+
+## Questions: choose the helper
+
+*Is she working? Does she work? Did she work? Can she work? Has she worked?* With do/does/did and can use the base form. With have/has in present perfect use the participle. Neutral subject question: *Who worked yesterday?* See [Elementary 12C](../elementary/unit_12/lesson_c.md).

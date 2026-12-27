@@ -105,3 +105,43 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Numerical change and calculation
 
 *Go up* = increase; *go down* = decrease: *The number of visits went up yesterday*. *Work out* = calculate or solve in context: *Work out the difference; work it out*. See [Elementary 9C](../elementary/unit_09/lesson_c.md).
+
+## Exploring places
+
+*Look around* = explore or look at different parts of a place (*Let's look around the gallery*). *Find out* = discover information (*Let's find out when it opens*). See [Elementary 10A](../elementary/unit_10/lesson_a.md).
+
+## City visit and hotel
+
+*Check in* = register on arrival (*check in at a hotel*); *check out* = complete departure (*check out of a hotel*). *Look up* = search for information (*look up the opening hours; look them up*). *Get back* = return (*get back to the hotel*). *Get around* = move from place to place (*get around the city*). See [Elementary 10B](../elementary/unit_10/lesson_b.md).
+
+## Supplies and changes
+
+*Run out of* = use up a supply (*run out of paper*); *sell out* = all available items are sold (*the tickets are going to sell out*); *slow down* = become slower or make something slower; *turn off* = stop a light/device operating (*turn it off*). See [Elementary 10C](../elementary/unit_10/lesson_c.md).
+
+## Clarify pace and volume
+
+*Slow down* = reduce speed (*Could you slow down a little?*); *speak up* = speak louder in this context (*Could you speak up? I can't hear you*); *find out* = discover information (*find out how it works*). See [Elementary 11A](../elementary/unit_11/lesson_a.md).
+
+## Choosing and saving
+
+*Save up* = accumulate money for a purpose (*save up for a gift*). *Pick out* = select from available options (*pick out a present; pick it out*). *Look up* = search for information (*look up the price*). See [Elementary 11B](../elementary/unit_11/lesson_b.md).
+
+## Devices and sessions
+
+*Turn on/off* = start/stop a device (*turn it off*); *plug in* = connect to power (*plug it in*); *log in/out* = enter/leave a signed-in session (*log in to a service*). *Sign in/out* are common alternatives. Use fictional examples for language practice, never share actual passwords or codes. See [Elementary 11C](../elementary/unit_11/lesson_c.md).
+
+## Board and leave transport
+
+*Get on/off* a bus, train or plane; *get in/out of* a car or taxi. Example: *Get off at Oak Park and change buses.* See [Practical English 6](../elementary/unit_11/practical_english.md).
+
+## Completed preparations
+
+*Set up* (put in place and prepare for use): *We've set up the display table.* Compare *set the table* (lay out plates and cutlery for a meal). *Find out* (discover information): *I've found out the start time.* *Turn on*: *She's turned on the lights.* See [Elementary 12A](../elementary/unit_12/lesson_a.md).
+
+## Return and explore
+
+*Get back / come back* = return; *look around* = explore or look at a place; *pick up a ticket* = collect a ticket; *find out* = learn information. Examples: *We got back at eight. I've picked up the tickets.* See [Elementary 12B](../elementary/unit_12/lesson_b.md).
+
+## Search, record and care
+
+*Look for* = search for; *find out* = discover information; *write down* = record in writing (*write it down*); *look after* = care for (*look after the tools*). See [Elementary 12C](../elementary/unit_12/lesson_c.md).

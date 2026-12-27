@@ -52,6 +52,30 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Practical English 5:** [Ordering a meal](elementary/unit_09/practical_english.md) — understand a menu, order politely, clarify changes and ask for the bill.
 
+**Continue with Unit 10:** [Elementary 10A — The most dangerous place...](elementary/unit_10/lesson_a.md) — use superlatives and places vocabulary to compare fictional buildings for a purpose.
+
+**Continue:** [Elementary 10B — Five continents in a day](elementary/unit_10/lesson_b.md) — make and discuss future city visit plans.
+
+**Continue:** [Elementary 10C — The fortune teller](elementary/unit_10/lesson_c.md) — make and revise predictions from current clues.
+
+**Review Units 9–10:** [Revise and Check 9–10](elementary/unit_10/revise_and_check.md) — combine quantities, comparisons, restaurant requests and changing plans.
+
+**Continue with Unit 11:** [Elementary 11A — Culture shock](elementary/unit_11/lesson_a.md) — describe unfamiliar routines, manner and degree, and ask politely for clarification.
+
+**Continue:** [Elementary 11B — Experiences or things?](elementary/unit_11/lesson_b.md) — discuss wishes, needs, preferences and decisions with common infinitive patterns.
+
+**Continue:** [Elementary 11C — How smart is your phone?](elementary/unit_11/lesson_c.md) — use articles for clear reference and discuss everyday digital tasks.
+
+**Practical English 6:** [Getting to the airport](elementary/unit_11/practical_english.md) — understand a transport timetable, request tickets and confirm changes.
+
+**Continue with Unit 12:** [Elementary 12A — I've seen it ten times!](elementary/unit_12/lesson_a.md) — describe experiences, completed tasks and what remains to do with present perfect.
+
+**Continue:** [Elementary 12B — He's been everywhere!](elementary/unit_12/lesson_b.md) — move from general experience to specific past events and learn irregular verb families.
+
+**Continue:** [Elementary 12C — The English File interview](elementary/unit_12/lesson_c.md) — consolidate question formation through an original fictional interview and report.
+
+**Review Units 11–12:** [Revise and Check 11–12](elementary/unit_12/revise_and_check.md) — connect preparation, travel, experience and question formation.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

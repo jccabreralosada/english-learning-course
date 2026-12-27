@@ -180,3 +180,43 @@ A *library* lends books; a *bookshop/bookstore* sells them. *Go past* means move
 ## Restaurant terms
 
 *I'd like* (choice/request now) differs from *I like* (general preference). *Order a sandwich* or *ask for a sandwich*, not ask a sandwich. *Bill/check* shows what is owed; a *receipt* records payment. *Starter/appetizer* is an earlier course; in many US menus *entrée* is the main course. *Still water* is not carbonated; *sparkling water* is. See [Practical English 5](../elementary/unit_09/practical_english.md).
+
+## Library and bookshop
+
+A library lends books or provides reading space; a bookshop/bookstore sells books. Spanish *librería* normally corresponds to bookshop/bookstore. *Ground floor* in British English is usually the street level; in American English, *first floor* usually means the street level. Clarify if needed. See [Elementary 10A](../elementary/unit_10/lesson_a.md).
+
+## Travel, trip and journey
+
+Travel is often uncountable or a verb (*I travel by train*); trip is countable (*a weekend trip*); journey emphasizes movement from one place to another (*a two-hour journey*). A holiday (UK) or vacation (US) is time away from usual routines. *In two days* describes a future time from now; *for two days* describes duration; *two days ago* describes a past time. See [Elementary 10B](../elementary/unit_10/lesson_b.md).
+
+## Miss, lose, win and earn
+
+*Miss the bus* (not catch it), *lose your keys / lose a game*, *win a game / win a prize*, *earn money* (receive it for work). *Get wet* describes a change; *be wet* describes a state. See [Elementary 10C](../elementary/unit_10/lesson_c.md).
+
+## Good, well, hard, hardly, quiet and quite
+
+Good describes quality (*a good singer*); well usually describes manner (*sing well*) and can describe health (*I'm well*). Hard means with effort in *work hard*; hardly means almost not. Quiet is an adjective, quietly describes manner, quite modifies degree (*quite quiet*). Very expresses high degree; too can express excess for a purpose; enough means sufficient. See [Elementary 11A](../elementary/unit_11/lesson_a.md).
+
+## Hope, expect, want and decide
+
+Hope to expresses a desired result; expect to expresses a likely result; want to expresses a wish; decide to reports a choice (not proof it happened). *Agree to help* = accept an action; *agree with someone* = share their opinion. *Don't need to* = not necessary, not forbidden. See [Elementary 11B](../elementary/unit_11/lesson_b.md).
+
+## Download, upload, email and an email
+
+Download receives a file onto your device; upload sends it to another system. Email can mean the communication method, an email one message, and the email an identified message. Click is common with a mouse; tap with a touch screen. Information and news normally take singular agreement in ordinary use (*the information is clear; the news is good*). See [Elementary 11C](../elementary/unit_11/lesson_c.md).
+
+## Fare, ticket and transport times
+
+A fare is the price; a ticket permits travel. Single/one-way covers one direction, return/round-trip covers both. Departure = when a service leaves, arrival = when it reaches a place; duration = how long the journey takes. *Before ten* excludes ten; *at ten* means ten exactly. See [Practical English 6](../elementary/unit_11/practical_english.md).
+
+## Past form versus past participle
+
+Saw and went belong to past simple; seen and gone follow have/has in present perfect. *She has a ticket* (possession) contrasts with *She has bought a ticket* (completed action). *Never* already expresses negation. *Twice* means two times; the second time means occasion number two. See [Elementary 12A](../elementary/unit_12/lesson_a.md).
+
+## Been to, gone to and visit
+
+*I've been to the lake* commonly describes a visit with return. *She's gone to the shop* often explains an absence. Context matters: *I've gone there many times* can be natural for repeated trips. *Been in* can describe location over time. Say *visit the town*, not *visit to the town*. See [Elementary 12B](../elementary/unit_12/lesson_b.md).
+
+## Ask, answer, say, tell and question words
+
+Ask a question, answer a question, reply to a question. *Say that again*, *tell me the time*. *How often?* frequency; *How many?* count; *How long?* duration; *What time?* clock time. Subject *Who helped you?* versus object *Who did you help?*. See [Elementary 12C](../elementary/unit_12/lesson_c.md).
