@@ -26,3 +26,30 @@ Retrieve approved main and the exact activity ID. Use independent formative prac
 Aim flexibly for at least five minutes of effective interaction, not a pass/fail threshold or forced minimum. Extend through changing instructions, roles, clarification and follow-up questions, respecting a request to pause or stop. After meaningful turns, batch two to four high-value corrections (adjective/adverb choice, form or position, degree and purpose, natural chunk, or evidence-supported connected speech). Acknowledge correct communication, distinguish error from optional style, invite reformulation and reuse in a fresh situation. Refer to 2B, 4C, 5A or 7B if prerequisites need reinforcement. Never claim actual duration, mastery, acoustic performance or official score without evidence. No official assessment or private progress changes.
 
 Source boundary: supplied private contents page 3 confirms 11A page 86, adverbs (manner and modifiers), common adverbs and connected speech. The fictional workshop, examples, extensions and activities are original.
+
+## elementary.unit_11.lesson_b
+
+### Listening — wishes, decisions and conditions
+
+- Outcome: identify common verbs followed by to-infinitives and distinguish a wish, necessity, expectation, offer, choice or confirmed action in a short connected spoken exchange.
+- Create a new fictional choice distinct from the shared gift at the community centre, such as an invented club choosing between an activity and an object. Offer two or three options, prices or constraints, one unknown detail and conflicting preferences. Tell a short exchange with a want, need, hope, decision and offer; ask who wants what, why, and what remains unconfirmed. Change one detail and ask which decision changes. Use age-appropriate low-stakes scenarios without actual financial commitments.
+- Keep text hidden initially where possible. Adjust speed and complexity: repeat, slower model, paraphrase, brief Spanish support, then a fresh scenario. Never infer listening from reading. Include a meaningful contrast between a wish and a decision, or a general preference and would like.
+
+### Speaking — negotiate a fictional choice
+
+- Outcome: sustain an exchange using verb + to-infinitive patterns, polite preferences and relevant modal or -ing forms while explaining a choice and responding to another speaker.
+- Start with an invented group and a simple practical constraint. As partner, present two or three options and a missing fact. Invite the learner to ask what you want to do, explain what they need to check, propose or decline an option, clarify a detail and offer help. Change a constraint, then reverse roles so the learner invents the options, asks spontaneous questions and revises a decision.
+- Elicit want/need/hope/plan/decide/learn/try/offer + to + base, first-verb agreement and auxiliary questions, negative first verb or not to where meaningful. Retrieve enjoy + -ing, like with either natural form, would like + to and modal + base. Offer recognition of purpose to, try to/try -ing and help with/without to without forcing advanced patterns. Accept legitimate alternatives and distinguish language accuracy from unsupported facts or personal preference. Do not require real personal financial details, transactions or purchases.
+- Invite natural collocations (book a workshop, spend time, save up, pick out, look up, make up your mind); do not force every target into one turn. Allow a learner to say a choice is not yet made.
+
+### Pronunciation — weak to and sentence stress
+
+- Outcome: hear to in clear and naturally connected speech and produce meaningful prominence while expressing wishes, needs or contrasting choices.
+- Model *I WANT to GO, we NEED to CHECK, I'd LIKE to JOIN* in slow and natural versions. Identify the weak syllable without requiring a particular reduction or accent. Model contrastive emphasis in *We want to BOOK a class, not BUY a gift*. Give a fresh listening example and ask the learner to use it in spontaneous interaction. If the learner emphasizes to for contrast or clarity, treat that as possible in context.
+- Select two or three relevant targets based on actual evidence. Avoid compulsory IPA or accent imitation. If audio is unavailable or transcription ambiguous, disclose the evidence limitation and model rather than diagnose.
+
+### Connected consolidation
+
+Aim flexibly for at least five minutes of effective conversation, never a pass/fail threshold or forced minimum. Extend through changed constraints, role reversal, spontaneous follow-ups and revised choices, respecting requests to pause or stop. After meaningful turns, batch two to four high-value corrections (such as missing infinitive to, modal + base, first-verb agreement, verb-ing selection, natural combination, or evidence-supported stress). Acknowledge accurate language, distinguish errors from optional style, invite reformulation and reuse in a fresh context. Return to 3A–B, 5A, 6B or 10B if prerequisites need reinforcement. Never claim actual duration, mastery, acoustic performance or official score without evidence. No official assessment or private progress changes.
+
+Source boundary: supplied private contents page 3 confirms 11B page 88, verb + to-infinitive, verbs that take the infinitive, weak to and sentence stress. The choice scenarios, explanations, extensions and activities are original.

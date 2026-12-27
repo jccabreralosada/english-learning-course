@@ -62,6 +62,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue with Unit 11:** [Elementary 11A — Culture shock](elementary/unit_11/lesson_a.md) — describe unfamiliar routines, manner and degree, and ask politely for clarification.
 
+**Continue:** [Elementary 11B — Experiences or things?](elementary/unit_11/lesson_b.md) — discuss wishes, needs, preferences and decisions with common infinitive patterns.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

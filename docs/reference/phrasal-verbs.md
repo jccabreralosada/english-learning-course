@@ -121,3 +121,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Clarify pace and volume
 
 *Slow down* = reduce speed (*Could you slow down a little?*); *speak up* = speak louder in this context (*Could you speak up? I can't hear you*); *find out* = discover information (*find out how it works*). See [Elementary 11A](../elementary/unit_11/lesson_a.md).
+
+## Choosing and saving
+
+*Save up* = accumulate money for a purpose (*save up for a gift*). *Pick out* = select from available options (*pick out a present; pick it out*). *Look up* = search for information (*look up the price*). See [Elementary 11B](../elementary/unit_11/lesson_b.md).

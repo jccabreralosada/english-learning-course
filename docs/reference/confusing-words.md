@@ -196,3 +196,7 @@ Travel is often uncountable or a verb (*I travel by train*); trip is countable (
 ## Good, well, hard, hardly, quiet and quite
 
 Good describes quality (*a good singer*); well usually describes manner (*sing well*) and can describe health (*I'm well*). Hard means with effort in *work hard*; hardly means almost not. Quiet is an adjective, quietly describes manner, quite modifies degree (*quite quiet*). Very expresses high degree; too can express excess for a purpose; enough means sufficient. See [Elementary 11A](../elementary/unit_11/lesson_a.md).
+
+## Hope, expect, want and decide
+
+Hope to expresses a desired result; expect to expresses a likely result; want to expresses a wish; decide to reports a choice (not proof it happened). *Agree to help* = accept an action; *agree with someone* = share their opinion. *Don't need to* = not necessary, not forbidden. See [Elementary 11B](../elementary/unit_11/lesson_b.md).

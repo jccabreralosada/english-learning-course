@@ -94,6 +94,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 1. **[11A — Culture shock](unit_11/lesson_a.md)** — manner adverbs, degree modifiers, common adverbs and connected speech.
 
+2. **[11B — Experiences or things?](unit_11/lesson_b.md)** — verb + to-infinitive, common verb patterns, weak to and sentence stress.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

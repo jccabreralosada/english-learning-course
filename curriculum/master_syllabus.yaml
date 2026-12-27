@@ -1563,7 +1563,7 @@ levels:
     - verbs followed by to-infinitive
     - phones and internet
     status: source_index_confirmed
-    source_note: "Original supplied contents page 3 directly verified; 11A page 86 authored. 11B–C and Practical English 6 mapped in source plan, not yet authored."
+    source_note: "Original supplied contents page 3 directly verified; 11A page 86 and 11B page 88 authored. 11C and Practical English 6 mapped in source plan, not yet authored."
     lessons:
     - id: elementary.unit_11.lesson_a
       source_lesson: "11A"
@@ -1600,6 +1600,43 @@ levels:
       - {skill: pronunciation, outcome: "Recognize and produce intelligible connected speech and meaningful prominence within everyday phrases.", origin: program_extension}
       writing_outcome: "Write an original description of an unfamiliar fictional routine with manner and degree, a difficulty, polite repair and a future plan, avoiding stereotypes."
       review_tags: ["manner_adverbs","degree_modifiers","adjective_adverb_contrast","adverb_spelling_position","common_adverbs","connected_speech"]
+      content_version: "0.1.0"
+      editorial_status: in_review
+    - id: elementary.unit_11.lesson_b
+      source_lesson: "11B"
+      title: "Experiences or things?"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 11B; lesson begins on textbook page 88"
+        verified_against_user_image: true
+      grammar:
+      - {name: "verb + to-infinitive", origin: source_index_confirmed}
+      - {name: "first-verb agreement and tense, questions and negatives, not to, infinitive versus destination or purpose, selected verb-ing and modal-base contrasts and recognition of variable patterns", origin: program_extension}
+      vocabulary:
+      - {name: "verbs that take the infinitive", origin: source_index_confirmed}
+      - {name: "wish, expectation, need, plan, decision, offer and commitment phrases, gift/activity collocations, save up, pick out, look up, make up your mind", origin: program_extension}
+      source_pronunciation:
+      - {name: "weak to, sentence stress", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_03.lesson_a","elementary.unit_03.lesson_b","elementary.unit_05.lesson_a","elementary.unit_06.lesson_b","elementary.unit_07.lesson_c","elementary.unit_10.lesson_b","elementary.unit_11.lesson_a"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Use common verb + to-infinitive patterns in statements, negatives and questions, distinguishing them from selected verb-ing and modal patterns.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Use common infinitive-taking verbs and natural decision, gift and activity phrases to discuss alternatives and constraints.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a fictional choice or plan with a preference, need, offer, reason and unconfirmed detail.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify wishes, needs, offers, decisions and changed information in fresh spoken choices.", origin: program_extension}
+      - {skill: speaking, outcome: "Negotiate and revise a fictional choice through sustained questions, reasons, offers and polite alternatives.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Recognize weak to and use intelligible sentence stress in connected speech about choices.", origin: program_extension}
+      writing_outcome: "Write an original fictional choice with common infinitive patterns, a general preference, a modal, coherent constraints, a polite offer and an unconfirmed detail."
+      review_tags: ["verb_to_infinitive","verb_patterns","infinitive_vs_ing","modal_base_form","decisions_and_preferences","weak_to","sentence_stress"]
       content_version: "0.1.0"
       editorial_status: in_review
   - number: 12

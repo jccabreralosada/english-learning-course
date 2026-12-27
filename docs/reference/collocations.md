@@ -234,3 +234,7 @@ Miss/catch a bus; win/lose a game; make a mistake/decision; earn money; be late;
 ## Describe how something happens
 
 Speak clearly/slowly/softly; listen carefully; answer politely; work hard; sleep well; wait patiently; arrive early/late; smile warmly; feel comfortable; check the details carefully. See [Elementary 11A](../elementary/unit_11/lesson_a.md).
+
+## Choices and activities
+
+Buy a gift; book a workshop; take a class; learn to draw; spend time together; spend money on materials; pay for a place; make a decision; offer to help; promise to call. See [Elementary 11B](../elementary/unit_11/lesson_b.md).

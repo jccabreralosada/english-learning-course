@@ -335,3 +335,7 @@ For integrated practice with countability, comparisons, restaurant requests and 
 ## Manner adverbs and degree modifiers
 
 An adjective describes a person or quality (*a careful driver; the soup smells good*); a manner adverb describes how an action happens (*she drives carefully; he speaks well*). Common forms: easy → easily, simple → simply, polite → politely, good → well; fast and hard stay the same. Hardly means almost not. A natural position is after an object (*read the notes carefully*), or before the verb (*carefully read the notes*). Use *very clear / really clearly*; use *too quickly* for an excessive speed, *slowly enough* for a sufficient pace and *enough time* for adequate quantity. Quite varies by context. See [Elementary 11A](../elementary/unit_11/lesson_a.md).
+
+## Verb + to-infinitive
+
+Common verbs such as want, need, hope, plan, decide, learn, try, offer and agree take to + base in the relevant meaning (*She wants to join; they decided to go*). The finite verb carries agreement and time; after does/did use the base first verb (*Does she want to join?*). Compare *I didn't decide to go* with *I decided not to go*. Enjoy/finish normally take -ing; like/love/prefer can take either in many contexts. Would like + to + base expresses a polite wish; can/could/must + base have no to. Try to means make an effort; try -ing can mean test a method. Distinguish destination to + noun and purpose to + base. See [Elementary 11B](../elementary/unit_11/lesson_b.md).

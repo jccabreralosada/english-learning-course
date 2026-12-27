@@ -535,3 +535,16 @@ See [Elementary 10C](../elementary/unit_10/lesson_c.md).
 | a local custom | una costumbre local |
 
 See [Elementary 11A](../elementary/unit_11/lesson_a.md).
+
+## Experiences and things
+
+| English | Español |
+|---|---|
+| workshop | taller |
+| shared gift | regalo compartido |
+| choice / option | elección / opción |
+| availability | disponibilidad |
+| materials | materiales |
+| make up your mind | decidirte |
+
+See [Elementary 11B](../elementary/unit_11/lesson_b.md).

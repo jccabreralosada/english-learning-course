@@ -296,3 +296,7 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Ask for clarification of a routine
 
 *Could you say that again, please?* · *Could you speak more slowly?* · *Is this usual here?* · *How do people normally do this here?* · *I'm getting used to the new timetable.* See [Elementary 11A](../elementary/unit_11/lesson_a.md).
+
+## Discuss decisions and wishes
+
+*What do you want to do?* · *I'd like to join.* · *We need to check the price.* · *Could we compare the options?* · *I can't make up my mind yet.* · *I can help.* See [Elementary 11B](../elementary/unit_11/lesson_b.md).

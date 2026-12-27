@@ -60,3 +60,7 @@ For mixed regular and irregular past forms in a connected account, see [8A](../e
 ## Future prediction: be going to + base form
 
 *It's going to rain; the tickets are going to sell out; we're going to run out of cups.* The same formation as for plans; context distinguishes the meaning. *It might rain* expresses possibility with modal + base. See [Elementary 10C](../elementary/unit_10/lesson_c.md).
+
+## Common to-infinitive patterns
+
+*Want to go; need to pay; hope to be; decide to stay; learn to cook; offer to help.* The infinitive remains to + base even when the first verb is past (*decided to go*) or follows does/did (*Does she want to go?*). Compare *enjoy going* and *can go*. See [Elementary 11B](../elementary/unit_11/lesson_b.md).
