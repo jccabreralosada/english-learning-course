@@ -1009,7 +1009,7 @@ levels:
       prerequisites: ["elementary.unit_02.lesson_c", "elementary.unit_03.lesson_c", "elementary.unit_04.lesson_b", "elementary.unit_05.lesson_a", "elementary.unit_07.lesson_b", "elementary.unit_07.lesson_c"]
       path: docs/elementary/unit_07/practical_english.md
       tutor_protocol: governance/elementary_unit_07_practical_english_protocol.md
-      editorial_status: in_review
+      editorial_status: published
       content_version: "0.1.0"
     lessons:
     - id: elementary.unit_07.lesson_a
@@ -1048,7 +1048,7 @@ levels:
       writing_outcome: "Write a fictional photo-album entry or message with past time reference, affirmative and negative past be, current contrast and meaningful questions."
       review_tags: ["past_simple_be","past_time_reference","was_were_questions","word_formation","sentence_stress"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_07.lesson_b
       source_lesson: "7B"
       title: "Wrong name, wrong place"
@@ -1085,7 +1085,7 @@ levels:
       writing_outcome: "Write a connected original fictional account of a past mix-up using regular past actions, negative or interrogative forms and clear time expressions."
       review_tags: ["past_simple_regular","past_ed_spelling","did_questions_negatives","past_time_expressions","ed_endings"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_07.lesson_c
       source_lesson: "7C"
       title: "Happy New Year?"
@@ -1122,7 +1122,7 @@ levels:
       writing_outcome: "Write a coherent fictional account of a changed plan with regular and irregular actions, past state, negative and natural go/have/get phrases."
       review_tags: ["past_simple_irregular","did_questions_negatives","go_have_get","past_time_expressions","sentence_stress"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
   - number: 8
     grammar:
     - past simple regular and irregular verbs
@@ -1152,7 +1152,7 @@ levels:
       prerequisites: ["elementary.unit_07.lesson_a","elementary.unit_07.lesson_b","elementary.unit_07.lesson_c","elementary.unit_08.lesson_a","elementary.unit_08.lesson_b","elementary.unit_08.lesson_c"]
       path: docs/elementary/unit_08/revise_and_check.md
       tutor_protocol: governance/elementary_unit_08_revise_and_check_protocol.md
-      editorial_status: in_review
+      editorial_status: published
       content_version: "0.1.0"
     lessons:
     - id: elementary.unit_08.lesson_a
@@ -1191,7 +1191,7 @@ levels:
       writing_outcome: "Write a coherent fictional inquiry combining regular and irregular past actions, past state, negative, question, time sequence and clear evidence or uncertainty."
       review_tags: ["past_simple_mixed","irregular_verbs","did_questions_negatives","past_event_evidence","past_verb_pronunciation"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_08.lesson_b
       source_lesson: "8B"
       title: "A house with a history"
@@ -1228,7 +1228,7 @@ levels:
       writing_outcome: "Write a coherent fictional house description with existence and location, singular/plural items, some/any, absence and an appropriate question."
       review_tags: ["there_is_are","some_any_plural","house_vocabulary","existence_vs_location","vowel_contrasts"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_08.lesson_c
       source_lesson: "8C"
       title: "Room 333"
@@ -1265,7 +1265,7 @@ levels:
       writing_outcome: "Write a coherent fictional before-and-after report using past and present existential forms, place/movement phrases, past actions, sequence and a question."
       review_tags: ["there_was_were","present_past_existence","place_movement_prepositions","room_vocabulary","silent_letters"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
   - number: 9
     grammar:
     - countable/uncountable nouns; a/an, some/any
@@ -1297,7 +1297,7 @@ levels:
       prerequisites: ["elementary.unit_03.lesson_c","elementary.unit_05.lesson_a","elementary.unit_07.lesson_c","elementary.unit_09.lesson_a","elementary.unit_09.lesson_b","elementary.unit_09.lesson_c"]
       path: docs/elementary/unit_09/practical_english.md
       tutor_protocol: governance/elementary_unit_09_practical_english_protocol.md
-      editorial_status: in_review
+      editorial_status: published
       content_version: "0.1.0"
     lessons:
     - id: elementary.unit_09.lesson_a
@@ -1336,7 +1336,7 @@ levels:
       writing_outcome: "Write an original fictional meal account with clear time/place, count and mass nouns, past and present inventory, a negative and a polite offer or request."
       review_tags: ["countable_uncountable","a_an_some_any","food_drink","food_collocations","ea_spelling_sound"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_09.lesson_b
       source_lesson: "9B"
       title: "White gold"
@@ -1373,7 +1373,7 @@ levels:
       writing_outcome: "Write an original fictional stock note with consistent counts and amounts, missing and unknown facts, quantity questions and a polite request."
       review_tags: ["how_much_many","quantity_expressions","food_containers","container_agreement","linking","s_sh_contrast"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
     - id: elementary.unit_09.lesson_c
       source_lesson: "9C"
       title: "Facts and figures"
@@ -1410,7 +1410,7 @@ levels:
       writing_outcome: "Write an original short comparison of two fictional options based on coherent units and figures, with meaningful comparatives, a reasoned preference and clarification of an unknown fact."
       review_tags: ["comparative_adjectives","comparative_spelling","irregular_comparatives","high_numbers","data_comparisons","weak_vowel","sentence_stress"]
       content_version: "0.1.0"
-      editorial_status: in_review
+      editorial_status: published
   - number: 10
     grammar:
     - superlative adjectives
