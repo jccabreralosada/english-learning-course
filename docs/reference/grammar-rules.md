@@ -351,3 +351,7 @@ Use present simple for scheduled services (*What time does it leave? It leaves a
 ## Present perfect — experience and present relevance
 
 Use have/has + past participle (*I've seen; she has done*). Negatives: *haven't/hasn't + participle*. Questions: *Have you seen it? Has he finished?* Short answers: *Yes, I have; No, he hasn't.* Use ever in experience questions, never for no experience, already/just before participle and yet commonly at the end of questions/negatives. Use past simple for a stated finished past occasion (*I saw it yesterday*). See [Elementary 12A](../elementary/unit_12/lesson_a.md).
+
+## Present perfect versus past simple
+
+*Have you ever been there?* asks about experience; *When did you go?* asks about a specific completed occasion. *I went last May* locates it in finished time. *I've taken two trips so far* counts up to now. Open periods can also take past simple for completed events; speaker viewpoint matters. Many American speakers use past simple with just/already/yet where British speakers often use present perfect. See [Elementary 12B](../elementary/unit_12/lesson_b.md).

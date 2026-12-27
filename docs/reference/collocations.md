@@ -250,3 +250,7 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 ## Experience and completed activities
 
 *See a film*, *take a photo*, *write a message*, *do homework*, *make a decision*, *buy a ticket*, *finish a task*. Compare *I've made a poster* with *I've done my homework*. See [Elementary 12A](../elementary/unit_12/lesson_a.md).
+
+## Trip and memory combinations
+
+*Visit a town* (no to), *go to a town*, *go sightseeing*, *see the sights*, *spend a weekend*, *take photos*, *miss a train*, *have a great time*. See [Elementary 12B](../elementary/unit_12/lesson_b.md).

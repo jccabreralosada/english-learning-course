@@ -572,3 +572,7 @@ See [Elementary 11C](../elementary/unit_11/lesson_c.md).
 ## Experience and preparation
 
 *See a film, try an activity, take a photo, write a note, read a guide, buy paper, make a poster, do a task, send a file.* Report a completed task: *I've sent the file.* See [Elementary 12A](../elementary/unit_12/lesson_a.md).
+
+## Travel experiences
+
+*Go on a trip, visit a town, go sightseeing, take a boat trip, ride a bike, catch a train, spend a weekend, get back, have a great time.* Use a combination with an experience or past time: *Have you ever taken a boat trip? We took one last year.* See [Elementary 12B](../elementary/unit_12/lesson_b.md).

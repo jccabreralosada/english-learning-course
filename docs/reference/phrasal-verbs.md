@@ -137,3 +137,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Completed preparations
 
 *Set up* (prepare for use): *We've set up the table.* *Find out* (discover information): *I've found out the start time.* *Turn on*: *She's turned on the lights.* See [Elementary 12A](../elementary/unit_12/lesson_a.md).
+
+## Return and explore
+
+*Get back / come back* = return; *look around* = explore or look at a place; *pick up a ticket* = collect a ticket; *find out* = learn information. Examples: *We got back at eight. I've picked up the tickets.* See [Elementary 12B](../elementary/unit_12/lesson_b.md).

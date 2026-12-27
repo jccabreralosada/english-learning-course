@@ -415,6 +415,8 @@ Ask for slower speech, repetition, paraphrase or brief Spanish support. Aim flex
 
 **Previous:** [Practical English 6 — Getting to the airport](../unit_11/practical_english.md).
 
+**Next:** [12B — He's been everywhere!](lesson_b.md).
+
 **Keep learning:** [Elementary overview](../index.md) · [Verb Forms](../../reference/verb-forms.md) · [Grammar Rules](../../reference/grammar-rules.md) · [Everyday Vocabulary](../../reference/everyday-vocabulary.md) · [Collocations](../../reference/collocations.md) · [Phrasal Verbs](../../reference/phrasal-verbs.md) · [Useful Expressions](../../reference/useful-expressions.md) · [Confusing Words](../../reference/confusing-words.md).
 
 ---

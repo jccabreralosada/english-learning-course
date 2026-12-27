@@ -68,3 +68,7 @@ For mixed regular and irregular past forms in a connected account, see [8A](../e
 ## Present perfect: have/has + past participle
 
 *I have seen; she has written; we have done; they have bought.* Use the third form, not automatically the past simple: see/saw/seen, write/wrote/written, do/did/done, buy/bought/bought. Regular participles usually match the regular past form (*finished*). Read keeps its spelling but past and participle sound like red. See [Elementary 12A](../elementary/unit_12/lesson_a.md).
+
+## Irregular families — practice in context
+
+Group identical forms (*put/put/put*), equal past/participle (*catch/caught/caught, meet/met/met*), different forms (*drive/drove/driven, ride/rode/ridden, fly/flew/flown, swim/swam/swum, sing/sang/sung*) and base/participle matches (*come/came/come, run/ran/run*). Use base after did, participle after have/has. See [Elementary 12B](../elementary/unit_12/lesson_b.md).

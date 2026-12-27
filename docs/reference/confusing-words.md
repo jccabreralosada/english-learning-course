@@ -212,3 +212,7 @@ A fare is the price; a ticket permits travel. Single/one-way covers one directio
 ## Past form versus past participle
 
 Saw and went belong to past simple; seen and gone follow have/has in present perfect. *She has a ticket* (possession) contrasts with *She has bought a ticket* (completed action). *Never* already expresses negation. *Twice* means two times; the second time means occasion number two. See [Elementary 12A](../elementary/unit_12/lesson_a.md).
+
+## Been to, gone to and visit
+
+*I've been to the lake* commonly describes a visit with return. *She's gone to the shop* often explains an absence. Context matters: *I've gone there many times* can be natural for repeated trips. *Been in* can describe location over time. Say *visit the town*, not *visit to the town*. See [Elementary 12B](../elementary/unit_12/lesson_b.md).

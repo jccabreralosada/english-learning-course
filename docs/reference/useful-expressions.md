@@ -312,3 +312,7 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Experience and progress
 
 *Have you ever tried it?* · *I've never tried it.* · *How many times have you seen it?* · *I've already finished.* · *I haven't sent it yet.* · *What have you done so far?* · *When did you see it?* See [Elementary 12A](../elementary/unit_12/lesson_a.md).
+
+## From experience to a past memory
+
+*Have you ever been there?* · *Yes, I have. / No, I haven't.* · *When did you last go?* · *What did you do there?* · *How was it?* · *Would you like to go again?* See [Elementary 12B](../elementary/unit_12/lesson_b.md).

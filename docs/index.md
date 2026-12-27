@@ -70,6 +70,8 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Continue with Unit 12:** [Elementary 12A — I've seen it ten times!](elementary/unit_12/lesson_a.md) — describe experiences, completed tasks and what remains to do with present perfect.
 
+**Continue:** [Elementary 12B — He's been everywhere!](elementary/unit_12/lesson_b.md) — move from general experience to specific past events and learn irregular verb families.
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

@@ -104,6 +104,8 @@ Start building sentences, asking simple questions and communicating in familiar 
 
 1. **[12A — I've seen it ten times!](unit_12/lesson_a.md)** — present perfect, irregular past participles and sentence stress.
 
+2. **[12B — He's been everywhere!](unit_12/lesson_b.md)** — present perfect versus past simple, learning irregular verbs and participle pronunciation.
+
 Need just a rule or word? Try [English Quick Reference](../reference/index.md). Additional Elementary lessons will be added progressively.
 
 The site supports independent study. Your tutor handles interactive practice and formal assessments separately.

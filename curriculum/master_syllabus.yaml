@@ -1708,7 +1708,7 @@ levels:
     - past participles
     - irregular verbs
     status: source_index_confirmed
-    source_note: "Original supplied contents page 3 directly verified; 12A p. 94 present perfect, irregular past participles and sentence stress; 12B p. 96 and 12C p. 98 mapped in source plan, followed by Revise and Check 11–12 p. 100. Vocabulary and pronunciation not stated for 12C; review content not specified."
+    source_note: "Original supplied contents page 3 directly verified; 12A p. 94 present perfect, irregular past participles and sentence stress; 12B p. 96 present perfect or past simple, learning irregular verbs and irregular past participles as pronunciation topic; 12C p. 98 mapped in source plan, followed by Revise and Check 11–12 p. 100. Vocabulary and pronunciation not stated for 12C; review content not specified."
     lesson_mapping_status: original_index_confirmed
     lessons:
     - id: elementary.unit_12.lesson_a
@@ -1746,6 +1746,43 @@ levels:
       - {skill: pronunciation, outcome: "Recognize and produce intelligible sentence stress for new or corrected details, contractions and selected irregular forms.", origin: program_extension}
       writing_outcome: "Write a fictional preparation update with regular and irregular participles, negative with yet, a question and a short answer; optionally describe a specific past occasion."
       review_tags: ["present_perfect","have_has_participle","irregular_past_participles","experience_and_current_result","ever_never","already_yet","sentence_stress"]
+      content_version: "0.1.0"
+      editorial_status: in_review
+    - id: elementary.unit_12.lesson_b
+      source_lesson: "12B"
+      title: "He's been everywhere!"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: "English File Elementary Fourth Edition original contents (project source)"
+        asset: "elementary_2.png"
+        asset_sha256: "9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373"
+        scope: "Contents page 3, Unit 12B; lesson begins on textbook page 96"
+        verified_against_user_image: true
+      grammar:
+      - {name: "present perfect or past simple?", origin: source_index_confirmed}
+      - {name: "experience versus specific past occasion, form contrasts, open and finished time, continuing versus completed duration, been to and gone to, experience follow-ups and regional variation", origin: program_extension}
+      vocabulary:
+      - {name: "learning irregular verbs", origin: source_index_confirmed}
+      - {name: "three-form verb families, retrieval routine, travel and experience combinations, go sightseeing, get back, look around, find out and pick up", origin: program_extension}
+      source_pronunciation:
+      - {name: "irregular past participles", origin: source_index_confirmed}
+      prerequisites: ["elementary.unit_03.lesson_c","elementary.unit_04.lesson_b","elementary.unit_07.lesson_b","elementary.unit_07.lesson_c","elementary.unit_08.lesson_a","elementary.unit_10.lesson_b","elementary.unit_12.lesson_a"]
+      skills: ["grammar","vocabulary","writing","listening","speaking","pronunciation"]
+      cefr:
+        target_band: A1
+        alignment: provisional_program_orientation
+        descriptor_reference: null
+      objectives:
+      - {skill: grammar, text: "Choose present perfect or past simple according to experience, current relevance, completed time and speaker focus; ask an experience question and a specific past follow-up.", origin: program_extension, verification: provisional}
+      - {skill: vocabulary, text: "Retrieve common irregular verb families in meaningful clauses and use natural travel and experience combinations.", origin: program_extension, verification: provisional}
+      - {skill: writing, text: "Write a fictional experience account and specific past narrative with accurate time reference, verb forms and factual consistency.", origin: program_extension, verification: provisional}
+      oral_activities:
+      - {skill: listening, outcome: "Identify general experience, specific past occasions, counts, dates and changed or unknown details in fresh spoken accounts.", origin: program_extension}
+      - {skill: speaking, outcome: "Sustain a fictional experience interview, ask past follow-ups, respond to changes and tell a brief connected past account.", origin: program_extension}
+      - {skill: pronunciation, outcome: "Discriminate and produce intelligible irregular past and participle forms in meaningful phrases, with natural prominence.", origin: program_extension}
+      writing_outcome: "Write a fictional experience and past occasion account including a date, past actions, an opinion and experience/follow-up questions; optionally contrast continuing and finished situations."
+      review_tags: ["present_perfect_vs_past_simple","finished_and_open_time","experience_follow_up","been_vs_gone","irregular_verb_families","participle_pronunciation"]
       content_version: "0.1.0"
       editorial_status: in_review
   lessons_per_unit:
