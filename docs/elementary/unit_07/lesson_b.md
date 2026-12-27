@@ -284,7 +284,7 @@ Try these without the answers. All practice is ungraded.
     15. *I didn't check the message.* Base verb after didn't.
     16. *Did she study yesterday?* Did carries the past.
     17. *Where were you last night?* Invert past be; no did.
-    18. *He planned the meeting yesterday.* Double n for plan.
+    18. *He planned the meeting yesterday.* Double n for plan; planed is the past of plane, a different verb.
     19. Example: *I was at the library. I studied there for an hour.* Accept other coherent state/action pairs.
     20. Example: *Did you visit the gallery yesterday? No, I didn't. I visited the museum.* Accept other valid questions and coherent alternatives.
 

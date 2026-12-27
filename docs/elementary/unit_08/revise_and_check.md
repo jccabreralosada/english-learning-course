@@ -223,7 +223,7 @@ Imagine this route: entrance → hall → corridor → study. The kitchen is on 
 
 ### Guided task
 
-Write a brief note to a new volunteer about the exhibition. Use the real information in the fictional report, not guesses about the blue box. Build five or six connected sentences:
+Write a brief note to a new volunteer about the exhibition. Use the information stated in the fictional report, not guesses about the blue box. Build five or six connected sentences:
 
 - Start with a past-time expression.
 - Describe a past state and two completed actions.
@@ -232,7 +232,7 @@ Write a brief note to a new volunteer about the exhibition. Use the real informa
 - If information is missing, state what you do not know.
 
 ??? example "One possible note"
-    Yesterday the library was quiet at nine. Rosa arrived first and Ben got there ten minutes later. There were two tables in the study, but there is one now. They carried the other table into the hall. To find the exhibition, walk into the hall from the entrance. We don't know where the blue box is now.
+    Yesterday Rosa was at the library at nine. Rosa arrived first and Ben got there ten minutes later. There were two tables in the study, but there is one now. They carried the other table into the hall. To find the exhibition, walk into the hall from the entrance. We don't know where the blue box is now.
 
 ### Free task
 

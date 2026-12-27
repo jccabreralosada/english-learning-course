@@ -104,9 +104,9 @@ With ordinary action verbs, use familiar do/does/did forms: *Do you like rice? D
 
 ## 3. Grammar — a/an, some and any
 
-**English:** Use a/an for one non-specific countable item. Use some for an unspecified positive amount or number. Use any for many neutral questions and negatives where the amount or number is unknown or zero.
+**English:** Use a/an for one singular countable item that is not presented as already identified to the listener. Use some for an unspecified positive amount or number. Use any for many neutral questions and negatives where the amount or number is unknown or zero.
 
-**Español:** A/an se usa para un elemento contable singular no específico. Some indica una cantidad o número positivo no determinado. Any aparece en muchas preguntas neutrales y negaciones cuando se desconoce la cantidad o se expresa ausencia.
+**Español:** A/an se usa para un elemento contable singular que no se presenta como ya identificado para quien escucha. Some indica una cantidad o número positivo no determinado. Any aparece en muchas preguntas neutrales y negaciones cuando se desconoce la cantidad o se expresa ausencia.
 
 ### Step 1 — A or an?
 

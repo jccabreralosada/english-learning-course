@@ -219,7 +219,7 @@ Read this original fictional description. The small house was built many years a
 
 On the ground floor, there is a living room with a sofa and two armchairs. There are some books on the shelves. Next to the living room, there is a small kitchen. There is a fridge, and there are four cups in the cupboard. There isn't a dining room.
 
-Upstairs, there are two rooms: a reading room and a small study. The reading room has three chairs and a table. In the study, there is a desk, but there aren't any chairs. Visitors can use the study only when the volunteers bring a chair. There is a bathroom upstairs. The house has a garden, but there isn't a garage.
+Upstairs, there are two main rooms: a reading room and a small study. The reading room has three chairs and a table. In the study, there is a desk, but there aren't any chairs. Visitors can use the study only when the volunteers bring a chair. There is a bathroom upstairs. The house has a garden, but there isn't a garage.
 
 ### Room inventory — choose is or are
 

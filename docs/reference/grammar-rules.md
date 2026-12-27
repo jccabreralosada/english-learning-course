@@ -304,7 +304,7 @@ For mixed retrieval in context, see [Revise and Check 7–8](../elementary/unit_
 
 ## Countable and uncountable nouns
 
-One apple, two apples (countable); some rice, some milk (uncountable as substances). A/an marks one non-specific countable item and depends on the following sound: *an egg, a useful recipe*. The same noun may change meaning: *some coffee* (drink), *two coffees* (servings). Use singular agreement with uncountable subjects (*The milk is cold; there is some milk*). Use some for an unspecified positive amount/number; any in many neutral questions/negatives. Offers and requests often use some: *Would you like some tea? Can I have some water?* Bare nouns are normal in general preferences: *I like apples; I like coffee*. See [Elementary 9A](../elementary/unit_09/lesson_a.md).
+One apple, two apples (countable); some rice, some milk (uncountable as substances). A/an marks one singular countable item not presented as already identified to the listener and depends on the following sound: *an egg, a useful recipe*. The same noun may change meaning: *some coffee* (drink), *two coffees* (servings). Use singular agreement with uncountable subjects (*The milk is cold; there is some milk*). Use some for an unspecified positive amount/number; any in many neutral questions/negatives. Offers and requests often use some: *Would you like some tea? Can I have some water?* Bare nouns are normal in general preferences: *I like apples; I like coffee*. See [Elementary 9A](../elementary/unit_09/lesson_a.md).
 
 ## Quantity questions and quantifiers
 
