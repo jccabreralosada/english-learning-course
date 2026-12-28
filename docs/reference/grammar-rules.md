@@ -383,3 +383,7 @@ Use past simple for a finished event, state or repeated past action. *We walked 
 ## Narrative sequencers and connectors
 
 *First, then, after that, later, finally* order events. *When/while/before/after/until* relate times. *Because* introduces a reason; *so* introduces a result. *But/although* express contrast. Do not combine although and but in the same simple contrast pattern. See [Pre-intermediate 2C](../pre_intermediate/unit_02/lesson_c.md).
+
+## Pre-intermediate Units 1–2 consolidation
+
+Choose the meaning first: habit/state, ongoing present, finished past or ongoing past. Select the matching helper and form, then use time and place expressions and connectors to clarify the situation. Practise integrated recall in [Revise and Check 1–2](../pre_intermediate/unit_02/revise_and_check.md).

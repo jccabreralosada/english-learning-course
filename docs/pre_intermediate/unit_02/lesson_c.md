@@ -299,3 +299,5 @@ Continue with two to four targeted corrections after meaningful turns, then refo
 Build a narrative with clear time references. Sequencers order events, time clauses relate moments, because/so distinguish reason from result, and but/although express contrast. Connect past tenses according to the intended viewpoint and use verb phrases naturally.
 
 Review [Grammar Rules](../../reference/grammar-rules.md), [Collocations](../../reference/collocations.md), [Phrasal Verbs](../../reference/phrasal-verbs.md), [Useful Expressions](../../reference/useful-expressions.md) and [Everyday Vocabulary](../../reference/everyday-vocabulary.md). Return to [Pre-intermediate](../index.md).
+
+Consolidate Units 1–2 in [Revise and Check 1–2](revise_and_check.md).
