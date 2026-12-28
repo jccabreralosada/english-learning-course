@@ -222,7 +222,7 @@ At work, the same pattern helps interpret data: *This is the largest file in tod
     8. **This is my best photo.** A possessive replaces the.
     9. **This is one of the oldest bridges in town.** One of selects from a plural group.
     10. **in** — group/location; than is comparative.
-    11. **Park A is the largest (or one of the joint-largest) of the three parks.** Another park could have the same size; the statement does not establish a unique winner.
+    11. **Park A is the largest of the three parks, possibly jointly with another park.** Another park could have the same size; the statement does not establish a unique winner.
     12. **Which of the three tickets is the cheapest?** Or *Which ticket is cheapest?* with context.
 
 ### C. Experience and specific events (13–17)
@@ -326,3 +326,5 @@ Continue with genuine follow-up questions and connected conversation. After seve
 Use a superlative to compare within a defined set. Use the + superlative or a possessive, one of the + plural and ever + present perfect for experience up to now. Make numerical comparisons precise, distinguish opinion from evidence, and use past simple for a specific past event.
 
 Explore [Grammar Rules](../../reference/grammar-rules.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Collocations](../../reference/collocations.md), [Phrasal Verbs](../../reference/phrasal-verbs.md), [Useful Expressions](../../reference/useful-expressions.md) and [Confusing Words](../../reference/confusing-words.md). Return to [Pre-intermediate](../index.md).
+
+Continue to [5C — Quantities and health language](lesson_c.md).

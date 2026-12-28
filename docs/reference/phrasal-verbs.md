@@ -201,3 +201,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Get around, look around, get off
 
 *Get around the city* means travel between places; *look around the market* means explore; *get off at the station* means leave transport at that stop; *find out when it opens* means discover the information. See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).
+
+## Write down and fill in/out
+
+*Write down the details / write them down; fill in a form (BrE) / fill out a form (AmE) / fill it in or out.* These separable uses put the object pronoun in the middle. See [Pre-intermediate 5C](../pre_intermediate/unit_05/lesson_c.md).

@@ -314,3 +314,7 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 ## Exploring a town
 
 *Go sightseeing, catch a bus, take a walk along the river, visit a museum, within walking distance of the station, well connected by buses.* See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).
+
+## Quantities and requests for help
+
+*A piece of advice, a sheet of paper, enough time, too many forms, make/book an appointment, explain a symptom, ask for help.* See [Pre-intermediate 5C](../pre_intermediate/unit_05/lesson_c.md).

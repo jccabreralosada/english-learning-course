@@ -104,3 +104,7 @@ Group identical forms (*put/put/put*), equal past/participle (*catch/caught/caug
 ## Participles in experience superlatives
 
 *The best meal I’ve ever had; the longest journey she’s ever made; the oldest building we’ve ever seen.* Have/has + past participle; use past simple to locate a completed event in a finished period. See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).
+
+## Hurt and reported duration
+
+*My wrist hurts* (present); *I hurt my wrist yesterday* (past hurt); *I’ve had pain for two days / since Monday* (duration or start, still relevant). This is a language example, not a suggested waiting time. See [Pre-intermediate 5C](../pre_intermediate/unit_05/lesson_c.md).

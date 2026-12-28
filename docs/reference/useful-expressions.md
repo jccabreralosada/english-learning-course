@@ -368,3 +368,7 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Recommending a place with a clear scope
 
 *Of these three options, this is the cheapest. It’s the nicest park I’ve ever visited. For me, it’s the best choice. Could you tell me where the station is?* State criteria and clarify missing information. See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).
+
+## Clarifying quantities and reported symptoms
+
+*How much time do we need? There are too many forms for this folder. Could you repeat the question? Where does it hurt? Could I speak to someone who can help?* Describe and clarify, do not infer diagnosis. See [Pre-intermediate 5C](../pre_intermediate/unit_05/lesson_c.md).

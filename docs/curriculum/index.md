@@ -22,7 +22,7 @@ The program follows a source-grounded topic sequence from **Elementary** to **Ad
 | 2 · Past events and stories | [2A — Past simple](../pre_intermediate/unit_02/lesson_a.md) · [2B — Past continuous](../pre_intermediate/unit_02/lesson_b.md) · [2C — Connectors](../pre_intermediate/unit_02/lesson_c.md) · [Revise and Check 1–2](../pre_intermediate/unit_02/revise_and_check.md) |
 | 3 · Plans and definitions | [3A — Intentions and predictions](../pre_intermediate/unit_03/lesson_a.md) · [3B — Future arrangements](../pre_intermediate/unit_03/lesson_b.md) · [3C — Relative clauses and paraphrasing](../pre_intermediate/unit_03/lesson_c.md) · [Practical English 2 — At the restaurant](../pre_intermediate/unit_03/practical_english.md) |
 | 4 · Progress and everyday tasks | [4A — Present perfect progress updates](../pre_intermediate/unit_04/lesson_a.md) · [4B — Shopping experiences](../pre_intermediate/unit_04/lesson_b.md) · [4C — Indefinite pronouns and reactions](../pre_intermediate/unit_04/lesson_c.md) · [Revise and Check 3–4](../pre_intermediate/unit_04/revise_and_check.md) |
-| 5 · Comparisons and quantities | [5A — Comparative adjectives, adverbs and numbers](../pre_intermediate/unit_05/lesson_a.md) · [5B — Superlatives and town descriptions](../pre_intermediate/unit_05/lesson_b.md) |
+| 5 · Comparisons and quantities | [5A — Comparative adjectives, adverbs and numbers](../pre_intermediate/unit_05/lesson_a.md) · [5B — Superlatives and town descriptions](../pre_intermediate/unit_05/lesson_b.md) · [5C — Quantities and health language](../pre_intermediate/unit_05/lesson_c.md) |
 
 The five later levels currently offer introductions.
 

@@ -640,3 +640,7 @@ Cardinal = count (*six*); ordinal = position (*sixth*); decimal = point notation
 ## Town and city descriptions
 
 *Town centre/downtown, neighbourhood/neighborhood, main square, outskirts, suburb, riverside, pedestrian area, landmark, green space.* Lively emphasizes activity; crowded emphasizes many people and limited space; historic describes significance, not just age. See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).
+
+## Body and reported symptoms
+
+*Wrist, elbow, shoulder, knee, ankle, throat, foot/feet, tooth/teeth. My wrist hurts; I have a sore throat; I feel dizzy; I have a cough.* These are language for reporting, not diagnoses or treatment advice. See [Pre-intermediate 5C](../pre_intermediate/unit_05/lesson_c.md).

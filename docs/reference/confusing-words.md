@@ -260,3 +260,7 @@ A restaurant *bill* (US *check*) states the amount to pay; a *receipt* normally 
 ## Historic/old, crowded/lively, been/gone
 
 Historic implies historical significance, not merely age. Crowded emphasizes many people in space; lively emphasizes activity. *I’ve been to the town* usually describes a visit and return; *she’s gone to the town* suggests she has left and is not back yet. See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).
+
+## Few/a few, little/a little, too/very and cold
+
+*A few chairs / a little time* means some; *few chairs / little time* emphasizes scarcity. *Very loud* describes high degree; *too loud* exceeds a limit for a purpose. *Have a cold* describes illness; *feel cold* describes temperature sensation; Spanish constipado often means a cold, not English constipated. See [Pre-intermediate 5C](../pre_intermediate/unit_05/lesson_c.md).

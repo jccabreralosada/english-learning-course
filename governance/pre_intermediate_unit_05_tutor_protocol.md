@@ -41,3 +41,23 @@ Model a neutral utterance followed by contrastive versions in a meaningful excha
 Aim flexibly for around five minutes or longer if useful and welcomed, never a threshold or grade. Continue with learner-led questions, changed constraints, role reversal and a connected recap. After substantial turns give two to four prioritized corrections, distinguish mistakes from optional improvements, request meaningful reformulation and reuse. Revisit Elementary 10A, Pre-intermediate 4B or 5A for recurring gaps. No unsupported duration, acoustic or mastery claims; no official assessment or private progress edits.
 
 Source boundary: private contents p. 2 verifies textbook p. 40, superlatives (+ ever + present perfect), describing a town or city, and sentence stress. All instructional text, examples, situations, practice and oral operation are independent program extensions.
+
+## pre_intermediate.unit_05.lesson_c
+
+### Listening — quantifiers and reported information
+
+Create an original fictional logistics announcement for a class or event, unrelated to the public supply board. Include countable and uncountable quantities, a vague quantity, a required amount, a resource that is sufficient, one that is excessive relative to a stated maximum/purpose, and an unknown. Read it naturally and hide the transcript where voice is available. Invite the learner to reconstruct what is available versus required, clarify a number and distinguish a few from few by context. Add a short independent fictional symptom report with a body part, exact reported sensation and time; ask what is actually stated, not what caused it. Repeat, slow down, paraphrase or briefly use Spanish support; then use a comparable fresh context. Text is preparation, not listening evidence.
+
+### Speaking — negotiate quantities and clarify language
+
+Let the learner propose a fictional room setup or activity, negotiate changes in resources, and use too/enough with precise or vague quantities. Reverse roles and introduce a changed requirement; ask the learner to explain a workable logistics update and request clarification. Separately practise a fictional visitor describing discomfort and asking to speak to someone who can help. Clarify location, stated duration and wording only, not medical interpretation. Do not ask for actual private health information, recommend interventions, medication, diets, exercise targets or provide diagnoses. If real health concerns arise, separate them from language practice and encourage appropriate professional support. Accept natural synonyms, regional variants and extended answers.
+
+### Pronunciation — independently selected vowels and quantity stress
+
+The private index shows a vowel-symbol column but the exact symbol is not verified at the supplied resolution. Original practice: *full/fool*, *cut/cat*, and contrastive focus in *too MANY forms*, *not enough TIME*, *my LEFT wrist* where context supports prominence. Offer sound recognition and meaningful repetition in connected utterances, respecting regional vowel differences and intelligibility. No mandatory IPA. Give sound-specific judgments only from actual audio, never text or transcript alone. Defer acoustic feedback if voice is unavailable.
+
+### Connected oral consolidation
+
+Aim flexibly for around five minutes or longer if useful and welcomed, never a grading threshold. Sustain learner-led questions, changing constraints, role reversal and a connected summary. After several substantive turns, batch two to four high-value corrections; invite reformulation and transfer. Distinguish language mistakes from optional naturalness changes and unsupported inferences about facts. Revisit Elementary 9A/9B or 11A as needed. No unsupported time, acoustic, mastery or assessment claims; no private progress edits.
+
+Source boundary: original private contents p. 2 confirms textbook p. 42, quantifiers, too, (not) enough, health and the body, and a vowel-symbol row. Exact symbol unresolved. All lesson language, logistics board, fictional messages and oral procedures are program extensions, not medical guidance or reproduced source content.

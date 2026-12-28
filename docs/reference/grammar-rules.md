@@ -425,3 +425,7 @@ For mixed retrieval of future intentions and arrangements, present perfect and p
 ## Superlative + ever + present perfect
 
 *This is the nicest park I’ve ever visited* compares experience up to now, not all parks in the world. *I visited it last May* uses past simple for a finished time. Use *one of the oldest bridges*, *my best experience*, *the cheapest of these three*. Ties and subjective criteria matter. See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).
+
+## Quantifiers, too and enough
+
+Use many/a few/few with countable plurals and much/a little/little with uncountable nouns. A few/a little emphasize some; few/little emphasize scarcity. Too many + countable noun, too much + uncountable noun, too + adjective/adverb indicate excess for a purpose. Enough + noun, adjective/adverb + enough indicate sufficiency. Not enough does not mean zero. See [Pre-intermediate 5C](../pre_intermediate/unit_05/lesson_c.md).

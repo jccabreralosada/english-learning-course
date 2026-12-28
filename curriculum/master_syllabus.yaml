@@ -2934,7 +2934,7 @@ levels:
       editorial_status: in_review
   - number: 5
     status: source_index_confirmed
-    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; 5A–B authored in review; 5C pending."
+    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; 5A–C authored in review; Practical English 3 pending."
     grammar:
     - "comparative adjectives and adverbs, as...as"
     - "superlatives (+ ever + present perfect)"
@@ -3109,6 +3109,80 @@ levels:
       - comparison_scope
       - town_city_vocabulary
       - sentence_stress
+      content_version: 0.1.0
+      editorial_status: in_review
+    - id: pre_intermediate.unit_05.lesson_c
+      source_lesson: 5C
+      title: How much is enough?
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 5C; lesson starts on textbook page 42; quantifiers, too, (not) enough; health and the body; vowel-symbol row visible, exact symbol unverified at supplied resolution
+        verified_against_user_image: true
+      grammar:
+      - name: quantifiers, too, (not) enough
+        origin: source_index_confirmed
+      - name: countability shifts, scarcity versus small quantity, adjective and adverb degree and purpose-dependent sufficiency
+        origin: program_extension
+      vocabulary:
+      - name: health and the body
+        origin: source_index_confirmed
+      - name: body parts, reported symptom language, neutral clarification, regional variations and logistics collocations
+        origin: program_extension
+      source_pronunciation:
+      - name: vowel sound (general scope only; exact symbol unverified)
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_09.lesson_a
+      - elementary.unit_09.lesson_b
+      - elementary.unit_11.lesson_a
+      - pre_intermediate.unit_04.lesson_c
+      - pre_intermediate.unit_05.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Select countable and uncountable quantifiers, distinguish small quantity from scarcity, and express degree or sufficiency relative to a stated requirement.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Identify body parts and use reported symptom and request phrases without diagnosing or recommending medical treatment.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a practical quantity update and a fictional reported symptom message with polite clarification and appropriate uncertainty.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify spoken quantities, requirements and reported symptom details; clarify unknowns without medical inference.
+        origin: program_extension
+      - skill: speaking
+        outcome: Sustain fictional quantity negotiation and a separate language-only symptom clarification conversation.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Independently selected vowel and quantity-stress contrasts with audio-supported feedback and intelligibility; exact source vowel unverified.
+        origin: program_extension
+      writing_outcome: Write original logistics and help requests using appropriate quantifiers, known details and no medical recommendations.
+      review_tags:
+      - quantifiers
+      - countable_uncountable
+      - too_enough
+      - degree_modifiers
+      - health_body_vocabulary
+      - vowel_clarity
       content_version: 0.1.0
       editorial_status: in_review
   - number: 6
