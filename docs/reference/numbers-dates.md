@@ -146,3 +146,7 @@ $5.50: *five dollars fifty* or *five dollars and fifty cents*; $7.00: *seven dol
 ## Finished time and open totals
 
 *Last May*, *two days ago*, *on 8 May* in a completed past situation: *I went on 8 May*. *So far this month* counts up to now: *I've been on two outings so far*. An open period can also contain a particular completed event in past simple. *For* gives duration; *since* gives a starting point for a continuing situation. See [Elementary 12B](../elementary/unit_12/lesson_b.md).
+
+## Confirm room numbers and approximate times
+
+Say a fictional room number such as 214 as *two one four* when clarity is needed. *Around six* is approximate; *by six* means no later than six; *after six* means later than six. *In twenty minutes* counts from now; *for twenty minutes* is duration. Ask *Did you say quarter past seven or quarter to seven?* See [Pre-intermediate Practical English 1](../pre_intermediate/unit_01/practical_english.md).

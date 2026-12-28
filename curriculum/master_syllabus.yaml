@@ -1864,7 +1864,7 @@ levels:
   units:
   - number: 1
     status: source_index_confirmed
-    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; 1A, 1B and 1C authored in review; Practical English 1 pending."
+    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; 1A, 1B, 1C and Practical English 1 authored in review."
     grammar:
     - "word order in questions"
     - "present simple"
@@ -2509,7 +2509,29 @@ levels:
       source: user_supplied_index
       source_page: 3
   source_sections:
-  - {after_unit: 1, type: practical_english, episode: 1, topic: "calling reception", page: 12}
+  - after_unit: 1
+    type: practical_english
+    episode: 1
+    topic: "calling reception"
+    page: 12
+    vocabulary: null
+    pronunciation: null
+    source_topic_gaps: [vocabulary, pronunciation]
+    origin: source_index_confirmed
+    source_references:
+    - type: user_supplied_index
+      title: "English File Pre-intermediate Fourth Edition original contents (project source)"
+      asset: "image.png"
+      asset_sha256: "c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9"
+      scope: "Contents page 2, Practical English Episode 1, textbook page 12; calling reception; separate vocabulary and pronunciation cells blank"
+      verified_against_user_image: true
+    practice_scope_origin: program_extension
+    activity_id: pre_intermediate.unit_01.practical_english
+    prerequisites: ["pre_intermediate.unit_01.lesson_a", "pre_intermediate.unit_01.lesson_b", "pre_intermediate.unit_01.lesson_c"]
+    path: docs/pre_intermediate/unit_01/practical_english.md
+    tutor_protocol: governance/pre_intermediate_unit_01_practical_english_protocol.md
+    editorial_status: in_review
+    content_version: "0.1.0"
   - {after_unit: 2, type: revise_and_check, scope: "1&2", page: 20}
   - {after_unit: 3, type: practical_english, episode: 2, topic: "at the restaurant", page: 28}
   - {after_unit: 4, type: revise_and_check, scope: "3&4", page: 36}

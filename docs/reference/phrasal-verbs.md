@@ -149,3 +149,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Clothing actions
 
 *Put on* (start wearing), *take off* (remove), *try on* (test the fit) are separable in these meanings: *put on your jacket / put your jacket on*, but *put it on*. Likewise *take them off* and *try it on*. Compare *wear a jacket* (have it on) and *carry a jacket* (hold or transport it). See [Pre-intermediate 1C](../pre_intermediate/unit_01/lesson_c.md).
+
+## Housekeeping and service requests
+
+*Send someone up* (arrange for a person to come upstairs), *pick up a key card / pick it up* (collect it), *turn off a lamp / turn it off*, *sort out a problem / sort it out* (resolve it). *Wait for someone* and *take a look at something* retain their prepositions. See [Pre-intermediate Practical English 1](../pre_intermediate/unit_01/practical_english.md).

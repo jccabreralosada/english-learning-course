@@ -588,3 +588,7 @@ Use *be + adjective* (tall, patient, friendly, reliable), *have + noun phrase* (
 ## Clothes and spatial reference
 
 *Wear glasses*, *wear a striped shirt*, *carry a coat*, *put on a jacket*, *take off your shoes*, *try on a sweater*. Plural garments: *jeans are*, *a pair of jeans is*. Use *on* for a supported/touching surface, *above* for a higher position, *between* for a position separating things, *in front of* and *behind* for front/back, and clarify viewpoint when using left/right. See [Pre-intermediate 1C](../pre_intermediate/unit_01/lesson_c.md).
+
+## Hotel service and room problems
+
+*Reception/front desk*, *housekeeping*, *maintenance*, *key card*, *reading lamp*, *bedside table*, *air conditioning*, *tap/faucet*, *towel*, *blanket*, *corridor/hallway*, *available*, *spare/extra*. Describe observable facts: *The key card doesn't work; the tap is leaking; there isn't any hot water*. See [Pre-intermediate Practical English 1](../pre_intermediate/unit_01/practical_english.md).

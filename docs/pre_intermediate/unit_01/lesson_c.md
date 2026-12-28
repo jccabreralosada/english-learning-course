@@ -352,4 +352,4 @@ Continue a flexible conversation with natural follow-ups. Ask for two to four us
 
 Use am/is/are + -ing to describe current or temporary activity. Move be before the subject in questions and put not after be in negatives. Distinguish this from present simple for habits, facts and usual states. Distinguish wear from put on, take off and carry. Describe positions relative to a clear object or viewpoint.
 
-Review [Grammar Rules](../../reference/grammar-rules.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Phrasal Verbs](../../reference/phrasal-verbs.md) and [Confusing Words](../../reference/confusing-words.md). Return to [Pre-intermediate](../index.md).
+Review [Grammar Rules](../../reference/grammar-rules.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Phrasal Verbs](../../reference/phrasal-verbs.md) and [Confusing Words](../../reference/confusing-words.md). Continue with [Practical English 1 — Calling reception](practical_english.md) or return to [Pre-intermediate](../index.md).
