@@ -415,3 +415,5 @@ Choose the meaning first: habit/state, ongoing present, finished past or ongoing
 ## Indefinite compounds
 
 *Someone has arrived; did anyone call? I didn’t see anybody / I saw nobody; everyone is ready.* Person/thing subjects take singular agreement. Some- often appears in offers; any- can express free choice (*sit anywhere*). Adjectives follow compounds (*something interesting*). See [Pre-intermediate 4C](../pre_intermediate/unit_04/lesson_c.md).
+
+For mixed retrieval of future intentions and arrangements, present perfect and past simple, relative clauses and indefinite compounds, practise [Revise and Check 3–4](../pre_intermediate/unit_04/revise_and_check.md).

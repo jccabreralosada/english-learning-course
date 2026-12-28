@@ -151,7 +151,7 @@ These are fictional statements from the people themselves. They are not a record
 | Weekend account | Reported information |
 |---|---|
 | Ada | Enjoyed the demonstration; it surprised her. |
-| Hugo | The long queue tired him. |
+| Hugo | Said the long queue was tiring and he felt tired. |
 | Eli | Found the instructions confusing; asked for help. |
 | Bea | Did not attend; other activities unknown. |
 
@@ -293,3 +293,5 @@ Ask for two to four useful corrections after substantial turns, reformulate and 
 Choose the first part (some-, any-, no-, every-) according to what you mean; choose the ending for people, things or places. Use singular agreement for person/thing compounds and adjectives after them. A related -ed adjective describes a reaction; -ing describes a cause. Keep a speaker's reported feelings separate from guesses.
 
 Explore [Grammar Rules](../../reference/grammar-rules.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Collocations](../../reference/collocations.md), [Phrasal Verbs](../../reference/phrasal-verbs.md), [Useful Expressions](../../reference/useful-expressions.md) and [Confusing Words](../../reference/confusing-words.md). Return to [Pre-intermediate](../index.md).
+
+Continue to [Revise and Check 3–4](revise_and_check.md).
