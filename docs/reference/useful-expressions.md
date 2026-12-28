@@ -324,3 +324,7 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Call hotel reception and confirm an arrangement
 
 *This is the guest in room 214.* · *The lamp isn't working.* · *Could someone take a look, please?* · *Would that work for you?* · *I'm afraid I'm not free then.* · *Did you say fifteen or fifty minutes?* · *Just to check, should I wait here?* · *That would be great, thanks.* See [Pre-intermediate Practical English 1](../pre_intermediate/unit_01/practical_english.md).
+
+## Connecting a story
+
+*At first, after that, ten minutes later, in the end*. Ask *What happened next? Why did that happen? Do you know why?* See [Pre-intermediate 2C](../pre_intermediate/unit_02/lesson_c.md).

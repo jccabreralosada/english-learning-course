@@ -15,5 +15,6 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 
 - [2A — OMG! Where's my passport?](unit_02/lesson_a.md): past simple, holidays and regular past endings.
 - [2B — That's me in the picture!](unit_02/lesson_b.md): past continuous, time/place prepositions and weak was/were.
+- [2C — One dark October evening](unit_02/lesson_c.md): time sequencers, connectors, verb phrases and word stress.
 
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

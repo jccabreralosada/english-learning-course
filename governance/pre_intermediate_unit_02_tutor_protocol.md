@@ -53,3 +53,29 @@ Source boundary: verified private contents p. 2 confirms textbook start p. 14, p
 Aim flexibly for about five minutes of effective interaction, never a rigid duration or pass/fail requirement. Sustain a coherent conversation through learner-led follow-ups, role changes and a short connected retelling. Respect a request to stop. After several substantial turns, batch two to four high-value corrections (was/were, -ing, tense viewpoint, prepositions, or audio-supported prominence); invite reformulation and reuse in a new exchange. Revisit Pre-intermediate 1C/2A and Elementary 4B/7A/8C as needed. Do not invent acoustic evidence, measured duration or mastery; no assessment or progress changes.
 
 Source boundary: private contents p. 2 confirms textbook start p. 16, past continuous, prepositions of time and place at/in/on, and weak forms of was/were. All scene records, explanations, exercises and operational procedures are original program extensions.
+
+## pre_intermediate.unit_02.lesson_c
+
+### Listening — order and interpret a narrative
+
+- Outcome: identify beginning, change and outcome, distinguish past background from completed events, and identify explicitly stated time, cause and contrast.
+- Invent a fresh short non-sensitive story (not the repair café or book exchange) with an ongoing action, three events, one stated reason, a contrast and a detail whose cause is unknown. Deliver at an accessible natural pace in voice without a visible transcript. Ask the learner to reconstruct the order, identify the reason and tell what cannot be inferred. Invite questions about the unknown detail; don't invent certainty.
+- Adapt through repetition, slowing, paraphrase, brief Spanish clarification and a fresh equivalent story. A transcript can support review but is not listening evidence.
+
+### Speaking — retell and negotiate meaning
+
+- Outcome: tell a coherent past story, use sequencers and connectors for the intended relationships, choose past forms, and combine common verb phrases.
+- Let the learner retell with their own words and give targeted prompts if a time reference is ambiguous or a connector implies unsupported causation. Invite follow-up questions using natural question order. Change one fact so the learner must repair the narrative; reverse roles and have the learner invent a brief story about a minor delay or altered plan. Ask what happened, why if known, and how it ended. Accept multiple valid connectors and tense choices if meaning supports them.
+- Support progressively with short cues; don't demand a memorized script or personal details.
+
+### Pronunciation — word stress in useful phrases
+
+- Outcome: recognize and produce intelligible lexical stress in common narrative words and phrases.
+- Model contrasts such as arRIVE, deCIsion, exhiBItion, ORganise, SUDdenly and FINally in connected phrases. Ask the learner to identify the prominent syllable by ear, then answer in context using the words. Use fresh examples such as aPPEAR, PROblem or conTINue and invite a brief retelling. Distinguish lexical stress from sentence prominence; vowel quality and pacing vary by accent.
+- No compulsory IPA or accent imitation. Only provide sound-specific feedback when actual audio supports it; if voice is unavailable, defer acoustic feedback. Text preparation is not pronunciation evidence.
+
+### Connected oral consolidation
+
+Aim flexibly for about five minutes of effective interaction, not a fixed duration or pass/fail rule. Sustain the story exchange through follow-ups, clarification, changed details and role reversal, respecting a request to stop. After substantial turns, batch two to four high-value corrections (tense viewpoint, connector meaning, clause order, verb phrase or audio-supported stress). Invite reformulation and reuse in a fresh story. Review 1A and 2A/2B if necessary. No unsupported acoustic, duration, mastery or score claims; no private progress or assessment edits.
+
+Source boundary: private contents p. 2 confirms textbook start p. 18, time sequencers and connectors, verb phrases and word stress. All contexts, examples, exercises and operational procedures are original program extensions.

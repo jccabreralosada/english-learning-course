@@ -274,3 +274,7 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 ## Describing a scene
 
 *Take a picture, be in a picture, stand at the entrance, sit on a bench, wait in a queue/line, be in the foreground*. See [Pre-intermediate 2B](../pre_intermediate/unit_02/lesson_b.md).
+
+## Storytelling and decisions
+
+*Make a decision, tell someone the news, say something to someone, take a break, get ready, get home*. See [Pre-intermediate 2C](../pre_intermediate/unit_02/lesson_c.md).

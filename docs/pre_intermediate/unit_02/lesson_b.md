@@ -321,3 +321,5 @@ Continue with changing details, role reversal and natural follow-ups. After subs
 Use was/were + -ing for an activity viewed in progress in the past. Use the simple past for completed events and many past states. At, in and on help situate information, but conventional expressions matter.
 
 Review [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Collocations](../../reference/collocations.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Return to [Pre-intermediate](../index.md).
+
+Continue to [Pre-intermediate 2C — time sequencers and connectors](lesson_c.md).

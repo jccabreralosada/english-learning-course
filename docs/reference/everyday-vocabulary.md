@@ -600,3 +600,7 @@ Use *be + adjective* (tall, patient, friendly, reliable), *have + noun phrase* (
 ## Time and place references
 
 *At 3:15, on Friday, in May; at the gate, in a garden, on a bench; in the photo, on the bus, in a taxi*. No preposition before *last Friday* or *yesterday*. See [Pre-intermediate 2B](../pre_intermediate/unit_02/lesson_b.md).
+
+## Events and decisions
+
+*Make a plan, change a plan, have an idea, ask for help, solve a problem, give someone a hand, stay calm*. See [Pre-intermediate 2C](../pre_intermediate/unit_02/lesson_c.md).

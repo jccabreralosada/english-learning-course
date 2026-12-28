@@ -161,3 +161,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Scene and movement
 
 *Fall off a shelf, pick the sign up (pick it up), put it back, run into a friend, look around*. See [Pre-intermediate 2B](../pre_intermediate/unit_02/lesson_b.md).
+
+## Unexpected events
+
+*The lights went out / came back on; find out why; turn a lamp on (turn it on); carry on working; work out a plan*. See [Pre-intermediate 2C](../pre_intermediate/unit_02/lesson_c.md).

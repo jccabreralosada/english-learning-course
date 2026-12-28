@@ -379,3 +379,7 @@ Use past simple for a finished event, state or repeated past action. *We walked 
 ## Past continuous and simple past
 
 *I was walking home when it started to rain.* The continuous presents a past activity from inside; the simple past presents an event or state in a finished period. The continuous does not imply completion. When/while do not mechanically select a tense. See [Pre-intermediate 2B](../pre_intermediate/unit_02/lesson_b.md).
+
+## Narrative sequencers and connectors
+
+*First, then, after that, later, finally* order events. *When/while/before/after/until* relate times. *Because* introduces a reason; *so* introduces a result. *But/although* express contrast. Do not combine although and but in the same simple contrast pattern. See [Pre-intermediate 2C](../pre_intermediate/unit_02/lesson_c.md).

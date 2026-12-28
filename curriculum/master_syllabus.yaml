@@ -2147,7 +2147,7 @@ levels:
       editorial_status: in_review
   - number: 2
     status: source_index_confirmed
-    source_note: Unit topics confirmed against original user-supplied contents p. 2; 2A and 2B authored as original material in review.
+    source_note: Unit topics confirmed against original user-supplied contents p. 2; 2A, 2B and 2C authored as original material in review.
     grammar:
     - "past simple: regular and irregular verbs"
     - "past continuous"
@@ -2332,6 +2332,83 @@ levels:
       - background_and_event
       - time_place_prepositions
       - weak_was_were
+      content_version: 0.1.0
+      editorial_status: in_review
+    - id: pre_intermediate.unit_02.lesson_c
+      source_lesson: 2C
+      title: One dark October evening
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 2C; lesson starts on textbook page 18; time sequencers and connectors,
+          verb phrases and word stress
+        verified_against_user_image: true
+      grammar:
+      - name: time sequencers and connectors
+        origin: source_index_confirmed
+      - name: narrative past, time clauses, reason/result/contrast, clause order and punctuation
+        origin: program_extension
+      vocabulary:
+      - name: verb phrases
+        origin: source_index_confirmed
+      - name: event and decision collocations, go out, come back on, find out, turn on/off, carry on, work
+          out
+        origin: program_extension
+      source_pronunciation:
+      - name: word stress
+        origin: source_index_confirmed
+      prerequisites:
+      - pre_intermediate.unit_02.lesson_a
+      - pre_intermediate.unit_02.lesson_b
+      - pre_intermediate.unit_01.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Use sequencers and connectors to express order, overlap, cause, result and contrast in a past
+          narrative.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use natural verb phrases and phrasal verbs to describe events and solutions.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a connected short narrative distinguishing known sequence from uncertain cause.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify event order, background and explicitly stated cause and contrast in a fresh spoken
+          narrative.
+        origin: program_extension
+      - skill: speaking
+        outcome: Retell a story, clarify unclear details and exchange original narratives.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and use intelligible lexical stress in everyday narrative words with audio-supported
+          feedback.
+        origin: program_extension
+      writing_outcome: Write a connected narrative with beginning, change and outcome, time sequencers, reason/result
+        and contrast.
+      review_tags:
+      - time_sequencers
+      - connectors
+      - narrative_past
+      - verb_phrases
+      - word_stress
       content_version: 0.1.0
       editorial_status: in_review
   - number: 3
