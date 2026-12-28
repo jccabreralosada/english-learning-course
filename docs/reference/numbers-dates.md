@@ -154,3 +154,7 @@ Say a fictional room number such as 214 as *two one four* when clarity is needed
 ## Restaurant prices and bookings
 
 *A table for three at seven; £10.50 (ten pounds fifty); two glasses of juice.* Confirm party size, time and prices separately. See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).
+
+## Decimals, fractions and percentages
+
+2.75 = *two point seven five*; 3/4 = *three quarters*; 12.5% = *twelve point five percent*. Say decimal digits separately and clarify international separator conventions. *Two hundred* but *hundreds of*; *twenty-first* for position. See [Pre-intermediate 5A](../pre_intermediate/unit_05/lesson_a.md).

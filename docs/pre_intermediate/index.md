@@ -32,4 +32,8 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 - [4C — Weekend experiences](unit_04/lesson_c.md): indefinite compounds, cause/reaction adjectives and vowel practice.
 - [Revise and Check 3–4](unit_04/revise_and_check.md): integrated retrieval of plans, arrangements, progress, shopping and restaurant interaction.
 
+## Unit 5
+
+- [5A — I want it NOW!](unit_05/lesson_a.md): comparative adjectives and adverbs, as ... as, number types and factual recommendations.
+
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

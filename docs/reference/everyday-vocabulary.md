@@ -632,3 +632,7 @@ Category + function or feature: *a tool that cuts paper; a place where you can b
 ## Weekend reactions
 
 *Bored/boring, interested/interesting, excited/exciting, tired/tiring, surprised/surprising, confused/confusing.* Many related -ed adjectives describe reactions, -ing causes. People can be interesting too. See [Pre-intermediate 4C](../pre_intermediate/unit_04/lesson_c.md).
+
+## Quantities and numerical descriptions
+
+Cardinal = count (*six*); ordinal = position (*sixth*); decimal = point notation (*six point five*); fraction = part of a whole (*one third*); percentage = per hundred (*ten percent*). See [Pre-intermediate 5A](../pre_intermediate/unit_05/lesson_a.md).

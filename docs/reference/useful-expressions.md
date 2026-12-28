@@ -360,3 +360,7 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Weekend discussion and clarification
 
 *Did you do anything interesting? Nothing special, really. We went somewhere quiet. Could you explain that again?* Ask rather than assume what someone did or felt. See [Pre-intermediate 4C](../pre_intermediate/unit_04/lesson_c.md).
+
+## Clarifying figures and comparing options
+
+*Did you say thirteen or thirty? Could you say the digits separately? It takes as long as the bus. It costs £2 less. We should compare both prices.* See [Pre-intermediate 5A](../pre_intermediate/unit_05/lesson_a.md).

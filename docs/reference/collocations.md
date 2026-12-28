@@ -306,3 +306,7 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 ## Reactions and causes
 
 *Interested in, excited about, worried about, confused about, disappointed with; a tiring journey, feel tired, find something interesting.* See [Pre-intermediate 4C](../pre_intermediate/unit_04/lesson_c.md).
+
+## Journey comparisons
+
+*Save time, save money, take longer, cost less, spend money on travel, pay for a ticket.* Use exact quantities where available: *takes twelve minutes less*. See [Pre-intermediate 5A](../pre_intermediate/unit_05/lesson_a.md).

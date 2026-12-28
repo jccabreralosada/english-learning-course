@@ -252,3 +252,7 @@ A restaurant *bill* (US *check*) states the amount to pay; a *receipt* normally 
 ## Bored or boring; nobody or anybody
 
 *I’m bored* describes my reaction; *I’m boring* describes me as a possible cause. *I saw nobody* and *I didn’t see anybody* are standard negative alternatives; not *I didn’t see nobody* for that meaning in standard writing. See [Pre-intermediate 4C](../pre_intermediate/unit_04/lesson_c.md).
+
+## Good/well, fast and hard/hardly
+
+*A good driver drives well; a better driver drives better.* Fast can describe a thing or action (*a fast train, it runs fast*); use faster, not fastly. *Work hard* means use effort; *hardly work* means almost not work. See [Pre-intermediate 5A](../pre_intermediate/unit_05/lesson_a.md).

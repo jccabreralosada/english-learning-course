@@ -2684,7 +2684,7 @@ levels:
       editorial_status: published
   - number: 4
     status: source_index_confirmed
-    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; Units 4A–C authored in review; cumulative companion pending."
+    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; Units 4A–C and cumulative companion authored in review."
     grammar:
     - "present perfect + yet, just, already"
     - "present perfect or past simple? (1)"
@@ -2934,7 +2934,7 @@ levels:
       editorial_status: in_review
   - number: 5
     status: source_index_confirmed
-    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."
+    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; 5A authored in review; 5B–C pending."
     grammar:
     - "comparative adjectives and adverbs, as...as"
     - "superlatives (+ ever + present perfect)"
@@ -2965,6 +2965,80 @@ levels:
       pronunciation: "vowel sound (see source image)"
       source: user_supplied_index
       source_page: 2
+    lessons:
+    - id: pre_intermediate.unit_05.lesson_a
+      source_lesson: 5A
+      title: "I want it NOW!"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 5A; lesson starts on textbook page 38; comparative adjectives and adverbs, as ... as; types of numbers; vowel-symbol row visible, exact symbol unverified at supplied resolution
+        verified_against_user_image: true
+      grammar:
+      - name: comparative adjectives and adverbs, as ... as
+        origin: source_index_confirmed
+      - name: comparative spelling and irregular forms, equality, degree modifiers, comparison targets and factual comparisons
+        origin: program_extension
+      vocabulary:
+      - name: types of numbers
+        origin: source_index_confirmed
+      - name: cardinal and ordinal numbers, decimals, fractions, percentages, money and journey collocations
+        origin: program_extension
+      source_pronunciation:
+      - name: vowel sound (general scope only; exact symbol unverified)
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_09.lesson_c
+      - elementary.unit_11.lesson_a
+      - pre_intermediate.unit_01.lesson_b
+      - pre_intermediate.unit_04.lesson_b
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Distinguish comparative adjectives and adverbs, equality and degree; form accurate comparisons with clear targets.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Interpret and express cardinal and ordinal numbers, decimal quantities, fractions, percentages and prices using useful collocations.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a recommendation comparing equivalent quantities and actions, distinguishing estimates and unknown facts.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify spoken numerical differences, equality, estimates and unclear details in a connected comparison.
+        origin: program_extension
+      - skill: speaking
+        outcome: Sustain a conversation negotiating choices, comparing qualities and actions and clarifying quantities.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Independently selected vowel and number contrasts, rhythm and meaningful clarification with actual audio; exact index vowel target unverified.
+        origin: program_extension
+      writing_outcome: Compose a clear factual recommendation using comparisons, numerical evidence and caveats.
+      review_tags:
+      - comparative_adjectives
+      - comparative_adverbs
+      - as_as
+      - comparison_modifiers
+      - number_types
+      - vowel_clarity
+      content_version: 0.1.0
+      editorial_status: in_review
   - number: 6
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."

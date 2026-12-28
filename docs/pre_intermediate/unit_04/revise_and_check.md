@@ -76,7 +76,7 @@ The group is waiting for a reply from a visitor who is travelling by plane. They
 | Decorations | Intention only; colour not chosen. |
 | Materials | Paper and brushes bought on Thursday. |
 | Tables | Check still pending. |
-| Box | At hall; owner and contents unknown. |
+| Box | At hall; who left it and contents unknown. |
 | Meal | Intention to eat together; no booking. |
 
 Answer in your own words, using the text and board.
@@ -164,7 +164,7 @@ Choose or build the language for the specified meaning. Explain alternatives rat
 7. Choose: look for/find a receipt when you don't know where it is.
 8. You need to check the fit of a jacket. Complete: Can I try it ___?
 9. What is a receipt? Explain the function.
-10. Choose: a boarding pass / a gate. Which gives you permission to board and usually contains flight information?
+10. Choose: a boarding pass / a gate. Which is the document you normally show before boarding and usually contains flight information?
 11. Choose: The size labels were confused/confusing.
 12. Complete: Leo was pleased ___ his purchase. (Use a natural preposition.)
 13. Choose: get to / get on the plane. Which means board it?
@@ -250,3 +250,5 @@ Return to the exact lesson when a difficulty recurs: [3A](../unit_03/lesson_a.md
 Use [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Collocations](../../reference/collocations.md) and [Useful Expressions](../../reference/useful-expressions.md). Retrieve these patterns again in a fresh situation on a later day. This review does not establish mastery or replace tutor assessment.
 
 Return to [Pre-intermediate](../index.md).
+
+Continue to [5A — Comparative adjectives, adverbs and numbers](../unit_05/lesson_a.md).

@@ -193,3 +193,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Find out and cheer up
 
 *Find out what happened; cheer someone up / cheer them up.* Discovering information or trying to improve a mood is not proof of the outcome. See [Pre-intermediate 4C](../pre_intermediate/unit_04/lesson_c.md).
+
+## Speed up, slow down, work out
+
+*Speed up* = increase speed; *slow down* = reduce it; *work out* can mean calculate (*work out the total / work it out*). Ask a speaker to slow down when a number is unclear. See [Pre-intermediate 5A](../pre_intermediate/unit_05/lesson_a.md).
