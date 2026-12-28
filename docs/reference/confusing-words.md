@@ -248,3 +248,7 @@ A restaurant *bill* (US *check*) states the amount to pay; a *receipt* normally 
 ## Fit, suit, receipt and recipe
 
 *The jacket fits me* (size); *the colour suits me* (looks good). A receipt records a purchase/payment; a recipe gives food preparation instructions. See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).
+
+## Bored or boring; nobody or anybody
+
+*I’m bored* describes my reaction; *I’m boring* describes me as a possible cause. *I saw nobody* and *I didn’t see anybody* are standard negative alternatives; not *I didn’t see nobody* for that meaning in standard writing. See [Pre-intermediate 4C](../pre_intermediate/unit_04/lesson_c.md).

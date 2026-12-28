@@ -2684,7 +2684,7 @@ levels:
       editorial_status: published
   - number: 4
     status: source_index_confirmed
-    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; Units 4A and 4B authored in review; other lesson designs pending."
+    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; Units 4A–C authored in review; cumulative companion pending."
     grammar:
     - "present perfect + yet, just, already"
     - "present perfect or past simple? (1)"
@@ -2858,6 +2858,78 @@ levels:
       - shopping
       - shopping_collocations
       - letters_c_ch
+      content_version: 0.1.0
+      editorial_status: in_review
+    - id: pre_intermediate.unit_04.lesson_c
+      source_lesson: 4C
+      title: "#greatweekend"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 4C; lesson starts on textbook page 34; something, anything, nothing etc.; adjectives ending -ed and -ing; vowel-symbol row visible, exact symbols unverified at supplied resolution
+        verified_against_user_image: true
+      grammar:
+      - name: something, anything, nothing, etc.
+        origin: source_index_confirmed
+      - name: some/any/no/every compounds, offers, free choice, singular agreement, singular they and adjective position
+        origin: program_extension
+      vocabulary:
+      - name: adjectives ending -ed and -ing
+        origin: source_index_confirmed
+      - name: reactions and causes, related prepositions, weekend phrases and communication repair
+        origin: program_extension
+      source_pronunciation:
+      - name: vowel sounds (general scope only; exact symbols unverified)
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_08.lesson_b
+      - elementary.unit_09.lesson_a
+      - pre_intermediate.unit_01.lesson_b
+      - pre_intermediate.unit_04.lesson_b
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Choose indefinite compounds for unspecified people, things and places in statements, questions and negative or free-choice contexts.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Distinguish cause and reaction in related adjectives and use natural adjective-preposition collocations.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Compose a connected weekend account with relevant facts, unknown information, indefinite compounds and appropriate reactions.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify unnamed referents, events, reported reactions and unknown information in new spoken weekend accounts.
+        origin: program_extension
+      - skill: speaking
+        outcome: Sustain a weekend discussion with natural follow-up questions, contrasting reactions and clarification.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Independently selected vowel contrasts in actual voice, with intelligibility and sound-evidence limits; exact index targets unverified.
+        origin: program_extension
+      writing_outcome: Write original weekend reports with indefinite compounds and cause/reaction adjectives, separating known and unknown information.
+      review_tags:
+      - indefinite_pronouns
+      - some_any_no_every
+      - adjective_ed_ing
+      - weekend_experiences
+      - vowel_contrasts
       content_version: 0.1.0
       editorial_status: in_review
   - number: 5

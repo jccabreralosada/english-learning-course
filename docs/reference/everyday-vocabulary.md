@@ -628,3 +628,7 @@ Category + function or feature: *a tool that cuts paper; a place where you can b
 ## Shopping in stores and online
 
 *In stock, out of stock, checkout, basket/cart, place an order, delivery, collection, receipt, refund, exchange.* Check the terms of a fictional purchase before assuming a refund. See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).
+
+## Weekend reactions
+
+*Bored/boring, interested/interesting, excited/exciting, tired/tiring, surprised/surprising, confused/confusing.* Many related -ed adjectives describe reactions, -ing causes. People can be interesting too. See [Pre-intermediate 4C](../pre_intermediate/unit_04/lesson_c.md).

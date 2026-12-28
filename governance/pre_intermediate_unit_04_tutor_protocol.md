@@ -41,3 +41,23 @@ Model c in card, cost, cup versus cent, city, price; ch in cheap, choose, checko
 Aim flexibly for around five minutes, not a duration requirement or grade. Follow the learner's questions; introduce an unavailable size or a changed delivery detail, and prompt a connected account with experience plus specific past events. After meaningful turns, batch two to four high-value corrections (helper, base/participle, time frame, collocation or audio-supported sound clarity), invite reformulation and reuse language in a changed context. Respect a request to stop. Revisit 4A, Pre-intermediate 2A and Elementary 12B when useful. No unsupported mastery, duration or sound claims; no official assessment or private progress edits.
 
 Source boundary: original contents p. 2 confirms textbook start p. 32, present perfect or past simple (1), shopping and c and ch. All examples, contexts, instructional explanations and operational activities are program extensions.
+
+## pre_intermediate.unit_04.lesson_c
+
+### Listening — experiences and reactions
+
+Invent a fresh spoken weekend account or community-event exchange, not the public exhibition. Include an unnamed person, one absent thing/activity, a free-choice option and a clear reported reaction with its cause. Include one detail not known. With voice available, keep the transcript hidden initially; ask the learner to identify what happened, how the speaker reports feeling, what caused it and what remains unknown. Invite clarification, repetition, slower delivery, paraphrase and brief Spanish support when needed, then use a fresh equivalent account. Text cannot establish listening evidence.
+
+### Speaking — share a weekend and discuss reactions
+
+Start with an imaginary or non-personal weekend account and invite learner-led follow-ups (Did you do anything interesting? What was surprising? How did you feel?). Use natural questions with some-/any-/no-/every-, and support offers, requests and free choice in a new event-planning situation. Let the learner switch roles, discuss a changed plan, and summarize what is known without making assumptions about others' feelings. Use -ed/-ing contrasts as needed: *I was bored* versus *the wait was boring*, including a person or animal as experiencer/cause when appropriate. Revisit singular agreement, adjectives after compounds, and singular they when useful. Accept valid forms with contextual nuance; don't force any- in every question or treat every -ing adjective as a progressive verb.
+
+### Pronunciation — independently selected vowel contrasts
+
+The private index contains a vowel-symbol row but its precise symbols are unresolved at the supplied resolution; this is not a transcript of those targets. Independently practise feel/fill and bed/bad through actual audio, word recognition in context, meaningful repetition and phrases such as *felt tired* and *a relaxing morning*. Do not insist on a specific accent or mandatory IPA; prioritize intelligibility and recognize dialect variation. Give sound feedback only when supported by the learner's audio, not a written transcript alone. Otherwise use text preparation and defer acoustic claims.
+
+### Connected oral consolidation
+
+Aim flexibly for around five minutes of substantive turns, not a pass/fail threshold. Follow the learner's accounts, clarify, role-swap and request a brief connected retelling. After several substantial turns give two to four prioritized corrections (compound selection, singular agreement, negative structure, cause/reaction adjective, collocation or audio-supported vowel clarity); invite reformulation and reuse in a new context. Respect a request to stop. Revisit Elementary 8B/9A, Pre-intermediate 1B or 4B when useful. No unsupported time, pronunciation, score or mastery claims; no formal assessment or private progress edits.
+
+Source boundary: private contents p. 2 confirms textbook start p. 34, something/anything/nothing etc., adjectives ending -ed/-ing, and a vowel-sound column. Exact vowel symbols unverified; all examples, contexts, explanations and operational activities—including independently selected oral contrasts—are program extensions.

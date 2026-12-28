@@ -302,3 +302,7 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 ## Purchases and order details
 
 *Place an order, check stock, compare prices, pay for an item, pay by card/in cash, keep the receipt, ask for a refund.* See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).
+
+## Reactions and causes
+
+*Interested in, excited about, worried about, confused about, disappointed with; a tiring journey, feel tired, find something interesting.* See [Pre-intermediate 4C](../pre_intermediate/unit_04/lesson_c.md).

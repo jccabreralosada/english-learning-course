@@ -83,7 +83,7 @@ Use **ever** before the participle in many experience questions: *Has she ever u
 | Unspecified experience | I've visited that market three times. |
 | Finished time | I visited it three times last summer. |
 | Time still open | I've bought two items this week. |
-| Time viewed as finished | I bought two items at the market this morning, but it's closed now. |
+| Time viewed as finished | I bought two items at the market this morning; it is afternoon now. |
 | Recent action relevant now | I've just paid; here's the receipt. |
 | Named event time | I paid at 9:15. |
 
@@ -130,7 +130,7 @@ Spanish regional usage of *he comprado* and *compré* varies. Decide from the En
 | return an item / exchange an item | give an item back / change it for another item |
 | refund | money returned; *I asked for a refund.* |
 
-*Basket* and *trolley* are common British choices; *cart* is common in American English and online services. A **receipt** is normally issued after purchase; a **recipe** gives instructions for preparing food. A refund is a repayment, not necessarily automatic for every return. Ask what the store offers, rather than assuming a real shop's terms.
+*Basket* and *trolley* are common British choices; *cart* is common in American English and online services. A **receipt** is normally issued after purchase; a **recipe** gives instructions for preparing food. *For sale* means available to buy; *on sale* often means at a reduced price, especially in American English, or simply available in some British contexts. A refund is a repayment, not necessarily automatic for every return. Ask what the store offers, rather than assuming a real shop's terms.
 
 **Phrasal verbs in context:** *Look for* does not separate (*look for it*). *Try on* and *pick up* can separate with a noun; with a personal object pronoun, use *try it on* and *pick it up*. *Sell out* describes stock becoming unavailable; *The blue ones have sold out.* Sold out describes a current stock state, not a promise that stock will never return.
 
@@ -282,4 +282,4 @@ Ask for two to four focused corrections after substantial turns, reformulate and
 
 Ask about experience with *Have you ever ...?*; ask about individual finished events with past simple (*When did you buy it?*). After have/has use the participle; after did use the base form. Use shopping collocations and distinguish historical price, current availability and unknown information.
 
-Explore [Verb Forms](../../reference/verb-forms.md), [Grammar Rules](../../reference/grammar-rules.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Phrasal Verbs](../../reference/phrasal-verbs.md), [Collocations](../../reference/collocations.md), [Confusing Words](../../reference/confusing-words.md) and [Useful Expressions](../../reference/useful-expressions.md). Return to [Pre-intermediate](../index.md).
+Explore [Verb Forms](../../reference/verb-forms.md), [Grammar Rules](../../reference/grammar-rules.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Phrasal Verbs](../../reference/phrasal-verbs.md), [Collocations](../../reference/collocations.md), [Confusing Words](../../reference/confusing-words.md) and [Useful Expressions](../../reference/useful-expressions.md). Continue to [4C — Weekend experiences and reactions](lesson_c.md), or return to [Pre-intermediate](../index.md).

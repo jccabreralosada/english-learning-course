@@ -356,3 +356,7 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Shopping experience and clarification
 
 *Have you tried this brand? How much did you pay? Is the medium in stock? Could I try it on?* Distinguish a past price from the current price. See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).
+
+## Weekend discussion and clarification
+
+*Did you do anything interesting? Nothing special, really. We went somewhere quiet. Could you explain that again?* Ask rather than assume what someone did or felt. See [Pre-intermediate 4C](../pre_intermediate/unit_04/lesson_c.md).

@@ -189,3 +189,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Shopping — particles and prepositions
 
 *Look for it* (not look it for); *try it on*, *pick it up* (pronoun between verb and particle); *the blue ones have sold out* (unavailable now). See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).
+
+## Find out and cheer up
+
+*Find out what happened; cheer someone up / cheer them up.* Discovering information or trying to improve a mood is not proof of the outcome. See [Pre-intermediate 4C](../pre_intermediate/unit_04/lesson_c.md).

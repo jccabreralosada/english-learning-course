@@ -411,3 +411,7 @@ Choose the meaning first: habit/state, ongoing present, finished past or ongoing
 ## Experience and finished past events
 
 *Have you ever visited? When did you go?* Present perfect frames experience up to now; past simple locates a particular event. An open period can allow either form depending on context; *today* is not an automatic rule. See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).
+
+## Indefinite compounds
+
+*Someone has arrived; did anyone call? I didn’t see anybody / I saw nobody; everyone is ready.* Person/thing subjects take singular agreement. Some- often appears in offers; any- can express free choice (*sit anywhere*). Adjectives follow compounds (*something interesting*). See [Pre-intermediate 4C](../pre_intermediate/unit_04/lesson_c.md).
