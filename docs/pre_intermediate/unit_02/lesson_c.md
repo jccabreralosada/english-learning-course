@@ -70,7 +70,7 @@ A straightforward story: *First, the volunteers arranged the tables. Then the li
 
 ### Time clauses
 
-A clause has a subject and a verb. Connectors can attach a time clause to a main clause.
+A clause has a subject and a verb. Connectors can attach a time clause to a main clause. The following are separate fictional examples, not additional facts about the repair café.
 
 | Connector | Meaning and example |
 |---|---|
@@ -172,7 +172,7 @@ Use past form for finished events (*went, came, found, turned, carried, worked*)
 
 Complete the tasks before opening the answers. Build meaning rather than guessing from individual words.
 
-1. Choose: *First/Finally we packed the display; the exhibition ended three hours later.*
+1. Choose the connector introducing the first event in this story: *First/Finally we set up the display; the exhibition ended three hours later.*
 2. The meeting began at five. It ended at six. Complete: *An hour ___, it ended.*
 3. Choose: *At first/At the end nobody understood the plan, but later they did.*
 4. Join with before: *We cleaned the tables. Then we opened the doors.*
@@ -256,12 +256,12 @@ Complete the tasks before opening the answers. Build meaning rather than guessin
 
 ### Guided writing
 
-Use these fictional facts: Saturday morning, a book exchange; 9:00 volunteers arranged the books; 9:10 rain began while people were waiting outside; 9:15 volunteers moved the books inside because they wanted to keep them dry; at 9:25 the doors opened; despite the rain the visitors enjoyed the event.
+Use these fictional facts: Saturday morning, a book exchange in a community hall and its courtyard; 9:00 volunteers arranged the books outside; 9:10 rain began while people were waiting outside; 9:15 volunteers moved the books inside because they wanted to keep them dry; at 9:25 the doors opened and the exchange took place indoors; despite the rain the visitors enjoyed the event.
 
 Write 75–100 words. Start with a time and place, weave in two time sequencers, a background action, a reason or result, and a contrast. Do not add an unconfirmed reason for the rain or assume anyone's private feelings.
 
 ??? example "One possible account"
-    On Saturday morning, we were preparing for a book exchange. First, the volunteers arranged the books outside at nine. Ten minutes later, rain started while people were waiting outside. We wanted to keep the books dry, so we moved them inside at 9:15. After that, we opened the doors at 9:25. Although it was raining, the visitors enjoyed the event. In the end, the exchange took place indoors.
+    On Saturday morning, we were preparing for a book exchange in a community hall. First, the volunteers arranged the books outside at nine. Ten minutes later, rain started while people were waiting outside. We wanted to keep the books dry, so we moved them inside at 9:15. After that, we opened the doors at 9:25. Although it was raining, the visitors enjoyed the event. In the end, the exchange took place indoors.
 
 The past continuous provides the background and the completed events move the story forward.
 

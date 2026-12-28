@@ -96,7 +96,7 @@ Move was/were before the subject in direct questions. Do not use did with this s
 |---|---|
 | Most verbs | work → working; wait → waiting |
 | Silent final e | make → making; take → taking |
-| Short stressed vowel + final consonant | run → running; sit → sitting |
+| One short stressed vowel letter + one final consonant | run → running; sit → sitting |
 | Final -ie | lie → lying; tie → tying |
 | Final -y stays | carry → carrying; study → studying |
 
@@ -194,7 +194,7 @@ Do not infer intentions or feelings from a photograph alone. *She was smiling* d
 
 Use the intended meaning in each item. These are self-study activities, not official assessments.
 
-1. At eight, I ___ (make) breakfast.
+1. At eight, I ___ (make) breakfast. The activity was already in progress.
 2. The children ___ (run) around the garden when the bell rang.
 3. Nina ___ (not / listen) to the radio at that moment.
 4. We ___ (not / sit) outside because it was cold.
@@ -205,12 +205,12 @@ Use the intended meaning in each item. These are self-study activities, not offi
 9. Correct: *They was taking photos.*
 10. Correct: *I was lieing on the grass.*
 11. Correct: *Where did she going?*
-12. The lights went out while I ___ (cook).
+12. The lights went out while I ___ (cook). The cooking was already in progress.
 13. I ___ (drop) my phone while I was getting off the bus.
 14. While Kim ___ (paint) the sign, Jo ___ (water) the plants. Both activities were ongoing.
 15. Choose the sequence of completed events: *I opened/was opening the box and took/was taking out a cup.*
 16. Choose a past state: *I knew/was knowing her name.*
-17. Complete with two different meanings of have: *At noon, we ___ lunch; we also ___ a spare camera in our bag.*
+17. Complete with two different meanings of have: *At noon, we ___ lunch; we also ___ a spare camera in our bag.* Present the meal as ongoing and the camera as something we possessed.
 18. Combine using while: *I was travelling home. My friend called.* Put the while-clause first.
 19. You hear: *They were building a house at that time.* Does this establish that the house was completed? Explain.
 20. Write two possible descriptions of the same fictional event: (a) present the repair as a completed event, (b) present the repair as ongoing at 4 p.m. Use *repair the bicycle*.
@@ -283,7 +283,7 @@ Use this fictional observation record: Tuesday, 4:10 p.m., community hall; Leo w
 Write 65–90 words. Describe the time and location, two simultaneous activities, the cup event and the unknown detail. Use at, in and on at least once each. Keep invented details clearly separate from the given information.
 
 ??? example "One possible account"
-    The photo was taken at 4:10 on Tuesday in a community hall. Leo was arranging chairs while Mei was placing cups on a table. Outside, two volunteers were waiting at the entrance. While Mei was working, a cup fell. She picked it up. There was an open window in the hall, but I don't know who opened it. The photo shows some of the volunteers' activities, not the whole afternoon.
+    The photo was taken at 4:10 p.m. on Tuesday in a community hall. Leo was arranging chairs while Mei was placing cups on a table. Outside, two volunteers were waiting at the entrance. While Mei was working, a cup fell. She picked it up. There was an open window in the hall, but I don't know who opened it. The notes describe a few activities, not the whole afternoon.
 
 The example uses *there was* to describe a state and the simple past for the completed events. *I don't know* expresses current knowledge.
 

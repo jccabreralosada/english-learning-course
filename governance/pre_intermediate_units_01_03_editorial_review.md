@@ -5,7 +5,7 @@
 All nine main lessons and three supplementary pages are authored in draft PR #12. This review evaluates course materials, not the learner, formal assessment or CEFR certification. Do not synchronize publication until all twelve pages have passed the academic review and exact-head technical checks.
 
 - [x] Unit 1: 1A, 1B, 1C and Practical English 1.
-- [ ] Unit 2: 2A, 2B, 2C and Revise and Check 1–2.
+- [x] Unit 2: 2A, 2B, 2C and Revise and Check 1–2.
 - [ ] Unit 3: 3A, 3B, 3C and Practical English 2.
 - [ ] Final integrated progression, reference, navigation and oral-protocol audit after corrections.
 - [ ] Exact corrected HEAD quality, strict build, accessible visual review and release gate.
@@ -30,3 +30,21 @@ The Unit 1 tutor protocol contains uniquely retrievable 1A/1B/1C headings and th
 ## Technical evidence — completed authoring HEAD
 
 Before the Unit 1 corrections, exact HEAD `34e7ef6729fec11c5ccd84975f2ce7c49f2535ac` passed [push quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52278107904), [PR quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52278116782), [visual pilot](https://github.com/jccabreralosada/english-learning-course/actions/runs/52278116855) and [public UX](https://github.com/jccabreralosada/english-learning-course/actions/runs/52278116820). Downloaded artifact 18043021757 digest `c86f797e7a077ae08ba2fb29264b02f34d9a6085314a605929c38dead5d3d2af` verified: 78 pages, 312 viewport/theme checks, 3,186 rendered links/anchors, zero reported problems. Visually inspected the restaurant menu (all nine rows) and Unit 1 question, spelling, location and reception charts on desktop/mobile light/dark; all complete and legible. Corrections require new exact HEAD checks; no promotion yet.
+
+
+## Academic review — Unit 2
+
+Read all four pages, answer keys, guided/free Writing prompts and exact-ID tutor protocols. Rechecked private contents p. 2 against the recorded SHA-256 and confirmed 2A p. 14, 2B p. 16, 2C p. 18 and review p. 20; the review has no independent topic cells. No new textbook-bank or CEFR attribution.
+
+| Page | Findings and corrections |
+|---|---|
+| 2A | Past simple regular/irregular, be versus did, subject/object questions, holiday collocations and -ed pronunciation are coherent. Reviewed 20 grammar and 14 vocabulary items with rationales. Made the past-time cue explicit, narrowed the doubling rule and corrected the guided account so Mina's individual actions are not attributed to both travellers. The guidebook location is unknown. |
+| 2B | Ongoing background versus whole events, state exceptions and in/at/on placement; 20 grammar and 14 vocabulary items reviewed. Added intended ongoing context to breakfast, cooking and having lunch items, refined doubling rule, restored p.m. in the model, and distinguished the fictional observation notes from a single photograph. No completed action is inferred merely from the continuous form. |
+| 2C | Sequencing versus cause, contrast, punctuation, verb phrases and word stress; 20 grammar and 14 vocabulary items reviewed. Separated time-clause examples from the café story, clarified the first-event exercise and aligned the book-exchange notes and model with explicit courtyard, hall and indoor exchange details. Timeline 17:22–17:35 is thirteen minutes. |
+| Revise and Check 1–2 | Reviewed 10 reading/comprehension, 20 grammar, 14 vocabulary and five service prompts. Clarified notebook status at the check (later outcome unknown), distinction between agreed visit and completed service, approximate time and bilingual vocabulary core. |
+
+The four corresponding protocol blocks support listening, extended speaking, pronunciation in voice, appropriate pacing, learner-led questions, two to four useful corrections and reformulation. No actual voice session or formal assessment performed. Unit 3 and integrated cross-page review remain open.
+
+## Technical evidence — Unit 1 corrected HEAD
+
+Exact HEAD `56dd9719861b52790bd23a748cc66f9fe24a6ab5` passed [push quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52287464930), [PR quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52287473244), [visual pilot](https://github.com/jccabreralosada/english-learning-course/actions/runs/52287473323) and [public UX](https://github.com/jccabreralosada/english-learning-course/actions/runs/52287473237). Artifact 18046513594 digest `0196d568936f328089b0522f2996186348b3000f15fa5268c6560b0404326e14` verified: 78 pages, 312 desktop/mobile/theme checks, 3,186 article links/anchors and zero reported problems. Inspected all rows of the Unit 2 past timeline, past continuous timeline, narrative timeline and review map in desktop/mobile light/dark; readable and complete. Local validator, 24 tests and compile passed after Unit 2 edits; strict build and UX need new exact HEAD checks. Home and Elementary final review returned HTTP 200, draft Pre-intermediate Practical English 2 HTTP 404. No publication.

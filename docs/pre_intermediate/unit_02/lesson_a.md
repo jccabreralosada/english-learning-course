@@ -109,7 +109,7 @@ Move was/were before the subject for questions: *Was your room clean? Were the s
 | Ends in e | arrive → arrived; close → closed |
 | Consonant + y | carry → carried; try → tried |
 | Vowel + y | enjoy → enjoyed; stay → stayed |
-| Short stressed vowel + final consonant | stop → stopped; plan → planned |
+| One short stressed vowel letter + one final consonant | stop → stopped; plan → planned |
 | Final unstressed syllable | visit → visited; open → opened |
 
 Do not double every final consonant. *Travelled* (common UK spelling) and *traveled* (common US spelling) are both valid. *Preferred* doubles the final consonant because the last syllable is stressed. Keep your spelling consistent.
@@ -182,7 +182,7 @@ Past *read* has the same spelling as present *read*, but a different vowel sound
 Complete the tasks before opening the explanations. These are learning activities, not graded tests.
 
 1. Yesterday I ___ (pack) a small bag.
-2. The guesthouse ___ (close) its café at nine.
+2. Last night, the guesthouse ___ (close) its café at nine.
 3. Mina ___ (carry) a map all day.
 4. We ___ (enjoy) the boat trip.
 5. The bus ___ (stop) near the lake.
@@ -270,7 +270,7 @@ Use the timeline in Section 2 and these extra fictional facts: Mina travelled wi
 Write 65–90 words. Start with the place and time; describe at least three actions; include one negative and one past state; end with a question or unresolved detail. Suggested linking words: *and, but, because, then*.
 
 ??? example "One possible account"
-    Last Saturday Mina and her cousin went to a lakeside town. They caught a train at nine and bought a map at the market. They took photos by the lake in the afternoon. They didn't rent a car. They returned to their guesthouse at seven. It was very quiet. When Mina got home, she couldn't find her guidebook. Did she leave it on the train? She doesn't know.
+    Last Saturday Mina and her cousin went to a lakeside town. Mina caught a train at nine and bought a map at the market. She took photos by the lake in the afternoon. They didn't rent a car. Mina returned to the guesthouse at seven. It was very quiet. When Mina got home, she couldn't find her guidebook. Did she leave it on the train? She doesn't know.
 
 The question is a possibility, not an asserted fact. The final present sentence describes current knowledge. Other natural sequences and wording are valid.
 

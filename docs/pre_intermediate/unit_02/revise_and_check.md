@@ -91,10 +91,10 @@ Answer in your own words. You can reread the text after your first attempt.
     1. **She usually organizes the club's meetings.** Present simple for a routine.
     2. **They're preparing a small exhibition about local train stations.** Temporary ongoing project.
     3. **Nora was looking for a quiet café; Eli was taking photos near the market.** Nora's exact location is not specified.
-    4. **His bag was open; he found his camera, but his notebook was missing when he checked.** Any two of these details are acceptable.
-    5. **Yes, he did. No, he didn't.** The story distinguishes the two objects.
+    4. **His bag was open; he found his camera, but he could not find his notebook when he checked.** Any two of these details are acceptable.
+    5. **Yes, he did. No, he didn't, when he checked.** The story distinguishes the two objects; what happened to the notebook later is unknown.
     6. **Because the reading lamp wasn't working.** This reason is explicitly supplied.
-    7. **Reception offered to send someone at about seven.** The offer was confirmed, not the actual repair.
+    7. **Reception offered to send someone at about seven.** The proposed visit time was agreed; the repair itself is not confirmed.
     8. **They're choosing photos for the exhibition.**
     9. **Nora was looking for a café while Eli was taking photos.** Both ongoing at eleven.
     10. **No.** The open bag was observed; the cause is unknown.
@@ -148,6 +148,8 @@ Complete the prompts. Where more than one tense can be grammatical, explain the 
 
 ## 4. Vocabulary — recall and apply
 
+**Core idea / Idea central:** Learn words in useful combinations and choose them for the intended meaning. / Aprende palabras en combinaciones útiles y elígelas según el significado que quieres expresar.
+
 1. Choose *make/take a photo*.
 2. Choose *do/make a decision*.
 3. Complete: *She asked ___ help.*
@@ -187,7 +189,7 @@ Imagine a new fictional situation: the heater in room 306 isn't working. Recepti
 2. Describe the problem without claiming to know its cause.
 3. Make a polite request.
 4. Clarify whether the check can happen earlier.
-5. Reception says someone can come at 7:20. Confirm the new arrangement and thank the receptionist.
+5. Reception says someone can come at about 7:20. Confirm the new arrangement and thank the receptionist.
 
 ??? example "One possible exchange"
     **Guest:** Good evening. This is the guest in room 306. The heater isn't working.
@@ -204,7 +206,7 @@ Imagine a new fictional situation: the heater in room 306 isn't working. Recepti
 
     **Guest:** Great, thank you for your help.
 
-    Other polite formulations are fine. The technician's visit is an arrangement, not evidence of a completed repair. If the proposed time is uncertain, say *about 7:20*, not *exactly 7:20*.
+    Other polite formulations are fine. The technician's visit and blanket delivery are arrangements, not evidence that either action has already happened. If the proposed time is uncertain, say *about 7:20*, not *exactly 7:20*.
 
 ## 6. Writing — a connected account
 
