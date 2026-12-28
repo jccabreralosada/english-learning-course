@@ -616,3 +616,7 @@ Use *be + adjective* (tall, patient, friendly, reliable), *have + noun phrase* (
 ## Describing an unknown word
 
 Category + function or feature: *a tool that cuts paper; a place where you can borrow books; a bag with wheels*. Add a distinguishing clue if several answers fit. See [Pre-intermediate 3C](../pre_intermediate/unit_03/lesson_c.md).
+
+## At a restaurant
+
+*Starter (US appetizer), main course, side dish, dessert, portion, bill (US check), receipt.* A bill tells you what to pay; a receipt normally records payment. See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).

@@ -3036,7 +3036,29 @@ levels:
     tutor_protocol: governance/pre_intermediate_unit_02_revise_and_check_protocol.md
     editorial_status: in_review
     content_version: 0.1.0
-  - {after_unit: 3, type: practical_english, episode: 2, topic: "at the restaurant", page: 28}
+  - after_unit: 3
+    type: practical_english
+    episode: 2
+    topic: "at the restaurant"
+    page: 28
+    vocabulary: restaurants
+    pronunciation: null
+    source_topic_gaps: [pronunciation]
+    origin: source_index_confirmed
+    source_references:
+    - type: user_supplied_index
+      title: "English File Pre-intermediate Fourth Edition original contents (project source)"
+      asset: "image.png"
+      asset_sha256: "c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9"
+      scope: "Contents page 2, Practical English Episode 2, textbook page 28; at the restaurant; restaurants vocabulary; separate pronunciation cell blank"
+      verified_against_user_image: true
+    practice_scope_origin: program_extension
+    activity_id: pre_intermediate.unit_03.practical_english
+    prerequisites: ["elementary.unit_03.lesson_c", "pre_intermediate.unit_03.lesson_a", "pre_intermediate.unit_03.lesson_b", "pre_intermediate.unit_03.lesson_c"]
+    path: docs/pre_intermediate/unit_03/practical_english.md
+    tutor_protocol: governance/pre_intermediate_unit_03_practical_english_protocol.md
+    editorial_status: in_review
+    content_version: "0.1.0"
   - {after_unit: 4, type: revise_and_check, scope: "3&4", page: 36}
   - {after_unit: 5, type: practical_english, episode: 3, topic: "taking something back to a shop", page: 44}
   - {after_unit: 6, type: revise_and_check, scope: "5&6", page: 52}

@@ -270,3 +270,5 @@ After substantial turns, request two to four useful corrections, reformulate and
 A defining relative identifies the person, thing or place you mean. Keep a subject relative, optionally omit an object relative, and choose *where* for a location role. If a word is missing, give its category, function and a distinguishing feature, then confirm understanding.
 
 Review [Grammar Rules](../../reference/grammar-rules.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Collocations](../../reference/collocations.md), [Phrasal Verbs](../../reference/phrasal-verbs.md) and [Useful Expressions](../../reference/useful-expressions.md). Return to [Pre-intermediate](../index.md).
+
+Continue with [Practical English 2 — At the restaurant](practical_english.md) to use paraphrasing in a restaurant conversation.

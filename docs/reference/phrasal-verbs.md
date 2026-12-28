@@ -177,3 +177,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Finding and explaining
 
 *Find out what it does* (obtain information); *work out the answer* (deduce it); *put the tool away* (return it to its storage place). See [Pre-intermediate 3C](../pre_intermediate/unit_03/lesson_c.md).
+
+## Restaurant availability
+
+*We’ve run out of the soup* means there is none left. *Could you check the order?* is a natural request when something is wrong. See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).

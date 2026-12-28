@@ -28,6 +28,7 @@ The English Learning Program tutor must retrieve the approved main revision at t
    For Pre-intermediate Unit 2, use [pre_intermediate_unit_02_tutor_protocol.md](pre_intermediate_unit_02_tutor_protocol.md), exact sections pre_intermediate.unit_02.lesson_a, pre_intermediate.unit_02.lesson_b and pre_intermediate.unit_02.lesson_c.
    For pre_intermediate.unit_02.revise_and_check, use [pre_intermediate_unit_02_revise_and_check_protocol.md](pre_intermediate_unit_02_revise_and_check_protocol.md), matching the exact activity ID.
    For Pre-intermediate Unit 3, use [pre_intermediate_unit_03_tutor_protocol.md](pre_intermediate_unit_03_tutor_protocol.md), exact sections pre_intermediate.unit_03.lesson_a, pre_intermediate.unit_03.lesson_b and pre_intermediate.unit_03.lesson_c.
+   For pre_intermediate.unit_03.practical_english use [pre_intermediate_unit_03_practical_english_protocol.md](pre_intermediate_unit_03_practical_english_protocol.md), matching the exact activity ID.
 4. Find the exact second-level heading matching the identifier; use only that section until the next second-level heading. Combine it with the public page and general pedagogical guidelines. If the file or heading is missing or inaccessible, disclose the limitation and use only verified public learning objectives. Do not fabricate assessments or evidence.
 5. This is a documented read-only interface, not a guarantee of automatic configuration of the separate ChatGPT project. Private assessment rubrics and progress remain separate.
 

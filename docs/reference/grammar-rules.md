@@ -399,3 +399,7 @@ Choose the meaning first: habit/state, ongoing present, finished past or ongoing
 ## Defining relative clauses
 
 *A person who repairs bikes; a device that measures time; a place where we meet.* Keep subject relatives, but an object relative can often be omitted: *the bag (that) I bought*. Do not repeat the subject or object. Use no commas for defining information. See [Pre-intermediate 3C](../pre_intermediate/unit_03/lesson_c.md).
+
+## Restaurant requests and offers
+
+*I’d like a salad / to order; could you bring the bill? Does it come with rice? Would you like anything else?* Use the base verb after could and does; distinguish a general preference from a current offer. See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).

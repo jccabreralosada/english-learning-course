@@ -290,3 +290,7 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 ## Defining and describing
 
 *measure length; tighten a screw; supply power; borrow equipment; put up a notice.* Use *used for cutting* or *use it to cut*, not *for to cut*. Practise in [Pre-intermediate 3C](../pre_intermediate/unit_03/lesson_c.md).
+
+## Restaurant service
+
+*Book a table for three; take an order; come with rice; dressing on the side; pay by card / in cash; split the bill.* See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).

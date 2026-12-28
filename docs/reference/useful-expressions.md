@@ -344,3 +344,7 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Paraphrasing and clarification
 
 *It is a kind of…; It looks like…; You use it to…; Could you describe it? Not exactly. Yes, that is the word!* See [Pre-intermediate 3C](../pre_intermediate/unit_03/lesson_c.md).
+
+## Ordering and resolving a problem
+
+*I’ll have the soup, please. Could I have rice instead? Does this come with bread? Excuse me, I ordered one juice, not two. Could you check the bill?* See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).

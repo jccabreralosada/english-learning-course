@@ -150,3 +150,7 @@ $5.50: *five dollars fifty* or *five dollars and fifty cents*; $7.00: *seven dol
 ## Confirm room numbers and approximate times
 
 Say a fictional room number such as 214 as *two one four* when clarity is needed. *Around six* is approximate; *by six* means no later than six; *after six* means later than six. *In twenty minutes* counts from now; *for twenty minutes* is duration. Ask *Did you say quarter past seven or quarter to seven?* See [Pre-intermediate Practical English 1](../pre_intermediate/unit_01/practical_english.md).
+
+## Restaurant prices and bookings
+
+*A table for three at seven; £10.50 (ten pounds fifty); two glasses of juice.* Confirm party size, time and prices separately. See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).
