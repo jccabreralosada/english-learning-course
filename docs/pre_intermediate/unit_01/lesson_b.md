@@ -215,7 +215,7 @@ Noor usually arrives early and checks the materials before a session. Noor enjoy
 Before you read the sample, decide: Who can attend a morning session? Who has an interest in cameras? Which evidence suggests reliability? What information is missing if you want to know whether either person enjoys group work?
 
 ??? success "One possible interpretation"
-    Noor is available in the morning; Alex prefers photography and afternoons. Noor's habit of keeping promises suggests reliability, not a guarantee about every future occasion. Alex helps new members, which may suggest a helpful attitude. Both may enjoy group work or prefer individual tasks — the cards do not establish that. Ask them rather than guessing.
+    Noor is available in the morning; Alex is interested in photography and prefers afternoon sessions. Noor's habit of keeping promises suggests reliability, not a guarantee about every future occasion. Alex helps new members, which may suggest a helpful attitude. Both may enjoy group work or prefer individual tasks — the cards do not establish that. Ask them rather than guessing.
 
 ## 5. Self-study — present simple
 
@@ -292,7 +292,7 @@ These 18 original practice items are ungraded. Use the meaning in each prompt, t
     3. **is** — patient is an adjective.
     4. **reliable** — keeping promises is evidence of dependability.
     5. **outgoing** — enjoys social contact; people may still be outgoing in some settings and reserved in others.
-    6. **No.** Quiet behaviour alone does not establish friendship or personality. They may be listening, tired or simply prefer to speak later.
+    6. **No.** Quiet behaviour alone does not establish whether someone is friendly or unfriendly. They may be listening, tired or simply prefer to speak later.
     7. **What does the person look like?** Or *How would you describe their appearance?*
     8. **What's the person like?** Or *What kind of person are they?*
     9. **with** — get on (or get along) well with someone.
@@ -312,7 +312,7 @@ Use the fictional notes about Fern: likes cycling; usually rides on Sunday; does
 
 Write a short profile with a topic sentence, two habits/preferences, one character description with evidence and a sentence about availability. First ask yourself what kind of partner the group needs.
 
-A possible model: *Fern enjoys cycling and usually rides on Sundays. Fern doesn't like racing, but is patient with people who are learning: for example, Fern waits when a new rider needs a break. Fern wears glasses and is free on Sunday afternoons. Fern may suit a relaxed social ride.*
+A possible model: *Fern enjoys cycling and usually rides on Sundays. Fern doesn't like racing, but is patient with people who are learning: for example, Fern waits when a new rider needs a break. Fern wears glasses and is free on Sunday afternoon. Fern may suit a relaxed social ride.*
 
 This model uses the supplied behaviour as evidence of patience. When facts are incomplete, ask or signal uncertainty (*Fern seems patient*) instead of adding unconfirmed details.
 

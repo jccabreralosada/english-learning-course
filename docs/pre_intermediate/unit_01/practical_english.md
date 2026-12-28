@@ -88,7 +88,7 @@ On the telephone, **This is…** is a natural way to identify yourself. Use *Thi
 - *I can hear a noise near the door, but I don't know where it's coming from* explains the uncertainty.
 - *The air conditioning is on, but the room is still warm* contrasts two observations.
 
-Do not assume a technical cause when you only know the symptom. Instead of *The hotel's internet server is broken*, say *The Wi-Fi isn't connecting on my phone*. The distinction helps the receptionist ask relevant questions.
+Do not assume a technical cause when you only know the symptom. Instead of *The hotel's internet server is broken*, say *My phone isn't connecting to the Wi-Fi*. The distinction helps the receptionist ask relevant questions.
 
 ### Use questions to clarify details
 
@@ -150,6 +150,10 @@ Useful repair expressions:
 *Should I wait here?* asks what is advisable or expected. It is a base-form modal question; use it as a useful chunk rather than a new requirement for mastering modal grammar.
 
 ## 5. Vocabulary — rooms, service and common problems
+
+**English:** Name the item or service, describe the problem and use a natural verb phrase to request the action you need.
+
+**Español:** Nombra el objeto o servicio, describe el problema y usa una combinación verbal natural para pedir la acción que necesitas.
 
 | Word or phrase | Meaning / example |
 |---|---|
@@ -268,7 +272,7 @@ These 16 items are ungraded practice. Try them without reading the model call ag
     13. **No.** It only establishes the reported noise; the source of the noise is unknown.
     14. **Are you sending someone now?** Invert be; don't add do.
     15. **Can collect** expresses permission/possibility; **have to collect** expresses necessity or requirement in context.
-    16. Example: **Guest:** I'm in room 306. The air conditioning isn't working. Could someone take a look? **Reception:** We can ask someone to come at about six. **Guest:** Around six, then. Thank you. Other coherent exchanges with a request and correctly confirmed detail are valid.
+    16. Example: **Guest:** I'm in room 306. The air conditioning isn't working. Could someone take a look? **Reception:** We can arrange a visit at about six. **Guest:** Around six, then. Thank you. Other coherent exchanges with a request and correctly confirmed detail are valid.
 
 ## 8. Vocabulary practice
 
@@ -301,7 +305,7 @@ These 16 items are ungraded practice. Try them without reading the model call ag
 
 Use these invented notes: room 317; no hand towel in the bathroom; the guest is leaving at 4:00 and will return after 6:00; guest needs one hand towel; no delivery time agreed yet.
 
-Write a short message to reception in three or four sentences. Ask for an alternative arrangement if the timing is difficult.
+Write a short message to reception in four to six short sentences. Ask for an alternative arrangement if the timing is difficult.
 
 Possible model: *Hello, I'm in room 317. There isn't a hand towel in the bathroom. Could I have one, please? I'm leaving at four and I'll be back after six. Is it possible to collect it from reception later? Thank you.*
 

@@ -107,7 +107,7 @@ Use the full form in affirmative short answers (*Yes, she is*, not *Yes, she's*)
 
 - Normally add -ing.
 - Drop final silent e: *write → writing, take → taking*. Keep e in *see → seeing, agree → agreeing* and *be → being*.
-- Double the final consonant in many short stressed vowel + consonant patterns: *sit → sitting, stop → stopping*. This often also happens when the final syllable is stressed: *begin → beginning*. Do not double w, x or y (*snowing, fixing, playing*). Compare *open → opening* (first syllable stressed) and *prefer → preferring* (last syllable stressed).
+- Double the final consonant in many patterns with one stressed short vowel written with a single vowel letter followed by one consonant: *sit → sitting, stop → stopping*. This often also happens when the final syllable is stressed: *begin → beginning*. Do not double w, x or y (*snowing, fixing, playing*). Compare *open → opening* (first syllable stressed) and *prefer → preferring* (last syllable stressed).
 - With final -ie, change to -y: *lie → lying, die → dying*.
 - Some British and American spellings differ: *travelling/traveling*. Both are standard.
 
@@ -325,7 +325,7 @@ Use these fictional notes: two friends are preparing a poster; Rita sits on the 
 
 Write five to seven sentences. Begin with the current activity, describe the two people and the objects in a clear order, then contrast the usual meeting with the temporary change.
 
-Possible model: *Rita and Kim are preparing a poster. Rita is sitting on the left and is wearing a green sweater. Kim is standing next to the table in a white shirt. There are some scissors on the table, and a bag is underneath it. They usually meet outdoors, but this week they are meeting inside. I don't know why.*
+Possible model: *Rita and Kim are preparing a poster. Rita is sitting on the left and is wearing a green sweater. Kim is standing next to the table in a white shirt. There are some scissors on the table, and a bag is underneath the table. They usually meet outdoors, but this week they are meeting inside. I don't know why.*
 
 ### Free task
 

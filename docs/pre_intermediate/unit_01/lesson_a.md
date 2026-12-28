@@ -85,7 +85,7 @@ With ordinary verbs, do/does/did carries the present or past marking. Use the ba
 | I / you / we / they | Do they help? | Did they help? |
 | he / she / it | Does she help? | Did she help? |
 
-Can stays the same for every subject, and the verb after it is a base form: *Can your sister help?* Never use *Does she can help?* For past ability, *could* can be useful (*Could you swim at six?*), but do not use *did can*.
+Can stays the same for every subject, and the verb after it is a base form: *Can your sister help?* Never use *Does she can help?* For past ability, *could* can be useful (*Could you swim when you were six?*), but do not use *did can*.
 
 ### Ask about the subject or about other information
 
@@ -272,7 +272,9 @@ A fictional community club needs two people at an event. Use these facts:
 
 Write four questions whose answers are in the table and one question whose answer is missing. Then write three or four sentences reporting the known facts and identifying the gap.
 
-Possible report: *Niko helps at a library on Fridays. He can repair simple lamps and repaired two last week. He is free after ten on Saturday. We still need to find out how he will get to the event.*
+Possible questions: *Where does Niko help on Fridays? What can he repair? How many lamps did he repair last week? When is he free on Saturday? How can he get to the event?* The first four have answers in the notes; the last remains open.
+
+Possible report: *Niko helps at a library on Fridays. He can repair simple lamps and repaired two last week. He is free after ten on Saturday. We still need to ask about his transport to the event.*
 
 ### Free task
 
@@ -296,6 +298,6 @@ Aim for a sustained conversation, with flexible length and natural follow-ups. A
 
 ## 9. Recap and next step
 
-Choose the meaning before the helper. Use **be + subject**, **can + subject + base**, or **do/does/did + subject + base**. Put an open question word first unless it is itself the subject; keep a needed preposition. Build vocabulary in phrases, ask specific follow-ups and clarify letters or facts.
+Choose the meaning before the helper. Use **be + subject**, **can + subject + base**, or **do/does/did + subject + base**. Put an open question word or phrase first. If it is itself the subject, it occupies the subject position: keep any necessary helper but do not add do/does/did in a neutral affirmative subject question. Keep a needed preposition. Build vocabulary in phrases, ask specific follow-ups and clarify letters or facts.
 
 Review [Grammar Rules](../../reference/grammar-rules.md), [Collocations](../../reference/collocations.md) and [Useful Expressions](../../reference/useful-expressions.md). Continue to [1B — The perfect date?](lesson_b.md) or return to [Pre-intermediate](../index.md).
