@@ -612,3 +612,7 @@ Use *be + adjective* (tall, patient, friendly, reliable), *have + noun phrase* (
 ## Calendar and appointment language
 
 *Confirmed appointment, proposed time, available, rearrange, make an appointment, confirm a time, set a reminder*. See [Pre-intermediate 3B](../pre_intermediate/unit_03/lesson_b.md).
+
+## Describing an unknown word
+
+Category + function or feature: *a tool that cuts paper; a place where you can borrow books; a bag with wheels*. Add a distinguishing clue if several answers fit. See [Pre-intermediate 3C](../pre_intermediate/unit_03/lesson_c.md).

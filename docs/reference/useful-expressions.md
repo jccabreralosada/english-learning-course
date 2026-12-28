@@ -340,3 +340,7 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Arranging a meeting
 
 *Could we meet earlier? Would eleven work for you? I’m afraid I can’t make it at ten. Ten at the library, then. Is that right?* See [Pre-intermediate 3B](../pre_intermediate/unit_03/lesson_b.md).
+
+## Paraphrasing and clarification
+
+*It is a kind of…; It looks like…; You use it to…; Could you describe it? Not exactly. Yes, that is the word!* See [Pre-intermediate 3C](../pre_intermediate/unit_03/lesson_c.md).

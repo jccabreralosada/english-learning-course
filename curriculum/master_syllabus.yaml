@@ -2413,7 +2413,7 @@ levels:
       editorial_status: in_review
   - number: 3
     status: source_index_confirmed
-    source_note: Unit topics confirmed against original user-supplied contents p. 2; 3A and 3B authored as original material in review.
+    source_note: Unit topics confirmed against original user-supplied contents p. 2; 3A, 3B and 3C authored as original material in review.
     grammar:
     - "be going to (plans and predictions)"
     - "present continuous (future arrangements)"
@@ -2600,6 +2600,86 @@ levels:
       - verbs_prepositions
       - scheduling_language
       - linking
+      content_version: 0.1.0
+      editorial_status: in_review
+    - id: pre_intermediate.unit_03.lesson_c
+      source_lesson: 3C
+      title: Word games
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project
+          source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 3C; lesson starts on textbook page 26; defining relative
+          clauses, paraphrasing, silent e
+        verified_against_user_image: true
+      grammar:
+      - name: defining relative clauses
+        origin: source_index_confirmed
+      - name: who/which/that/where, subject and object roles, omission, agreement and
+          defining punctuation
+        origin: program_extension
+      vocabulary:
+      - name: paraphrasing
+        origin: source_index_confirmed
+      - name: category, function, features, similarities and communication repair; find
+          out and work out
+        origin: program_extension
+      source_pronunciation:
+      - name: silent e
+        origin: source_index_confirmed
+      prerequisites:
+      - pre_intermediate.unit_01.lesson_a
+      - pre_intermediate.unit_01.lesson_b
+      - pre_intermediate.unit_03.lesson_b
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Use defining relatives to identify people, things and places, distinguishing
+          subject and object roles.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Paraphrase unfamiliar words using categories, functions, features and clarification.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write useful clues and definitions with accurate relative clauses and distinguishing
+          details.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify referents using fresh spoken definitions, request clarification
+          and distinguish similar items.
+        origin: program_extension
+      - skill: speaking
+        outcome: Sustain a guessing exchange, paraphrase unknown words and negotiate understanding.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and use common silent-e vowel contrasts with audio-supported
+          feedback and awareness of exceptions.
+        origin: program_extension
+      writing_outcome: Write original person, thing and place clues using relative clauses,
+        functional phrasing and distinguishing details.
+      review_tags:
+      - defining_relative_clauses
+      - relative_subject_object
+      - paraphrasing
+      - communication_repair
+      - silent_e
       content_version: 0.1.0
       editorial_status: in_review
   - number: 4

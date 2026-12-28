@@ -286,3 +286,7 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 ## Verbs and prepositions
 
 *Arrive at a station/in a city, wait for a reply, listen to an announcement, talk to someone about a plan, depend on the weather, agree with a person/on a time*. Compare *discuss the plan* and *meet Ava*. See [Pre-intermediate 3B](../pre_intermediate/unit_03/lesson_b.md).
+
+## Defining and describing
+
+*measure length; tighten a screw; supply power; borrow equipment; put up a notice.* Use *used for cutting* or *use it to cut*, not *for to cut*. Practise in [Pre-intermediate 3C](../pre_intermediate/unit_03/lesson_c.md).

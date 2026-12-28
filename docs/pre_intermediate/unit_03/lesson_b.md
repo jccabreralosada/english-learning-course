@@ -286,3 +286,5 @@ After substantial turns, ask for two to four targeted corrections, reformulate a
 Use present continuous to express a future arrangement in context. Do not confuse a proposed time with an accepted appointment; going to emphasizes intention or prediction, while the continuous can emphasize an organized plan. Learn verb + preposition combinations as chunks and clarify details politely.
 
 Review [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Collocations](../../reference/collocations.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Phrasal Verbs](../../reference/phrasal-verbs.md) and [Useful Expressions](../../reference/useful-expressions.md). Return to [Pre-intermediate](../index.md).
+
+Continue with [3C — Word games](lesson_c.md) to describe unfamiliar objects and clarify meanings.

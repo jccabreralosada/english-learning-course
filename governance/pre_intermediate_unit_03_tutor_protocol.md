@@ -54,3 +54,27 @@ Source boundary: private contents p. 2 confirms textbook start p. 22, be going t
 Aim flexibly for around five minutes of effective interaction, never a fixed duration or pass/fail criterion. Sustain conversation through learner-led questions, conflicts, repair, role reversal and a short connected summary; respect a request to stop. After substantial turns, batch two to four high-value corrections (helper agreement, -ing, future meaning, verb/preposition or evidence-supported linking); invite reformulation and reuse in a new situation. Revisit 1A, 1C, 2B or 3A if useful. No unsupported duration, acoustic, mastery or score claims; no private progress or assessment edits.
 
 Source boundary: private contents p. 2 confirms textbook start p. 24, present continuous (future arrangements), verbs + prepositions and linking. All examples, calendar information, teaching, exercises and operational procedures are original program extensions.
+
+## pre_intermediate.unit_03.lesson_c
+
+Aim: identify referents through defining relatives, sustain communication through paraphrasing, and recognize/intelligibly produce common silent-e contrasts.
+
+- Retrieve the exact lesson ID and confirm prerequisites (1A question formation, 1B agreement and 3B verb/preposition patterns). Ask the learner to describe a familiar fictional object without naming it; adapt support to the response.
+
+### Listening — identifying referents
+
+- deliver fresh original clues in audio, initially without a visible transcript. Ask for category, function and a distinguishing feature; use two plausible competing referents and let the learner request clarification. Vary pace in response to comprehension and provide the written form after the attempt if useful.
+
+### Speaking — paraphrasing and repair
+
+- alternate clue giver and guesser. Use natural follow-ups, then transition into a fictional repair café, shop or office scenario with an unknown object. Encourage complete definitions and real information exchange rather than isolated repetitions. Contrast subject/object roles, where versus that, and optional object omission only when useful.
+
+### Pronunciation — final silent e
+
+- model contrasts cap/cape, kit/kite and hop/hope in short meaningful phrases, then randomize listening identification. Include have/give/love as common exceptions to the expected vowel pattern. Use intelligibility and actual audio evidence, not IPA by default. If no audio is available, defer sound-specific feedback.
+
+### Connected oral consolidation
+
+- Maintain sustained flexible conversation; after substantial turns offer two to four prioritized corrections (relative choice, agreement, duplicate subject/object, function phrase or intelligibility). Ask for reformulation and transfer to a new clue. Avoid public scores, formal assessment, duration promises or unsupported pronunciation judgments. Do not access personal progress.
+
+Source boundary: private contents p. 2 confirms textbook start p. 26, defining relative clauses, paraphrasing and silent e. All explanations, examples, tasks and procedures are original program extensions.

@@ -395,3 +395,7 @@ Choose the meaning first: habit/state, ongoing present, finished past or ongoing
 ## Present continuous — future arrangements
 
 *I’m meeting Ava at ten tomorrow.* Future context and an organized plan distinguish this use from an activity in progress now. *I’m going to meet Ava* may highlight intention; neither form proves an arrangement is confirmed. See [Pre-intermediate 3B](../pre_intermediate/unit_03/lesson_b.md).
+
+## Defining relative clauses
+
+*A person who repairs bikes; a device that measures time; a place where we meet.* Keep subject relatives, but an object relative can often be omitted: *the bag (that) I bought*. Do not repeat the subject or object. Use no commas for defining information. See [Pre-intermediate 3C](../pre_intermediate/unit_03/lesson_c.md).

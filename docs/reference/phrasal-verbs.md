@@ -173,3 +173,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Calendar changes
 
 *Write down a time (write it down), bring a meeting forward, put it off, get back to someone*. Bring forward means make earlier; put off means postpone. See [Pre-intermediate 3B](../pre_intermediate/unit_03/lesson_b.md).
+
+## Finding and explaining
+
+*Find out what it does* (obtain information); *work out the answer* (deduce it); *put the tool away* (return it to its storage place). See [Pre-intermediate 3C](../pre_intermediate/unit_03/lesson_c.md).
