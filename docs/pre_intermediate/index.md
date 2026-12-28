@@ -7,5 +7,6 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 ## Unit 1
 
 - [1A — Are you? Can you? Do you? Did you?](unit_01/lesson_a.md): question order, common verb phrases, and clarification.
+- [1B — The perfect date?](unit_01/lesson_b.md): present simple, habits, appearance and personality.
 
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

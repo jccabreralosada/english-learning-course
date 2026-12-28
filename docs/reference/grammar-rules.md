@@ -363,3 +363,7 @@ Choose meaning first. Invert be or an existing helper (*Are you ready? Can you h
 ## Direct questions and prepositions
 
 Choose be for state or ongoing action, can for ability, and do/does/did for ordinary simple-tense verbs. If the question word is the subject, do not add do in a neutral affirmative question: *Who called us?* versus *Who did we call?* In everyday questions, keep the correct preposition: *Who are you waiting for? What did you talk about?* See [Pre-intermediate 1A](../pre_intermediate/unit_01/lesson_a.md).
+
+## Present simple — habits, states and frequency
+
+Use present simple for repeated actions, generally true facts and states (*She needs help now*). Add -s/-es for third-person affirmative verbs (*works, studies, goes, has*); use the base after does/doesn't. Most frequency adverbs precede ordinary verbs (*often works*) and follow main verb be (*is usually early*). *Doesn't always* is not the same as *never*. State verbs such as know and prefer normally use simple forms, but some verbs change meaning (*I think it is useful* versus *I am thinking about it*). See [Pre-intermediate 1B](../pre_intermediate/unit_01/lesson_b.md).

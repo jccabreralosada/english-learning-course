@@ -262,3 +262,7 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 ## Questions and everyday actions
 
 *Make a decision*, *do a job*, *give someone a hand*, *catch a bus*, *miss a bus*, *keep in touch*, and *spend time* are useful chunks. Compare *look for a key* (search) and *find out the time* (discover information). See [Pre-intermediate 1A](../pre_intermediate/unit_01/lesson_a.md).
+
+## Profiles and relationships
+
+*Keep a promise*, *make time for someone*, *get on/along well with someone*, *be good at an activity*, *be interested in a subject*, *look after equipment* and *get to know someone*. See [Pre-intermediate 1B](../pre_intermediate/unit_01/lesson_b.md).

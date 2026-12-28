@@ -580,3 +580,7 @@ See [Elementary 11C](../elementary/unit_11/lesson_c.md).
 ## Interview communication
 
 *Ask a question, answer a question, reply to a question, join a club, take part in an activity, learn a skill, help someone with a task, solve a problem, check a file.* See [Elementary 12C](../elementary/unit_12/lesson_c.md).
+
+## Describing people
+
+Use *be + adjective* (tall, patient, friendly, reliable), *have + noun phrase* (curly hair, a beard), and *wear + item* (glasses). *What does she look like?* asks about appearance; *What's she like?* asks about character/general impression; *What does she like?* asks about preferences. Describe character using observed behaviour rather than appearance. See [Pre-intermediate 1B](../pre_intermediate/unit_01/lesson_b.md).

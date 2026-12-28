@@ -27,3 +27,29 @@ Retrieve the current main revision and exact identifier. Use fictional facts. Al
 Aim flexibly for five minutes of effective interaction, never a required duration or pass/fail rule. Keep the conversation moving with changing roles, relevant follow-ups and optional longer responses. Respect a request to stop. After substantial turns, batch two to four high-value corrections (helper choice, base verb, subject/object question, retained preposition, collocation or evidence-supported pronunciation); invite reformulation and reuse the corrected language in a new exchange. Revisit Elementary 12C, 3C, 8A or 5A as needed. No claim of measured duration, mastery or score without reliable evidence. No private progress or assessment changes.
 
 Source boundary: private contents p. 2 confirms textbook start p. 6, question order, common verb phrases and alphabet. All contexts, detailed teaching and procedures are original program extensions.
+
+## pre_intermediate.unit_01.lesson_b
+
+### Listening — routines, preferences and evidence
+
+- Outcome: identify spoken present simple statements, negatives, frequency, preferences and evidence of a person's behaviour; distinguish explicit information from assumptions.
+- Invent two contrasting fictional activity partners, not the public Noor/Alex profiles. Give each a repeated action, a preference, availability and one relevant observed behaviour. Include a negative and a state verb, plus one detail that has not been supplied. Keep the written text hidden where voice is available. Ask for specific answers and a brief third-person summary; ask which person suits a stated activity and why. Do not infer personality from appearance or require personal facts about the learner.
+- Vary the pace naturally. If needed, repeat → slow → paraphrase → brief Spanish clarification → a fresh equivalent prompt. A written transcript may support follow-up but is not evidence of listening.
+
+### Speaking — describe, interview, decide
+
+- Outcome: use be/have/wear, ordinary present simple questions, third-person agreement, frequency phrases, state verbs, appropriate personality adjectives and relevant reasons.
+- Offer a fictional scenario such as a weekend language group. Let the learner lead an interview with open and yes/no questions about habits, interests, routines and availability. Answer coherently, change one availability detail and invite clarification. When information is missing, encourage a follow-up, not a guess.
+- Reverse roles. Invite the learner to describe an invented participant, then report the tutor's profile in third person and compare activity preferences. Ask why an adjective fits the observed behaviour. Natural follow-ups may include how often, why, what kind of and whether an interest is shared. Give room for unsolicited detail and varied answers; accept intelligible register and spelling variants. No appearance-based personality judgements.
+
+### Pronunciation — final -s/-es in context
+
+- Outcome: discriminate and produce intelligible third-person endings and recognize the added syllable where appropriate.
+- Model three short clauses using familiar verbs: *He works on Fridays* (hissing ending after a voiceless final base sound); *She lives nearby* (voiced ending after a voiced sound); *He watches films* (extra syllable after a sibilant sound). Compare *helps, reads, washes*, and add *plays, fixes, studies* if useful. Explain that the last **sound**, not the spelling character, predicts ordinary suffix pronunciation. The irregular spoken forms of does/has are learned separately, not forced into a spelling rule.
+- Ask the learner to hear and identify the three groups in fresh short clauses, repeat if desired, then use them in a real exchange. Do not impose written phonetic approximations or IPA. If audio is available, correct only on acoustic evidence: omitted ending, unnecessary syllable or intelligibility issue; accent variation is not itself an error. If audio is absent, practise recognition of written verb forms and defer claims about heard or produced sounds.
+
+### Connected oral consolidation
+
+Aim flexibly for about five minutes of effective exchange, never a compulsory duration or scoring condition. Follow actual ideas, change roles, respond to a revised schedule, and invite elaboration without requiring a fixed questionnaire. Respect a request to stop. After substantial turns, select two to four high-value corrections (third-person form, base after does, state meaning, frequency position, descriptive collocation, or sound-specific issue supported by audio). Offer a brief reason, invite reformulation and reuse the corrected language in a fresh turn. Revisit 1A and Elementary 3A/3B/4C when needed. No claim about pronunciation, measured time, proficiency or official results without evidence; no private progress or assessment changes.
+
+Source boundary: private contents p. 2 confirms textbook start p. 8, present simple, appearance and personality, final -s/-es. All examples, tasks and tutor procedures are original program extensions.

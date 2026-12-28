@@ -91,6 +91,7 @@ nav:
       - Pre-intermediate:
           - Overview: pre_intermediate/index.md
           - "1A — Are you? Can you? Do you? Did you?": pre_intermediate/unit_01/lesson_a.md
+          - "1B — The perfect date?": pre_intermediate/unit_01/lesson_b.md
       - Intermediate: intermediate/index.md
       - Intermediate Plus: intermediate_plus/index.md
       - Upper-intermediate: upper_intermediate/index.md

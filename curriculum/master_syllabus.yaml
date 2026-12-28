@@ -1864,7 +1864,7 @@ levels:
   units:
   - number: 1
     status: source_index_confirmed
-    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; 1A authored in review, 1B/1C not yet authored."
+    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; 1A and 1B authored in review, 1C not yet authored."
     grammar:
     - "word order in questions"
     - "present simple"
@@ -1974,6 +1974,90 @@ levels:
       - subject_object_questions
       - verb_phrases
       - alphabet_clarification
+      content_version: 0.1.0
+      editorial_status: in_review
+    - id: pre_intermediate.unit_01.lesson_b
+      source_lesson: 1B
+      title: The perfect date?
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project
+          source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: 'Contents page 2, Unit 1B; lesson starts on textbook page 8; present simple,
+          describing people: appearance and personality, final -s and -es'
+        verified_against_user_image: true
+      grammar:
+      - name: present simple
+        origin: source_index_confirmed
+      - name: affirmative, negative and question forms, third-person spelling, frequency
+          positions, states and meaning contrasts
+        origin: program_extension
+      vocabulary:
+      - name: 'describing people: appearance and personality'
+        origin: source_index_confirmed
+      - name: be/have/wear, evidence-based personality descriptions, keep a promise, get
+          on well with, look after, get to know and should
+        origin: program_extension
+      source_pronunciation:
+      - name: final -s and -es
+        origin: source_index_confirmed
+      prerequisites:
+      - pre_intermediate.unit_01.lesson_a
+      - elementary.unit_03.lesson_a
+      - elementary.unit_03.lesson_b
+      - elementary.unit_04.lesson_c
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Use present simple for habits and states with accurate agreement, helper
+          forms and frequency expressions.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Describe appearance respectfully, explain personality with behaviour, and
+          use natural descriptive collocations.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a coherent fictional activity profile and justify a recommendation
+          using confirmed details.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify spoken habits, preferences, frequency and evidence of behaviour
+          without guessing unknown facts.
+        origin: program_extension
+      - skill: speaking
+        outcome: Interview a fictional participant, report in third person and discuss
+          shared activities with relevant follow-ups.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and produce intelligible final -s/-es in context, with feedback
+          based on acoustic evidence.
+        origin: program_extension
+      writing_outcome: Write fictional activity profiles using present simple, natural
+        descriptions and evidence-based recommendations.
+      review_tags:
+      - present_simple
+      - third_person_agreement
+      - frequency_adverbs
+      - state_verbs
+      - appearance_personality
+      - third_person_endings
       content_version: 0.1.0
       editorial_status: in_review
   - number: 2

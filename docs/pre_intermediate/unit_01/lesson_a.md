@@ -62,9 +62,9 @@ The same subject and activity can have different question forms. *Can Mara repai
 
 ### Build most direct questions in four steps
 
-Read the following map from left to right. It shows the role of each part, not a rule that every question must have four separate words.
+Read the following map from left to right. Wh-word means an optional question word or phrase, including how. It shows the role of each part, not a rule that every question must have four separate words.
 
-| Optional question word | Helper | Subject | Rest |
+| Wh-word | Helper | Subject | Rest |
 |---|---|---|---|
 | Where | do | you | live? |
 | What | does | Jo | need? |
@@ -223,7 +223,7 @@ Try before checking the explanations. The activities are for learning, not a gra
     14. **Who works here?** Who is the subject of an ordinary affirmative question.
     15. **What did you talk about?** Keep the preposition needed by talk about.
     16. **Who do you work with?** *Which volunteers do you work with?* is also possible if the set is known.
-    17. **Who left the blue bag? What did someone leave?** The first asks about the subject, the second about the object. *What was left?* is natural too, although this uses passive voice.
+    17. **Who left the blue bag? What did the person leave?** The first asks about the subject, the second about the object. *What was left?* is natural too, although this uses passive voice.
     18. **What time can you start?** *When can you come in the afternoon?* is also possible. Do not guess that the friend is free at a particular time.
 
 ## 6. Vocabulary practice
@@ -295,4 +295,4 @@ Aim for a sustained conversation, with flexible length and natural follow-ups. A
 
 Choose the meaning before the helper. Use **be + subject**, **can + subject + base**, or **do/does/did + subject + base**. Put an open question word first unless it is itself the subject; keep a needed preposition. Build vocabulary in phrases, ask specific follow-ups and clarify letters or facts.
 
-Review [Grammar Rules](../../reference/grammar-rules.md), [Collocations](../../reference/collocations.md) and [Useful Expressions](../../reference/useful-expressions.md). Return to [Pre-intermediate](../index.md).
+Review [Grammar Rules](../../reference/grammar-rules.md), [Collocations](../../reference/collocations.md) and [Useful Expressions](../../reference/useful-expressions.md). Continue to [1B — The perfect date?](lesson_b.md) or return to [Pre-intermediate](../index.md).
