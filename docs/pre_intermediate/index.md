@@ -21,5 +21,6 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 ## Unit 3
 
 - [3A — TripAside](unit_03/lesson_a.md): be going to for plans and predictions, airports and the letter g.
+- [3B — Put it in your calendar!](unit_03/lesson_b.md): future arrangements, verbs + prepositions and linking.
 
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

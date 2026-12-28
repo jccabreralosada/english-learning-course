@@ -608,3 +608,7 @@ Use *be + adjective* (tall, patient, friendly, reliable), *have + noun phrase* (
 ## Airports
 
 *Terminal, departure gate, boarding pass, checked luggage, hand luggage/carry-on, baggage claim/reclaim, connecting flight, delayed, cancelled, on time*. Distinguish departure and boarding times. See [Pre-intermediate 3A](../pre_intermediate/unit_03/lesson_a.md).
+
+## Calendar and appointment language
+
+*Confirmed appointment, proposed time, available, rearrange, make an appointment, confirm a time, set a reminder*. See [Pre-intermediate 3B](../pre_intermediate/unit_03/lesson_b.md).

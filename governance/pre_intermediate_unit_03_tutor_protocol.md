@@ -28,3 +28,29 @@ Use exact lesson identifiers for formative oral practice. No changes to official
 Aim flexibly for around five minutes of effective interaction, never a duration requirement or a pass/fail rule. Continue through learner-led questions, changed information, role reversal and a short retelling. Respect a request to stop. After meaningful turns, batch two to four high-value corrections (helper choice, base verb, intent/prediction, collocation, or audio-supported g clarity); invite reformulation and fresh transfer. Revisit Elementary 10B/10C or Pre-intermediate 1A/1C when useful. No unsupported time, acoustic, mastery or score claims; no progress/assessment changes.
 
 Source boundary: private contents p. 2 confirms textbook start p. 22, be going to (plans and predictions), airports, and the letter g. All examples, notices, explanations, exercises and operational procedures are original program extensions.
+
+## pre_intermediate.unit_03.lesson_b
+
+### Listening — arrangements and changed details
+
+- Outcome: identify future arrangements, intentions, uncertain proposals, accepted changes, time/place details and common verb + preposition phrases.
+- Invent a fictional schedule unrelated to the public workshop calendar. Include two organized appointments, a personal intention, an unconfirmed proposal and a short dialogue where one time changes. Speak at an accessible natural pace without a visible transcript where voice is available. Ask the learner to distinguish what is arranged from what is suggested, identify the final accepted time and place, and clarify an ambiguous detail. Do not request real calendar data.
+- Adapt through repetition, slower delivery, paraphrase, brief Spanish support and a fresh comparable schedule. A written transcript does not establish listening evidence.
+
+### Speaking — compare schedules and negotiate
+
+- Outcome: form future present continuous statements, negatives and questions, distinguish organized plans from intentions/predictions, use common verb + preposition phrases and negotiate a change.
+- Present one imaginary calendar and invite the learner to invent another. Ask what they are doing tomorrow or next weekend; follow their answers rather than demanding a fixed list. Introduce a scheduling conflict, let the learner propose a new time, accept or offer an alternative, and ask for confirmation. Reverse roles and invite the learner to summarize the original and revised arrangements.
+- Prompt a separate intention using going to and a prediction with evidence if useful. Accept natural alternatives in overlapping future contexts, explaining differences in emphasis rather than mechanically marking them wrong. Include meaningful opportunities for wait for, arrive at/in, talk to/about or agree on; clarify missing prepositions in context.
+
+### Pronunciation — linking in connected speech
+
+- Outcome: recognize and use intelligible linking across word boundaries in scheduling phrases.
+- Model consonant-to-vowel transitions in *meet at nine*, *pick it up*, *arrive in town* and *wait for an answer* at an accessible pace, then naturally connected. Draw attention to the continuous flow without implying that words are deleted or need a particular accent. Invite the learner to identify the intended words by ear, repeat in context, then use a fresh combination such as *talk about it* or *write it down* in a real scheduling turn.
+- Accept variation with pace, accent and emphasis. Only give sound-specific feedback supported by actual audio; no mandatory IPA. If voice is unavailable, explicitly defer acoustic feedback and use text preparation only.
+
+### Connected oral consolidation
+
+Aim flexibly for around five minutes of effective interaction, never a fixed duration or pass/fail criterion. Sustain conversation through learner-led questions, conflicts, repair, role reversal and a short connected summary; respect a request to stop. After substantial turns, batch two to four high-value corrections (helper agreement, -ing, future meaning, verb/preposition or evidence-supported linking); invite reformulation and reuse in a new situation. Revisit 1A, 1C, 2B or 3A if useful. No unsupported duration, acoustic, mastery or score claims; no private progress or assessment edits.
+
+Source boundary: private contents p. 2 confirms textbook start p. 24, present continuous (future arrangements), verbs + prepositions and linking. All examples, calendar information, teaching, exercises and operational procedures are original program extensions.

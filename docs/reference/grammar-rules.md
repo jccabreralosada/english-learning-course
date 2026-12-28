@@ -391,3 +391,7 @@ Choose the meaning first: habit/state, ongoing present, finished past or ongoing
 ## Be going to — intentions and predictions
 
 *I’m going to visit; she isn’t going to travel; are they going to leave?* Use be + going to + base for an intention already formed or a prediction grounded in present evidence. A prediction is not guaranteed. Compare *going to the airport* (destination) and *going to check in* (future action). See [Pre-intermediate 3A](../pre_intermediate/unit_03/lesson_a.md).
+
+## Present continuous — future arrangements
+
+*I’m meeting Ava at ten tomorrow.* Future context and an organized plan distinguish this use from an activity in progress now. *I’m going to meet Ava* may highlight intention; neither form proves an arrangement is confirmed. See [Pre-intermediate 3B](../pre_intermediate/unit_03/lesson_b.md).

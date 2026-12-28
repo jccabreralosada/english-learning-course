@@ -88,3 +88,7 @@ Group identical forms (*put/put/put*), equal past/participle (*catch/caught/caug
 ## Future intention with be going to
 
 *Am/is/are + going to + base*. Negate or invert be; do not add do/does. *Are you going to leave? Yes, I am.* See [Pre-intermediate 3A](../pre_intermediate/unit_03/lesson_a.md).
+
+## Future arrangement with present continuous
+
+*Am/is/are + -ing* with future context: *Are you meeting Kim tomorrow? Yes, I am.* Use be for questions and negatives, not do/does. See [Pre-intermediate 3B](../pre_intermediate/unit_03/lesson_b.md).

@@ -336,3 +336,7 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Clarifying travel information
 
 *Could you repeat the gate number? Is that boarding time or departure time? According to the notice... I think it’s going to...* Separate the confirmed detail from a prediction. See [Pre-intermediate 3A](../pre_intermediate/unit_03/lesson_a.md).
+
+## Arranging a meeting
+
+*Could we meet earlier? Would eleven work for you? I’m afraid I can’t make it at ten. Ten at the library, then. Is that right?* See [Pre-intermediate 3B](../pre_intermediate/unit_03/lesson_b.md).

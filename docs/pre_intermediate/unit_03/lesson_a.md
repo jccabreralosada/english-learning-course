@@ -309,3 +309,5 @@ Sustain the conversation with changed details and follow-ups. Ask for two to fou
 Use be going to + base verb for intentions and predictions supported by present context. Clarify the difference between an intention, a confirmed arrangement and a prediction. Use natural airport word combinations and clarify uncertain details.
 
 Review [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Collocations](../../reference/collocations.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Phrasal Verbs](../../reference/phrasal-verbs.md) and [Useful Expressions](../../reference/useful-expressions.md). Return to [Pre-intermediate](../index.md).
+
+Continue to [Pre-intermediate 3B — future arrangements](lesson_b.md).
