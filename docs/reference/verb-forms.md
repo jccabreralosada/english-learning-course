@@ -92,3 +92,7 @@ Group identical forms (*put/put/put*), equal past/participle (*catch/caught/caug
 ## Future arrangement with present continuous
 
 *Am/is/are + -ing* with future context: *Are you meeting Kim tomorrow? Yes, I am.* Use be for questions and negatives, not do/does. See [Pre-intermediate 3B](../pre_intermediate/unit_03/lesson_b.md).
+
+## Present perfect with progress adverbs
+
+*She has just made breakfast; we have already done the dishes; they haven’t taken the rubbish out yet.* Use have/has + past participle (do/did/done, make/made/made, take/took/taken). See [Pre-intermediate 4A](../pre_intermediate/unit_04/lesson_a.md).

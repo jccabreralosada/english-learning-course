@@ -1,0 +1,28 @@
+# Pre-intermediate Units 4–6 — source map and editorial plan
+
+## Release boundary and evidence
+
+28 December 2026: Pre-intermediate Units 1–3 published; [PR #12](https://github.com/jccabreralosada/english-learning-course/pull/12) squash 1b08941ecf4fbee254174988c72a1552d3f4fe1e, identical candidate tree 97513739168c80ca14e40ee142a5d2a590233548. [Pages](https://github.com/jccabreralosada/english-learning-course/actions/runs/52327142218) and [main quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52327142506) both successful. All twelve new learner URLs and five navigation/reference URLs returned HTTP 200 with expected headings; Home, Curriculum and level overview contain the twelve correct links. Publication now confirmed (45 main lessons, 15 supplements).
+
+Reopened original private contents p. 2 and verified SHA-256 c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9; second image fingerprint 493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831 also matches. Both remain private. Index confirms topic labels and starting pages, not copyrighted teaching content or CEFR descriptors. Detailed bank material not examined in this run; all instruction, examples and exercises are independent. Exact small vowel symbols remain unverified pending adequate source resolution; do not guess them.
+
+| Section | Start page | Grammar or function | Vocabulary | Pronunciation (tutor) |
+|---|---:|---|---|---|
+| 4A | 30 | Present perfect + yet, just, already | Housework, make or do | Letters y and j |
+| 4B | 32 | Present perfect or past simple (1) | Shopping | c and ch |
+| 4C | 34 | Indefinite pronouns (something, anything, nothing etc.) | -ed/-ing adjectives | Vowel sounds; exact symbols pending |
+| Revise and Check 3–4 | 36 | Review label only | Not separately shown | Not separately shown |
+| 5A | 38 | Comparative adjectives/adverbs, as...as | Types of numbers | Vowel sound; exact symbol pending |
+| 5B | 40 | Superlatives (+ ever + present perfect) | Describing a town or city | Sentence stress |
+| 5C | 42 | Quantifiers, too, (not) enough | Health and the body | Vowel sound; exact symbol pending |
+| Practical English 3 | 44 | Taking something back to a shop | Shopping | Not separately shown |
+| 6A | 46 | Will/won't predictions | Opposite verbs | 'll, won't |
+| 6B | 48 | Will/won't/shall other uses | Verb + back | Word stress in two-syllable verbs |
+| 6C | 50 | Present, past and future verb forms review | Modifiers | Letters ea |
+| Revise and Check 5–6 | 52 | Review label only | Not separately shown | Not separately shown |
+
+Independent plan: current progress, shopping experience and specific past events, describing experience with indefinite pronouns and adjectives; retrieve Units 3–4. Build comparisons, ever-based superlatives, quantities and everyday communication about health (language only, not medical advice); original shop return interaction. Develop predictions, decisions/offers/promises and tense selection, cumulative Units 5–6 review. Preserve exact metadata/source gaps, prerequisites, bilingual core, six skill prompts and exact-ID tutor operation, progressive references and navigation, ungraded practice, independent writing, meaningful responsive visuals. No formal assessment or progress edits. Release all twelve pages simultaneously after academic review and exact-head technical gates.
+
+## Initial increment — 28 December 2026
+
+4A authored in review: 20 grammar and 14 vocabulary items with reasons and alternate natural answers, original 10:40 progress board, guided/free Writing and tutor protocol. Topic and start page checked directly. No CEFR descriptor mapping or detailed bank attribution. Next: exact HEAD CI and targeted visual inspection, academic review then 4B. All other eleven pages remain pending; no partial release.

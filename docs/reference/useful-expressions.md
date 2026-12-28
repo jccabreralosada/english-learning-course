@@ -348,3 +348,7 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Ordering and resolving a problem
 
 *I’ll have the soup, please. Could I have rice instead? Does this come with bread? Excuse me, I ordered one juice, not two. Could you check the bill?* See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).
+
+## Progress and polite task sharing
+
+*What still needs doing? Have you finished yet? Could you take the rubbish out? Let me check.* A promise (*I’ll do it*) is not proof of completion. See [Pre-intermediate 4A](../pre_intermediate/unit_04/lesson_a.md).

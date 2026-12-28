@@ -294,3 +294,7 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 ## Restaurant service
 
 *Book a table for three; take an order; come with rice; dressing on the side; pay by card / in cash; split the bill.* See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).
+
+## Make or do in everyday tasks
+
+*Make a bed, make a list, make a meal, make a mistake; do the dishes, do the ironing, do your best, do someone a favour.* Learn chunks rather than using a universal make/do rule. See [Pre-intermediate 4A](../pre_intermediate/unit_04/lesson_a.md).

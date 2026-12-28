@@ -25,4 +25,8 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 - [3C — Word games](unit_03/lesson_c.md): defining relative clauses, paraphrasing and silent e.
 - [Practical English 2 — At the restaurant](unit_03/practical_english.md): menu vocabulary, polite ordering, clarification and service repair.
 
+## Unit 4
+
+- [4A — Who does what?](unit_04/lesson_a.md): present perfect progress, household tasks, make/do and letters y and j.
+
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

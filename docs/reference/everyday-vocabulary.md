@@ -620,3 +620,7 @@ Category + function or feature: *a tool that cuts paper; a place where you can b
 ## At a restaurant
 
 *Starter (US appetizer), main course, side dish, dessert, portion, bill (US check), receipt.* A bill tells you what to pay; a receipt normally records payment. See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).
+
+## Household tasks
+
+*Do the laundry, make the bed, sweep the floor, vacuum the carpet, clean the bathroom, take out the rubbish (US: trash), put away towels.* See [Pre-intermediate 4A](../pre_intermediate/unit_04/lesson_a.md).

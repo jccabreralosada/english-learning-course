@@ -240,3 +240,7 @@ Use *while* before a clause (*while we were waiting*), *during* before a noun ph
 ## Bill, receipt, dish and plate
 
 A restaurant *bill* (US *check*) states the amount to pay; a *receipt* normally documents payment. A *dish* can mean prepared food; a *plate* can mean the object on which it is served. *Dessert* is the sweet course; a *desert* is a dry region. See [Pre-intermediate 3C](../pre_intermediate/unit_03/lesson_c.md) and [Practical English 2](../pre_intermediate/unit_03/practical_english.md).
+
+## Already, yet, just; make and do
+
+*I’ve already finished* reports completion before now; *Have you finished yet?* asks about expected completion; *I’ve just finished* reports very recent completion. Compare *make the bed* and *do the laundry* as established chunks. See [Pre-intermediate 4A](../pre_intermediate/unit_04/lesson_a.md).

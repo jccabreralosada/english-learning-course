@@ -84,6 +84,8 @@ After the Elementary review, advance to [Pre-intermediate](pre_intermediate/inde
 - **Unit 2 — Past events and stories:** [2A — Past simple and holidays](pre_intermediate/unit_02/lesson_a.md), [2B — Past continuous and prepositions](pre_intermediate/unit_02/lesson_b.md), [2C — Sequencers and connectors](pre_intermediate/unit_02/lesson_c.md), [Revise and Check 1–2](pre_intermediate/unit_02/revise_and_check.md).
 - **Unit 3 — Plans, arrangements and definitions:** [3A — Intentions and predictions](pre_intermediate/unit_03/lesson_a.md), [3B — Future arrangements](pre_intermediate/unit_03/lesson_b.md), [3C — Word games](pre_intermediate/unit_03/lesson_c.md), [Practical English 2 — At the restaurant](pre_intermediate/unit_03/practical_english.md).
 
+- **Unit 4 — Progress and everyday tasks:** [4A — Present perfect progress updates](pre_intermediate/unit_04/lesson_a.md).
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

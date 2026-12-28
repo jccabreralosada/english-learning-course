@@ -181,3 +181,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Restaurant availability
 
 *We’ve run out of the soup* means there is none left. *Could you check the order?* is a natural request when something is wrong. See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).
+
+## Household tasks — separable particles
+
+*Take out the rubbish / take the rubbish out; put away the towels / put them away; hang the coats up / hang them up.* Pronouns go between verb and particle. See [Pre-intermediate 4A](../pre_intermediate/unit_04/lesson_a.md).
