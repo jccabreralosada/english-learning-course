@@ -145,3 +145,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Search, record and care
 
 *Look for* = search for; *find out* = discover information; *write down* = record in writing (*write it down*); *look after* = care for (*look after the tools*). See [Elementary 12C](../elementary/unit_12/lesson_c.md).
+
+## Clothing actions
+
+*Put on* (start wearing), *take off* (remove), *try on* (test the fit) are separable in these meanings: *put on your jacket / put your jacket on*, but *put it on*. Likewise *take them off* and *try it on*. Compare *wear a jacket* (have it on) and *carry a jacket* (hold or transport it). See [Pre-intermediate 1C](../pre_intermediate/unit_01/lesson_c.md).

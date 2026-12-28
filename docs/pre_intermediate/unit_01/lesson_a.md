@@ -64,14 +64,17 @@ The same subject and activity can have different question forms. *Can Mara repai
 
 Read the following map from left to right. Wh-word means an optional question word or phrase, including how. It shows the role of each part, not a rule that every question must have four separate words.
 
-| Wh-word | Helper | Subject | Rest |
-|---|---|---|---|
-| Where | do | you | live? |
-| What | does | Jo | need? |
-| When | did | they | arrive? |
-| How | can | we | help? |
-| — | are | you | ready? |
-| What | is | she | carrying? |
+**Wh-word (optional) → helper → subject → rest**
+
+The examples below use bold for the helper. The dots separate the parts of the question; they are not punctuation you write in a question.
+
+| Pattern | Example |
+|---|---|
+| Question word + do/does | Where · **do** · you · live? |
+| Question word + did | When · **did** · they · arrive? |
+| Question word + can | How · **can** · we · help? |
+| Question word + be | What · **is** · she · carrying? |
+| Yes/no (no Wh-word) | **Are** · you · ready? |
 
 For yes/no questions, omit the question word. With be as the main verb, there is no additional base verb: *Where are they?* With present continuous, keep the -ing form after the subject: *Where are they waiting?*
 

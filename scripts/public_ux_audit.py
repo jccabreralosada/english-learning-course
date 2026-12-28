@@ -24,7 +24,7 @@ PAGES = [
     "elementary/unit_10/lesson_a/", "elementary/unit_10/lesson_b/", "elementary/unit_10/lesson_c/", "elementary/unit_10/revise_and_check/",
     "elementary/unit_11/lesson_a/", "elementary/unit_11/lesson_b/", "elementary/unit_11/lesson_c/", "elementary/unit_11/practical_english/",
     "elementary/unit_12/lesson_a/", "elementary/unit_12/lesson_b/", "elementary/unit_12/lesson_c/", "elementary/unit_12/revise_and_check/",
-    "pre_intermediate/", "pre_intermediate/unit_01/lesson_a/", "pre_intermediate/unit_01/lesson_b/", "intermediate/", "intermediate_plus/",
+    "pre_intermediate/", "pre_intermediate/unit_01/lesson_a/", "pre_intermediate/unit_01/lesson_b/", "pre_intermediate/unit_01/lesson_c/", "intermediate/", "intermediate_plus/",
     "upper_intermediate/", "advanced/", "advanced_plus/", "reference/",
     "reference/verb-forms/", "reference/everyday-vocabulary/",
     "reference/grammar-rules/", "reference/phrasal-verbs/",
@@ -32,7 +32,7 @@ PAGES = [
     "reference/confusing-words/", "reference/numbers-dates/",
 ]
 CAPTURE = {"elementary/unit_12/revise_and_check/", "elementary/unit_12/lesson_c/", "elementary/unit_12/lesson_b/", "elementary/unit_12/lesson_a/", "elementary/unit_11/practical_english/", "elementary/unit_11/lesson_c/", "elementary/unit_11/lesson_b/", "elementary/unit_11/lesson_a/", "elementary/unit_10/revise_and_check/", "elementary/unit_10/lesson_c/", "elementary/unit_10/lesson_b/", "elementary/unit_10/lesson_a/", "elementary/unit_09/practical_english/", "elementary/unit_09/lesson_c/", "elementary/unit_09/lesson_b/", "elementary/unit_09/lesson_a/", "elementary/unit_08/revise_and_check/", "elementary/unit_08/lesson_c/", "elementary/unit_08/lesson_b/", "elementary/unit_08/lesson_a/", "elementary/unit_07/practical_english/", "elementary/unit_07/lesson_c/", "elementary/unit_07/lesson_b/", "elementary/unit_07/lesson_a/", "elementary/unit_06/revise_and_check/", "elementary/unit_06/lesson_c/", "elementary/unit_06/lesson_b/", "elementary/unit_06/lesson_a/", "elementary/unit_05/practical_english/", "elementary/unit_05/lesson_c/", "elementary/unit_05/lesson_b/", "elementary/unit_05/lesson_a/", "elementary/unit_04/revise_and_check/", "elementary/unit_04/lesson_c/", "elementary/unit_04/lesson_b/", "elementary/unit_04/lesson_a/", "elementary/unit_01/lesson_a/", "elementary/unit_01/lesson_b/", "elementary/unit_01/lesson_c/", "", "curriculum/", "elementary/", "reference/", "reference/grammar-rules/", "intermediate/", "elementary/unit_01/practical_english/", "elementary/unit_02/lesson_a/", "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/", "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/", "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/", "elementary/unit_03/practical_english/"}
-CAPTURE.update({"pre_intermediate/", "pre_intermediate/unit_01/lesson_a/", "pre_intermediate/unit_01/lesson_b/"})
+CAPTURE.update({"pre_intermediate/", "pre_intermediate/unit_01/lesson_a/", "pre_intermediate/unit_01/lesson_b/", "pre_intermediate/unit_01/lesson_c/"})
 SIZES = [("desktop-light", 1440, 900, "default"),
          ("desktop-dark", 1440, 900, "slate"),
          ("mobile-light", 390, 844, "default"),
@@ -114,10 +114,18 @@ def main():
                 if path in CAPTURE:
                     slug=path.strip("/").replace("/","-") or "home"
                     page.screenshot(path=str(output/f"after-{slug}-{label}.png"),full_page=(slug in {"home","elementary","reference","intermediate"}))
-                if path in {"pre_intermediate/unit_01/lesson_a/", "pre_intermediate/unit_01/lesson_b/"}:
-                    is_question = path.endswith("lesson_a/")
-                    pattern = page.locator("article table").filter(has_text="Wh-word" if is_question else "washes, watches, fixes")
-                    slug = "pre-intermediate-question-pattern" if is_question else "pre-intermediate-spelling-chart"
+                pre_intermediate_target = {
+                    "pre_intermediate/unit_01/lesson_a/": ("When ·", "pre-intermediate-question-pattern"),
+                    "pre_intermediate/unit_01/lesson_b/": ("washes, watches, fixes", "pre-intermediate-spelling-chart"),
+                    "pre_intermediate/unit_01/lesson_c/": ("Lamp", "pre-intermediate-location-map"),
+                }.get(path)
+                if pre_intermediate_target:
+                    marker, slug = pre_intermediate_target
+                    # Filter the map by distinctive cells, not by HTML whitespace.
+                    if path.endswith("lesson_c/"):
+                        pattern = page.locator("article table").filter(has_text="Lamp").filter(has_text="Window").filter(has_text="Chair").filter(has_text="Table")
+                    else:
+                        pattern = page.locator("article table").filter(has_text=marker)
                     if pattern.count() != 1:
                         problems.append(f"{label} {path}: expected one {slug} table")
                     else:

@@ -53,3 +53,29 @@ Source boundary: private contents p. 2 confirms textbook start p. 6, question or
 Aim flexibly for about five minutes of effective exchange, never a compulsory duration or scoring condition. Follow actual ideas, change roles, respond to a revised schedule, and invite elaboration without requiring a fixed questionnaire. Respect a request to stop. After substantial turns, select two to four high-value corrections (third-person form, base after does, state meaning, frequency position, descriptive collocation, or sound-specific issue supported by audio). Offer a brief reason, invite reformulation and reuse the corrected language in a fresh turn. Revisit 1A and Elementary 3A/3B/4C when needed. No claim about pronunciation, measured time, proficiency or official results without evidence; no private progress or assessment changes.
 
 Source boundary: private contents p. 2 confirms textbook start p. 8, present simple, appearance and personality, final -s/-es. All examples, tasks and tutor procedures are original program extensions.
+
+## pre_intermediate.unit_01.lesson_c
+
+### Listening — identify a changing scene
+
+- Outcome: distinguish current or temporary activity from a usual routine/state, identify clothing and spatial reference, and update a scene when a detail changes.
+- Create a new fictional scene distinct from the public photography example, with two or three people and three objects. Establish viewpoint explicitly; include an ordinary habit and an ongoing or temporary action, one clothing action (wear, put on, carry) and two spatial relationships. Say the description naturally without revealing written notes if audio is available. Ask what is happening, what is normally true, what people are wearing, and where objects are. Include a detail not stated; invite a clarification instead of guessing.
+- Change one location or action, e.g. move a bag from beside the chair to under the table. Ask the learner to update their mental representation and report the change. Repeat, slow, paraphrase, briefly clarify in Spanish if necessary, then offer a fresh equivalent. Reading the written transcript is not evidence of listening.
+
+### Speaking — describe, reconstruct and clarify
+
+- Outcome: use am/is/are + -ing, direct questions, present-simple contrast and natural clothing/location phrases to describe an unseen scene and resolve reference errors.
+- Invite the learner to invent a modest scene and describe it in connected turns; the tutor reconstructs object/people positions from the description, asks a relevant follow-up and explains its understanding. Offer a purposeful misunderstanding (left from whose viewpoint? wearing or carrying the jacket?) and let the learner correct it. Accept grammatical alternatives if the intended meaning and location are preserved.
+- Reverse roles. Describe a fresh scene with one temporary change and one normal pattern; invite the learner to ask questions and give instructions to rearrange objects. Ask how the revised scene differs. Do not require personal photographs, identifying details or a fixed number of turns; an imagined situation works equally well.
+
+### Pronunciation — weak vowel and stressed contrast
+
+- Outcome: recognize a weak unstressed vowel in connected speech and contrast it with a stressed vowel in familiar words such as shirt, bird, first, work. Practice stress and intelligibility, not accent imitation.
+- Model *a shirt*, *about the chair*, *a teacher* and a fresh short phrase. In a natural accent, identify which syllables are weak and which are stressed; note that final -er may be r-coloured in rhotic accents. Compare a naturally stressed target vowel in shirt/first/work (r may be audible depending on accent). Do not prescribe one universal vowel quality, written phonetic approximations or IPA.
+- Ask the learner to identify the stressed word or weak syllable in two fresh phrases, imitate if useful, then speak a description containing one or two of the words. Accept intelligible accent variation. Only discuss acoustic production if audio is available and sufficiently clear; text alone cannot support claims about what the learner heard or pronounced.
+
+### Connected oral consolidation
+
+Aim flexibly for around five minutes of effective connected exchange, never a required duration or assessment threshold. Let the conversation evolve through natural questions, role reversal and a changed scene. Respect a request to stop. After substantial turns, select two to four high-value corrections, e.g. missing be, incorrect helper, state/action contrast, clothing verb, ambiguous or incorrect preposition, or sound-specific intelligibility supported by audio. Explain concisely, invite reformulation and reuse the corrected form in a new turn. Revisit 1A/1B and Elementary 5B as needed. No private progress/assessment edits or unsupported acoustic, duration, or mastery claims.
+
+Source boundary: private contents p. 2 confirms textbook start p. 10, present continuous, clothes and prepositions of place, the two listed vowel focuses. All examples, explanation, location map, exercises and tutor procedures are original program extensions.

@@ -220,3 +220,7 @@ Saw and went belong to past simple; seen and gone follow have/has in present per
 ## Ask, answer, say, tell and question words
 
 Ask a question, answer a question, reply to a question. *Say that again*, *tell me the time*. *How often?* frequency; *How many?* count; *How long?* duration; *What time?* clock time. Subject *Who helped you?* versus object *Who did you help?*. See [Elementary 12C](../elementary/unit_12/lesson_c.md).
+
+## Current clothing and position
+
+*Wear* describes having clothing on; *put on* describes dressing; *carry* describes transporting. *On* usually implies support/contact; *above* does not. *Next to* is directly beside; *near* need not be immediately beside. State whose viewpoint determines left/right. See [Pre-intermediate 1C](../pre_intermediate/unit_01/lesson_c.md).

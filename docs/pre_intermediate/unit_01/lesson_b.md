@@ -342,4 +342,4 @@ Aim for sustained, flexible discussion rather than a memorized questionnaire. As
 
 The present simple describes habits, general facts and states. Use third-person -s/-es in affirmative ordinary verbs; return to the base after does/doesn't. Put frequency adverbs near the appropriate verb. Describe people using be, have and wear, and explain personality from relevant behaviour.
 
-Review [Grammar Rules](../../reference/grammar-rules.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Collocations](../../reference/collocations.md). Return to [Pre-intermediate](../index.md).
+Review [Grammar Rules](../../reference/grammar-rules.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Collocations](../../reference/collocations.md). Continue to [1C — The Remake Project](lesson_c.md) or return to [Pre-intermediate](../index.md).
