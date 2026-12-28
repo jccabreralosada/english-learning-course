@@ -332,3 +332,7 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Integrated clarification practice
 
 *Could you repeat that? Did you say fifteen or fifty? Could someone come earlier? Is that right?* Use [Pre-intermediate Revise and Check 1–2](../pre_intermediate/unit_02/revise_and_check.md) to practise confirming details and retelling an event.
+
+## Clarifying travel information
+
+*Could you repeat the gate number? Is that boarding time or departure time? According to the notice... I think it’s going to...* Separate the confirmed detail from a prediction. See [Pre-intermediate 3A](../pre_intermediate/unit_03/lesson_a.md).

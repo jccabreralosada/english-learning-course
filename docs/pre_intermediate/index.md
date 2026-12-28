@@ -18,4 +18,8 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 - [2C — One dark October evening](unit_02/lesson_c.md): time sequencers, connectors, verb phrases and word stress.
 - [Revise and Check 1–2](unit_02/revise_and_check.md): cumulative ungraded practice and interactive tutor review.
 
+## Unit 3
+
+- [3A — TripAside](unit_03/lesson_a.md): be going to for plans and predictions, airports and the letter g.
+
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

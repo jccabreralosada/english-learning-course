@@ -604,3 +604,7 @@ Use *be + adjective* (tall, patient, friendly, reliable), *have + noun phrase* (
 ## Events and decisions
 
 *Make a plan, change a plan, have an idea, ask for help, solve a problem, give someone a hand, stay calm*. See [Pre-intermediate 2C](../pre_intermediate/unit_02/lesson_c.md).
+
+## Airports
+
+*Terminal, departure gate, boarding pass, checked luggage, hand luggage/carry-on, baggage claim/reclaim, connecting flight, delayed, cancelled, on time*. Distinguish departure and boarding times. See [Pre-intermediate 3A](../pre_intermediate/unit_03/lesson_a.md).

@@ -278,3 +278,7 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 ## Storytelling and decisions
 
 *Make a decision, tell someone the news, say something to someone, take a break, get ready, get home*. See [Pre-intermediate 2C](../pre_intermediate/unit_02/lesson_c.md).
+
+## Air travel
+
+*Book/change/cancel a flight, catch/miss a flight, check in online, collect luggage, board the plane, find the gate, arrive at the airport*. See [Pre-intermediate 3A](../pre_intermediate/unit_03/lesson_a.md).

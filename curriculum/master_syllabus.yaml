@@ -2413,7 +2413,7 @@ levels:
       editorial_status: in_review
   - number: 3
     status: source_index_confirmed
-    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."
+    source_note: Unit topics confirmed against original user-supplied contents p. 2; 3A authored as original material in review.
     grammar:
     - "be going to (plans and predictions)"
     - "present continuous (future arrangements)"
@@ -2444,6 +2444,86 @@ levels:
       pronunciation: "silent e"
       source: user_supplied_index
       source_page: 2
+    lessons:
+    - id: pre_intermediate.unit_03.lesson_a
+      source_lesson: 3A
+      title: TripAside
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 3A; lesson starts on textbook page 22; be going to (plans and predictions),
+          airports and the letter g
+        verified_against_user_image: true
+      grammar:
+      - name: be going to (plans and predictions)
+        origin: source_index_confirmed
+      - name: be agreement, base verb, movement versus future construction, intention/evidence, introductory
+          future-form contrast
+        origin: program_extension
+      vocabulary:
+      - name: airports
+        origin: source_index_confirmed
+      - name: airport stages, flight notices, luggage, check in, drop off, pick up, take off, find out and
+          clarification
+        origin: program_extension
+      source_pronunciation:
+      - name: the letter g
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_10.lesson_b
+      - elementary.unit_10.lesson_c
+      - pre_intermediate.unit_01.lesson_a
+      - pre_intermediate.unit_01.lesson_c
+      - pre_intermediate.unit_02.lesson_c
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Form be going to + base and distinguish prior intentions from evidence-based predictions.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use natural airport vocabulary and clarify fictional flight information.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write an imaginary travel plan distinguishing confirmed details, intentions and predictions.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify stated time/gate details, changes, intentions and predictions in a fresh fictional
+          announcement and conversation.
+        origin: program_extension
+      - skill: speaking
+        outcome: Discuss imaginary trip intentions and predictions, ask for clarification and summarize confirmed
+          details.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and use intelligible common hard and soft g sounds with audio-supported feedback.
+        origin: program_extension
+      writing_outcome: Write a travel plan with affirmative and negative intentions, evidence-based predictions
+        and a clarification question.
+      review_tags:
+      - going_to_plans
+      - going_to_predictions
+      - evidence_and_uncertainty
+      - airport_vocabulary
+      - letter_g
+      content_version: 0.1.0
+      editorial_status: in_review
   - number: 4
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."

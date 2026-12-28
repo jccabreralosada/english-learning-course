@@ -165,3 +165,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Unexpected events
 
 *The lights went out / came back on; find out why; turn a lamp on (turn it on); carry on working; work out a plan*. See [Pre-intermediate 2C](../pre_intermediate/unit_02/lesson_c.md).
+
+## Airport journeys
+
+*Check in, drop off a bag (drop it off), pick up a suitcase (pick it up), take off, find out the gate number*. See [Pre-intermediate 3A](../pre_intermediate/unit_03/lesson_a.md).

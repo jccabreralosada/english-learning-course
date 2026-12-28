@@ -387,3 +387,7 @@ Use past simple for a finished event, state or repeated past action. *We walked 
 ## Pre-intermediate Units 1–2 consolidation
 
 Choose the meaning first: habit/state, ongoing present, finished past or ongoing past. Select the matching helper and form, then use time and place expressions and connectors to clarify the situation. Practise integrated recall in [Revise and Check 1–2](../pre_intermediate/unit_02/revise_and_check.md).
+
+## Be going to — intentions and predictions
+
+*I’m going to visit; she isn’t going to travel; are they going to leave?* Use be + going to + base for an intention already formed or a prediction grounded in present evidence. A prediction is not guaranteed. Compare *going to the airport* (destination) and *going to check in* (future action). See [Pre-intermediate 3A](../pre_intermediate/unit_03/lesson_a.md).

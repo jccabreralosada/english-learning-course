@@ -256,3 +256,5 @@ Return to a specific lesson if you find a recurring difficulty. For question ord
 Use [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Collocations](../../reference/collocations.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Useful Expressions](../../reference/useful-expressions.md). Try a fresh example after a short break and again on a later day. This review does not replace the separate tutor's assessment or establish mastery.
 
 Return to [Pre-intermediate](../index.md).
+
+Continue to [Pre-intermediate 3A — plans and predictions](../unit_03/lesson_a.md).

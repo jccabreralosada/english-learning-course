@@ -84,3 +84,7 @@ Group identical forms (*put/put/put*), equal past/participle (*catch/caught/caug
 ## Past continuous
 
 *I was working; they were working; she wasn’t working; were you working?* The past helper agrees with the subject and is followed by -ing, not a past participle or base form. See [Pre-intermediate 2B](../pre_intermediate/unit_02/lesson_b.md).
+
+## Future intention with be going to
+
+*Am/is/are + going to + base*. Negate or invert be; do not add do/does. *Are you going to leave? Yes, I am.* See [Pre-intermediate 3A](../pre_intermediate/unit_03/lesson_a.md).
