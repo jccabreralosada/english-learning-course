@@ -80,3 +80,7 @@ Group identical forms (*put/put/put*), equal past/participle (*catch/caught/caug
 ## Past forms in travel accounts
 
 *Catch/caught, spend/spent, leave/left, buy/bought, find/found, lose/lost, cost/cost*. In negatives and most questions use did + base: *Did she catch the train? She didn’t catch it.* See [Pre-intermediate 2A](../pre_intermediate/unit_02/lesson_a.md).
+
+## Past continuous
+
+*I was working; they were working; she wasn’t working; were you working?* The past helper agrees with the subject and is followed by -ing, not a past participle or base form. See [Pre-intermediate 2B](../pre_intermediate/unit_02/lesson_b.md).

@@ -300,3 +300,5 @@ Continue the conversation with natural follow-ups, role changes and two to four 
 Use the past simple for completed past events or states. Did/didn't takes the base form, while be uses was/were. Use holiday words in natural combinations and give time context as needed.
 
 Review [Verb Forms](../../reference/verb-forms.md), [Grammar Rules](../../reference/grammar-rules.md), [Collocations](../../reference/collocations.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Return to [Pre-intermediate](../index.md).
+
+Continue to [Pre-intermediate 2B — past continuous](lesson_b.md).

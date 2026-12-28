@@ -270,3 +270,7 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 ## Holiday activities
 
 *Book a room, stay with friends, catch/miss a train, rent/hire a bike, go sightseeing, spend a day somewhere, have a great time, ask for directions*. See [Pre-intermediate 2A](../pre_intermediate/unit_02/lesson_a.md).
+
+## Describing a scene
+
+*Take a picture, be in a picture, stand at the entrance, sit on a bench, wait in a queue/line, be in the foreground*. See [Pre-intermediate 2B](../pre_intermediate/unit_02/lesson_b.md).

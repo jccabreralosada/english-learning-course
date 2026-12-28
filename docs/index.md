@@ -76,7 +76,7 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Review Units 11–12:** [Revise and Check 11–12](elementary/unit_12/revise_and_check.md) — connect preparation, travel, experience and question formation.
 
-**Start Pre-intermediate:** [1A — Are you? Can you? Do you? Did you?](pre_intermediate/unit_01/lesson_a.md) — choose the right question pattern and ask useful follow-up questions. Continue with [1B — The perfect date?](pre_intermediate/unit_01/lesson_b.md) for present simple, preferences and describing people, then [1C — The Remake Project](pre_intermediate/unit_01/lesson_c.md) for present continuous, clothing and locations. Consolidate Unit 1 in [Pre-intermediate Practical English 1 — Calling reception](pre_intermediate/unit_01/practical_english.md). Start Unit 2 with [2A — Past simple and holidays](pre_intermediate/unit_02/lesson_a.md).
+**Start Pre-intermediate:** [1A — Are you? Can you? Do you? Did you?](pre_intermediate/unit_01/lesson_a.md) — choose the right question pattern and ask useful follow-up questions. Continue with [1B — The perfect date?](pre_intermediate/unit_01/lesson_b.md) for present simple, preferences and describing people, then [1C — The Remake Project](pre_intermediate/unit_01/lesson_c.md) for present continuous, clothing and locations. Consolidate Unit 1 in [Pre-intermediate Practical English 1 — Calling reception](pre_intermediate/unit_01/practical_english.md). Start Unit 2 with [2A — Past simple and holidays](pre_intermediate/unit_02/lesson_a.md), then [2B — Past continuous and time/place prepositions](pre_intermediate/unit_02/lesson_b.md).
 
 ## Six connected skills
 

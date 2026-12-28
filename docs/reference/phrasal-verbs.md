@@ -157,3 +157,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Travel arrangements and recovery
 
 *Check in at a hotel, check out of a hotel, look for a missing bag, pick up a ticket (pick it up), get back late*. See [Pre-intermediate 2A](../pre_intermediate/unit_02/lesson_a.md).
+
+## Scene and movement
+
+*Fall off a shelf, pick the sign up (pick it up), put it back, run into a friend, look around*. See [Pre-intermediate 2B](../pre_intermediate/unit_02/lesson_b.md).

@@ -596,3 +596,7 @@ Use *be + adjective* (tall, patient, friendly, reliable), *have + noun phrase* (
 ## Holidays and travel
 
 *Trip* is a particular visit, *journey* focuses on movement, and *travel* is generally an uncountable activity. Say *two bags* or *two pieces of luggage*. See [Pre-intermediate 2A](../pre_intermediate/unit_02/lesson_a.md).
+
+## Time and place references
+
+*At 3:15, on Friday, in May; at the gate, in a garden, on a bench; in the photo, on the bus, in a taxi*. No preposition before *last Friday* or *yesterday*. See [Pre-intermediate 2B](../pre_intermediate/unit_02/lesson_b.md).

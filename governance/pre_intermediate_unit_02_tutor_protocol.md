@@ -27,3 +27,29 @@ Use the exact lesson ID. This operational guidance supports formative oral pract
 Aim flexibly for around five minutes of effective interaction, not a required duration or pass/fail rule. Adapt to the learner's responses, allow clarification, role reversal and natural follow-ups, and respect a request to stop. After meaningful turns, batch two to four high-value corrections (past/base choice, past be agreement, question order, collocation, or evidence-supported ending intelligibility); ask the learner to reformulate and transfer the corrected language to a new exchange. Revisit Elementary 7B/7C/8A and Pre-intermediate 1A as needed. No score, unsupported duration or mastery claim, personal progress or assessment edits.
 
 Source boundary: verified private contents p. 2 confirms textbook start p. 14, past simple regular and irregular verbs, holidays and regular -ed endings. All examples, activities and operational procedures are original program extensions.
+
+## pre_intermediate.unit_02.lesson_b
+
+### Listening — identify background, event and context
+
+- Outcome: distinguish ongoing past actions, completed events, time/place information and uncertainty in a fresh spoken scene.
+- Create an original imaginary snapshot (not the public garden/hall examples), with two parallel activities, one past state, a completed event and one unknown detail. Include a day/time and two place expressions. Present the description at an accessible natural pace without showing the transcript where voice is available. Ask what was happening at the reference moment, what happened next, which details are known, and where or when they occurred.
+- Invite the learner to request clarification and retell the story in two or three connected turns. Adapt with repeat → slower speech → paraphrase → brief Spanish support → new equivalent prompt. A written transcript is not listening evidence.
+
+### Speaking — reconstruct and report a scene
+
+- Outcome: ask and answer natural past continuous and simple past questions, distinguish background from event, and use time/place prepositions accurately.
+- Use a fictional event such as a craft market or community workshop. Give the learner selected details, invite them to ask questions about missing information, then let their answers guide further questions. Include both an open question about an ongoing activity and a question about a completed event. Change one time or location and invite clarification; do not insist on a rigid list.
+- Reverse roles and have the learner describe an imaginary photo or situation. Ask which details are known versus inferred; don't request personal photos, work records or private information. Accept natural tense alternatives when they convey a different intended viewpoint and explain the difference. Avoid a simplistic rule that when always requires simple past or while always continuous.
+
+### Pronunciation — weak and strong was/were
+
+- Outcome: recognize and use intelligible unstressed and prominent was/were in connected speech, with real audio evidence for sound-specific feedback.
+- Model short affirmative phrases with prominence on activity words, e.g. *I was waiting near the gate; they were carrying boxes*. Contrast with contextually prominent helpers: *Yes, I was; no, they weren't; I WAS waiting*. Invite the learner to distinguish the phrases, repeat and then answer meaningful questions in full or short responses. Use a fresh example to transfer the pattern.
+- Explain that reduction varies with accent, pace and emphasis. Do not require a reduced vowel in every sentence or use mandatory IPA. If voice is unavailable, offer written preparation and defer acoustic feedback.
+
+### Connected oral consolidation
+
+Aim flexibly for about five minutes of effective interaction, never a rigid duration or pass/fail requirement. Sustain a coherent conversation through learner-led follow-ups, role changes and a short connected retelling. Respect a request to stop. After several substantial turns, batch two to four high-value corrections (was/were, -ing, tense viewpoint, prepositions, or audio-supported prominence); invite reformulation and reuse in a new exchange. Revisit Pre-intermediate 1C/2A and Elementary 4B/7A/8C as needed. Do not invent acoustic evidence, measured duration or mastery; no assessment or progress changes.
+
+Source boundary: private contents p. 2 confirms textbook start p. 16, past continuous, prepositions of time and place at/in/on, and weak forms of was/were. All scene records, explanations, exercises and operational procedures are original program extensions.

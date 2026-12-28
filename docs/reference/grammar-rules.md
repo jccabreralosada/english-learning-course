@@ -375,3 +375,7 @@ Form am/is/are + verb-ing (*She is moving the chair*), put not after be, and inv
 ## Finished past periods
 
 Use past simple for a finished event, state or repeated past action. *We walked every morning last week.* Use did with the base verb for most questions, but invert was/were directly. *Who bought the ticket?* is a subject question; *Who did you meet?* asks for the object. See [Pre-intermediate 2A](../pre_intermediate/unit_02/lesson_a.md).
+
+## Past continuous and simple past
+
+*I was walking home when it started to rain.* The continuous presents a past activity from inside; the simple past presents an event or state in a finished period. The continuous does not imply completion. When/while do not mechanically select a tense. See [Pre-intermediate 2B](../pre_intermediate/unit_02/lesson_b.md).
