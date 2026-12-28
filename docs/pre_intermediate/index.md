@@ -11,4 +11,8 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 - [1C — The Remake Project](unit_01/lesson_c.md): present continuous, clothing and locations.
 - [Practical English 1 — Calling reception](unit_01/practical_english.md): explain a room problem, request help and confirm a service arrangement.
 
+## Unit 2
+
+- [2A — OMG! Where's my passport?](unit_02/lesson_a.md): past simple, holidays and regular past endings.
+
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

@@ -333,3 +333,5 @@ Continue a natural exchange, with follow-up requests and a changed offer. Ask fo
 Identify yourself, give a specific observation, ask for help, clarify the offer and confirm the next step. Use present simple for states and facts, present continuous for current or temporary problems, can/could + base for requests and clear time expressions.
 
 Review [Useful Expressions](../../reference/useful-expressions.md), [Phrasal Verbs](../../reference/phrasal-verbs.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Numbers & Dates](../../reference/numbers-dates.md). Return to [Pre-intermediate](../index.md).
+
+Continue to [Pre-intermediate 2A — past simple and holidays](../unit_02/lesson_a.md).

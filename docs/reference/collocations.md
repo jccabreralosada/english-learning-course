@@ -266,3 +266,7 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 ## Profiles and relationships
 
 *Keep a promise*, *make time for someone*, *get on/along well with someone*, *be good at an activity*, *be interested in a subject*, *look after equipment* and *get to know someone*. See [Pre-intermediate 1B](../pre_intermediate/unit_01/lesson_b.md).
+
+## Holiday activities
+
+*Book a room, stay with friends, catch/miss a train, rent/hire a bike, go sightseeing, spend a day somewhere, have a great time, ask for directions*. See [Pre-intermediate 2A](../pre_intermediate/unit_02/lesson_a.md).

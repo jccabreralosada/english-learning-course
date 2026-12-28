@@ -592,3 +592,7 @@ Use *be + adjective* (tall, patient, friendly, reliable), *have + noun phrase* (
 ## Hotel service and room problems
 
 *Reception/front desk*, *housekeeping*, *maintenance*, *key card*, *reading lamp*, *bedside table*, *air conditioning*, *tap/faucet*, *towel*, *blanket*, *corridor/hallway*, *available*, *spare/extra*. Describe observable facts: *The key card doesn't work; the tap is leaking; there isn't any hot water*. See [Pre-intermediate Practical English 1](../pre_intermediate/unit_01/practical_english.md).
+
+## Holidays and travel
+
+*Trip* is a particular visit, *journey* focuses on movement, and *travel* is generally an uncountable activity. Say *two bags* or *two pieces of luggage*. See [Pre-intermediate 2A](../pre_intermediate/unit_02/lesson_a.md).

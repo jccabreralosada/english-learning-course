@@ -153,3 +153,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Housekeeping and service requests
 
 *Send someone up* (arrange for a person to come upstairs), *pick up a key card / pick it up* (collect it), *turn off a lamp / turn it off*, *sort out a problem / sort it out* (resolve it). *Wait for someone* and *take a look at something* retain their prepositions. See [Pre-intermediate Practical English 1](../pre_intermediate/unit_01/practical_english.md).
+
+## Travel arrangements and recovery
+
+*Check in at a hotel, check out of a hotel, look for a missing bag, pick up a ticket (pick it up), get back late*. See [Pre-intermediate 2A](../pre_intermediate/unit_02/lesson_a.md).

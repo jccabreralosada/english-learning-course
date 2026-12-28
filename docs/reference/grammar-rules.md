@@ -371,3 +371,7 @@ Use present simple for repeated actions, generally true facts and states (*She n
 ## Present continuous — current and temporary activity
 
 Form am/is/are + verb-ing (*She is moving the chair*), put not after be, and invert be in questions (*Is she moving it?*). Use it for activity at or around now, temporary routines and changes (*We are meeting online this month*). Compare present simple for habits and states (*We usually meet at the club; I need help now*). Time words alone do not determine the tense. In spelling compare *make/making, sit/sitting, begin/beginning, lie/lying*, and *open/opening*. See [Pre-intermediate 1C](../pre_intermediate/unit_01/lesson_c.md).
+
+## Finished past periods
+
+Use past simple for a finished event, state or repeated past action. *We walked every morning last week.* Use did with the base verb for most questions, but invert was/were directly. *Who bought the ticket?* is a subject question; *Who did you meet?* asks for the object. See [Pre-intermediate 2A](../pre_intermediate/unit_02/lesson_a.md).

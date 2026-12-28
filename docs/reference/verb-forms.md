@@ -76,3 +76,7 @@ Group identical forms (*put/put/put*), equal past/participle (*catch/caught/caug
 ## Questions: choose the helper
 
 *Is she working? Does she work? Did she work? Can she work? Has she worked?* With do/does/did and can use the base form. With have/has in present perfect use the participle. Neutral subject question: *Who worked yesterday?* See [Elementary 12C](../elementary/unit_12/lesson_c.md).
+
+## Past forms in travel accounts
+
+*Catch/caught, spend/spent, leave/left, buy/bought, find/found, lose/lost, cost/cost*. In negatives and most questions use did + base: *Did she catch the train? She didn’t catch it.* See [Pre-intermediate 2A](../pre_intermediate/unit_02/lesson_a.md).
