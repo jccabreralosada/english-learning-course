@@ -185,3 +185,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Household tasks — separable particles
 
 *Take out the rubbish / take the rubbish out; put away the towels / put them away; hang the coats up / hang them up.* Pronouns go between verb and particle. See [Pre-intermediate 4A](../pre_intermediate/unit_04/lesson_a.md).
+
+## Shopping — particles and prepositions
+
+*Look for it* (not look it for); *try it on*, *pick it up* (pronoun between verb and particle); *the blue ones have sold out* (unavailable now). See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).

@@ -244,3 +244,7 @@ A restaurant *bill* (US *check*) states the amount to pay; a *receipt* normally 
 ## Already, yet, just; make and do
 
 *I’ve already finished* reports completion before now; *Have you finished yet?* asks about expected completion; *I’ve just finished* reports very recent completion. Compare *make the bed* and *do the laundry* as established chunks. See [Pre-intermediate 4A](../pre_intermediate/unit_04/lesson_a.md).
+
+## Fit, suit, receipt and recipe
+
+*The jacket fits me* (size); *the colour suits me* (looks good). A receipt records a purchase/payment; a recipe gives food preparation instructions. See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).

@@ -298,3 +298,7 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 ## Make or do in everyday tasks
 
 *Make a bed, make a list, make a meal, make a mistake; do the dishes, do the ironing, do your best, do someone a favour.* Learn chunks rather than using a universal make/do rule. See [Pre-intermediate 4A](../pre_intermediate/unit_04/lesson_a.md).
+
+## Purchases and order details
+
+*Place an order, check stock, compare prices, pay for an item, pay by card/in cash, keep the receipt, ask for a refund.* See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).

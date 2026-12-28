@@ -352,3 +352,7 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Progress and polite task sharing
 
 *What still needs doing? Have you finished yet? Could you take the rubbish out? Let me check.* A promise (*I’ll do it*) is not proof of completion. See [Pre-intermediate 4A](../pre_intermediate/unit_04/lesson_a.md).
+
+## Shopping experience and clarification
+
+*Have you tried this brand? How much did you pay? Is the medium in stock? Could I try it on?* Distinguish a past price from the current price. See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).

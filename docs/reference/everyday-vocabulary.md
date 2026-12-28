@@ -624,3 +624,7 @@ Category + function or feature: *a tool that cuts paper; a place where you can b
 ## Household tasks
 
 *Do the laundry, make the bed, sweep the floor, vacuum the carpet, clean the bathroom, take out the rubbish (US: trash), put away towels.* See [Pre-intermediate 4A](../pre_intermediate/unit_04/lesson_a.md).
+
+## Shopping in stores and online
+
+*In stock, out of stock, checkout, basket/cart, place an order, delivery, collection, receipt, refund, exchange.* Check the terms of a fictional purchase before assuming a refund. See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).

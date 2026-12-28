@@ -28,5 +28,6 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 ## Unit 4
 
 - [4A — Who does what?](unit_04/lesson_a.md): present perfect progress, household tasks, make/do and letters y and j.
+- [4B — In your basket](unit_04/lesson_b.md): present perfect versus past simple, shopping and c/ch.
 
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

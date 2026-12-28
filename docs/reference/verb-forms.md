@@ -96,3 +96,7 @@ Group identical forms (*put/put/put*), equal past/participle (*catch/caught/caug
 ## Present perfect with progress adverbs
 
 *She has just made breakfast; we have already done the dishes; they haven’t taken the rubbish out yet.* Use have/has + past participle (do/did/done, make/made/made, take/took/taken). See [Pre-intermediate 4A](../pre_intermediate/unit_04/lesson_a.md).
+
+## Experience and a specific purchase
+
+*Have you ever bought one? Yes, I have. I bought it on Monday. Did you pay by card?* Have/has + participle; did + base. Irregular choose/chose/chosen, wear/wore/worn, buy/bought/bought. See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).

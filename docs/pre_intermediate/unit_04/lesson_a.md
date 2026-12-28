@@ -180,7 +180,7 @@ Try first, then open the answers. This is self-study, not a graded assessment.
     7. **She's just cleaned the kitchen.** Other subjects fit the situation; just marks recent completion.
     8. **They've already made the beds / They've made the beds already.** Both positions work.
     9. **We haven't taken the rubbish out yet.** A suitable subject can change; do not claim it was removed.
-    10. **Have you done the laundry yet?** Or *Has the laundry been done yet?* if passive is already familiar; the target uses have/has + participle.
+    10. **Have you done the laundry yet?** Or *Has Nia done the laundry yet?* if asking about Nia; the target uses have/has + participle.
     11. **cleaned** — the time is explicitly finished.
     12. **has washed** — the sentence foregrounds the current result; *washed* is also natural in a past narrative but is not the requested form.
 
@@ -237,7 +237,7 @@ Try first, then open the answers. This is self-study, not a graded assessment.
     7. **make** — common combination.
     8. **do** — fixed expression.
     9. **vacuum** — use a vacuum cleaner.
-    10. **take out / take the rubbish out** — both noun positions are natural.
+    10. **take out** fills the blank. The entire expression can also be rearranged as *take the rubbish out*.
     11. **Put them away.** Pronoun between the verb and particle.
     12. **Hang them up.** Same principle.
     13. **did the dishes / did the washing-up** — both describe washing plates.
@@ -279,4 +279,4 @@ Ask for two to four useful corrections after substantial turns, reformulate and 
 
 Use have/has + past participle for updates connected with now. Just marks recent completion; already marks completion before now; yet asks about an expected action or reports that it is still outstanding. Choose the past simple for a completed action at a specified finished time. Learn household collocations as whole phrases.
 
-Explore [Verb Forms](../../reference/verb-forms.md), [Grammar Rules](../../reference/grammar-rules.md), [Collocations](../../reference/collocations.md), [Phrasal Verbs](../../reference/phrasal-verbs.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Confusing Words](../../reference/confusing-words.md). Return to [Pre-intermediate](../index.md).
+Explore [Verb Forms](../../reference/verb-forms.md), [Grammar Rules](../../reference/grammar-rules.md), [Collocations](../../reference/collocations.md), [Phrasal Verbs](../../reference/phrasal-verbs.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Confusing Words](../../reference/confusing-words.md). Continue to [4B — Shopping experiences and past events](lesson_b.md), or return to [Pre-intermediate](../index.md).

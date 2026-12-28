@@ -407,3 +407,7 @@ Choose the meaning first: habit/state, ongoing present, finished past or ongoing
 ## Just, already and yet
 
 *Have you finished yet? I’ve just finished. We’ve already paid.* Yet normally ends negative statements and questions; already can also end a statement. Use past simple with an explicit finished time: *I paid yesterday*. See [Pre-intermediate 4A](../pre_intermediate/unit_04/lesson_a.md).
+
+## Experience and finished past events
+
+*Have you ever visited? When did you go?* Present perfect frames experience up to now; past simple locates a particular event. An open period can allow either form depending on context; *today* is not an automatic rule. See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).
