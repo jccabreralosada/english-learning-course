@@ -310,3 +310,7 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 ## Journey comparisons
 
 *Save time, save money, take longer, cost less, spend money on travel, pay for a ticket.* Use exact quantities where available: *takes twelve minutes less*. See [Pre-intermediate 5A](../pre_intermediate/unit_05/lesson_a.md).
+
+## Exploring a town
+
+*Go sightseeing, catch a bus, take a walk along the river, visit a museum, within walking distance of the station, well connected by buses.* See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).

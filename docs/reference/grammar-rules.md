@@ -421,3 +421,7 @@ For mixed retrieval of future intentions and arrangements, present perfect and p
 ## Comparative adverbs and equality
 
 *She works more carefully; he arrives earlier; they play better.* Compare an action using an adverb; use an adjective after be (*he is more careful*). Use as + base adjective/adverb + as for equality (*as fast as*); not as ... as for lower degree. Much/a little modifies a comparative; twice as long uses a factor. Keep the comparison target clear. See [Pre-intermediate 5A](../pre_intermediate/unit_05/lesson_a.md).
+
+## Superlative + ever + present perfect
+
+*This is the nicest park I’ve ever visited* compares experience up to now, not all parks in the world. *I visited it last May* uses past simple for a finished time. Use *one of the oldest bridges*, *my best experience*, *the cheapest of these three*. Ties and subjective criteria matter. See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).

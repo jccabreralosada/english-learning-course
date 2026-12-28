@@ -2934,7 +2934,7 @@ levels:
       editorial_status: in_review
   - number: 5
     status: source_index_confirmed
-    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; 5A authored in review; 5B–C pending."
+    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; 5A–B authored in review; 5C pending."
     grammar:
     - "comparative adjectives and adverbs, as...as"
     - "superlatives (+ ever + present perfect)"
@@ -3037,6 +3037,78 @@ levels:
       - comparison_modifiers
       - number_types
       - vowel_clarity
+      content_version: 0.1.0
+      editorial_status: in_review
+    - id: pre_intermediate.unit_05.lesson_b
+      source_lesson: 5B
+      title: Twelve lost wallets
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 5B; lesson starts on textbook page 40; superlatives (+ ever + present perfect); describing a town or city; sentence stress
+        verified_against_user_image: true
+      grammar:
+      - name: superlatives (+ ever + present perfect)
+        origin: source_index_confirmed
+      - name: spelling and irregular forms, least, determiners, comparison groups, ties, experience scope and past-event contrast
+        origin: program_extension
+      vocabulary:
+      - name: describing a town or city
+        origin: source_index_confirmed
+      - name: town features, atmosphere, transport, collocations and regional variations
+        origin: program_extension
+      source_pronunciation:
+      - name: sentence stress
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_10.lesson_a
+      - pre_intermediate.unit_04.lesson_b
+      - pre_intermediate.unit_05.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Form superlatives, define comparison groups and describe experience up to now with ever and present perfect.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Describe towns and cities with concrete features, atmosphere and natural transport and visitor collocations.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write an evidence-based visitor recommendation with personal experience, comparison scope and limitations.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify comparisons, ties, subjective opinions, past details and unknown information in a new visitor briefing.
+        origin: program_extension
+      - skill: speaking
+        outcome: Sustain a visitor-choice conversation with changed priorities, experience questions and clarification.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and use context-sensitive sentence stress to communicate contrast and repair misunderstanding with actual audio.
+        origin: program_extension
+      writing_outcome: Compose an original town recommendation with superlative structures, experience and specific past details, respecting evidence.
+      review_tags:
+      - superlative_adjectives
+      - superlatives_experience
+      - ever_present_perfect
+      - comparison_scope
+      - town_city_vocabulary
+      - sentence_stress
       content_version: 0.1.0
       editorial_status: in_review
   - number: 6

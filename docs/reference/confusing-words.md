@@ -256,3 +256,7 @@ A restaurant *bill* (US *check*) states the amount to pay; a *receipt* normally 
 ## Good/well, fast and hard/hardly
 
 *A good driver drives well; a better driver drives better.* Fast can describe a thing or action (*a fast train, it runs fast*); use faster, not fastly. *Work hard* means use effort; *hardly work* means almost not work. See [Pre-intermediate 5A](../pre_intermediate/unit_05/lesson_a.md).
+
+## Historic/old, crowded/lively, been/gone
+
+Historic implies historical significance, not merely age. Crowded emphasizes many people in space; lively emphasizes activity. *I’ve been to the town* usually describes a visit and return; *she’s gone to the town* suggests she has left and is not back yet. See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).

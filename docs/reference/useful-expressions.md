@@ -364,3 +364,7 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Clarifying figures and comparing options
 
 *Did you say thirteen or thirty? Could you say the digits separately? It takes as long as the bus. It costs £2 less. We should compare both prices.* See [Pre-intermediate 5A](../pre_intermediate/unit_05/lesson_a.md).
+
+## Recommending a place with a clear scope
+
+*Of these three options, this is the cheapest. It’s the nicest park I’ve ever visited. For me, it’s the best choice. Could you tell me where the station is?* State criteria and clarify missing information. See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).

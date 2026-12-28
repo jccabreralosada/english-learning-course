@@ -170,7 +170,7 @@ The group needs to reach the hall. The board gives estimates for one person on t
 
 The bus and cycling are as quick as each other **in these estimates**. Walking takes twice as long as cycling (24 versus 12 minutes). Cycling is estimated to get you there twelve minutes earlier if all three start together. Walking and cycling cost the same in the table. Cycling and the bus are both faster than walking, but only cycling is cheaper than the bus. Costs exclude equipment, and we do not know if a large box fits on the bus. Avoid assuming the actual journey will match the estimate exactly.
 
-Try the comparison in a work context too: a fictional report runs in 4.5 seconds on one computer and 6 seconds on another. *The first report runs 1.5 seconds faster.* More precisely, it takes 1.5 seconds less time; it does not by itself prove the computer is better in every task.
+Try the comparison in a work context too: a fictional report runs in 4.5 seconds on one computer and 6 seconds on another. *The report runs faster on the first computer: it takes 1.5 seconds less time.* This compares elapsed time, not a rate or overall computer performance.
 
 ## 5. Grammar practice — 20 original items
 
@@ -211,7 +211,7 @@ Try the comparison in a work context too: a fictional report runs in 4.5 seconds
 ### C. Meaning and evidence (13–17)
 
 13. Rephrase without changing meaning: The red bag isn't as heavy as the blue bag.
-14. Replace a word to make the difference stronger: The bus is a little quicker than the walk.
+14. Replace the degree modifier to make the difference stronger: The bus is a little quicker than the walk.
 15. Write one equality statement about time using the journey board.
 16. Write a precise comparison using twice and the board.
 17. Explain the difference: *I work harder than Mia* / *I hardly work.*
@@ -308,3 +308,5 @@ Continue through connected turns and request two to four useful corrections befo
 Choose the base property or action first, then compare the same measurable quality. Use than with comparative forms and as ... as with base forms. Use units and clear number phrases; explain the size of differences only when supported.
 
 Explore [Grammar Rules](../../reference/grammar-rules.md), [Numbers & Dates](../../reference/numbers-dates.md), [Confusing Words](../../reference/confusing-words.md), [Collocations](../../reference/collocations.md), [Phrasal Verbs](../../reference/phrasal-verbs.md) and [Useful Expressions](../../reference/useful-expressions.md). Return to [Pre-intermediate](../index.md).
+
+Continue to [5B — Superlatives and town descriptions](lesson_b.md).

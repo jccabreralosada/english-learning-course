@@ -636,3 +636,7 @@ Category + function or feature: *a tool that cuts paper; a place where you can b
 ## Quantities and numerical descriptions
 
 Cardinal = count (*six*); ordinal = position (*sixth*); decimal = point notation (*six point five*); fraction = part of a whole (*one third*); percentage = per hundred (*ten percent*). See [Pre-intermediate 5A](../pre_intermediate/unit_05/lesson_a.md).
+
+## Town and city descriptions
+
+*Town centre/downtown, neighbourhood/neighborhood, main square, outskirts, suburb, riverside, pedestrian area, landmark, green space.* Lively emphasizes activity; crowded emphasizes many people and limited space; historic describes significance, not just age. See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).

@@ -21,3 +21,23 @@ Private index p. 2 shows a vowel-symbol column but the exact symbol is unverifie
 Aim flexibly for around five minutes or longer when useful and welcomed, not a threshold. Sustain learner-led questions, role reversal, changed constraints and recap. After significant turns, batch two to four prioritized corrections, distinguish errors from optional wording changes, invite meaningful reformulation and reuse. Return to Elementary 9C or 11A for recurring gaps. No unsupported duration, acoustic or mastery claims, no formal assessment or private progress edits.
 
 Source boundary: source index confirms textbook p. 38, comparative adjectives and adverbs, as ... as, types of numbers and a vowel-symbol row. Exact vowel symbol unresolved. All explanations, contexts, comparisons, exercises and audio targets are original program extensions.
+
+## pre_intermediate.unit_05.lesson_b
+
+### Listening — town descriptions, extremes and experience
+
+Create a short original spoken visitor briefing about three invented districts, not the public board. Include a measurable extreme, a tie, a personal experience with superlative + ever + present perfect, one specific past detail, and an unknown feature. With actual voice available, hide the transcript initially; ask the learner to reconstruct the comparison set and distinguish objective, subjective and unknown claims. Let them request repetition and clarify a figure or place name. Repeat, slow, paraphrase and offer brief Spanish support as needed, then give a comparable new briefing. Text preparation cannot establish listening evidence.
+
+### Speaking — choose, justify and interview
+
+Let the learner invent a visitor and priorities (frequent buses, museums, walking, quiet places, etc.). Compare fictional options, ask what information is missing, change a preference and adapt the recommendation. Elicit superlative adjectives, one of the + plural, and personal experience up to now; ask a past-simple follow-up. Accept appropriate comparatives, possessive variants, natural regional expressions and valid alternatives. Reverse roles: the learner describes a new place while the tutor asks for clarification, and then summarizes a recommendation. If a claim lacks evidence, prompt a qualified formulation instead of treating all subjective language as wrong.
+
+### Pronunciation — sentence stress
+
+Model a neutral utterance followed by contrastive versions in a meaningful exchange: *the cheapest TICKET* (not the cheapest meal), *the CHEAPEST ticket* (not the most flexible ticket), *the oldest BUILDING* (not the oldest street). Adjust examples so the contrast matches the question. Show how prominence changes with information already shared, focus and intention rather than a fixed list of stressed words. Model contractions and natural rhythm of *I've ever visited*, and invite recognition and repair in a fresh dialogue. Prioritize intelligibility and accept accent variation; no mandatory IPA. Sound-specific feedback requires actual available audio; if unavailable defer acoustic claims.
+
+### Connected oral consolidation
+
+Aim flexibly for around five minutes or longer if useful and welcomed, never a threshold or grade. Continue with learner-led questions, changed constraints, role reversal and a connected recap. After substantial turns give two to four prioritized corrections, distinguish mistakes from optional improvements, request meaningful reformulation and reuse. Revisit Elementary 10A, Pre-intermediate 4B or 5A for recurring gaps. No unsupported duration, acoustic or mastery claims; no official assessment or private progress edits.
+
+Source boundary: private contents p. 2 verifies textbook p. 40, superlatives (+ ever + present perfect), describing a town or city, and sentence stress. All instructional text, examples, situations, practice and oral operation are independent program extensions.

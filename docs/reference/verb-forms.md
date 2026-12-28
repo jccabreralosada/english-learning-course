@@ -100,3 +100,7 @@ Group identical forms (*put/put/put*), equal past/participle (*catch/caught/caug
 ## Experience and a specific purchase
 
 *Have you ever bought one? Yes, I have. I bought it on Monday. Did you pay by card?* Have/has + participle; did + base. Irregular choose/chose/chosen, wear/wore/worn, buy/bought/bought. See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).
+
+## Participles in experience superlatives
+
+*The best meal I’ve ever had; the longest journey she’s ever made; the oldest building we’ve ever seen.* Have/has + past participle; use past simple to locate a completed event in a finished period. See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).

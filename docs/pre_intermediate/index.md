@@ -35,5 +35,6 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 ## Unit 5
 
 - [5A — I want it NOW!](unit_05/lesson_a.md): comparative adjectives and adverbs, as ... as, number types and factual recommendations.
+- [5B — Twelve lost wallets](unit_05/lesson_b.md): superlatives with experience up to now, town descriptions and sentence stress.
 
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

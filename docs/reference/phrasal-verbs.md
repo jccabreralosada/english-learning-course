@@ -197,3 +197,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Speed up, slow down, work out
 
 *Speed up* = increase speed; *slow down* = reduce it; *work out* can mean calculate (*work out the total / work it out*). Ask a speaker to slow down when a number is unclear. See [Pre-intermediate 5A](../pre_intermediate/unit_05/lesson_a.md).
+
+## Get around, look around, get off
+
+*Get around the city* means travel between places; *look around the market* means explore; *get off at the station* means leave transport at that stop; *find out when it opens* means discover the information. See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).
