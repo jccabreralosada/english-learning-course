@@ -95,7 +95,7 @@ State verbs are generally not used in the continuous when they express states: *
 
 ### A fictional calendar
 
-Read this invented arrangement record. A question mark is written out as *not confirmed* to avoid treating a proposal as a commitment.
+Read this invented arrangement record. Each entry is labelled *confirmed* or *not confirmed* to avoid treating a proposal as a commitment.
 
 | Saturday calendar | Status / activity |
 |---|---|
@@ -209,7 +209,7 @@ Use the meaning indicated in each prompt.
     16. **It's going to rain.** Prediction based on evidence; it is not guaranteed. *I think it will rain* is also a valid prediction.
     17. **leaves** — repeated schedule; a particular organized departure can also use a continuous form.
     18. **am going to visit** — intention already formed, no need for a confirmed booking.
-    19. **No.** The record does not confirm lunch. *We might have lunch with Leo at one* or *We're going to ask Leo whether one works for lunch* distinguishes possibility/intention.
+    19. **No.** The record does not confirm lunch. *We might have lunch with Leo at one* or *Lunch with Leo at one isn't confirmed yet* reports the uncertainty. If you decide to contact him, you can add *I'm going to ask Leo whether one works for lunch*.
     20. Example: **I'm meeting Ava at the library at nine tomorrow. I'm going to visit a gallery later, but the time isn't confirmed.** Other consistent examples work.
 
 ## 5. Vocabulary practice
@@ -256,7 +256,7 @@ Use the meaning indicated in each prompt.
 Use the fictional calendar in Section 2. You cannot meet Ava at nine; suggest ten at the library. The display setup at eleven stays confirmed. Lunch with Leo is still uncertain. Write 70–95 words that state the existing arrangement, propose the change and ask for confirmation. Do not report the change as agreed yet.
 
 ??? example "One possible message"
-    Hi Ava! We're meeting at the library at nine on Saturday, but I'm afraid I can't make it at that time. Could we meet at ten instead? We're setting up the display at eleven, so we can still go to the studio afterwards. I'm going to ask Leo about lunch, but that isn't confirmed yet. Could you let me know if ten works for you? Thanks, and I'll write down the new time when we agree.
+    Hi Ava! We're meeting at the library at nine on Saturday, but I'm afraid I can't make it at that time. Could we meet at ten instead? We're setting up the display at eleven, so I hope that gives us enough time to get to the studio. I'm going to ask Leo about lunch, but that isn't confirmed yet. Could you let me know if ten works for you? Thanks, and I'll write down the new time when we agree.
 
 The message distinguishes the confirmed eleven o'clock activity from the proposed ten o'clock meeting. It uses *ask someone about* and *write something down* naturally.
 

@@ -76,7 +76,13 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Review Units 11–12:** [Revise and Check 11–12](elementary/unit_12/revise_and_check.md) — connect preparation, travel, experience and question formation.
 
-**Start Pre-intermediate:** [1A — Are you? Can you? Do you? Did you?](pre_intermediate/unit_01/lesson_a.md) — choose the right question pattern and ask useful follow-up questions. Continue with [1B — The perfect date?](pre_intermediate/unit_01/lesson_b.md) for present simple, preferences and describing people, then [1C — The Remake Project](pre_intermediate/unit_01/lesson_c.md) for present continuous, clothing and locations. Consolidate Unit 1 in [Pre-intermediate Practical English 1 — Calling reception](pre_intermediate/unit_01/practical_english.md). Start Unit 2 with [2A — Past simple and holidays](pre_intermediate/unit_02/lesson_a.md), then [2B — Past continuous and time/place prepositions](pre_intermediate/unit_02/lesson_b.md) and [2C — Time sequencers and connectors](pre_intermediate/unit_02/lesson_c.md). Consolidate both units in [Pre-intermediate Revise and Check 1–2](pre_intermediate/unit_02/revise_and_check.md). Start Unit 3 with [3A — Plans and predictions](pre_intermediate/unit_03/lesson_a.md), then [3B — Future arrangements](pre_intermediate/unit_03/lesson_b.md) and [3C — Word games](pre_intermediate/unit_03/lesson_c.md) for defining relative clauses and paraphrasing. Consolidate Unit 3 in [Pre-intermediate Practical English 2 — At the restaurant](pre_intermediate/unit_03/practical_english.md).
+## Continue with Pre-intermediate
+
+After the Elementary review, advance to [Pre-intermediate](pre_intermediate/index.md) and work through the units in order.
+
+- **Unit 1 — Questions and present tenses:** [1A — Question patterns](pre_intermediate/unit_01/lesson_a.md), [1B — Present simple and people](pre_intermediate/unit_01/lesson_b.md), [1C — Present continuous and locations](pre_intermediate/unit_01/lesson_c.md), [Practical English 1 — Calling reception](pre_intermediate/unit_01/practical_english.md).
+- **Unit 2 — Past events and stories:** [2A — Past simple and holidays](pre_intermediate/unit_02/lesson_a.md), [2B — Past continuous and prepositions](pre_intermediate/unit_02/lesson_b.md), [2C — Sequencers and connectors](pre_intermediate/unit_02/lesson_c.md), [Revise and Check 1–2](pre_intermediate/unit_02/revise_and_check.md).
+- **Unit 3 — Plans, arrangements and definitions:** [3A — Intentions and predictions](pre_intermediate/unit_03/lesson_a.md), [3B — Future arrangements](pre_intermediate/unit_03/lesson_b.md), [3C — Word games](pre_intermediate/unit_03/lesson_c.md), [Practical English 2 — At the restaurant](pre_intermediate/unit_03/practical_english.md).
 
 ## Six connected skills
 

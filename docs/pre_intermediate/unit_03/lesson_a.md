@@ -202,7 +202,7 @@ Use the intended viewpoint; explain other natural forms where appropriate.
 14. Complete as a prediction: *Look at those clouds. It ___ (rain).*
 15. Complete as an intention: *We decided yesterday: we ___ (visit) the market.*
 16. Choose: *I'm going to the station / I'm going to check the train times.* Which sentence contains a future intention construction plus a base verb?
-17. Explain alternatively why *He's going to leave soon* could be a plan or prediction.
+17. Explain two possible contexts for *He's going to leave soon*: one intention and one prediction.
 18. Complete with a suitable form: *That box is slipping. It ___ (fall).* Is the prediction certain?
 19. Choose the form that emphasizes a prior intention: *We've already decided. We're going to / We'll visit the gallery together.*
 20. Write two sentences about a fictional trip: one planned action and one prediction with the evidence given separately.
@@ -224,7 +224,7 @@ Use the intended viewpoint; explain other natural forms where appropriate.
     14. **is going to rain** — prediction based on present clouds. *It looks like it's going to rain* highlights uncertainty.
     15. **are going to visit** — intention already formed.
     16. **I'm going to check the train times.** Going to + check expresses intention; to the station is a place phrase.
-    17. If he has decided to leave, it is a plan. If he has packed his bag and is walking towards the door, the speaker may predict that he is leaving soon.
+    17. If he has decided to leave, it is a plan. If he has packed his bag and is walking towards the door, a speaker who does not know his plans may predict that he is going to leave soon.
     18. **is going to fall** — present evidence supports a prediction, but the box could be caught.
     19. **We're going to visit the gallery together.** This emphasizes an existing decision. *We'll visit the gallery together* is also grammatical but does not explicitly highlight the previous intention.
     20. Example: **I'm going to visit a museum. The queue is very long; I think it's going to take a while.** Other clear intention/evidence pairs work.
@@ -273,9 +273,9 @@ Use the intended viewpoint; explain other natural forms where appropriate.
 Use the fictional notice above. Ari and Lena have decided to wait near G12, visit a harbour after arrival and not book a tour yet. A long queue may slow them down. Write 70–100 words describing the plan, confirmed flight information and the prediction. Include one question to clarify an unknown detail.
 
 ??? example "One possible message"
-    Hi Lena! According to the notice, our fictional flight to Bay City is on time. Boarding starts at 11:30 at gate G12, not G8. We're going to wait near the new gate. The queue is very long, so I think it's going to take a while to get there. After we arrive, we're going to visit the harbour, but we aren't going to book a tour yet. Are we going to eat before we leave?
+    Hi Lena! According to the notice, our flight to Bay City is on time. Boarding starts at 11:30 at gate G12, not G8. We're going to wait near the new gate. The queue is very long, so I think it's going to take a while to get there. After we arrive, we're going to visit the harbour, but we aren't going to book a tour yet. Are we going to eat before we leave?
 
-Other wording is valid. The final question asks about an undecided detail; no actual flight data is needed.
+Other wording is valid. The final question asks about an undecided detail; the whole message uses invented travel information, not an actual flight.
 
 ### Free writing
 

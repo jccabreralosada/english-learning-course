@@ -6,8 +6,8 @@ All nine main lessons and three supplementary pages are authored in draft PR #12
 
 - [x] Unit 1: 1A, 1B, 1C and Practical English 1.
 - [x] Unit 2: 2A, 2B, 2C and Revise and Check 1–2.
-- [ ] Unit 3: 3A, 3B, 3C and Practical English 2.
-- [ ] Final integrated progression, reference, navigation and oral-protocol audit after corrections.
+- [x] Unit 3: 3A, 3B, 3C and Practical English 2.
+- [x] Final integrated progression, reference, navigation and oral-protocol audit after corrections (semantic and structural; rendered QA of corrected HEAD pending).
 - [ ] Exact corrected HEAD quality, strict build, accessible visual review and release gate.
 
 ## Index crosswalk and limits
@@ -48,3 +48,28 @@ The four corresponding protocol blocks support listening, extended speaking, pro
 ## Technical evidence — Unit 1 corrected HEAD
 
 Exact HEAD `56dd9719861b52790bd23a748cc66f9fe24a6ab5` passed [push quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52287464930), [PR quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52287473244), [visual pilot](https://github.com/jccabreralosada/english-learning-course/actions/runs/52287473323) and [public UX](https://github.com/jccabreralosada/english-learning-course/actions/runs/52287473237). Artifact 18046513594 digest `0196d568936f328089b0522f2996186348b3000f15fa5268c6560b0404326e14` verified: 78 pages, 312 desktop/mobile/theme checks, 3,186 article links/anchors and zero reported problems. Inspected all rows of the Unit 2 past timeline, past continuous timeline, narrative timeline and review map in desktop/mobile light/dark; readable and complete. Local validator, 24 tests and compile passed after Unit 2 edits; strict build and UX need new exact HEAD checks. Home and Elementary final review returned HTTP 200, draft Pre-intermediate Practical English 2 HTTP 404. No publication.
+
+
+## Academic review — Unit 3
+
+Reopened the private source contents p. 2; SHA-256 matches the recorded index. Directly confirmed 3A p. 22, 3B p. 24, 3C p. 26 and Episode 2 p. 28. The restaurant vocabulary is confirmed; separate pronunciation topic is absent, and independent oral instruction remains a program extension.
+
+| Page | Findings and corrections |
+|---|---|
+| 3A | Reviewed 20 grammar and 14 vocabulary items, airport notice, writing, and tutor handoff. Intention/prediction and movement/future contrasts, overlap with will, gate/boarding/departure distinctions and hard/soft g are accurate. Clarified the two-context grammar prompt and its prediction example; made the in-character travel message natural while retaining the explicit fictional boundary. |
+| 3B | Reviewed 20 grammar and 14 vocabulary items, calendar, writing and tutor handoff. Confirmed present activity versus organized future context, going to overlap, timetable facts, verb/preposition pairs and linking. Clarified calendar labels; answer reports uncertainty without introducing an unsupported intention, and the model no longer assumes transfer time to the studio is sufficient. |
+| 3C | Reviewed 20 grammar and 14 vocabulary items, relative-clause chart, writing and tutor handoff. Subject/object and locative relative distinctions, agreement, optional omission and comma contrast are coherent; added formal object whom as a valid alternative. Refined the shelf clue with a discriminating physical feature rather than a generic return place. |
+| Practical English 2 | Reviewed eight comprehension and 16 language items, menu, service exchange and writing. Arithmetic checked: 2 × £10.50 + £12.50 + £2.50 + £3.00 = £39.00. Replacement order and promised versus delivered correction are explicit. Added bilingual menu concept and corrected cash/card guidance to recognize valid with cash. Added prior food/quantity prerequisites and the earlier restaurant practice link; retained dietary-information caveat and fictional scope. |
+
+All four corresponding exact-ID tutor blocks were reviewed for fresh listening material, flexible speaking, appropriate pronunciation targets, two to four prioritized corrections, reformulation, no unsupported sound judgments, optional text preparation and no grades. No actual voice performance was assessed.
+
+## Integrated academic and structural audit
+
+- All twelve pages now academically reviewed. The progression moves from helper choice and present states/actions to past events/background and narrative organization, then future intention/evidence, arrangements and paraphrasing. Reception and restaurant practices require clarification and confirmation; the cumulative review retrieves Units 1–2 before Unit 3.
+- Verified all twelve metadata IDs and prerequisites against frontmatter, confirmed source fingerprints and null CEFR descriptors, uniquely retrievable protocol headings and protocol index paths, ordered next-page links and single MkDocs nav entry per page. Verified Home, Curriculum and level overview link to each of the twelve pages. All twelve include bilingual explanations, writing/checklist and explicit listening/speaking/pronunciation. Added earlier Elementary food and quantity prerequisites in both the restaurant page and syllabus; linked earlier restaurant practice.
+- Reviewed the new Quick Reference additions in all eight categories; completed the index coverage summary and added targeted confusing-word distinctions for Units 2–3. Split the Home and Curriculum Pre-intermediate navigation into three unit groups; scoped the curriculum's CEFR wording to provisional orientation, not verified descriptor alignment. No new commercial assets, no changes to formal assessment or personal progress.
+- This is an academic and source/structural audit, not approval of learner performance. The twelve pages remain in_review until exact corrected HEAD strict build and visual UX succeed. In the next stage verify the corrected HEAD including updated Home, Curriculum and Quick Reference, synchronize publication together, run release gate, make ready, check exact HEAD and protected squash/release.
+
+## Technical evidence — Unit 2 corrected HEAD
+
+Exact HEAD `829d4c6a0d456d92e953bd1fa824b9bf743f95bb` passed [push quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52296644405), [PR quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52296650125), [visual pilot](https://github.com/jccabreralosada/english-learning-course/actions/runs/52296650171) and [public UX](https://github.com/jccabreralosada/english-learning-course/actions/runs/52296649994). Artifact 18049907989 digest `95fb9ff7952dfd947d496e6697728b8872f0c283e9b6e0b5d31492bf1696b377` verified: 78 pages, 312 configurations, 3,186 article links/anchors, zero problems. All four Unit 3 charts (airport notice, calendar, relative-clause chart, nine-row menu) visually inspected in desktop/mobile light/dark, complete and readable. Local validator, 24 tests and compile pass after corrections; earlier release gate correctly rejects nine main and three supplementary pages in_review. MkDocs unavailable locally; exact new HEAD Actions required. Home and Elementary final review HTTP 200; draft restaurant HTTP 404. No release.

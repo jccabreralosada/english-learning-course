@@ -8,6 +8,8 @@ editorial_status: in_review
 source_origin: source_index_confirmed
 prerequisites:
   - elementary.unit_03.lesson_c
+  - elementary.unit_09.lesson_a
+  - elementary.unit_09.lesson_b
   - pre_intermediate.unit_03.lesson_a
   - pre_intermediate.unit_03.lesson_b
   - pre_intermediate.unit_03.lesson_c
@@ -26,7 +28,7 @@ review_tags:
 
 You're meeting two fictional friends for dinner. You've booked a table, but you don't know some words on the menu. Ask about the dishes, order what you want and deal politely with a mistake. Finally, check that the bill matches the order.
 
-This activity extends [Elementary Practical English 2 — At a café](../../elementary/unit_03/practical_english.md) and connects [3A — plans and predictions](lesson_a.md), [3B — arrangements](lesson_b.md) and [3C — paraphrasing](lesson_c.md). The restaurant, menu and prices are entirely fictional.
+This activity extends [Elementary Practical English 2 — At a café](../../elementary/unit_03/practical_english.md) and connects [3A — plans and predictions](lesson_a.md), [3B — arrangements](lesson_b.md) and [3C — paraphrasing](lesson_c.md). Review [Elementary 9A — countable and uncountable nouns](../../elementary/unit_09/lesson_a.md), [9B — quantities and containers](../../elementary/unit_09/lesson_b.md) and [Practical English 5 — Ordering a meal](../../elementary/unit_09/practical_english.md) for the earlier restaurant language. The restaurant, menu and prices are entirely fictional.
 
 ## 1. Learning outcomes
 
@@ -42,6 +44,10 @@ This activity extends [Elementary Practical English 2 — At a café](../../elem
 **Español:** Una conversación en un restaurante tiene intercambios con un propósito: llegar, elegir, pedir, aclarar, resolver cualquier inconveniente y pagar. Pregunta si falta información y confirma la respuesta antes de continuar.
 
 ## 2. Read a menu
+
+**English:** Menu words identify dishes, portions and choices; ask about ingredients or options when the description is incomplete.
+
+**Español:** El vocabulario de un menú identifica platos, porciones y opciones; pregunta por ingredientes o alternativas cuando la descripción esté incompleta.
 
 ### Maple Corner — evening menu
 
@@ -118,18 +124,18 @@ Say *some rice*, *some water*, *a bowl of soup*, *two glasses of juice*. The con
 
 Observe the difference clearly: “Excuse me, I ordered the chicken with rice, but this has potatoes.” Then request a practical next action: “Could you check the order, please?” If the server says, “I'll bring the rice,” that is an offer or commitment, not proof that the correction has happened. When it arrives, thank the server and confirm: “That's right, thank you.”
 
-For a billing problem, be specific: “There are two juices on the bill, but we ordered one. Could you check that, please?” If the server corrects the bill, check the revised amount before paying. Do not assume that a service charge, tip or tax works the same way everywhere.
+For a billing problem, identify the item and quantity rather than assuming the cause: “There are two juices on the bill, but we ordered one. Could you check that, please?” If the server corrects the bill, check the revised amount before paying. Do not assume that a service charge, tip or tax works the same way everywhere.
 
 ### Common Spanish-speaker traps
 
-| Avoid | Prefer and why |
+| Avoid or clarify | Prefer and why |
 |---|---|
 | I'd like order a soup. | I'd like to order some soup. — to + verb |
 | Could you to bring water? | Could you bring water? — base verb |
 | Does it comes with rice? | Does it come with rice? — does carries agreement |
 | I have booked a table for seven. (unclear whether time or party size) | I have a reservation at seven. — for seven without o’clock may mean seven diners |
 | I want that you change this. | Could you change this, please? — natural request |
-| Can I pay with cash? | Can I pay in cash? — usual chunk; with cash is understandable |
+| Can I pay in card? | Can I pay by card? — or *with a card*. Use *in cash* or *with cash* for cash payments. |
 
 ## 4. Read an original conversation
 

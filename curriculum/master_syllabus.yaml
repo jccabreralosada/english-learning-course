@@ -3054,7 +3054,7 @@ levels:
       verified_against_user_image: true
     practice_scope_origin: program_extension
     activity_id: pre_intermediate.unit_03.practical_english
-    prerequisites: ["elementary.unit_03.lesson_c", "pre_intermediate.unit_03.lesson_a", "pre_intermediate.unit_03.lesson_b", "pre_intermediate.unit_03.lesson_c"]
+    prerequisites: ["elementary.unit_03.lesson_c", "elementary.unit_09.lesson_a", "elementary.unit_09.lesson_b", "pre_intermediate.unit_03.lesson_a", "pre_intermediate.unit_03.lesson_b", "pre_intermediate.unit_03.lesson_c"]
     path: docs/pre_intermediate/unit_03/practical_english.md
     tutor_protocol: governance/pre_intermediate_unit_03_practical_english_protocol.md
     editorial_status: in_review

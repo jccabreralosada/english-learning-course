@@ -72,7 +72,7 @@ Now start with “I borrowed a book. The book is useful.” Combine them: “The
 | Object without relative | a bike **I repaired** |
 | Location | a room **where we repair** bikes |
 
-When the relative word is the subject, keep it: *the person who called me*. When it is the object in a defining clause, it can often disappear: *the person (who/that) I called*. The relative clause still needs its own subject and verb. We also omit the object relative in *the person I spoke to*; the preposition remains.
+When the relative word is the subject, keep it: *the person who called me*. When it is the object in a defining clause, it can often disappear: *the person (who/that) I called*. The relative clause still needs its own subject and verb. We can also omit the object relative in *the person I spoke to*; the preposition remains. In more formal English, *whom* can replace an object relative for a person: *the person whom I called*. In everyday conversation, who or omission is more usual.
 
 ### Agreement and tense
 
@@ -172,7 +172,7 @@ Choose or combine forms according to meaning. These are self-study activities, n
     1. **who / that** — person, subject of looks.
     2. **which / that** — thing, subject of makes.
     3. **where** — artists work in the studio; *which/that artists can work in* also gives the meaning.
-    4. **who / that / no relative** — I is the subject of met.
+    4. **who / that / no relative** — I is the subject of met. Formal *whom* is also possible.
     5. **which / that** — jacket is the subject of has.
     6. **which / that / no relative** — from is retained; the shop is the object of the preposition. Alternatively, rewrite as *the shop where we bought these cups*.
     7. **The man who/that works at reception answers the phone.** Alternatively, *The man who/that answers the phone works at reception*. Both preserve the facts; the defining information differs.
@@ -238,7 +238,7 @@ A fictional repair café needs four signs: for a volunteer who organizes tools, 
 
     It's a tool that you use to tighten or loosen screws. It has a handle and a narrow metal end.
 
-    It's the place where visitors leave equipment they have borrowed. Please return everything before going home.
+    It's the place where visitors return equipment they have borrowed. Look for a long, flat surface along the wall.
 
     It's a small container that holds loose pieces. The screws we find on the floor go inside it.
 
