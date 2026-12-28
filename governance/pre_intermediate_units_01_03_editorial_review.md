@@ -7,8 +7,10 @@ All nine main lessons and three supplementary pages are authored in draft PR #12
 - [x] Unit 1: 1A, 1B, 1C and Practical English 1.
 - [x] Unit 2: 2A, 2B, 2C and Revise and Check 1–2.
 - [x] Unit 3: 3A, 3B, 3C and Practical English 2.
-- [x] Final integrated progression, reference, navigation and oral-protocol audit after corrections (semantic and structural; rendered QA of corrected HEAD pending).
-- [ ] Exact corrected HEAD quality, strict build, accessible visual review and release gate.
+- [x] Final integrated progression, reference, navigation and oral-protocol audit after corrections (semantic, structural and rendered QA).
+- [x] Exact academically corrected HEAD quality, strict build, accessible visual review; synchronized candidate passes local release gate.
+- [ ] Exact release candidate HEAD Actions, ready-state mergeability and protected squash merge.
+- [ ] Pages workflow at merge revision and live URLs/content verified.
 
 ## Index crosswalk and limits
 
@@ -73,3 +75,10 @@ All four corresponding exact-ID tutor blocks were reviewed for fresh listening m
 ## Technical evidence — Unit 2 corrected HEAD
 
 Exact HEAD `829d4c6a0d456d92e953bd1fa824b9bf743f95bb` passed [push quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52296644405), [PR quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52296650125), [visual pilot](https://github.com/jccabreralosada/english-learning-course/actions/runs/52296650171) and [public UX](https://github.com/jccabreralosada/english-learning-course/actions/runs/52296649994). Artifact 18049907989 digest `95fb9ff7952dfd947d496e6697728b8872f0c283e9b6e0b5d31492bf1696b377` verified: 78 pages, 312 configurations, 3,186 article links/anchors, zero problems. All four Unit 3 charts (airport notice, calendar, relative-clause chart, nine-row menu) visually inspected in desktop/mobile light/dark, complete and readable. Local validator, 24 tests and compile pass after corrections; earlier release gate correctly rejects nine main and three supplementary pages in_review. MkDocs unavailable locally; exact new HEAD Actions required. Home and Elementary final review HTTP 200; draft restaurant HTTP 404. No release.
+
+
+## Release candidate checkpoint — 28 December 2026
+
+Exact academically corrected HEAD `a88b3c02924ec9ee92222b0bc48d279f1ebc8c29` passed [push quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52306182238), [PR quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52306187995), [visual pilot](https://github.com/jccabreralosada/english-learning-course/actions/runs/52306187996) and [public UX](https://github.com/jccabreralosada/english-learning-course/actions/runs/52306188216), including strict MkDocs. Artifact 18052594874 digest `de6ac06b04095c27717264508aeaadea7a0ebffe2619ef21d8c924e5f3b18ed7` verified: 78 pages, 312 viewport/theme checks, 3,205 article links/anchors, zero reported problems. All twelve batch pages, Home, Curriculum, level overview and all eight reference categories included in automated checks. Viewed Home's grouped links, Quick Reference coverage and visible portions of Curriculum and level overview in desktop/mobile light/dark; no clipping or layout issue observed. Prior exact-head teaching-chart inspection is recorded above.
+
+All twelve syllabus and frontmatter statuses synchronized to published in the candidate branch only; no lesson text, prerequisite, source, CEFR or assessment changes in this promotion. Local validator, 24 unit tests, compile and COURSE_RELEASE_GATE=true validator passed. MkDocs unavailable locally, hence the strict build evidence above is from Actions; rerun on candidate exact HEAD required. The public site is still at the prior deployment (Home and final Elementary review HTTP 200; draft restaurant HTTP 404). Do not merge until all applicable exact candidate checks pass and ready PR is mergeable; then verify the actual Pages workflow and URLs.
