@@ -2,6 +2,27 @@
 
 Build on the elementary foundation with a wider range of everyday situations and more varied ways to communicate.
 
-The confirmed contents outline includes **12 units with A/B/C lessons**. Study lessons for this level are not available here yet.
+The confirmed contents outline includes **12 units with A/B/C lessons**.
 
-For now, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).
+## Unit 1
+
+- [1A — Are you? Can you? Do you? Did you?](unit_01/lesson_a.md): question order, common verb phrases, and clarification.
+- [1B — The perfect date?](unit_01/lesson_b.md): present simple, habits, appearance and personality.
+- [1C — The Remake Project](unit_01/lesson_c.md): present continuous, clothing and locations.
+- [Practical English 1 — Calling reception](unit_01/practical_english.md): explain a room problem, request help and confirm a service arrangement.
+
+## Unit 2
+
+- [2A — OMG! Where's my passport?](unit_02/lesson_a.md): past simple, holidays and regular past endings.
+- [2B — That's me in the picture!](unit_02/lesson_b.md): past continuous, time/place prepositions and weak was/were.
+- [2C — One dark October evening](unit_02/lesson_c.md): time sequencers, connectors, verb phrases and word stress.
+- [Revise and Check 1–2](unit_02/revise_and_check.md): cumulative ungraded practice and interactive tutor review.
+
+## Unit 3
+
+- [3A — TripAside](unit_03/lesson_a.md): be going to for plans and predictions, airports and the letter g.
+- [3B — Put it in your calendar!](unit_03/lesson_b.md): future arrangements, verbs + prepositions and linking.
+- [3C — Word games](unit_03/lesson_c.md): defining relative clauses, paraphrasing and silent e.
+- [Practical English 2 — At the restaurant](unit_03/practical_english.md): menu vocabulary, polite ordering, clarification and service repair.
+
+For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

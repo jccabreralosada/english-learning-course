@@ -580,3 +580,43 @@ See [Elementary 11C](../elementary/unit_11/lesson_c.md).
 ## Interview communication
 
 *Ask a question, answer a question, reply to a question, join a club, take part in an activity, learn a skill, help someone with a task, solve a problem, check a file.* See [Elementary 12C](../elementary/unit_12/lesson_c.md).
+
+## Describing people
+
+Use *be + adjective* (tall, patient, friendly, reliable), *have + noun phrase* (curly hair, a beard), and *wear + item* (glasses). *What does she look like?* asks about appearance; *What's she like?* asks about character/general impression; *What does she like?* asks about preferences. Describe character using observed behaviour rather than appearance. See [Pre-intermediate 1B](../pre_intermediate/unit_01/lesson_b.md).
+
+## Clothes and spatial reference
+
+*Wear glasses*, *wear a striped shirt*, *carry a coat*, *put on a jacket*, *take off your shoes*, *try on a sweater*. Plural garments: *jeans are*, *a pair of jeans is*. Use *on* for a supported/touching surface, *above* for a higher position, *between* for a position separating things, *in front of* and *behind* for front/back, and clarify viewpoint when using left/right. See [Pre-intermediate 1C](../pre_intermediate/unit_01/lesson_c.md).
+
+## Hotel service and room problems
+
+*Reception/front desk*, *housekeeping*, *maintenance*, *key card*, *reading lamp*, *bedside table*, *air conditioning*, *tap/faucet*, *towel*, *blanket*, *corridor/hallway*, *available*, *spare/extra*. Describe observable facts: *The key card doesn't work; the tap is leaking; there isn't any hot water*. See [Pre-intermediate Practical English 1](../pre_intermediate/unit_01/practical_english.md).
+
+## Holidays and travel
+
+*Trip* is a particular visit, *journey* focuses on movement, and *travel* is generally an uncountable activity. Say *two bags* or *two pieces of luggage*. See [Pre-intermediate 2A](../pre_intermediate/unit_02/lesson_a.md).
+
+## Time and place references
+
+*At 3:15, on Friday, in May; at the gate, in a garden, on a bench; in the photo, on the bus, in a taxi*. No preposition before *last Friday* or *yesterday*. See [Pre-intermediate 2B](../pre_intermediate/unit_02/lesson_b.md).
+
+## Events and decisions
+
+*Make a plan, change a plan, have an idea, ask for help, solve a problem, give someone a hand, stay calm*. See [Pre-intermediate 2C](../pre_intermediate/unit_02/lesson_c.md).
+
+## Airports
+
+*Terminal, departure gate, boarding pass, checked luggage, hand luggage/carry-on, baggage claim/reclaim, connecting flight, delayed, cancelled, on time*. Distinguish departure and boarding times. See [Pre-intermediate 3A](../pre_intermediate/unit_03/lesson_a.md).
+
+## Calendar and appointment language
+
+*Confirmed appointment, proposed time, available, rearrange, make an appointment, confirm a time, set a reminder*. See [Pre-intermediate 3B](../pre_intermediate/unit_03/lesson_b.md).
+
+## Describing an unknown word
+
+Category + function or feature: *a tool that cuts paper; a place where you can borrow books; a bag with wheels*. Add a distinguishing clue if several answers fit. See [Pre-intermediate 3C](../pre_intermediate/unit_03/lesson_c.md).
+
+## At a restaurant
+
+*Starter (US appetizer), main course, side dish, dessert, portion, bill (US check), receipt.* A bill tells you what to pay; a receipt normally records payment. See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).

@@ -320,3 +320,31 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Interview follow-ups and clarification
 
 *Can I ask you a few questions?* · *Can you tell me more?* · *Could you say that again, please?* · *Do you mean next Saturday?* · *I'm not sure.* · *Thanks for your time.* See [Elementary 12C](../elementary/unit_12/lesson_c.md).
+
+## Call hotel reception and confirm an arrangement
+
+*This is the guest in room 214.* · *The lamp isn't working.* · *Could someone take a look, please?* · *Would that work for you?* · *I'm afraid I'm not free then.* · *Did you say fifteen or fifty minutes?* · *Just to check, should I wait here?* · *That would be great, thanks.* See [Pre-intermediate Practical English 1](../pre_intermediate/unit_01/practical_english.md).
+
+## Connecting a story
+
+*At first, after that, ten minutes later, in the end*. Ask *What happened next? Why did that happen? Do you know why?* See [Pre-intermediate 2C](../pre_intermediate/unit_02/lesson_c.md).
+
+## Integrated clarification practice
+
+*Could you repeat that? Did you say fifteen or fifty? Could someone come earlier? Is that right?* Use [Pre-intermediate Revise and Check 1–2](../pre_intermediate/unit_02/revise_and_check.md) to practise confirming details and retelling an event.
+
+## Clarifying travel information
+
+*Could you repeat the gate number? Is that boarding time or departure time? According to the notice... I think it’s going to...* Separate the confirmed detail from a prediction. See [Pre-intermediate 3A](../pre_intermediate/unit_03/lesson_a.md).
+
+## Arranging a meeting
+
+*Could we meet earlier? Would eleven work for you? I’m afraid I can’t make it at ten. Ten at the library, then. Is that right?* See [Pre-intermediate 3B](../pre_intermediate/unit_03/lesson_b.md).
+
+## Paraphrasing and clarification
+
+*It is a kind of…; It looks like…; You use it to…; Could you describe it? Not exactly. Yes, that is the word!* See [Pre-intermediate 3C](../pre_intermediate/unit_03/lesson_c.md).
+
+## Ordering and resolving a problem
+
+*I’ll have the soup, please. Could I have rice instead? Does this come with bread? Excuse me, I ordered one juice, not two. Could you check the bill?* See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).

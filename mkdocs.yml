@@ -88,7 +88,20 @@ nav:
           - "12B — He's been everywhere!": elementary/unit_12/lesson_b.md
           - "12C — The English File interview": elementary/unit_12/lesson_c.md
           - "Revise and Check 11–12": elementary/unit_12/revise_and_check.md
-      - Pre-intermediate: pre_intermediate/index.md
+      - Pre-intermediate:
+          - Overview: pre_intermediate/index.md
+          - "1A — Are you? Can you? Do you? Did you?": pre_intermediate/unit_01/lesson_a.md
+          - "1B — The perfect date?": pre_intermediate/unit_01/lesson_b.md
+          - "1C — The Remake Project": pre_intermediate/unit_01/lesson_c.md
+          - "Practical English 1 — Calling reception": pre_intermediate/unit_01/practical_english.md
+          - "2A — OMG! Where's my passport?": pre_intermediate/unit_02/lesson_a.md
+          - "2B — That's me in the picture!": pre_intermediate/unit_02/lesson_b.md
+          - "2C — One dark October evening": pre_intermediate/unit_02/lesson_c.md
+          - "Revise and Check 1–2": pre_intermediate/unit_02/revise_and_check.md
+          - "3A — TripAside": pre_intermediate/unit_03/lesson_a.md
+          - "3B — Put it in your calendar!": pre_intermediate/unit_03/lesson_b.md
+          - "3C — Word games": pre_intermediate/unit_03/lesson_c.md
+          - "Practical English 2 — At the restaurant": pre_intermediate/unit_03/practical_english.md
       - Intermediate: intermediate/index.md
       - Intermediate Plus: intermediate_plus/index.md
       - Upper-intermediate: upper_intermediate/index.md

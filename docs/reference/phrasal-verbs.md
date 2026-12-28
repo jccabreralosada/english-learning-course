@@ -145,3 +145,39 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Search, record and care
 
 *Look for* = search for; *find out* = discover information; *write down* = record in writing (*write it down*); *look after* = care for (*look after the tools*). See [Elementary 12C](../elementary/unit_12/lesson_c.md).
+
+## Clothing actions
+
+*Put on* (start wearing), *take off* (remove), *try on* (test the fit) are separable in these meanings: *put on your jacket / put your jacket on*, but *put it on*. Likewise *take them off* and *try it on*. Compare *wear a jacket* (have it on) and *carry a jacket* (hold or transport it). See [Pre-intermediate 1C](../pre_intermediate/unit_01/lesson_c.md).
+
+## Housekeeping and service requests
+
+*Send someone up* (arrange for a person to come upstairs), *pick up a key card / pick it up* (collect it), *turn off a lamp / turn it off*, *sort out a problem / sort it out* (resolve it). *Wait for someone* and *take a look at something* retain their prepositions. See [Pre-intermediate Practical English 1](../pre_intermediate/unit_01/practical_english.md).
+
+## Travel arrangements and recovery
+
+*Check in at a hotel, check out of a hotel, look for a missing bag, pick up a ticket (pick it up), get back late*. See [Pre-intermediate 2A](../pre_intermediate/unit_02/lesson_a.md).
+
+## Scene and movement
+
+*Fall off a shelf, pick the sign up (pick it up), put it back, run into a friend, look around*. See [Pre-intermediate 2B](../pre_intermediate/unit_02/lesson_b.md).
+
+## Unexpected events
+
+*The lights went out / came back on; find out why; turn a lamp on (turn it on); carry on working; work out a plan*. See [Pre-intermediate 2C](../pre_intermediate/unit_02/lesson_c.md).
+
+## Airport journeys
+
+*Check in, drop off a bag (drop it off), pick up a suitcase (pick it up), take off, find out the gate number*. See [Pre-intermediate 3A](../pre_intermediate/unit_03/lesson_a.md).
+
+## Calendar changes
+
+*Write down a time (write it down), bring a meeting forward, put it off, get back to someone*. Bring forward means make earlier; put off means postpone. See [Pre-intermediate 3B](../pre_intermediate/unit_03/lesson_b.md).
+
+## Finding and explaining
+
+*Find out what it does* (obtain information); *work out the answer* (deduce it); *put the tool away* (return it to its storage place). See [Pre-intermediate 3C](../pre_intermediate/unit_03/lesson_c.md).
+
+## Restaurant availability
+
+*We’ve run out of the soup* means there is none left. *Could you check the order?* is a natural request when something is wrong. See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).

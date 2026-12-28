@@ -258,3 +258,39 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 ## Interview and collaboration
 
 *Ask a question*, *answer a question*, *reply to a question*, *tell someone a detail*, *say something to someone*, *join a club*, *take part in an activity*, *help someone with a task*. See [Elementary 12C](../elementary/unit_12/lesson_c.md).
+
+## Questions and everyday actions
+
+*Make a decision*, *do a job*, *give someone a hand*, *catch a bus*, *miss a bus*, *keep in touch*, and *spend time* are useful chunks. Compare *look for a key* (search) and *find out the time* (discover information). See [Pre-intermediate 1A](../pre_intermediate/unit_01/lesson_a.md).
+
+## Profiles and relationships
+
+*Keep a promise*, *make time for someone*, *get on/along well with someone*, *be good at an activity*, *be interested in a subject*, *look after equipment* and *get to know someone*. See [Pre-intermediate 1B](../pre_intermediate/unit_01/lesson_b.md).
+
+## Holiday activities
+
+*Book a room, stay with friends, catch/miss a train, rent/hire a bike, go sightseeing, spend a day somewhere, have a great time, ask for directions*. See [Pre-intermediate 2A](../pre_intermediate/unit_02/lesson_a.md).
+
+## Describing a scene
+
+*Take a picture, be in a picture, stand at the entrance, sit on a bench, wait in a queue/line, be in the foreground*. See [Pre-intermediate 2B](../pre_intermediate/unit_02/lesson_b.md).
+
+## Storytelling and decisions
+
+*Make a decision, tell someone the news, say something to someone, take a break, get ready, get home*. See [Pre-intermediate 2C](../pre_intermediate/unit_02/lesson_c.md).
+
+## Air travel
+
+*Book/change/cancel a flight, catch/miss a flight, check in online, collect luggage, board the plane, find the gate, arrive at the airport*. See [Pre-intermediate 3A](../pre_intermediate/unit_03/lesson_a.md).
+
+## Verbs and prepositions
+
+*Arrive at a station/in a city, wait for a reply, listen to an announcement, talk to someone about a plan, depend on the weather, agree with a person/on a time*. Compare *discuss the plan* and *meet Ava*. See [Pre-intermediate 3B](../pre_intermediate/unit_03/lesson_b.md).
+
+## Defining and describing
+
+*measure length; tighten a screw; supply power; borrow equipment; put up a notice.* Use *used for cutting* or *use it to cut*, not *for to cut*. Practise in [Pre-intermediate 3C](../pre_intermediate/unit_03/lesson_c.md).
+
+## Restaurant service
+
+*Book a table for three; take an order; come with rice; dressing on the side; pay by card / in cash; split the bill.* See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).

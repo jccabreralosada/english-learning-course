@@ -220,3 +220,23 @@ Saw and went belong to past simple; seen and gone follow have/has in present per
 ## Ask, answer, say, tell and question words
 
 Ask a question, answer a question, reply to a question. *Say that again*, *tell me the time*. *How often?* frequency; *How many?* count; *How long?* duration; *What time?* clock time. Subject *Who helped you?* versus object *Who did you help?*. See [Elementary 12C](../elementary/unit_12/lesson_c.md).
+
+## Current clothing and position
+
+*Wear* describes having clothing on; *put on* describes dressing; *carry* describes transporting. *On* usually implies support/contact; *above* does not. *Next to* is directly beside; *near* need not be immediately beside. State whose viewpoint determines left/right. See [Pre-intermediate 1C](../pre_intermediate/unit_01/lesson_c.md).
+
+## Trip, journey, travel and luggage
+
+A *trip* is a particular visit; a *journey* emphasizes moving between places; *travel* is generally an uncountable activity. Say *two bags* or *two pieces of luggage*, not *two luggages*. See [Pre-intermediate 2A](../pre_intermediate/unit_02/lesson_a.md).
+
+## While, during and until
+
+Use *while* before a clause (*while we were waiting*), *during* before a noun phrase (*during the meeting*), and *until* to describe continuation up to a limit (*we waited until six*). See [Pre-intermediate 2C](../pre_intermediate/unit_02/lesson_c.md).
+
+## Boarding, departure and confirmed times
+
+*Boarding time* relates to getting on a flight; *departure time* is when the service is scheduled to leave. A *gate change* does not itself establish a delay. A *proposed* appointment is not necessarily *confirmed*. See [Pre-intermediate 3A](../pre_intermediate/unit_03/lesson_a.md) and [3B](../pre_intermediate/unit_03/lesson_b.md).
+
+## Bill, receipt, dish and plate
+
+A restaurant *bill* (US *check*) states the amount to pay; a *receipt* normally documents payment. A *dish* can mean prepared food; a *plate* can mean the object on which it is served. *Dessert* is the sweet course; a *desert* is a dry region. See [Pre-intermediate 3C](../pre_intermediate/unit_03/lesson_c.md) and [Practical English 2](../pre_intermediate/unit_03/practical_english.md).

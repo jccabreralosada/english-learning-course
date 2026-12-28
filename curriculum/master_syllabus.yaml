@@ -1864,7 +1864,7 @@ levels:
   units:
   - number: 1
     status: source_index_confirmed
-    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."
+    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; 1A, 1B, 1C and Practical English 1 authored in review."
     grammar:
     - "word order in questions"
     - "present simple"
@@ -1895,9 +1895,259 @@ levels:
       pronunciation: "/ə/ and /ɜː/"
       source: user_supplied_index
       source_page: 2
+    lessons:
+    - id: pre_intermediate.unit_01.lesson_a
+      source_lesson: 1A
+      title: Are you? Can you? Do you? Did you?
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project
+          source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 1A; lesson starts on textbook page 6; question word
+          order, common verb phrases, alphabet
+        verified_against_user_image: true
+      grammar:
+      - name: word order in questions
+        origin: source_index_confirmed
+      - name: be, can, do/does/did, subject and object questions, preposition placement,
+          short answers and polite clarification
+        origin: program_extension
+      vocabulary:
+      - name: common verb phrases
+        origin: source_index_confirmed
+      - name: make/do, catch/miss a bus, give a hand, look for, find out, write down and
+          clarification expressions
+        origin: program_extension
+      source_pronunciation:
+      - name: the alphabet
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_12.lesson_c
+      - elementary.unit_03.lesson_c
+      - elementary.unit_08.lesson_a
+      - elementary.unit_05.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Choose the appropriate question helper and form open, yes/no and subject
+          questions.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use common verb phrases and clarification expressions in context.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a fictional dialogue and report confirmed information while identifying
+          gaps.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify the purpose of spoken questions, answers and missing information.
+        origin: program_extension
+      - skill: speaking
+        outcome: Sustain an interview, ask relevant follow-ups, clarify and summarize
+          facts.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Clarify and communicate invented letter sequences intelligibly.
+        origin: program_extension
+      writing_outcome: Write a fictional interview and a short report distinguishing confirmed
+        facts and unanswered questions.
+      review_tags:
+      - question_order
+      - question_helpers
+      - subject_object_questions
+      - verb_phrases
+      - alphabet_clarification
+      content_version: 0.1.0
+      editorial_status: published
+    - id: pre_intermediate.unit_01.lesson_b
+      source_lesson: 1B
+      title: The perfect date?
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project
+          source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: 'Contents page 2, Unit 1B; lesson starts on textbook page 8; present simple,
+          describing people: appearance and personality, final -s and -es'
+        verified_against_user_image: true
+      grammar:
+      - name: present simple
+        origin: source_index_confirmed
+      - name: affirmative, negative and question forms, third-person spelling, frequency
+          positions, states and meaning contrasts
+        origin: program_extension
+      vocabulary:
+      - name: 'describing people: appearance and personality'
+        origin: source_index_confirmed
+      - name: be/have/wear, evidence-based personality descriptions, keep a promise, get
+          on well with, look after, get to know and should
+        origin: program_extension
+      source_pronunciation:
+      - name: final -s and -es
+        origin: source_index_confirmed
+      prerequisites:
+      - pre_intermediate.unit_01.lesson_a
+      - elementary.unit_03.lesson_a
+      - elementary.unit_03.lesson_b
+      - elementary.unit_04.lesson_c
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Use present simple for habits and states with accurate agreement, helper
+          forms and frequency expressions.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Describe appearance respectfully, explain personality with behaviour, and
+          use natural descriptive collocations.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a coherent fictional activity profile and justify a recommendation
+          using confirmed details.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify spoken habits, preferences, frequency and evidence of behaviour
+          without guessing unknown facts.
+        origin: program_extension
+      - skill: speaking
+        outcome: Interview a fictional participant, report in third person and discuss
+          shared activities with relevant follow-ups.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and produce intelligible final -s/-es in context, with feedback
+          based on acoustic evidence.
+        origin: program_extension
+      writing_outcome: Write fictional activity profiles using present simple, natural
+        descriptions and evidence-based recommendations.
+      review_tags:
+      - present_simple
+      - third_person_agreement
+      - frequency_adverbs
+      - state_verbs
+      - appearance_personality
+      - third_person_endings
+      content_version: 0.1.0
+      editorial_status: published
+    - id: pre_intermediate.unit_01.lesson_c
+      source_lesson: 1C
+      title: The Remake Project
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project
+          source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 1C; lesson starts on textbook page 10; present continuous,
+          clothes and prepositions of place, schwa and stressed vowel listed in the pronunciation
+          cell
+        verified_against_user_image: true
+      grammar:
+      - name: present continuous
+        origin: source_index_confirmed
+      - name: affirmative, negative and question forms, -ing spelling, temporary actions,
+          present simple contrast and state meanings
+        origin: program_extension
+      vocabulary:
+      - name: clothes, prepositions of place
+        origin: source_index_confirmed
+      - name: wear/carry/put on/take off/try on, plural garments, fit/suit/match, spatial
+          reference and viewpoint
+        origin: program_extension
+      source_pronunciation:
+      - name: schwa and the stressed vowel in bird/first (accent variation)
+        origin: source_index_confirmed
+      prerequisites:
+      - pre_intermediate.unit_01.lesson_a
+      - pre_intermediate.unit_01.lesson_b
+      - elementary.unit_05.lesson_b
+      - elementary.unit_08.lesson_c
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Form present continuous and distinguish ongoing or temporary actions from
+          habits and states.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Describe clothes, clothing actions and positions with clear spatial reference.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a coherent fictional scene description contrasting current and usual
+          situations without inventing facts.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify changing scene details, current actions, usual routines and
+          spatial relations from a fresh spoken description.
+        origin: program_extension
+      - skill: speaking
+        outcome: Describe and reconstruct an imagined scene, ask for clarification and
+          revise an ambiguous location.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize weak unstressed and stressed vowel contrasts in familiar phrases
+          with feedback supported by audio.
+        origin: program_extension
+      writing_outcome: Write a scene description with accurate present continuous, clothing/location
+        phrases and a contrast with a usual routine.
+      review_tags:
+      - present_continuous
+      - present_simple_contrast
+      - temporary_situations
+      - ing_spelling
+      - clothes
+      - place_prepositions
+      - vowel_intelligibility
+      content_version: 0.1.0
+      editorial_status: published
   - number: 2
     status: source_index_confirmed
-    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."
+    source_note: Unit topics confirmed against original user-supplied contents p. 2; 2A, 2B and 2C authored as original material in review.
     grammar:
     - "past simple: regular and irregular verbs"
     - "past continuous"
@@ -1928,9 +2178,242 @@ levels:
       pronunciation: "word stress"
       source: user_supplied_index
       source_page: 2
+    lessons:
+    - id: pre_intermediate.unit_02.lesson_a
+      source_lesson: 2A
+      title: OMG! Where's my passport?
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 2A; lesson starts on textbook page 14; past simple regular and irregular
+          verbs, holidays, regular -ed endings
+        verified_against_user_image: true
+      grammar:
+      - name: 'past simple: regular and irregular verbs'
+        origin: source_index_confirmed
+      - name: finished time, past states, regular spelling, did/base, was/were, subject and object questions
+        origin: program_extension
+      vocabulary:
+      - name: holidays
+        origin: source_index_confirmed
+      - name: travel collocations, trip/journey/travel, luggage, check in/out, look for, pick up, get back
+        origin: program_extension
+      source_pronunciation:
+      - name: 'regular verbs: -ed endings'
+        origin: source_index_confirmed
+      prerequisites:
+      - pre_intermediate.unit_01.lesson_a
+      - elementary.unit_07.lesson_b
+      - elementary.unit_07.lesson_c
+      - elementary.unit_08.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Use regular and irregular past forms, did/base and was/were to describe and ask about finished
+          events and states.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Describe holidays with natural collocations and distinguish common travel words.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a coherent past travel account distinguishing confirmed events from uncertainty.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify completed actions, past states, negatives and uncertain details in a fresh spoken
+          trip account.
+        origin: program_extension
+      - skill: speaking
+        outcome: Interview a fictional traveller, clarify a missing detail and retell past events.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and produce intelligible regular past endings with audio-supported feedback.
+        origin: program_extension
+      writing_outcome: Write a short connected trip account using regular and irregular past forms, time context,
+        a negative and a past state.
+      review_tags:
+      - past_simple
+      - regular_past
+      - irregular_past
+      - past_questions
+      - holidays
+      - ed_endings
+      content_version: 0.1.0
+      editorial_status: published
+    - id: pre_intermediate.unit_02.lesson_b
+      source_lesson: 2B
+      title: That's me in the picture!
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 2B; lesson starts on textbook page 16; past continuous, prepositions
+          of time and place at/in/on, weak forms of was and were
+        verified_against_user_image: true
+      grammar:
+      - name: past continuous
+        origin: source_index_confirmed
+      - name: was/were + -ing, spelling, past simple contrast, background and event, state verbs and when/while
+        origin: program_extension
+      vocabulary:
+      - name: 'prepositions of time and place: at, in, on'
+        origin: source_index_confirmed
+      - name: scene and photo collocations, transport expressions, time exceptions, fall off, pick up, put
+          back, run into, look around
+        origin: program_extension
+      source_pronunciation:
+      - name: 'weak forms: was, were'
+        origin: source_index_confirmed
+      prerequisites:
+      - pre_intermediate.unit_01.lesson_c
+      - pre_intermediate.unit_02.lesson_a
+      - elementary.unit_07.lesson_a
+      - elementary.unit_04.lesson_b
+      - elementary.unit_08.lesson_c
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Form past continuous and distinguish an ongoing past activity from a completed event or state.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use at, in and on for time and place with common exceptions and scene collocations.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a coherent scene and past event account distinguishing known from uncertain information.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify ongoing past actions, completed events, time/place and uncertainty in a fresh spoken
+          scene.
+        origin: program_extension
+      - skill: speaking
+        outcome: Reconstruct an imaginary photograph through questions, clarification and a connected retelling.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and use intelligible weak and prominent was/were in connected speech with audio-supported
+          feedback.
+        origin: program_extension
+      writing_outcome: Write a connected photo story using past continuous and past simple, clear time/place
+        prepositions and known versus uncertain details.
+      review_tags:
+      - past_continuous
+      - past_simple_contrast
+      - background_and_event
+      - time_place_prepositions
+      - weak_was_were
+      content_version: 0.1.0
+      editorial_status: published
+    - id: pre_intermediate.unit_02.lesson_c
+      source_lesson: 2C
+      title: One dark October evening
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 2C; lesson starts on textbook page 18; time sequencers and connectors,
+          verb phrases and word stress
+        verified_against_user_image: true
+      grammar:
+      - name: time sequencers and connectors
+        origin: source_index_confirmed
+      - name: narrative past, time clauses, reason/result/contrast, clause order and punctuation
+        origin: program_extension
+      vocabulary:
+      - name: verb phrases
+        origin: source_index_confirmed
+      - name: event and decision collocations, go out, come back on, find out, turn on/off, carry on, work
+          out
+        origin: program_extension
+      source_pronunciation:
+      - name: word stress
+        origin: source_index_confirmed
+      prerequisites:
+      - pre_intermediate.unit_02.lesson_a
+      - pre_intermediate.unit_02.lesson_b
+      - pre_intermediate.unit_01.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Use sequencers and connectors to express order, overlap, cause, result and contrast in a past
+          narrative.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use natural verb phrases and phrasal verbs to describe events and solutions.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a connected short narrative distinguishing known sequence from uncertain cause.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify event order, background and explicitly stated cause and contrast in a fresh spoken
+          narrative.
+        origin: program_extension
+      - skill: speaking
+        outcome: Retell a story, clarify unclear details and exchange original narratives.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and use intelligible lexical stress in everyday narrative words with audio-supported
+          feedback.
+        origin: program_extension
+      writing_outcome: Write a connected narrative with beginning, change and outcome, time sequencers, reason/result
+        and contrast.
+      review_tags:
+      - time_sequencers
+      - connectors
+      - narrative_past
+      - verb_phrases
+      - word_stress
+      content_version: 0.1.0
+      editorial_status: published
   - number: 3
     status: source_index_confirmed
-    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."
+    source_note: Unit topics confirmed against original user-supplied contents p. 2; 3A, 3B and 3C authored as original material in review.
     grammar:
     - "be going to (plans and predictions)"
     - "present continuous (future arrangements)"
@@ -1961,6 +2444,244 @@ levels:
       pronunciation: "silent e"
       source: user_supplied_index
       source_page: 2
+    lessons:
+    - id: pre_intermediate.unit_03.lesson_a
+      source_lesson: 3A
+      title: TripAside
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 3A; lesson starts on textbook page 22; be going to (plans and predictions),
+          airports and the letter g
+        verified_against_user_image: true
+      grammar:
+      - name: be going to (plans and predictions)
+        origin: source_index_confirmed
+      - name: be agreement, base verb, movement versus future construction, intention/evidence, introductory
+          future-form contrast
+        origin: program_extension
+      vocabulary:
+      - name: airports
+        origin: source_index_confirmed
+      - name: airport stages, flight notices, luggage, check in, drop off, pick up, take off, find out and
+          clarification
+        origin: program_extension
+      source_pronunciation:
+      - name: the letter g
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_10.lesson_b
+      - elementary.unit_10.lesson_c
+      - pre_intermediate.unit_01.lesson_a
+      - pre_intermediate.unit_01.lesson_c
+      - pre_intermediate.unit_02.lesson_c
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Form be going to + base and distinguish prior intentions from evidence-based predictions.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use natural airport vocabulary and clarify fictional flight information.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write an imaginary travel plan distinguishing confirmed details, intentions and predictions.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify stated time/gate details, changes, intentions and predictions in a fresh fictional
+          announcement and conversation.
+        origin: program_extension
+      - skill: speaking
+        outcome: Discuss imaginary trip intentions and predictions, ask for clarification and summarize confirmed
+          details.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and use intelligible common hard and soft g sounds with audio-supported feedback.
+        origin: program_extension
+      writing_outcome: Write a travel plan with affirmative and negative intentions, evidence-based predictions
+        and a clarification question.
+      review_tags:
+      - going_to_plans
+      - going_to_predictions
+      - evidence_and_uncertainty
+      - airport_vocabulary
+      - letter_g
+      content_version: 0.1.0
+      editorial_status: published
+    - id: pre_intermediate.unit_03.lesson_b
+      source_lesson: 3B
+      title: Put it in your calendar!
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 3B; lesson starts on textbook page 24; present continuous (future arrangements),
+          verbs + prepositions, linking
+        verified_against_user_image: true
+      grammar:
+      - name: present continuous (future arrangements)
+        origin: source_index_confirmed
+      - name: present/future context, be and -ing, intention/prediction/timetable contrast, confirmation and
+          uncertainty
+        origin: program_extension
+      vocabulary:
+      - name: verbs + prepositions, e.g. arrive in
+        origin: source_index_confirmed
+      - name: wait for, listen to, talk to/about, depend on, agree with/on, scheduling and clarification phrases
+        origin: program_extension
+      source_pronunciation:
+      - name: linking
+        origin: source_index_confirmed
+      prerequisites:
+      - pre_intermediate.unit_01.lesson_a
+      - pre_intermediate.unit_01.lesson_c
+      - pre_intermediate.unit_02.lesson_b
+      - pre_intermediate.unit_03.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Use present continuous for future arrangements and distinguish organized plans from intentions,
+          predictions and timetable facts.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use common verb-preposition combinations and scheduling phrases naturally.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write scheduling messages distinguishing proposed and confirmed arrangements.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify confirmed times, places and changed arrangements in a fresh spoken fictional calendar.
+        origin: program_extension
+      - skill: speaking
+        outcome: Compare imaginary schedules, negotiate a change and confirm the accepted arrangement.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and use intelligible word-boundary linking in connected phrases with audio-supported
+          feedback.
+        origin: program_extension
+      writing_outcome: Write scheduling messages with future present continuous, verb/preposition phrases
+        and a clear proposal, response and confirmation.
+      review_tags:
+      - present_continuous_future
+      - arrangements
+      - going_to_contrast
+      - verbs_prepositions
+      - scheduling_language
+      - linking
+      content_version: 0.1.0
+      editorial_status: published
+    - id: pre_intermediate.unit_03.lesson_c
+      source_lesson: 3C
+      title: Word games
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project
+          source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 3C; lesson starts on textbook page 26; defining relative
+          clauses, paraphrasing, silent e
+        verified_against_user_image: true
+      grammar:
+      - name: defining relative clauses
+        origin: source_index_confirmed
+      - name: who/which/that/where, subject and object roles, omission, agreement and
+          defining punctuation
+        origin: program_extension
+      vocabulary:
+      - name: paraphrasing
+        origin: source_index_confirmed
+      - name: category, function, features, similarities and communication repair; find
+          out and work out
+        origin: program_extension
+      source_pronunciation:
+      - name: silent e
+        origin: source_index_confirmed
+      prerequisites:
+      - pre_intermediate.unit_01.lesson_a
+      - pre_intermediate.unit_01.lesson_b
+      - pre_intermediate.unit_03.lesson_b
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Use defining relatives to identify people, things and places, distinguishing
+          subject and object roles.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Paraphrase unfamiliar words using categories, functions, features and clarification.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write useful clues and definitions with accurate relative clauses and distinguishing
+          details.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify referents using fresh spoken definitions, request clarification
+          and distinguish similar items.
+        origin: program_extension
+      - skill: speaking
+        outcome: Sustain a guessing exchange, paraphrase unknown words and negotiate understanding.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and use common silent-e vowel contrasts with audio-supported
+          feedback and awareness of exceptions.
+        origin: program_extension
+      writing_outcome: Write original person, thing and place clues using relative clauses,
+        functional phrasing and distinguishing details.
+      review_tags:
+      - defining_relative_clauses
+      - relative_subject_object
+      - paraphrasing
+      - communication_repair
+      - silent_e
+      content_version: 0.1.0
+      editorial_status: published
   - number: 4
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."
@@ -2259,9 +2980,85 @@ levels:
       source: user_supplied_index
       source_page: 3
   source_sections:
-  - {after_unit: 1, type: practical_english, episode: 1, topic: "calling reception", page: 12}
-  - {after_unit: 2, type: revise_and_check, scope: "1&2", page: 20}
-  - {after_unit: 3, type: practical_english, episode: 2, topic: "at the restaurant", page: 28}
+  - after_unit: 1
+    type: practical_english
+    episode: 1
+    topic: "calling reception"
+    page: 12
+    vocabulary: null
+    pronunciation: null
+    source_topic_gaps: [vocabulary, pronunciation]
+    origin: source_index_confirmed
+    source_references:
+    - type: user_supplied_index
+      title: "English File Pre-intermediate Fourth Edition original contents (project source)"
+      asset: "image.png"
+      asset_sha256: "c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9"
+      scope: "Contents page 2, Practical English Episode 1, textbook page 12; calling reception; separate vocabulary and pronunciation cells blank"
+      verified_against_user_image: true
+    practice_scope_origin: program_extension
+    activity_id: pre_intermediate.unit_01.practical_english
+    prerequisites: ["pre_intermediate.unit_01.lesson_a", "pre_intermediate.unit_01.lesson_b", "pre_intermediate.unit_01.lesson_c"]
+    path: docs/pre_intermediate/unit_01/practical_english.md
+    tutor_protocol: governance/pre_intermediate_unit_01_practical_english_protocol.md
+    editorial_status: published
+    content_version: "0.1.0"
+  - after_unit: 2
+    type: revise_and_check
+    scope: 1&2
+    page: 20
+    grammar: null
+    vocabulary: null
+    pronunciation: null
+    source_topic_gaps:
+    - grammar
+    - vocabulary
+    - pronunciation
+    origin: source_index_confirmed
+    source_references:
+    - type: user_supplied_index
+      title: English File Pre-intermediate Fourth Edition original contents (project source)
+      asset: image.png
+      asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+      scope: Contents page 2, Revise and Check 1&2, textbook page 20; position and label only; no separate
+        grammar, vocabulary or pronunciation topics
+      verified_against_user_image: true
+    practice_scope_origin: program_extension
+    activity_id: pre_intermediate.unit_02.revise_and_check
+    prerequisites:
+    - pre_intermediate.unit_01.lesson_a
+    - pre_intermediate.unit_01.lesson_b
+    - pre_intermediate.unit_01.lesson_c
+    - pre_intermediate.unit_02.lesson_a
+    - pre_intermediate.unit_02.lesson_b
+    - pre_intermediate.unit_02.lesson_c
+    path: docs/pre_intermediate/unit_02/revise_and_check.md
+    tutor_protocol: governance/pre_intermediate_unit_02_revise_and_check_protocol.md
+    editorial_status: published
+    content_version: 0.1.0
+  - after_unit: 3
+    type: practical_english
+    episode: 2
+    topic: "at the restaurant"
+    page: 28
+    vocabulary: restaurants
+    pronunciation: null
+    source_topic_gaps: [pronunciation]
+    origin: source_index_confirmed
+    source_references:
+    - type: user_supplied_index
+      title: "English File Pre-intermediate Fourth Edition original contents (project source)"
+      asset: "image.png"
+      asset_sha256: "c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9"
+      scope: "Contents page 2, Practical English Episode 2, textbook page 28; at the restaurant; restaurants vocabulary; separate pronunciation cell blank"
+      verified_against_user_image: true
+    practice_scope_origin: program_extension
+    activity_id: pre_intermediate.unit_03.practical_english
+    prerequisites: ["elementary.unit_03.lesson_c", "elementary.unit_09.lesson_a", "elementary.unit_09.lesson_b", "pre_intermediate.unit_03.lesson_a", "pre_intermediate.unit_03.lesson_b", "pre_intermediate.unit_03.lesson_c"]
+    path: docs/pre_intermediate/unit_03/practical_english.md
+    tutor_protocol: governance/pre_intermediate_unit_03_practical_english_protocol.md
+    editorial_status: published
+    content_version: "0.1.0"
   - {after_unit: 4, type: revise_and_check, scope: "3&4", page: 36}
   - {after_unit: 5, type: practical_english, episode: 3, topic: "taking something back to a shop", page: 44}
   - {after_unit: 6, type: revise_and_check, scope: "5&6", page: 52}

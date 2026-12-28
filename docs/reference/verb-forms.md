@@ -76,3 +76,19 @@ Group identical forms (*put/put/put*), equal past/participle (*catch/caught/caug
 ## Questions: choose the helper
 
 *Is she working? Does she work? Did she work? Can she work? Has she worked?* With do/does/did and can use the base form. With have/has in present perfect use the participle. Neutral subject question: *Who worked yesterday?* See [Elementary 12C](../elementary/unit_12/lesson_c.md).
+
+## Past forms in travel accounts
+
+*Catch/caught, spend/spent, leave/left, buy/bought, find/found, lose/lost, cost/cost*. In negatives and most questions use did + base: *Did she catch the train? She didn’t catch it.* See [Pre-intermediate 2A](../pre_intermediate/unit_02/lesson_a.md).
+
+## Past continuous
+
+*I was working; they were working; she wasn’t working; were you working?* The past helper agrees with the subject and is followed by -ing, not a past participle or base form. See [Pre-intermediate 2B](../pre_intermediate/unit_02/lesson_b.md).
+
+## Future intention with be going to
+
+*Am/is/are + going to + base*. Negate or invert be; do not add do/does. *Are you going to leave? Yes, I am.* See [Pre-intermediate 3A](../pre_intermediate/unit_03/lesson_a.md).
+
+## Future arrangement with present continuous
+
+*Am/is/are + -ing* with future context: *Are you meeting Kim tomorrow? Yes, I am.* Use be for questions and negatives, not do/does. See [Pre-intermediate 3B](../pre_intermediate/unit_03/lesson_b.md).

@@ -359,3 +359,47 @@ Use have/has + past participle (*I've seen; she has done*). Negatives: *haven't/
 ## Question formation — review
 
 Choose meaning first. Invert be or an existing helper (*Are you ready? Can you help? Have you finished?*); use do/does/did for ordinary simple-tense verbs (*Where does she work? When did you start?*). Subject question *Who helped Lina?* needs no neutral did; object question *Who did Lina help?* does. In polite embedded questions use statement order (*Could you tell me where it is?*). See [Elementary 12C](../elementary/unit_12/lesson_c.md).
+
+## Direct questions and prepositions
+
+Choose be for state or ongoing action, can for ability, and do/does/did for ordinary simple-tense verbs. If the question word is the subject, do not add do in a neutral affirmative question: *Who called us?* versus *Who did we call?* In everyday questions, keep the correct preposition: *Who are you waiting for? What did you talk about?* See [Pre-intermediate 1A](../pre_intermediate/unit_01/lesson_a.md).
+
+## Present simple — habits, states and frequency
+
+Use present simple for repeated actions, generally true facts and states (*She needs help now*). Add -s/-es for third-person affirmative verbs (*works, studies, goes, has*); use the base after does/doesn't. Most frequency adverbs precede ordinary verbs (*often works*) and follow main verb be (*is usually early*). *Doesn't always* is not the same as *never*. State verbs such as know and prefer normally use simple forms, but some verbs change meaning (*I think it is useful* versus *I am thinking about it*). See [Pre-intermediate 1B](../pre_intermediate/unit_01/lesson_b.md).
+
+## Present continuous — current and temporary activity
+
+Form am/is/are + verb-ing (*She is moving the chair*), put not after be, and invert be in questions (*Is she moving it?*). Use it for activity at or around now, temporary routines and changes (*We are meeting online this month*). Compare present simple for habits and states (*We usually meet at the club; I need help now*). Time words alone do not determine the tense. In spelling compare *make/making, sit/sitting, begin/beginning, lie/lying*, and *open/opening*. See [Pre-intermediate 1C](../pre_intermediate/unit_01/lesson_c.md).
+
+## Finished past periods
+
+Use past simple for a finished event, state or repeated past action. *We walked every morning last week.* Use did with the base verb for most questions, but invert was/were directly. *Who bought the ticket?* is a subject question; *Who did you meet?* asks for the object. See [Pre-intermediate 2A](../pre_intermediate/unit_02/lesson_a.md).
+
+## Past continuous and simple past
+
+*I was walking home when it started to rain.* The continuous presents a past activity from inside; the simple past presents an event or state in a finished period. The continuous does not imply completion. When/while do not mechanically select a tense. See [Pre-intermediate 2B](../pre_intermediate/unit_02/lesson_b.md).
+
+## Narrative sequencers and connectors
+
+*First, then, after that, later, finally* order events. *When/while/before/after/until* relate times. *Because* introduces a reason; *so* introduces a result. *But/although* express contrast. Do not combine although and but in the same simple contrast pattern. See [Pre-intermediate 2C](../pre_intermediate/unit_02/lesson_c.md).
+
+## Pre-intermediate Units 1–2 consolidation
+
+Choose the meaning first: habit/state, ongoing present, finished past or ongoing past. Select the matching helper and form, then use time and place expressions and connectors to clarify the situation. Practise integrated recall in [Revise and Check 1–2](../pre_intermediate/unit_02/revise_and_check.md).
+
+## Be going to — intentions and predictions
+
+*I’m going to visit; she isn’t going to travel; are they going to leave?* Use be + going to + base for an intention already formed or a prediction grounded in present evidence. A prediction is not guaranteed. Compare *going to the airport* (destination) and *going to check in* (future action). See [Pre-intermediate 3A](../pre_intermediate/unit_03/lesson_a.md).
+
+## Present continuous — future arrangements
+
+*I’m meeting Ava at ten tomorrow.* Future context and an organized plan distinguish this use from an activity in progress now. *I’m going to meet Ava* may highlight intention; neither form proves an arrangement is confirmed. See [Pre-intermediate 3B](../pre_intermediate/unit_03/lesson_b.md).
+
+## Defining relative clauses
+
+*A person who repairs bikes; a device that measures time; a place where we meet.* Keep subject relatives, but an object relative can often be omitted: *the bag (that) I bought*. Do not repeat the subject or object. Use no commas for defining information. See [Pre-intermediate 3C](../pre_intermediate/unit_03/lesson_c.md).
+
+## Restaurant requests and offers
+
+*I’d like a salad / to order; could you bring the bill? Does it come with rice? Would you like anything else?* Use the base verb after could and does; distinguish a general preference from a current offer. See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).

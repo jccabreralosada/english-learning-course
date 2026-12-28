@@ -76,6 +76,14 @@ Learn English step by step, from **Elementary** to **Advanced Plus**, with origi
 
 **Review Units 11–12:** [Revise and Check 11–12](elementary/unit_12/revise_and_check.md) — connect preparation, travel, experience and question formation.
 
+## Continue with Pre-intermediate
+
+After the Elementary review, advance to [Pre-intermediate](pre_intermediate/index.md) and work through the units in order.
+
+- **Unit 1 — Questions and present tenses:** [1A — Question patterns](pre_intermediate/unit_01/lesson_a.md), [1B — Present simple and people](pre_intermediate/unit_01/lesson_b.md), [1C — Present continuous and locations](pre_intermediate/unit_01/lesson_c.md), [Practical English 1 — Calling reception](pre_intermediate/unit_01/practical_english.md).
+- **Unit 2 — Past events and stories:** [2A — Past simple and holidays](pre_intermediate/unit_02/lesson_a.md), [2B — Past continuous and prepositions](pre_intermediate/unit_02/lesson_b.md), [2C — Sequencers and connectors](pre_intermediate/unit_02/lesson_c.md), [Revise and Check 1–2](pre_intermediate/unit_02/revise_and_check.md).
+- **Unit 3 — Plans, arrangements and definitions:** [3A — Intentions and predictions](pre_intermediate/unit_03/lesson_a.md), [3B — Future arrangements](pre_intermediate/unit_03/lesson_b.md), [3C — Word games](pre_intermediate/unit_03/lesson_c.md), [Practical English 2 — At the restaurant](pre_intermediate/unit_03/practical_english.md).
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |
