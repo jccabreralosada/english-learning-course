@@ -292,3 +292,9 @@ See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
 *Try to do* = make an effort; *try doing* = test a possible solution. *Manage to do* indicates success. *Remember to do* = remember a task; *remember doing* = recall the earlier action. *To learn* expresses action purpose; *for a lesson* uses for + noun.
 
 See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
+
+## Pre-intermediate 7B — gerund and activity preferences
+
+*Remember locking* refers to a memory; *remember to lock* refers to a task. *Try opening* tests a solution; *try to open* describes effort. Context may allow both. *Enjoy doing* versus *would like to do*.
+
+See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).

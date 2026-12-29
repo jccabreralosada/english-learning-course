@@ -400,3 +400,9 @@ See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
 *I plan to arrive early. I need to find out where to go. Could you show me how to use this? I hope to meet someone new. Remember to bring a notebook. I managed to finish.*
 
 See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
+
+## Pre-intermediate 7B — gerund and activity preferences
+
+*Do you mind waiting?* asks about an objection; *No, not at all* signals agreement to wait. *I feel like walking*, *I suggest meeting at noon*, *I look forward to seeing you* express preferences, proposals and anticipation.
+
+See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).

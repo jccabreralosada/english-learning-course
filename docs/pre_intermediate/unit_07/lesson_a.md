@@ -258,7 +258,7 @@ Choose the most precise word or expression; use the appropriate tense or object 
 9. Reminder for tomorrow: ___ to bring your notebook.
 10. I want to develop a new ability: I'm learning ___ (use) the software.
 11. Choose: make / do a good impression.
-12. Choose: take / make notes during the talk.
+12. Choose: take / do notes during the talk.
 13. The organizer offers to guide me around the building: she offers to show me ___.
 14. Rearrange: write / it / down.
 15. I don't know the room number; I need to ___ out where it is.
@@ -276,7 +276,7 @@ Choose the most precise word or expression; use the appropriate tense or object 
     9. Remember — reminder to do a task; don't forget is an alternative if rewriting.
     10. to use — learn to + base.
     11. make — make a good impression.
-    12. take — take notes.
+    12. take — take notes. Make notes is also natural, especially in British English.
     13. around — show someone around.
     14. write it down — pronoun before down.
     15. find — find out means discover information.
@@ -325,4 +325,4 @@ Aim for a sustained, flexible conversation with spontaneous follow-up. Ask for t
 | negative intended action | not to + base | I promised not to forget. |
 | modal | modal + base | I can help. |
 
-Use [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Collocations](../../reference/collocations.md), [Useful Expressions](../../reference/useful-expressions.md), [Confusing Words](../../reference/confusing-words.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Return to the [Pre-intermediate route](../index.md) or retrieve [Revise and Check 5–6](../unit_06/revise_and_check.md).
+Use [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Collocations](../../reference/collocations.md), [Useful Expressions](../../reference/useful-expressions.md), [Confusing Words](../../reference/confusing-words.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Continue with [7B — Gerund and activity preferences](lesson_b.md). Return to the [Pre-intermediate route](../index.md) or retrieve [Revise and Check 5–6](../unit_06/revise_and_check.md).

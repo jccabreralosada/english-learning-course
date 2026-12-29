@@ -233,3 +233,9 @@ See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
 *Show someone around* = guide them through a place; *write it down* = make a written note; *turn up* = arrive (informal); *find out* = discover information. *Look forward to meeting you* uses preposition to + -ing.
 
 See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
+
+## Pre-intermediate 7B — gerund and activity preferences
+
+Give up + -ing = stop doing something (*give up collecting stamps*). Carry on + -ing = continue (*carry on drawing*). Look forward to + -ing = anticipate positively (*look forward to seeing you*).
+
+See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).

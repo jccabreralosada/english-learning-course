@@ -457,3 +457,9 @@ See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
 Verb + to + base (want to join), it + be + adjective + to + base (it is easy to find), purpose (I called to ask), and selected question word + to + base (how to start). No *to* after can, must, should or will. A purpose does not confirm a result.
 
 See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
+
+## Pre-intermediate 7B — gerund and activity preferences
+
+Use -ing for an activity as a subject (*Reading helps*), after selected verbs (*enjoy reading*) and prepositions (*interested in reading*). In *I am reading*, the form belongs to the continuous tense. Contrast *stop reading* (end) with *stop to read* (pause for a purpose).
+
+See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).

@@ -132,3 +132,9 @@ See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
 *She wants to learn / She wanted to learn / Does she want to learn?* The main verb changes; to + base stays the same. After modal verbs use the bare base: *She can learn*. Negative intended action: *She decided not to leave*.
 
 See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
+
+## Pre-intermediate 7B — gerund and activity preferences
+
+Form -ing: read → reading, make → making, sit → sitting, lie → lying. Change the main verb for tense and agreement (*she enjoys reading*). Negate the activity with *not reading*. British travelling and American traveling are both correct.
+
+See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).

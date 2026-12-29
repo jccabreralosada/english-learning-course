@@ -52,5 +52,6 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 ## Unit 7
 
 - [7A — First day nerves](unit_07/lesson_a.md): to-infinitive functions, first-day intentions, reasons, preparation and linking.
+- [7B — Happiness is...](unit_07/lesson_b.md): gerunds, activity preferences, suggestions and -ing pronunciation.
 
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

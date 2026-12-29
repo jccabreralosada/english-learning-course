@@ -672,3 +672,9 @@ See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
 First-day preparation: attend a workshop (asistir a un taller), join a group (unirse a un grupo), organizer (organizador), notebook (cuaderno), entrance (entrada), instructions (instrucciones), feel nervous about (sentir nervios por).
 
 See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
+
+## Pre-intermediate 7B — gerund and activity preferences
+
+Describe activities and preferences: painting, making things by hand, playing board games, chatting, spending time outdoors, avoiding noise, sharing tools, and taking part in an activity.
+
+See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).

@@ -346,3 +346,9 @@ See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
 *make a good impression, take notes, check instructions, ask a question, join a group, attend a workshop, arrange to meet, manage to finish, promise to call, remember to bring*.
 
 See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
+
+## Pre-intermediate 7B — gerund and activity preferences
+
+Spend time outdoors, share ideas, take a break, make a mess, take part in an activity, clear up the room, practise speaking and enjoy making things.
+
+See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).

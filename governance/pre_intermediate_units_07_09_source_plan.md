@@ -26,3 +26,7 @@ Independent teaching plan: useful first-day intentions, gerund patterns and obli
 ## Initial increment — 29 December 2026
 
 7A authored in review: to-infinitive functions, selected verb/adjective patterns, purpose versus result, indirect practical questions, negative scope, common Spanish-speaker errors and introductory gerund contrasts; 20 original grammar and 16 vocabulary exercises with rationales, fictional preparation board, guided/free writing, all six skill outcomes and exact-ID tutor operation. Source p. 3 row 7A and starting page 54 directly confirmed. No CEFR claim. Next: check exact draft HEAD, four-mode table QA, semantic review and 7B. Other eleven pages remain pending; no partial publication.
+
+## Second increment — 29 December 2026
+
+7A exact HEAD 2f14a2e058a6546e92e62237270ce67f63c7e9df passed PR quality, visual and public UX Actions (91 pages, 364 viewport/theme checks, 3861 article links, zero problems). Four-mode preparation-table screenshots visually checked. Secondary review clarified the valid collocation make notes and added forward navigation. 7B authored in review after direct rechecking of contents p. 3 row 7B, p. 56, matching SHA-256 above. Original gerund explanations and contrasts, 20 grammar and 16 vocabulary items, fictional preference board, guided/free writing and oral tutor operation; no CEFR claim or bank-text attribution. Exact new HEAD checks and academic review remain pending. Ten pages remain unauthored. No partial publication.
