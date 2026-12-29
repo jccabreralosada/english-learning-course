@@ -26,7 +26,7 @@ The program follows a source-grounded topic sequence from **Elementary** to **Ad
 | 6 · Predictions and commitments | [6A — Will/won’t and opposite verbs](../pre_intermediate/unit_06/lesson_a.md) · [6B — Decisions, offers, promises and verb + back](../pre_intermediate/unit_06/lesson_b.md) · [6C — Verb forms and modifiers](../pre_intermediate/unit_06/lesson_c.md) · [Revise and Check 5–6](../pre_intermediate/unit_06/revise_and_check.md) |
 | 7 · Verb patterns and obligations | [7A — To-infinitive and first-day preparation](../pre_intermediate/unit_07/lesson_a.md), [7B — Gerund and activity preferences](../pre_intermediate/unit_07/lesson_b.md), [7C — Obligations and prohibitions](../pre_intermediate/unit_07/lesson_c.md), [Practical English 4 — Going to a pharmacy](../pre_intermediate/unit_07/practical_english.md) |
 | 8 · Advice and choices | [8A — Advice and get](../pre_intermediate/unit_08/lesson_a.md), [8B — First conditional](../pre_intermediate/unit_08/lesson_b.md), [8C — Possessive pronouns](../pre_intermediate/unit_08/lesson_c.md), [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md) |
-| 9 · Hypothetical situations | [9A — Second conditional and animals](../pre_intermediate/unit_09/lesson_a.md) |
+| 9 · Hypothetical situations | [9A — Second conditional and animals](../pre_intermediate/unit_09/lesson_a.md), [9B — Duration and feelings](../pre_intermediate/unit_09/lesson_b.md) |
 
 The five later levels currently offer introductions.
 

@@ -448,3 +448,9 @@ See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
 *What would you choose if you had more space? If I were you, I'd use bigger pictures. If we had another board, we could add a panel. More visitors might be interested.* Distinguish an imagined option from an actual plan.
 
 See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).
+
+## Asking about duration
+
+*How long have you known her?* — ask about an ongoing relationship. *Since May / for a year* — indicate the beginning or period. *When did you meet?* — ask for the completed starting event. *Would you like to talk about it?* — invite, without pressure.
+
+See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).

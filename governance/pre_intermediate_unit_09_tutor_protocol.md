@@ -19,3 +19,23 @@ Use actual audio to model stress in familiar independently chosen words such as 
 ### Feedback and extension
 
 Sustain learner-led questions for about five minutes or longer if useful and welcomed. After meaningful turns give two to four prioritized corrections in form, meaning, naturalness or evidenced pronunciation, then prompt reformulation and fresh transfer. Revisit 8B, 8A or the linked past-form prerequisites as needed. No grades, scoring or progress changes.
+
+## pre_intermediate.unit_09.lesson_b
+
+Retrieve this exact ID, lesson and prerequisites. Use invented characters, not requests to disclose personal fears; this is formative language practice, not clinical advice or assessment.
+
+### Listening
+
+Create a fresh spoken interview with a fictional club member. Set a clear reference date and describe at least two continuing states, starting points and durations, plus one finished interval and a feeling expression. Read naturally at an accessible pace; initially withhold the transcript when audio is available. Ask the learner to reconstruct the timeline and clarify missing details. Replay, slow down, paraphrase and offer brief Spanish support before revealing the script.
+
+### Speaking
+
+Invite the learner to invent a character or discuss neutral routines. Ask how long the character has known someone, owned something or been a member; ask when the relevant starting event occurred. Swap roles and introduce a discrepancy in a date or duration so the learner must ask a follow-up, correct it and summarize what continues. Encourage natural for/since phrases and feeling vocabulary without pressure to disclose real fears. Accept valid variants such as present perfect continuous for suitable activities, but distinguish the controlled simple-form target.
+
+### Pronunciation
+
+Use actual audio to model sentence focus: TWO YEARS versus since MAY, or two MONTHS versus two YEARS. Teach prominence as meaning-dependent; contrast the same sentence with different focus in a realistic correction. Practise listening discrimination, meaningful chunks and spontaneous responses. No obligatory IPA, no accent imitation target and no unsupported claims from transcripts or text alone.
+
+### Feedback and extension
+
+Sustain a flexible learner-led exchange for about five minutes or longer if welcomed. Provide two to four prioritized corrections after meaningful turns; distinguish form, intended meaning and optional naturalness, then prompt reformulation and a new context. Return to 4A/4B or Elementary 12A if needed. No scores, private progress changes or diagnosis.

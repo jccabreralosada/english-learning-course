@@ -66,5 +66,6 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 ## Unit 9
 
 - [9A — Beware of the dog](unit_09/lesson_a.md): second conditional, animals and insects, hypothetical alternatives and word stress.
+- [9B — Fearof.net](unit_09/lesson_b.md): present perfect for duration, fear words, for/since phrases and sentence stress.
 
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

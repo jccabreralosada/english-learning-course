@@ -92,7 +92,7 @@ After the Elementary review, advance to [Pre-intermediate](pre_intermediate/inde
 - **Unit 7 — Verb patterns and obligations:** [7A — To-infinitive and first-day preparation](pre_intermediate/unit_07/lesson_a.md), [7B — Gerund and activity preferences](pre_intermediate/unit_07/lesson_b.md), [7C — Obligations and prohibitions](pre_intermediate/unit_07/lesson_c.md), [Practical English 4 — Going to a pharmacy](pre_intermediate/unit_07/practical_english.md).
 
 - **Unit 8 — Advice and choices:** [8A — Advice and get](pre_intermediate/unit_08/lesson_a.md), [8B — First conditional](pre_intermediate/unit_08/lesson_b.md), [8C — Possessive pronouns](pre_intermediate/unit_08/lesson_c.md), [Revise and Check 7–8](pre_intermediate/unit_08/revise_and_check.md).
-- **Unit 9 — Hypothetical situations:** [9A — Second conditional and animals](pre_intermediate/unit_09/lesson_a.md).
+- **Unit 9 — Hypothetical situations:** [9A — Second conditional and animals](pre_intermediate/unit_09/lesson_a.md), [9B — Present perfect duration and feelings](pre_intermediate/unit_09/lesson_b.md).
 
 ## Six connected skills
 

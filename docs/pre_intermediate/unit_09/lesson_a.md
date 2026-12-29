@@ -208,7 +208,7 @@ Choose the requested pattern. If the context leaves the viewpoint open, explain 
 15. Identify the meaning of 'd: *I'd draw a butterfly if I could.*
 16. Choose the first conditional for an open future plan: *If the hall (opens / opened) tomorrow, we (will / would) move the display there.*
 17. Choose the second conditional for an explicitly imaginary present: *We don't have a studio. If we (have / had) one, we (will / would) make models.*
-18. Rewrite using might for an uncertain imagined result: *If we had an insect panel, some visitors would be interested.*
+18. Rewrite using might instead of would for a less certain imagined result: *If we had an insect panel, some visitors would be interested.*
 19. Give tentative advice using *If I were you...* to a fictional illustrator deciding how to label a drawing.
 20. Write two contrasting questions about a possible event: one first conditional as an open plan, one second conditional as a remote idea. Give one reason for the difference.
 
@@ -320,4 +320,4 @@ Ask for two to four prioritized corrections after meaningful turns, then reformu
 | Question | What would you choose if you had more space? |
 | Animal vocabulary | one sheep, two sheep; a bird with feathers |
 
-Use [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Confusing Words](../../reference/confusing-words.md), [Collocations](../../reference/collocations.md), [Useful Expressions](../../reference/useful-expressions.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Return to [Revise and Check 7–8](../unit_08/revise_and_check.md) or the [Pre-intermediate route](../index.md).
+Use [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Confusing Words](../../reference/confusing-words.md), [Collocations](../../reference/collocations.md), [Useful Expressions](../../reference/useful-expressions.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Return to [Revise and Check 7–8](../unit_08/revise_and_check.md) or the [Pre-intermediate route](../index.md). Continue with [9B — present perfect for duration](lesson_b.md).

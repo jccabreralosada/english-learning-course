@@ -281,3 +281,9 @@ See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
 *Look after* a pet (care for it), *find out about* a species (learn information), *grow up* (become an adult), *feed on* (eat a type of food). *If I had more time, I'd find out about local birds.*
 
 See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).
+
+## Feelings and clarification
+
+*Calm down* — become calmer; *find out* — discover information; *talk about* — discuss a topic (verb + preposition). *Get scared* is get + adjective, not a phrasal verb.
+
+See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).

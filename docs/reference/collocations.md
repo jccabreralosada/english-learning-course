@@ -394,3 +394,15 @@ See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
 *A pet rabbit, a herd of cows, a flock of sheep, a pair of wings, soft fur, brown feathers, a curved beak, live in a forest, build a nest, identify a species, a photo of a fox*. Use accurate descriptions rather than unsupported generalizations.
 
 See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).
+
+## Feelings and duration
+
+| Combination | Example |
+|---|---|
+| afraid of | afraid of heights |
+| nervous about | nervous about a performance |
+| worried about | worried about a delay |
+| build confidence | build confidence through practice |
+| for a long time | known her for a long time |
+
+See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).

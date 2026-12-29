@@ -180,3 +180,14 @@ See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
 Hypothetical past forms: *have/had, know/knew, live/lived, be/were, do/did*. Negative: *If we didn't have space, we wouldn't use it*. After would/could/might use the base form. *I'd visit* = I would visit here; *What would you choose if you had more space?*
 
 See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).
+
+## Duration and ongoing states
+
+| Base | Past | Past participle | Ongoing example |
+|---|---|---|---|
+| know | knew | known | I have known her since May. |
+| be | was/were | been | He has been here for a week. |
+| have | had | had | She has had it for years. |
+| live | lived | lived | We have lived here since 2024. |
+
+See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).

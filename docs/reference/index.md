@@ -28,4 +28,4 @@ Find a word, verb form, rule or expression **without opening a full lesson**. Th
 
 **Unit 8:** [8A — Advice and get](../pre_intermediate/unit_08/lesson_a.md), [8B — First conditional](../pre_intermediate/unit_08/lesson_b.md), [8C — Possessive pronouns](../pre_intermediate/unit_08/lesson_c.md), [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
 
-**Unit 9:** [9A — Second conditional and animals](../pre_intermediate/unit_09/lesson_a.md).
+**Unit 9:** [9A — Second conditional and animals](../pre_intermediate/unit_09/lesson_a.md), [9B — Present perfect duration and feelings](../pre_intermediate/unit_09/lesson_b.md).

@@ -505,3 +505,16 @@ See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
 Second conditional: *If we had another room, we would display more photos*. Past simple in the if-clause marks hypothetical distance, not necessarily past time; would + base in the result. Compare first conditional *If we get a room, we'll use it*. Use *If I were you, I'd...* for tentative advice; could/might can express an imagined option or uncertainty.
 
 See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).
+
+## Continuing states — present perfect with for and since
+
+| Meaning | Example |
+|---|---|
+| Duration to now | I have known her for two years. |
+| Beginning to now | She has been here since Monday. |
+| Question | How long have you had it? |
+| Finished beginning | I bought it two years ago. |
+
+For + length; since + starting point. For can also occur with past simple when the interval is finished.
+
+See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
