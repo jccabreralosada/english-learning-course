@@ -648,3 +648,9 @@ Cardinal = count (*six*); ordinal = position (*sixth*); decimal = point notation
 ## Shopping returns
 
 *Receipt, price tag, size, fit, tight, loose, faulty, damaged, in stock, out of stock, exchange, refund, store credit, price difference.* A refund is money returned, an exchange replaces the item, store credit is value to spend at the shop. See [Practical English 3](../pre_intermediate/unit_05/practical_english.md).
+
+## Pre-intermediate 6A — predictions and opposite verbs
+
+Opposite verbs in context: win/lose a match, pass/fail an exam, buy/sell a ticket, lend/borrow a tool, start/finish work, catch/miss a bus, increase/decrease a price.
+
+See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).

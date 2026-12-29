@@ -433,3 +433,9 @@ Use many/a few/few with countable plurals and much/a little/little with uncounta
 ## Polite shop-return requests
 
 *I bought it on Friday; I haven’t used it yet. It is too small. Could I exchange it? Could you tell me whether a larger size is in stock?* Use past simple for finished time, have + participle for experience up to now, and a base verb after could. See [Practical English 3](../pre_intermediate/unit_05/practical_english.md).
+
+## Pre-intermediate 6A — predictions and opposite verbs
+
+Predictions use will/won’t + base. Use probably before won’t (probably won’t rain), or after will (will probably rain). Maybe it will rain / It might rain express possibility; do not combine will and might. Compare future arrangements and schedules with predictions; both will and going to can express predictions.
+
+See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).

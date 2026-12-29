@@ -88,6 +88,8 @@ After the Elementary review, advance to [Pre-intermediate](pre_intermediate/inde
 
 - **Unit 5 — Comparisons and quantities:** [5A — Comparative adjectives, adverbs and numbers](pre_intermediate/unit_05/lesson_a.md), [5B — Superlatives and town descriptions](pre_intermediate/unit_05/lesson_b.md), [5C — Quantities and health language](pre_intermediate/unit_05/lesson_c.md), [Practical English 3 — Taking something back to a shop](pre_intermediate/unit_05/practical_english.md).
 
+- **Unit 6 — Predictions:** [6A — Will/won’t and opposite verbs](pre_intermediate/unit_06/lesson_a.md).
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

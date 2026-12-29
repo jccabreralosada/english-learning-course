@@ -135,7 +135,7 @@ The following training shop is invented. Its options are defined only for this e
 | Stock check | Grey size 8: £38; blue size 8: £42 |
 | Refund option | Shop offers a full £38 refund to original payment method if this return is accepted |
 
-The receipt confirms the item, date and amount in the scenario. The stock check and refund option are the assistant's fictional statements, not part of the original receipt. Grey size 8 is the same price; blue size 8 costs £4 more. The preferred item and actual return decision are not yet confirmed. No timeline for a refund is stated.
+The receipt confirms the item, date and amount in the scenario. The stock check and refund option are the assistant's fictional statements, not part of the original receipt. Grey size 8 is the same price; blue size 8 costs £4 more. At this point the customer has not chosen a final option and the actual return decision is not yet confirmed. No timeline for a refund is stated.
 
 ## 5. Read an original conversation
 
@@ -283,3 +283,5 @@ Continue with meaningful follow-up turns rather than a fixed script. Ask for two
 Explain the purchase date, current problem and preferred resolution, then ask what is available. Clarify the price and timing, confirm what has actually happened, and keep your language polite and specific.
 
 Explore [Useful Expressions](../../reference/useful-expressions.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Collocations](../../reference/collocations.md), [Phrasal Verbs](../../reference/phrasal-verbs.md), [Grammar Rules](../../reference/grammar-rules.md), [Confusing Words](../../reference/confusing-words.md) and [Numbers & Dates](../../reference/numbers-dates.md). Return to [Pre-intermediate](../index.md).
+
+Next: [6A — Think positive - or negative?](../unit_06/lesson_a.md).

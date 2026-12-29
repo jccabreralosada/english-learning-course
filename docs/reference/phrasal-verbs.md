@@ -209,3 +209,9 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Take back, bring back and try on
 
 *Take the shoes back / take them back; bring the shoes back / bring them back; try the shoes on / try them on.* With separable uses put the object pronoun between the verb and particle. See [Practical English 3](../pre_intermediate/unit_05/practical_english.md).
+
+## Pre-intermediate 6A — predictions and opposite verbs
+
+Turn on/off the lights; turn them on/off (pronoun between verb and particle). Put on/take off a jacket; a plane takes off (different meaning). Run out of boxes = have none left.
+
+See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).

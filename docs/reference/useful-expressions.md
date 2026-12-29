@@ -376,3 +376,9 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Asking about a return or exchange
 
 *I’d like to exchange this. Could you check whether you have a larger size? Would I need to pay the difference? Is that a refund or store credit? So the exchange is complete, right?* Confirm the outcome rather than assume a policy or payment. See [Practical English 3](../pre_intermediate/unit_05/practical_english.md).
+
+## Pre-intermediate 6A — predictions and opposite verbs
+
+I think it’ll work. It probably won’t rain. Maybe we’ll need help. I’m not sure yet. What do you think will happen? What if the forecast changes? I hope we’ll win.
+
+See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).

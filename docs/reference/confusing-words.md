@@ -268,3 +268,9 @@ Historic implies historical significance, not merely age. Crowded emphasizes man
 ## Return, exchange, refund and store credit
 
 Return = give back the item; exchange = replace it with another; refund = money paid back; store credit = value to spend later with the shop. An offer or request is not the same as a completed outcome. See [Practical English 3](../pre_intermediate/unit_05/practical_english.md).
+
+## Pre-intermediate 6A — predictions and opposite verbs
+
+Borrow = receive temporarily; lend = give temporarily. Buy from / sell to describe the same purchase from opposite sides. Lose a bag vs miss a bus. I hope we’ll win = desire; I think we’ll win = expectation.
+
+See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).

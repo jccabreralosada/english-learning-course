@@ -322,3 +322,9 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 ## Shop-return combinations
 
 *Keep the receipt, check the stock, exchange X for Y, return X to the shop, request a refund, pay the difference, replace X with Y.* See [Practical English 3](../pre_intermediate/unit_05/practical_english.md).
+
+## Pre-intermediate 6A — predictions and opposite verbs
+
+Win a match, pass a test, borrow a pen from a friend, lend a friend a pen, spend money on transport, arrive at a station, leave for home, make a prediction.
+
+See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).

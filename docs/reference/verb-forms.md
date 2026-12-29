@@ -108,3 +108,9 @@ Group identical forms (*put/put/put*), equal past/participle (*catch/caught/caug
 ## Hurt and reported duration
 
 *My wrist hurts* (present); *I hurt my wrist yesterday* (past hurt); *I’ve had pain for two days / since Monday* (duration or start, still relevant). This is a language example, not a suggested waiting time. See [Pre-intermediate 5C](../pre_intermediate/unit_05/lesson_c.md).
+
+## Pre-intermediate 6A — predictions and opposite verbs
+
+Will + base: I will arrive; she will arrive; it will be fine. Negative: won’t arrive. Question: Will they arrive? The form stays the same for all subjects. Full will in affirmative short answers: Yes, they will.
+
+See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).

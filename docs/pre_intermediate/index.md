@@ -39,4 +39,8 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 - [5C — How much is enough?](unit_05/lesson_c.md): quantifiers, too/enough, body and symptom vocabulary, and language-only requests for help.
 - [Practical English 3 — Taking something back to a shop](unit_05/practical_english.md): explain problems, request an exchange or refund, clarify options and confirm the result.
 
+## Unit 6
+
+- [6A — Think positive - or negative?](unit_06/lesson_a.md): will/won’t predictions, opposite verbs and uncertainty.
+
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).
