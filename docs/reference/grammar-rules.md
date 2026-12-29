@@ -481,3 +481,9 @@ See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
 Should + base expresses advice or expectation; shouldn’t is negative advice. Ask *Should I call? What should I do?* No do/does or to. Contrast *should*, *could* (option), *have to* (necessity) and *mustn’t* (prohibition).
 
 See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
+
+## Pre-intermediate 8B — future conditions and confusing verbs
+
+A possible future condition normally uses if + present simple, with will + base for its expected result: *If it rains, we'll move indoors.* Result-first order normally needs no comma. *What will we do if it rains?* Modal or imperative results express different meanings: *If you need help, call me.* Unless can express an exception: *We'll meet outside unless it rains.*
+
+See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).

@@ -23,3 +23,25 @@ Exact printed vowel symbols in the privately supplied 8A index are not reliably 
 ### Feedback and extension
 
 Aim flexibly for around five minutes or longer if useful and welcomed. After meaningful turns, give two to four prioritized corrections across meaning, grammar, naturalness and evidenced pronunciation; prompt reformulation and transfer to a new choice. Revisit 7C, 7A or 6B if helpful. Respect stop requests; no official assessment, progress edits or personal information.
+
+## pre_intermediate.unit_08.lesson_b
+
+### Preparation
+
+Retrieve [8B](../docs/pre_intermediate/unit_08/lesson_b.md) by exact ID, with 6A and 8A prerequisites. Elicit a simple possible future condition; adapt pace and offer Spanish support if necessary.
+
+### Listening
+
+Create a new original spoken planning dialogue with two possible future conditions, their consequences, one actual arrangement and one uncertain detail. Include natural contractions and at least two confusing-verb contrasts. Initially withhold the transcript if audio is available. Ask the learner to distinguish conditions from facts and explain the proposed response. Replay, slow down or rephrase as needed; reveal key/transcript after an attempt.
+
+### Speaking
+
+Co-plan a non-sensitive imaginary event or study meeting. Let the learner ask questions, suggest contingencies and assign responsibilities. Change one condition, encourage an alternative with can/might or an imperative, and reverse roles. Prompt accurate collocations and viewpoint (bring/take, lend/borrow, say/tell). Follow the learner's interests and sustain conversation flexibly; do not require personal details or a fixed script.
+
+### Pronunciation
+
+Model independent homophone pairs in original short audio contexts (e.g. see/sea, hear/here, write/right). Ask the learner to infer meaning from context and clarify an ambiguous word through a definition or spelling. Model contractions in conditional clauses as optional connected speech. Respect accent variation, use no mandatory IPA, and only make acoustic observations when actual audio supports them. If text-only, practise spelling and discourse clarification instead.
+
+### Feedback and extension
+
+Aim for a sustained conversation of around five minutes or longer if helpful and welcomed. Give two to four prioritized corrections after meaningful turns, invite reformulation and transfer to another context. Address meaning, grammar, naturalness and evidenced pronunciation. No official grade, personal data or progress changes.

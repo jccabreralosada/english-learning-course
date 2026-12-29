@@ -257,3 +257,9 @@ See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
 *Get on/off the bus*, *get in/out of the car*, *get up* (rise), *get back* (return), *get on well with* (have a good relationship; also get along with). Learn them as whole phrases.
 
 See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
+
+## Pre-intermediate 8B — future conditions and confusing verbs
+
+*Set up* a table (prepare it), *put off* a meeting (delay it), *find out whether* a room is free (discover), *pick up* a box (collect). With object pronouns: *set it up, put it off, pick it up*. *If the room is free, we'll set it up.*
+
+See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).

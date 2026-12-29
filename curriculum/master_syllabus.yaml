@@ -3805,6 +3805,77 @@ levels:
       - vowel_listening
       content_version: 0.1.0
       editorial_status: in_review
+    - id: pre_intermediate.unit_08.lesson_b
+      source_lesson: 8B
+      title: Murphy's Law
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image(1).png
+        asset_sha256: 493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831
+        scope: Contents page 3, Unit 8B; textbook starts p. 64; first conditional, confusing verbs, homophones
+        verified_against_user_image: true
+      grammar:
+      - name: if + present, will + infinitive (first conditional)
+        origin: source_index_confirmed
+      - name: condition-result meaning, questions, negatives, clause order, modal and imperative results, unless and future time
+        origin: program_extension
+      vocabulary:
+      - name: confusing verbs
+        origin: source_index_confirmed
+      - name: original everyday verb contrasts, collocations and contingency-planning expressions
+        origin: program_extension
+      source_pronunciation:
+      - name: homophones
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_03.lesson_a
+      - pre_intermediate.unit_06.lesson_a
+      - pre_intermediate.unit_08.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Express possible future conditions, consequences and alternative responses in statements and questions.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Distinguish everyday confusing verbs through meaning, viewpoint, objects and prepositions.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Communicate a fictional practical plan with clear contingencies, responsibilities and uncertainty.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify conditions, consequences and confirmed versus possible information in fresh spoken plans.
+        origin: program_extension
+      - skill: speaking
+        outcome: Negotiate a flexible plan, ask about changes and choose accurate contrasting verbs.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize homophones in spoken context and clarify spelling or meaning using audio-supported feedback.
+        origin: program_extension
+      writing_outcome: Compose a fictional contingency message with clear conditions, alternative actions and accurate verb choices.
+      review_tags:
+      - first_conditional
+      - future_conditions
+      - confusing_verbs
+      - contingency_plans
+      - homophones
+      content_version: 0.1.0
+      editorial_status: in_review
   - number: 9
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."

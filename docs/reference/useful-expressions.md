@@ -424,3 +424,9 @@ See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
 *What should I do?*, *I think you should ask*, *You could try the daytime session*, *It depends*, *I don’t think you should rush*. Give a reason and check what is actually decided.
 
 See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
+
+## Pre-intermediate 8B — future conditions and confusing verbs
+
+*What will we do if it rains? If that happens, we'll move indoors. If you need help, call me. We'll meet outside unless it rains. Did you mean right, as in correct, or write, as in a message?* Use these to discuss contingency plans and clarify ambiguous speech.
+
+See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).

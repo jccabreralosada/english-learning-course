@@ -370,3 +370,9 @@ See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
 Get a message, get a ticket, get ready, get tired, get to the station, get home, get a bus. Ask for advice, take advice, make a decision, weigh up options and check a timetable.
 
 See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
+
+## Pre-intermediate 8B — future conditions and confusing verbs
+
+*Miss the bus; lose your keys; lend someone a pen; borrow a pen from someone; remind someone to call; say hello; tell someone the news; wait for the bus; expect rain; win a prize; earn money.* Context determines bring/take and see/watch choices.
+
+See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).

@@ -316,3 +316,9 @@ See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
 *Should* (advice or expectation) versus *have to* (necessity); *shouldn’t* is not the same as *don’t have to*. *Get ready* describes preparation, *be ready* a state; *get to the station* but *get home/there*.
 
 See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
+
+## Pre-intermediate 8B — future conditions and confusing verbs
+
+*Lend* gives temporarily; *borrow* receives temporarily. *Remember* recalls or does not forget; *remind* helps someone remember. *Miss the bus* versus *lose a key*. *Hope* expresses desire; *expect* expresses likelihood. *Wait for* means remain until something happens. *Hear/here* and *write/right* may sound identical; context identifies meaning.
+
+See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).

@@ -156,3 +156,9 @@ See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
 Should is invariant: she should go, they shouldn’t go. Get → got → got (common British English) / gotten (common American English for dynamic meanings). After a modal use get; getting describes an ongoing change in *It’s getting dark*.
 
 See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
+
+## Pre-intermediate 8B — future conditions and confusing verbs
+
+Present in a future if-clause: *If she arrives / doesn't arrive*, not ordinary future *if she will arrive*. In the result, will/won't + base: *we'll wait / we won't wait*. Useful irregular forms: bring/brought/brought, take/took/taken, lend/lent/lent, lose/lost/lost, hear/heard/heard, win/won/won.
+
+See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).

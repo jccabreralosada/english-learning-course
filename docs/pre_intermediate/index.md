@@ -59,5 +59,6 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 ## Unit 8
 
 - [8A — Should I stay or should I go?](unit_08/lesson_a.md): advice, modal contrasts, get patterns and useful vowel practice.
+- [8B — Murphy's Law](unit_08/lesson_b.md): possible future conditions, confusing verbs, contingencies and homophones.
 
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

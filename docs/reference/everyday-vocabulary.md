@@ -696,3 +696,9 @@ See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
 Get can mean acquire, receive, become, arrive, take transport or (informally) understand: *get a ticket, get a message, get cold, get home, get the bus, get the joke*. Context determines the meaning.
 
 See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
+
+## Pre-intermediate 8B — future conditions and confusing verbs
+
+Contingency-plan language: *a reserved hall, a locked gate, a caretaker, a volunteer, a welcome desk, a collection*. *Bring your books here; take the box to the office; wear a coat; carry a bag; watch a match; look at a map*. Learn the viewpoint and common object together.
+
+See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).

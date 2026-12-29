@@ -69,7 +69,7 @@ In the negative, use *should not* or its contraction *shouldn't*. The full form 
 | Question | Meaning | Possible answer |
 |---|---|---|
 | Should I take the bus? | asks for advice | Yes, you should. |
-| Should we book first? | asks for a recommendation | No, you don't need to, but it's a good idea. |
+| Should we book first? | asks for a recommendation | You don't need to, but it's a good idea. |
 | What should I bring? | asks for a detail | You should bring a notebook. |
 | Where should we meet? | asks for a suggested place | At the entrance, I think. |
 | Who should call the organiser? | asks which person should act | I can call. |
@@ -313,4 +313,4 @@ Aim for sustained, flexible conversation. After meaningful turns, request two to
 | become | It's getting dark. |
 | arrive | We got home late. |
 
-Use [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Collocations](../../reference/collocations.md), [Useful Expressions](../../reference/useful-expressions.md), [Confusing Words](../../reference/confusing-words.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Return to [Practical English 4](../unit_07/practical_english.md) or the [Pre-intermediate route](../index.md).
+Use [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Collocations](../../reference/collocations.md), [Useful Expressions](../../reference/useful-expressions.md), [Confusing Words](../../reference/confusing-words.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Continue with [8B — First conditional](lesson_b.md). Return to [Practical English 4](../unit_07/practical_english.md) or the [Pre-intermediate route](../index.md).

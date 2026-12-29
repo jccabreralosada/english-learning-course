@@ -26,4 +26,4 @@ Find a word, verb form, rule or expression **without opening a full lesson**. Th
 
 **Unit 7:** [7A — To-infinitive, first-day preparation and useful verb patterns](../pre_intermediate/unit_07/lesson_a.md), [7B — Gerund and activity preferences](../pre_intermediate/unit_07/lesson_b.md), [7C — Obligations and prohibitions](../pre_intermediate/unit_07/lesson_c.md), [Practical English 4 — Going to a pharmacy](../pre_intermediate/unit_07/practical_english.md).
 
-**Unit 8:** [8A — Advice and get](../pre_intermediate/unit_08/lesson_a.md).
+**Unit 8:** [8A — Advice and get](../pre_intermediate/unit_08/lesson_a.md), [8B — First conditional](../pre_intermediate/unit_08/lesson_b.md).
