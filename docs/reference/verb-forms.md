@@ -92,3 +92,37 @@ Group identical forms (*put/put/put*), equal past/participle (*catch/caught/caug
 ## Future arrangement with present continuous
 
 *Am/is/are + -ing* with future context: *Are you meeting Kim tomorrow? Yes, I am.* Use be for questions and negatives, not do/does. See [Pre-intermediate 3B](../pre_intermediate/unit_03/lesson_b.md).
+
+## Present perfect with progress adverbs
+
+*She has just made breakfast; we have already done the dishes; they haven’t taken the rubbish out yet.* Use have/has + past participle (do/did/done, make/made/made, take/took/taken). See [Pre-intermediate 4A](../pre_intermediate/unit_04/lesson_a.md).
+
+## Experience and a specific purchase
+
+*Have you ever bought one? Yes, I have. I bought it on Monday. Did you pay by card?* Have/has + participle; did + base. Irregular choose/chose/chosen, wear/wore/worn, buy/bought/bought. See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).
+
+## Participles in experience superlatives
+
+*The best meal I’ve ever had; the longest journey she’s ever made; the oldest building we’ve ever seen.* Have/has + past participle; use past simple to locate a completed event in a finished period. See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).
+
+## Hurt and reported duration
+
+*My wrist hurts* (present); *I hurt my wrist yesterday* (past hurt); *I’ve had pain for two days / since Monday* (duration or start, still relevant). This is a language example, not a suggested waiting time. See [Pre-intermediate 5C](../pre_intermediate/unit_05/lesson_c.md).
+
+## Pre-intermediate 6A — predictions and opposite verbs
+
+Will + base: I will arrive; she will arrive; it will be fine. Negative: won’t arrive. Question: Will they arrive? The form stays the same for all subjects. Full will in affirmative short answers: Yes, they will.
+
+See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).
+
+## Pre-intermediate 6B — decisions, offers and verb + back
+
+I'll help (offer or decision); I won't forget (promise); Will you call me back? (request); Shall I help? (offer); Shall we leave? (suggestion). Same base form after each modal. I'll call when I arrive (present form in future time clause).
+
+See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
+
+## Pre-intermediate 6C — verb forms and modifiers
+
+Choose by viewpoint: she works (habit), is working (activity), worked (finished past), was working (past activity), has worked (past connected to now), is going to work (intention/prediction), will work (prediction/decision/commitment). She is meeting us tomorrow (arrangement).
+
+See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).

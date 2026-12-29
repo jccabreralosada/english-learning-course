@@ -25,4 +25,28 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 - [3C — Word games](unit_03/lesson_c.md): defining relative clauses, paraphrasing and silent e.
 - [Practical English 2 — At the restaurant](unit_03/practical_english.md): menu vocabulary, polite ordering, clarification and service repair.
 
+## Unit 4
+
+- [4A — Who does what?](unit_04/lesson_a.md): present perfect progress, household tasks, make/do and letters y and j.
+- [4B — In your basket](unit_04/lesson_b.md): present perfect versus past simple, shopping and c/ch.
+- [4C — Weekend experiences](unit_04/lesson_c.md): indefinite compounds, cause/reaction adjectives and vowel practice.
+- [Revise and Check 3–4](unit_04/revise_and_check.md): integrated retrieval of plans, arrangements, progress, shopping and restaurant interaction.
+
+## Unit 5
+
+- [5A — I want it NOW!](unit_05/lesson_a.md): comparative adjectives and adverbs, as ... as, number types and factual recommendations.
+- [5B — Twelve lost wallets](unit_05/lesson_b.md): superlatives with experience up to now, town descriptions and sentence stress.
+- [5C — How much is enough?](unit_05/lesson_c.md): quantifiers, too/enough, body and symptom vocabulary, and language-only requests for help.
+- [Practical English 3 — Taking something back to a shop](unit_05/practical_english.md): explain problems, request an exchange or refund, clarify options and confirm the result.
+
+## Unit 6
+
+- [6A — Think positive - or negative?](unit_06/lesson_a.md): will/won’t predictions, opposite verbs and uncertainty.
+
+- [6B — I'll always love you](unit_06/lesson_b.md): will/won’t/shall for decisions, offers, promises, suggestions and verb + back.
+
+- [6C — The meaning of dreaming](unit_06/lesson_c.md): present, past and future verb forms, degree modifiers and ea pronunciation.
+
+- [Revise and Check 5–6](unit_06/revise_and_check.md): cumulative ungraded practice, shop return communication and connected tutor review.
+
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

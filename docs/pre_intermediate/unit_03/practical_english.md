@@ -267,4 +267,4 @@ Ask for two to four high-value corrections after substantial turns, reformulate 
 
 Ask about the menu, order politely, confirm quantities and changes, and check the bill before payment. Describe unfamiliar words using their category and function. Keep requests, proposed solutions and completed actions distinct.
 
-Explore [Useful Expressions](../../reference/useful-expressions.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Collocations](../../reference/collocations.md), [Phrasal Verbs](../../reference/phrasal-verbs.md), [Grammar Rules](../../reference/grammar-rules.md) and [Numbers & Dates](../../reference/numbers-dates.md). Return to [Pre-intermediate](../index.md).
+Explore [Useful Expressions](../../reference/useful-expressions.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Collocations](../../reference/collocations.md), [Phrasal Verbs](../../reference/phrasal-verbs.md), [Grammar Rules](../../reference/grammar-rules.md) and [Numbers & Dates](../../reference/numbers-dates.md). Continue to [4A — Progress updates](../unit_04/lesson_a.md), or return to [Pre-intermediate](../index.md).

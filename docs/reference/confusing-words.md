@@ -240,3 +240,49 @@ Use *while* before a clause (*while we were waiting*), *during* before a noun ph
 ## Bill, receipt, dish and plate
 
 A restaurant *bill* (US *check*) states the amount to pay; a *receipt* normally documents payment. A *dish* can mean prepared food; a *plate* can mean the object on which it is served. *Dessert* is the sweet course; a *desert* is a dry region. See [Pre-intermediate 3C](../pre_intermediate/unit_03/lesson_c.md) and [Practical English 2](../pre_intermediate/unit_03/practical_english.md).
+
+## Already, yet, just; make and do
+
+*I’ve already finished* reports completion before now; *Have you finished yet?* asks about expected completion; *I’ve just finished* reports very recent completion. Compare *make the bed* and *do the laundry* as established chunks. See [Pre-intermediate 4A](../pre_intermediate/unit_04/lesson_a.md).
+
+## Fit, suit, receipt and recipe
+
+*The jacket fits me* (size); *the colour suits me* (looks good). A receipt records a purchase/payment; a recipe gives food preparation instructions. See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).
+
+## Bored or boring; nobody or anybody
+
+*I’m bored* describes my reaction; *I’m boring* describes me as a possible cause. *I saw nobody* and *I didn’t see anybody* are standard negative alternatives; not *I didn’t see nobody* for that meaning in standard writing. See [Pre-intermediate 4C](../pre_intermediate/unit_04/lesson_c.md).
+
+## Good/well, fast and hard/hardly
+
+*A good driver drives well; a better driver drives better.* Fast can describe a thing or action (*a fast train, it runs fast*); use faster, not fastly. *Work hard* means use effort; *hardly work* means almost not work. See [Pre-intermediate 5A](../pre_intermediate/unit_05/lesson_a.md).
+
+## Historic/old, crowded/lively, been/gone
+
+Historic implies historical significance, not merely age. Crowded emphasizes many people in space; lively emphasizes activity. *I’ve been to the town* usually describes a visit and return; *she’s gone to the town* suggests she has left and is not back yet. See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).
+
+## Few/a few, little/a little, too/very and cold
+
+*A few chairs / a little time* means some; *few chairs / little time* emphasizes scarcity. *Very loud* describes high degree; *too loud* exceeds a limit for a purpose. *Have a cold* describes illness; *feel cold* describes temperature sensation; Spanish constipado often means a cold, not English constipated. See [Pre-intermediate 5C](../pre_intermediate/unit_05/lesson_c.md).
+
+## Return, exchange, refund and store credit
+
+Return = give back the item; exchange = replace it with another; refund = money paid back; store credit = value to spend later with the shop. An offer or request is not the same as a completed outcome. See [Practical English 3](../pre_intermediate/unit_05/practical_english.md).
+
+## Pre-intermediate 6A — predictions and opposite verbs
+
+Borrow = receive temporarily; lend = give temporarily. Buy from / sell to describe the same purchase from opposite sides. Lose a bag vs miss a bus. I hope we’ll win = desire; I think we’ll win = expectation.
+
+See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).
+
+## Pre-intermediate 6B — decisions, offers and verb + back
+
+Shall I carry it? = offer; Will you carry it? = request. Won't help may be refusal; can't help indicates inability. Go back versus come back depends on viewpoint. Be back by eight (deadline) vs in eight minutes (elapsed time).
+
+See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
+
+## Pre-intermediate 6C — verb forms and modifiers
+
+Very good vs much better; quite good varies by context and variety; a bit cold vs too cold for comfort; enough time vs clear enough; I really like it / I like it very much; read present versus read past have different pronunciations.
+
+See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).

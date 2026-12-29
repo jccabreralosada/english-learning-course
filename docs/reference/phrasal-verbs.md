@@ -181,3 +181,49 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Restaurant availability
 
 *We’ve run out of the soup* means there is none left. *Could you check the order?* is a natural request when something is wrong. See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).
+
+## Household tasks — separable particles
+
+*Take out the rubbish / take the rubbish out; put away the towels / put them away; hang the coats up / hang them up.* Pronouns go between verb and particle. See [Pre-intermediate 4A](../pre_intermediate/unit_04/lesson_a.md).
+
+## Shopping — particles and prepositions
+
+*Look for it* (not look it for); *try it on*, *pick it up* (pronoun between verb and particle); *the blue ones have sold out* (unavailable now). See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).
+
+## Find out and cheer up
+
+*Find out what happened; cheer someone up / cheer them up.* Discovering information or trying to improve a mood is not proof of the outcome. See [Pre-intermediate 4C](../pre_intermediate/unit_04/lesson_c.md).
+
+## Speed up, slow down, work out
+
+*Speed up* = increase speed; *slow down* = reduce it; *work out* can mean calculate (*work out the total / work it out*). Ask a speaker to slow down when a number is unclear. See [Pre-intermediate 5A](../pre_intermediate/unit_05/lesson_a.md).
+
+## Get around, look around, get off
+
+*Get around the city* means travel between places; *look around the market* means explore; *get off at the station* means leave transport at that stop; *find out when it opens* means discover the information. See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).
+
+## Write down and fill in/out
+
+*Write down the details / write them down; fill in a form (BrE) / fill out a form (AmE) / fill it in or out.* These separable uses put the object pronoun in the middle. See [Pre-intermediate 5C](../pre_intermediate/unit_05/lesson_c.md).
+
+## Take back, bring back and try on
+
+*Take the shoes back / take them back; bring the shoes back / bring them back; try the shoes on / try them on.* With separable uses put the object pronoun between the verb and particle. See [Practical English 3](../pre_intermediate/unit_05/practical_english.md).
+
+## Pre-intermediate 6A — predictions and opposite verbs
+
+Turn on/off the lights; turn them on/off (pronoun between verb and particle). Put on/take off a jacket; a plane takes off (different meaning). Run out of boxes = have none left.
+
+See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).
+
+## Pre-intermediate 6B — decisions, offers and verb + back
+
+Call Maya back / call her back, give back the keys / give them back, put it back, pay you back. With separable forms the pronoun precedes back. Get back to her and write back to her keep the object after to. Go back home / go back to the office.
+
+See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
+
+## Pre-intermediate 6C — verb forms and modifiers
+
+Turn the music down / turn it down, set up the equipment / set it up, check the sound, get back to someone. Use context and appropriate degree: Could you turn it down a little?
+
+See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).

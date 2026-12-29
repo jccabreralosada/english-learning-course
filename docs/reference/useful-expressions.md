@@ -348,3 +348,49 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Ordering and resolving a problem
 
 *I’ll have the soup, please. Could I have rice instead? Does this come with bread? Excuse me, I ordered one juice, not two. Could you check the bill?* See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).
+
+## Progress and polite task sharing
+
+*What still needs doing? Have you finished yet? Could you take the rubbish out? Let me check.* A promise (*I’ll do it*) is not proof of completion. See [Pre-intermediate 4A](../pre_intermediate/unit_04/lesson_a.md).
+
+## Shopping experience and clarification
+
+*Have you tried this brand? How much did you pay? Is the medium in stock? Could I try it on?* Distinguish a past price from the current price. See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).
+
+## Weekend discussion and clarification
+
+*Did you do anything interesting? Nothing special, really. We went somewhere quiet. Could you explain that again?* Ask rather than assume what someone did or felt. See [Pre-intermediate 4C](../pre_intermediate/unit_04/lesson_c.md).
+
+## Clarifying figures and comparing options
+
+*Did you say thirteen or thirty? Could you say the digits separately? It takes as long as the bus. It costs £2 less. We should compare both prices.* See [Pre-intermediate 5A](../pre_intermediate/unit_05/lesson_a.md).
+
+## Recommending a place with a clear scope
+
+*Of these three options, this is the cheapest. It’s the nicest park I’ve ever visited. For me, it’s the best choice. Could you tell me where the station is?* State criteria and clarify missing information. See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).
+
+## Clarifying quantities and reported symptoms
+
+*How much time do we need? There are too many forms for this folder. Could you repeat the question? Where does it hurt? Could I speak to someone who can help?* Describe and clarify, do not infer diagnosis. See [Pre-intermediate 5C](../pre_intermediate/unit_05/lesson_c.md).
+
+## Asking about a return or exchange
+
+*I’d like to exchange this. Could you check whether you have a larger size? Would I need to pay the difference? Is that a refund or store credit? So the exchange is complete, right?* Confirm the outcome rather than assume a policy or payment. See [Practical English 3](../pre_intermediate/unit_05/practical_english.md).
+
+## Pre-intermediate 6A — predictions and opposite verbs
+
+I think it’ll work. It probably won’t rain. Maybe we’ll need help. I’m not sure yet. What do you think will happen? What if the forecast changes? I hope we’ll win.
+
+See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).
+
+## Pre-intermediate 6B — decisions, offers and verb + back
+
+Shall I call them? Shall we meet at nine? Yes, please. No, thanks. That would be a great help. I'll get back to you tomorrow. I'll try, but I can't promise. Thanks for agreeing to help.
+
+See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
+
+## Pre-intermediate 6C — verb forms and modifiers
+
+What were you doing when it happened? Have you finished it yet? What are you doing tomorrow? Could you speak a little more slowly? It's almost ready. It's clear enough now. I think it'll go well.
+
+See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).

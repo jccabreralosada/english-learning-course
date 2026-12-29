@@ -294,3 +294,49 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 ## Restaurant service
 
 *Book a table for three; take an order; come with rice; dressing on the side; pay by card / in cash; split the bill.* See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).
+
+## Make or do in everyday tasks
+
+*Make a bed, make a list, make a meal, make a mistake; do the dishes, do the ironing, do your best, do someone a favour.* Learn chunks rather than using a universal make/do rule. See [Pre-intermediate 4A](../pre_intermediate/unit_04/lesson_a.md).
+
+## Purchases and order details
+
+*Place an order, check stock, compare prices, pay for an item, pay by card/in cash, keep the receipt, ask for a refund.* See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).
+
+## Reactions and causes
+
+*Interested in, excited about, worried about, confused about, disappointed with; a tiring journey, feel tired, find something interesting.* See [Pre-intermediate 4C](../pre_intermediate/unit_04/lesson_c.md).
+
+## Journey comparisons
+
+*Save time, save money, take longer, cost less, spend money on travel, pay for a ticket.* Use exact quantities where available: *takes twelve minutes less*. See [Pre-intermediate 5A](../pre_intermediate/unit_05/lesson_a.md).
+
+## Exploring a town
+
+*Go sightseeing, catch a bus, take a walk along the river, visit a museum, within walking distance of the station, well connected by buses.* See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).
+
+## Quantities and requests for help
+
+*A piece of advice, a sheet of paper, enough time, too many forms, make/book an appointment, explain a symptom, ask for help.* See [Pre-intermediate 5C](../pre_intermediate/unit_05/lesson_c.md).
+
+## Shop-return combinations
+
+*Keep the receipt, check the stock, exchange X for Y, return X to the shop, request a refund, pay the difference, replace X with Y.* See [Practical English 3](../pre_intermediate/unit_05/practical_english.md).
+
+## Pre-intermediate 6A — predictions and opposite verbs
+
+Win a match, pass a test, borrow a pen from a friend, lend a friend a pen, spend money on transport, arrive at a station, leave for home, make a prediction.
+
+See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).
+
+## Pre-intermediate 6B — decisions, offers and verb + back
+
+Make a promise, keep a promise, offer help, accept an offer, return the keys, call someone back, pay someone back, get back to someone, put the tools back.
+
+See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
+
+## Pre-intermediate 6C — verb forms and modifiers
+
+A fairly clear explanation, a rather noisy room, really interesting, absolutely exhausted, much clearer, slightly cheaper, loud enough, too noisy to record, almost ready.
+
+See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).

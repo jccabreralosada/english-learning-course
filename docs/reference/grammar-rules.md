@@ -403,3 +403,51 @@ Choose the meaning first: habit/state, ongoing present, finished past or ongoing
 ## Restaurant requests and offers
 
 *I’d like a salad / to order; could you bring the bill? Does it come with rice? Would you like anything else?* Use the base verb after could and does; distinguish a general preference from a current offer. See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).
+
+## Just, already and yet
+
+*Have you finished yet? I’ve just finished. We’ve already paid.* Yet normally ends negative statements and questions; already can also end a statement. Use past simple with an explicit finished time: *I paid yesterday*. See [Pre-intermediate 4A](../pre_intermediate/unit_04/lesson_a.md).
+
+## Experience and finished past events
+
+*Have you ever visited? When did you go?* Present perfect frames experience up to now; past simple locates a particular event. An open period can allow either form depending on context; *today* is not an automatic rule. See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).
+
+## Indefinite compounds
+
+*Someone has arrived; did anyone call? I didn’t see anybody / I saw nobody; everyone is ready.* Person/thing subjects take singular agreement. Some- often appears in offers; any- can express free choice (*sit anywhere*). Adjectives follow compounds (*something interesting*). See [Pre-intermediate 4C](../pre_intermediate/unit_04/lesson_c.md).
+
+For mixed retrieval of future intentions and arrangements, present perfect and past simple, relative clauses and indefinite compounds, practise [Revise and Check 3–4](../pre_intermediate/unit_04/revise_and_check.md).
+
+## Comparative adverbs and equality
+
+*She works more carefully; he arrives earlier; they play better.* Compare an action using an adverb; use an adjective after be (*he is more careful*). Use as + base adjective/adverb + as for equality (*as fast as*); not as ... as for lower degree. Much/a little modifies a comparative; twice as long uses a factor. Keep the comparison target clear. See [Pre-intermediate 5A](../pre_intermediate/unit_05/lesson_a.md).
+
+## Superlative + ever + present perfect
+
+*This is the nicest park I’ve ever visited* compares experience up to now, not all parks in the world. *I visited it last May* uses past simple for a finished time. Use *one of the oldest bridges*, *my best experience*, *the cheapest of these three*. Ties and subjective criteria matter. See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).
+
+## Quantifiers, too and enough
+
+Use many/a few/few with countable plurals and much/a little/little with uncountable nouns. A few/a little emphasize some; few/little emphasize scarcity. Too many + countable noun, too much + uncountable noun, too + adjective/adverb indicate excess for a purpose. Enough + noun, adjective/adverb + enough indicate sufficiency. Not enough does not mean zero. See [Pre-intermediate 5C](../pre_intermediate/unit_05/lesson_c.md).
+
+## Polite shop-return requests
+
+*I bought it on Friday; I haven’t used it yet. It is too small. Could I exchange it? Could you tell me whether a larger size is in stock?* Use past simple for finished time, have + participle for experience up to now, and a base verb after could. See [Practical English 3](../pre_intermediate/unit_05/practical_english.md).
+
+## Pre-intermediate 6A — predictions and opposite verbs
+
+Predictions use will/won’t + base. Use probably before won’t (probably won’t rain), or after will (will probably rain). Maybe it will rain / It might rain express possibility; do not combine will and might. Compare future arrangements and schedules with predictions; both will and going to can express predictions.
+
+See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).
+
+## Pre-intermediate 6B — decisions, offers and verb + back
+
+Will/won't also express decisions, offers, promises, requests and willingness/refusal; context distinguishes them from predictions. Shall I/we + base often asks about an offered or shared action. Use a present form in future time clauses: I'll call when I arrive, but Do you know when you'll arrive? is an embedded question.
+
+See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
+
+## Pre-intermediate 6C — verb forms and modifiers
+
+Check the helper: do/does/did/will + base; be + -ing; have/has + past participle. Be itself does not take do for ordinary questions. Time markers are clues, not fixed rules. Contrast I saw it yesterday and I've seen it before; future choices depend on purpose.
+
+See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).

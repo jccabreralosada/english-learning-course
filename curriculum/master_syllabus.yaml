@@ -2684,7 +2684,7 @@ levels:
       editorial_status: published
   - number: 4
     status: source_index_confirmed
-    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."
+    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; Units 4A–C and cumulative companion authored in review."
     grammar:
     - "present perfect + yet, just, already"
     - "present perfect or past simple? (1)"
@@ -2715,9 +2715,226 @@ levels:
       pronunciation: "vowel sounds (see source image)"
       source: user_supplied_index
       source_page: 2
+    lessons:
+    - id: pre_intermediate.unit_04.lesson_a
+      source_lesson: 4A
+      title: Who does what?
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 4A; lesson starts on textbook page 30; present perfect + yet, just, already; housework, make or do; letters y and j
+        verified_against_user_image: true
+      grammar:
+      - name: present perfect + yet, just, already
+        origin: source_index_confirmed
+      - name: current progress, participle and helper choice, adverb position, past-time contrast and usage variation
+        origin: program_extension
+      vocabulary:
+      - name: housework, make or do
+        origin: source_index_confirmed
+      - name: household task collocations, take out, put away, hang up and sharing responsibilities
+        origin: program_extension
+      source_pronunciation:
+      - name: letters y and j
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_12.lesson_a
+      - elementary.unit_12.lesson_b
+      - pre_intermediate.unit_01.lesson_a
+      - pre_intermediate.unit_02.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Form present perfect updates and use just, already and yet; distinguish current progress from finished past-time reports.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use household task collocations and natural make/do and separable phrasal-verb patterns.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Compose a factual progress message with completed and outstanding tasks and a polite request.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify confirmed, outstanding and unknown tasks in fresh spoken progress updates.
+        origin: program_extension
+      - skill: speaking
+        outcome: Sustain a progress conversation, negotiate tasks and summarize confirmed responsibilities.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and produce intelligible initial y and j contrasts using real audio.
+        origin: program_extension
+      writing_outcome: Write original progress updates distinguishing confirmed actions, outstanding tasks and requests.
+      review_tags:
+      - present_perfect
+      - just_already_yet
+      - household_tasks
+      - make_do
+      - letters_y_j
+      content_version: 0.1.0
+      editorial_status: published
+    - id: pre_intermediate.unit_04.lesson_b
+      source_lesson: 4B
+      title: In your basket
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 4B; lesson starts on textbook page 32; present perfect or past simple (1), shopping, c and ch
+        verified_against_user_image: true
+      grammar:
+      - name: present perfect or past simple (1)
+        origin: source_index_confirmed
+      - name: lifetime experience, ever/never, finished past time, open periods, helper and participle choice
+        origin: program_extension
+      vocabulary:
+      - name: shopping
+        origin: source_index_confirmed
+      - name: stock, payment, receipts, delivery, clothing fit and common shopping phrasal verbs
+        origin: program_extension
+      source_pronunciation:
+      - name: c and ch
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_12.lesson_b
+      - pre_intermediate.unit_02.lesson_a
+      - pre_intermediate.unit_04.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Distinguish experience and current relevance from specific completed past events when forming statements and follow-up questions.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use natural shopping expressions for availability, purchase, size, payment and delivery.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Compose a recommendation that separates experience, purchase details and unknown facts.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Understand shopping accounts, identify specific events and distinguish unknown details.
+        origin: program_extension
+      - skill: speaking
+        outcome: Sustain a shopping experience conversation with specific past follow-ups and clarification.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and produce common c/ch spelling-sound contrasts in actual voice, aware of exceptions.
+        origin: program_extension
+      writing_outcome: Write an original shopping recommendation with experience, specific past details and explicit unknown information.
+      review_tags:
+      - present_perfect_past_simple
+      - lifetime_experience
+      - finished_past_time
+      - shopping
+      - shopping_collocations
+      - letters_c_ch
+      content_version: 0.1.0
+      editorial_status: published
+    - id: pre_intermediate.unit_04.lesson_c
+      source_lesson: 4C
+      title: "#greatweekend"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 4C; lesson starts on textbook page 34; something, anything, nothing etc.; adjectives ending -ed and -ing; vowel-symbol row visible, exact symbols unverified at supplied resolution
+        verified_against_user_image: true
+      grammar:
+      - name: something, anything, nothing, etc.
+        origin: source_index_confirmed
+      - name: some/any/no/every compounds, offers, free choice, singular agreement, singular they and adjective position
+        origin: program_extension
+      vocabulary:
+      - name: adjectives ending -ed and -ing
+        origin: source_index_confirmed
+      - name: reactions and causes, related prepositions, weekend phrases and communication repair
+        origin: program_extension
+      source_pronunciation:
+      - name: vowel sounds (general scope only; exact symbols unverified)
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_08.lesson_b
+      - elementary.unit_09.lesson_a
+      - pre_intermediate.unit_01.lesson_b
+      - pre_intermediate.unit_04.lesson_b
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Choose indefinite compounds for unspecified people, things and places in statements, questions and negative or free-choice contexts.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Distinguish cause and reaction in related adjectives and use natural adjective-preposition collocations.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Compose a connected weekend account with relevant facts, unknown information, indefinite compounds and appropriate reactions.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify unnamed referents, events, reported reactions and unknown information in new spoken weekend accounts.
+        origin: program_extension
+      - skill: speaking
+        outcome: Sustain a weekend discussion with natural follow-up questions, contrasting reactions and clarification.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Independently selected vowel contrasts in actual voice, with intelligibility and sound-evidence limits; exact index targets unverified.
+        origin: program_extension
+      writing_outcome: Write original weekend reports with indefinite compounds and cause/reaction adjectives, separating known and unknown information.
+      review_tags:
+      - indefinite_pronouns
+      - some_any_no_every
+      - adjective_ed_ing
+      - weekend_experiences
+      - vowel_contrasts
+      content_version: 0.1.0
+      editorial_status: published
   - number: 5
     status: source_index_confirmed
-    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."
+    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; 5A–C and Practical English 3 authored in review."
     grammar:
     - "comparative adjectives and adverbs, as...as"
     - "superlatives (+ ever + present perfect)"
@@ -2748,6 +2965,226 @@ levels:
       pronunciation: "vowel sound (see source image)"
       source: user_supplied_index
       source_page: 2
+    lessons:
+    - id: pre_intermediate.unit_05.lesson_a
+      source_lesson: 5A
+      title: "I want it NOW!"
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 5A; lesson starts on textbook page 38; comparative adjectives and adverbs, as ... as; types of numbers; vowel-symbol row visible, exact symbol unverified at supplied resolution
+        verified_against_user_image: true
+      grammar:
+      - name: comparative adjectives and adverbs, as ... as
+        origin: source_index_confirmed
+      - name: comparative spelling and irregular forms, equality, degree modifiers, comparison targets and factual comparisons
+        origin: program_extension
+      vocabulary:
+      - name: types of numbers
+        origin: source_index_confirmed
+      - name: cardinal and ordinal numbers, decimals, fractions, percentages, money and journey collocations
+        origin: program_extension
+      source_pronunciation:
+      - name: vowel sound (general scope only; exact symbol unverified)
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_09.lesson_c
+      - elementary.unit_11.lesson_a
+      - pre_intermediate.unit_01.lesson_b
+      - pre_intermediate.unit_04.lesson_b
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Distinguish comparative adjectives and adverbs, equality and degree; form accurate comparisons with clear targets.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Interpret and express cardinal and ordinal numbers, decimal quantities, fractions, percentages and prices using useful collocations.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a recommendation comparing equivalent quantities and actions, distinguishing estimates and unknown facts.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify spoken numerical differences, equality, estimates and unclear details in a connected comparison.
+        origin: program_extension
+      - skill: speaking
+        outcome: Sustain a conversation negotiating choices, comparing qualities and actions and clarifying quantities.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Independently selected vowel and number contrasts, rhythm and meaningful clarification with actual audio; exact index vowel target unverified.
+        origin: program_extension
+      writing_outcome: Compose a clear factual recommendation using comparisons, numerical evidence and caveats.
+      review_tags:
+      - comparative_adjectives
+      - comparative_adverbs
+      - as_as
+      - comparison_modifiers
+      - number_types
+      - vowel_clarity
+      content_version: 0.1.0
+      editorial_status: published
+    - id: pre_intermediate.unit_05.lesson_b
+      source_lesson: 5B
+      title: Twelve lost wallets
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 5B; lesson starts on textbook page 40; superlatives (+ ever + present perfect); describing a town or city; sentence stress
+        verified_against_user_image: true
+      grammar:
+      - name: superlatives (+ ever + present perfect)
+        origin: source_index_confirmed
+      - name: spelling and irregular forms, least, determiners, comparison groups, ties, experience scope and past-event contrast
+        origin: program_extension
+      vocabulary:
+      - name: describing a town or city
+        origin: source_index_confirmed
+      - name: town features, atmosphere, transport, collocations and regional variations
+        origin: program_extension
+      source_pronunciation:
+      - name: sentence stress
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_10.lesson_a
+      - pre_intermediate.unit_04.lesson_b
+      - pre_intermediate.unit_05.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Form superlatives, define comparison groups and describe experience up to now with ever and present perfect.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Describe towns and cities with concrete features, atmosphere and natural transport and visitor collocations.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write an evidence-based visitor recommendation with personal experience, comparison scope and limitations.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify comparisons, ties, subjective opinions, past details and unknown information in a new visitor briefing.
+        origin: program_extension
+      - skill: speaking
+        outcome: Sustain a visitor-choice conversation with changed priorities, experience questions and clarification.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and use context-sensitive sentence stress to communicate contrast and repair misunderstanding with actual audio.
+        origin: program_extension
+      writing_outcome: Compose an original town recommendation with superlative structures, experience and specific past details, respecting evidence.
+      review_tags:
+      - superlative_adjectives
+      - superlatives_experience
+      - ever_present_perfect
+      - comparison_scope
+      - town_city_vocabulary
+      - sentence_stress
+      content_version: 0.1.0
+      editorial_status: published
+    - id: pre_intermediate.unit_05.lesson_c
+      source_lesson: 5C
+      title: How much is enough?
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 5C; lesson starts on textbook page 42; quantifiers, too, (not) enough; health and the body; vowel-symbol row visible, exact symbol unverified at supplied resolution
+        verified_against_user_image: true
+      grammar:
+      - name: quantifiers, too, (not) enough
+        origin: source_index_confirmed
+      - name: countability shifts, scarcity versus small quantity, adjective and adverb degree and purpose-dependent sufficiency
+        origin: program_extension
+      vocabulary:
+      - name: health and the body
+        origin: source_index_confirmed
+      - name: body parts, reported symptom language, neutral clarification, regional variations and logistics collocations
+        origin: program_extension
+      source_pronunciation:
+      - name: vowel sound (general scope only; exact symbol unverified)
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_09.lesson_a
+      - elementary.unit_09.lesson_b
+      - elementary.unit_11.lesson_a
+      - pre_intermediate.unit_04.lesson_c
+      - pre_intermediate.unit_05.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Select countable and uncountable quantifiers, distinguish small quantity from scarcity, and express degree or sufficiency relative to a stated requirement.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Identify body parts and use reported symptom and request phrases without diagnosing or recommending medical treatment.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a practical quantity update and a fictional reported symptom message with polite clarification and appropriate uncertainty.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify spoken quantities, requirements and reported symptom details; clarify unknowns without medical inference.
+        origin: program_extension
+      - skill: speaking
+        outcome: Sustain fictional quantity negotiation and a separate language-only symptom clarification conversation.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Independently selected vowel and quantity-stress contrasts with audio-supported feedback and intelligibility; exact source vowel unverified.
+        origin: program_extension
+      writing_outcome: Write original logistics and help requests using appropriate quantifiers, known details and no medical recommendations.
+      review_tags:
+      - quantifiers
+      - countable_uncountable
+      - too_enough
+      - degree_modifiers
+      - health_body_vocabulary
+      - vowel_clarity
+      content_version: 0.1.0
+      editorial_status: published
   - number: 6
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."
@@ -2781,6 +3218,232 @@ levels:
       pronunciation: "the letters ea"
       source: user_supplied_index
       source_page: 2
+    lessons:
+    - id: pre_intermediate.unit_06.lesson_a
+      source_lesson: 6A
+      title: Think positive - or negative?
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 6A; lesson starts on textbook page 46; will/won't predictions, opposite verbs, 'll and won't
+        verified_against_user_image: true
+      grammar:
+      - name: will / won't (predictions)
+        origin: source_index_confirmed
+      - name: uncertainty, prediction versus intention and arrangement, scope of negative expectations
+        origin: program_extension
+      vocabulary:
+      - name: opposite verbs
+        origin: source_index_confirmed
+      - name: contextual contrasts, transfer perspectives, separable phrasal verbs and collocations
+        origin: program_extension
+      source_pronunciation:
+      - name: "'ll, won't"
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_10.lesson_c
+      - pre_intermediate.unit_03.lesson_a
+      - pre_intermediate.unit_03.lesson_b
+      - pre_intermediate.unit_05.lesson_a
+      - pre_intermediate.unit_05.lesson_c
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Form and qualify predictions, ask questions and distinguish known evidence, intentions, schedules and expectations.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use contextual opposite and contrasting verbs, including direction and speaker perspective.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write reasoned predictions and revise them when fictional evidence changes.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify forecast polarity, reasons, confidence and unknown information.
+        origin: program_extension
+      - skill: speaking
+        outcome: Discuss and revise forecasts in a sustained exchange using contextual verbs.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and produce intelligible contracted will and won't with audio-supported feedback.
+        origin: program_extension
+      writing_outcome: Write a short forecast and revision that distinguish predictions from known details.
+      review_tags:
+      - future_predictions
+      - will_wont
+      - uncertainty
+      - opposite_verbs
+      - contractions
+      content_version: 0.1.0
+      editorial_status: published
+    - id: pre_intermediate.unit_06.lesson_b
+      source_lesson: 6B
+      title: I'll always love you
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 6B; lesson starts on textbook page 48; will/won't/shall other uses, verb + back, word stress in two-syllable verbs
+        verified_against_user_image: true
+      grammar:
+      - name: will / won't / shall (other uses)
+        origin: source_index_confirmed
+      - name: contextual decisions, offers, promises, requests, suggestions, refusal and introductory future time clauses
+        origin: program_extension
+      vocabulary:
+      - name: verb + back
+        origin: source_index_confirmed
+      - name: return, repayment and response meanings, direction, object position and time expressions
+        origin: program_extension
+      source_pronunciation:
+      - name: word stress in two-syllable verbs
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_05.lesson_a
+      - pre_intermediate.unit_03.lesson_b
+      - pre_intermediate.unit_04.lesson_b
+      - pre_intermediate.unit_06.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Use will, won't and shall for contextual decisions, offers, promises, requests and suggestions, distinguishing proposals from accepted commitments.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use verb + back expressions with appropriate meaning, direction, object placement and timing.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write and respond to a practical fictional message that specifies offers, agreements, uncertainty and conditions.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify offers, promises, proposals, acceptance, refusal and unresolved responsibilities.
+        origin: program_extension
+      - skill: speaking
+        outcome: Negotiate shared tasks, respond to changes, clarify commitments and recap the agreement.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and produce intelligible stress in common two-syllable verbs with audio-supported feedback.
+        origin: program_extension
+      writing_outcome: Write a fictional practical message and reply that distinguish proposed, accepted, conditional and completed actions.
+      review_tags:
+      - future_decisions
+      - offers_promises
+      - shall_suggestions
+      - verb_back
+      - word_stress
+      content_version: 0.1.0
+      editorial_status: published
+    - id: pre_intermediate.unit_06.lesson_c
+      source_lesson: 6C
+      title: The meaning of dreaming
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image.png
+        asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+        scope: Contents page 2, Unit 6C; lesson starts on textbook page 50; review of present, past and future verb forms, modifiers, letters ea
+        verified_against_user_image: true
+      grammar:
+      - name: review of verb forms (present, past and future)
+        origin: source_index_confirmed
+      - name: contextual time reference, viewpoint, helper selection, future purpose and common contrasts
+        origin: program_extension
+      vocabulary:
+      - name: modifiers
+        origin: source_index_confirmed
+      - name: degree, contextual variation, adjective and adverb position, comparative modifiers and sufficiency
+        origin: program_extension
+      source_pronunciation:
+      - name: letters ea
+        origin: source_index_confirmed
+      prerequisites:
+      - pre_intermediate.unit_01.lesson_b
+      - pre_intermediate.unit_01.lesson_c
+      - pre_intermediate.unit_02.lesson_a
+      - pre_intermediate.unit_02.lesson_b
+      - pre_intermediate.unit_03.lesson_a
+      - pre_intermediate.unit_03.lesson_b
+      - pre_intermediate.unit_04.lesson_a
+      - pre_intermediate.unit_04.lesson_b
+      - pre_intermediate.unit_05.lesson_a
+      - pre_intermediate.unit_05.lesson_c
+      - pre_intermediate.unit_06.lesson_a
+      - pre_intermediate.unit_06.lesson_b
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Select and form present, past and future verb patterns according to time, viewpoint, current relevance and communicative purpose.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use degree modifiers with adjectives, adverbs and comparatives, distinguishing sufficiency from intensity.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Connect a routine, past narrative, current progress, future arrangement and qualified forecast in an original update.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Reconstruct a spoken timeline, distinguish confirmed and pending actions, and interpret modifiers.
+        origin: program_extension
+      - skill: speaking
+        outcome: Discuss and revise a fictional connected update across time references, degrees and future purposes.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and produce intelligible common ea spellings in context, including read present versus past, with audio-supported feedback.
+        origin: program_extension
+      writing_outcome: Write a coherent fictional update using appropriate verb forms, degree modifiers and a distinction between evidence and expectations.
+      review_tags:
+      - tense_review
+      - time_reference
+      - degree_modifiers
+      - future_functions
+      - ea_spellings
+      content_version: 0.1.0
+      editorial_status: published
   - number: 7
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."
@@ -3059,9 +3722,94 @@ levels:
     tutor_protocol: governance/pre_intermediate_unit_03_practical_english_protocol.md
     editorial_status: published
     content_version: "0.1.0"
-  - {after_unit: 4, type: revise_and_check, scope: "3&4", page: 36}
-  - {after_unit: 5, type: practical_english, episode: 3, topic: "taking something back to a shop", page: 44}
-  - {after_unit: 6, type: revise_and_check, scope: "5&6", page: 52}
+  - after_unit: 4
+    type: revise_and_check
+    scope: 3&4
+    page: 36
+    grammar: null
+    vocabulary: null
+    pronunciation: null
+    source_topic_gaps:
+    - grammar
+    - vocabulary
+    - pronunciation
+    origin: source_index_confirmed
+    source_references:
+    - type: user_supplied_index
+      title: English File Pre-intermediate Fourth Edition original contents (project source)
+      asset: image.png
+      asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+      scope: Contents page 2, Revise and Check 3&4, textbook page 36; position and label only; no separate
+        grammar, vocabulary or pronunciation topics
+      verified_against_user_image: true
+    practice_scope_origin: program_extension
+    activity_id: pre_intermediate.unit_04.revise_and_check
+    prerequisites:
+    - pre_intermediate.unit_03.lesson_a
+    - pre_intermediate.unit_03.lesson_b
+    - pre_intermediate.unit_03.lesson_c
+    - pre_intermediate.unit_04.lesson_a
+    - pre_intermediate.unit_04.lesson_b
+    - pre_intermediate.unit_04.lesson_c
+    path: docs/pre_intermediate/unit_04/revise_and_check.md
+    tutor_protocol: governance/pre_intermediate_unit_04_revise_and_check_protocol.md
+    editorial_status: published
+    content_version: 0.1.0
+  - after_unit: 5
+    type: practical_english
+    episode: 3
+    topic: "taking something back to a shop"
+    page: 44
+    vocabulary: shopping
+    pronunciation: null
+    source_topic_gaps: [pronunciation]
+    origin: source_index_confirmed
+    source_references:
+    - type: user_supplied_index
+      title: "English File Pre-intermediate Fourth Edition original contents (project source)"
+      asset: "image.png"
+      asset_sha256: "c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9"
+      scope: "Contents page 2, Practical English Episode 3, textbook page 44; taking something back to a shop; shopping vocabulary; separate pronunciation cell blank"
+      verified_against_user_image: true
+    practice_scope_origin: program_extension
+    activity_id: pre_intermediate.unit_05.practical_english
+    prerequisites: ["elementary.unit_05.lesson_a", "pre_intermediate.unit_04.lesson_b", "pre_intermediate.unit_05.lesson_a", "pre_intermediate.unit_05.lesson_b", "pre_intermediate.unit_05.lesson_c"]
+    path: docs/pre_intermediate/unit_05/practical_english.md
+    tutor_protocol: governance/pre_intermediate_unit_05_practical_english_protocol.md
+    editorial_status: published
+    content_version: "0.1.0"
+  - after_unit: 6
+    type: revise_and_check
+    scope: 5&6
+    page: 52
+    grammar: null
+    vocabulary: null
+    pronunciation: null
+    source_topic_gaps:
+    - grammar
+    - vocabulary
+    - pronunciation
+    origin: source_index_confirmed
+    source_references:
+    - type: user_supplied_index
+      title: English File Pre-intermediate Fourth Edition original contents (project source)
+      asset: image.png
+      asset_sha256: c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9
+      scope: Contents page 2, Revise and Check 5&6, textbook page 52; position and label only; no separate grammar, vocabulary or pronunciation topics
+      verified_against_user_image: true
+    practice_scope_origin: program_extension
+    activity_id: pre_intermediate.unit_06.revise_and_check
+    prerequisites:
+    - pre_intermediate.unit_05.lesson_a
+    - pre_intermediate.unit_05.lesson_b
+    - pre_intermediate.unit_05.lesson_c
+    - pre_intermediate.unit_06.lesson_a
+    - pre_intermediate.unit_06.lesson_b
+    - pre_intermediate.unit_06.lesson_c
+    path: docs/pre_intermediate/unit_06/revise_and_check.md
+    tutor_protocol: governance/pre_intermediate_unit_06_revise_and_check_protocol.md
+    editorial_status: published
+    content_version: 0.1.0
   - {after_unit: 7, type: practical_english, episode: 4, topic: "going to a pharmacy", page: 60}
   - {after_unit: 8, type: revise_and_check, scope: "7&8", page: 68}
   - {after_unit: 9, type: practical_english, episode: 5, topic: "asking how to get there", page: 76}

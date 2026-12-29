@@ -620,3 +620,49 @@ Category + function or feature: *a tool that cuts paper; a place where you can b
 ## At a restaurant
 
 *Starter (US appetizer), main course, side dish, dessert, portion, bill (US check), receipt.* A bill tells you what to pay; a receipt normally records payment. See [Pre-intermediate Practical English 2](../pre_intermediate/unit_03/practical_english.md).
+
+## Household tasks
+
+*Do the laundry, make the bed, sweep the floor, vacuum the carpet, clean the bathroom, take out the rubbish (US: trash), put away towels.* See [Pre-intermediate 4A](../pre_intermediate/unit_04/lesson_a.md).
+
+## Shopping in stores and online
+
+*In stock, out of stock, checkout, basket/cart, place an order, delivery, collection, receipt, refund, exchange.* Check the terms of a fictional purchase before assuming a refund. See [Pre-intermediate 4B](../pre_intermediate/unit_04/lesson_b.md).
+
+## Weekend reactions
+
+*Bored/boring, interested/interesting, excited/exciting, tired/tiring, surprised/surprising, confused/confusing.* Many related -ed adjectives describe reactions, -ing causes. People can be interesting too. See [Pre-intermediate 4C](../pre_intermediate/unit_04/lesson_c.md).
+
+## Quantities and numerical descriptions
+
+Cardinal = count (*six*); ordinal = position (*sixth*); decimal = point notation (*six point five*); fraction = part of a whole (*one third*); percentage = per hundred (*ten percent*). See [Pre-intermediate 5A](../pre_intermediate/unit_05/lesson_a.md).
+
+## Town and city descriptions
+
+*Town centre/downtown, neighbourhood/neighborhood, main square, outskirts, suburb, riverside, pedestrian area, landmark, green space.* Lively emphasizes activity; crowded emphasizes many people and limited space; historic describes significance, not just age. See [Pre-intermediate 5B](../pre_intermediate/unit_05/lesson_b.md).
+
+## Body and reported symptoms
+
+*Wrist, elbow, shoulder, knee, ankle, throat, foot/feet, tooth/teeth. My wrist hurts; I have a sore throat; I feel dizzy; I have a cough.* These are language for reporting, not diagnoses or treatment advice. See [Pre-intermediate 5C](../pre_intermediate/unit_05/lesson_c.md).
+
+## Shopping returns
+
+*Receipt, price tag, size, fit, tight, loose, faulty, damaged, in stock, out of stock, exchange, refund, store credit, price difference.* A refund is money returned, an exchange replaces the item, store credit is value to spend at the shop. See [Practical English 3](../pre_intermediate/unit_05/practical_english.md).
+
+## Pre-intermediate 6A — predictions and opposite verbs
+
+Opposite verbs in context: win/lose a match, pass/fail an exam, buy/sell a ticket, lend/borrow a tool, start/finish work, catch/miss a bus, increase/decrease a price.
+
+See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).
+
+## Pre-intermediate 6B — decisions, offers and verb + back
+
+Go/come back, bring/take back, give back (return an item), pay back (repay), call/write back (respond), put back (restore position), get back to (respond later).
+
+See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
+
+## Pre-intermediate 6C — verb forms and modifiers
+
+Common degree modifiers: a bit, a little, fairly, quite, rather, pretty (informal), really, very, extremely, almost, slightly. Too signals excess relative to a purpose, enough sufficiency.
+
+See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
