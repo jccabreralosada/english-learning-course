@@ -126,3 +126,9 @@ See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
 Choose by viewpoint: she works (habit), is working (activity), worked (finished past), was working (past activity), has worked (past connected to now), is going to work (intention/prediction), will work (prediction/decision/commitment). She is meeting us tomorrow (arrangement).
 
 See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
+
+## Pre-intermediate 7A — to-infinitive and first-day preparation
+
+*She wants to learn / She wanted to learn / Does she want to learn?* The main verb changes; to + base stays the same. After modal verbs use the bare base: *She can learn*. Negative intended action: *She decided not to leave*.
+
+See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).

@@ -227,3 +227,9 @@ See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
 Turn the music down / turn it down, set up the equipment / set it up, check the sound, get back to someone. Use context and appropriate degree: Could you turn it down a little?
 
 See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
+
+## Pre-intermediate 7A — to-infinitive and first-day preparation
+
+*Show someone around* = guide them through a place; *write it down* = make a written note; *turn up* = arrive (informal); *find out* = discover information. *Look forward to meeting you* uses preposition to + -ing.
+
+See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).

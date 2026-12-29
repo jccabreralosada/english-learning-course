@@ -3446,7 +3446,7 @@ levels:
       editorial_status: published
   - number: 7
     status: source_index_confirmed
-    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."
+    source_note: "Unit 7 topics directly checked against original user-supplied contents page 3; 7A authored, 7B/C pending."
     grammar:
     - "uses of the infinitive with to"
     - "uses of the gerund (verb + -ing)"
@@ -3477,6 +3477,86 @@ levels:
       pronunciation: "stress on prepositions"
       source: user_supplied_index
       source_page: 3
+    lessons:
+    - id: pre_intermediate.unit_07.lesson_a
+      source_lesson: 7A
+      title: First day nerves
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image(1).png
+        asset_sha256: 493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831
+        scope: Contents page 3, Unit 7A; lesson starts on textbook page 54; uses of the infinitive with to; verbs +
+          infinitive; weak form of to, linking
+        verified_against_user_image: true
+      grammar:
+      - name: uses of the infinitive with to
+        origin: source_index_confirmed
+      - name: verb and adjective patterns, purpose, negative scope, practical question words and introductory contrasts
+        origin: program_extension
+      vocabulary:
+      - name: verbs + infinitive
+        origin: source_index_confirmed
+      - name: first-day preparation, intentions, attempts, commitments and everyday collocations
+        origin: program_extension
+      source_pronunciation:
+      - name: weak form of to, linking
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_11.lesson_b
+      - pre_intermediate.unit_03.lesson_a
+      - pre_intermediate.unit_05.lesson_c
+      - pre_intermediate.unit_06.lesson_b
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Use the to-infinitive after common verbs and adjectives, to express purpose and after selected question
+          words; distinguish modal + base and negative scope.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use verb + to-infinitive chunks for intentions, effort, decisions and reminders, with natural first-day
+          collocations.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a fictional first-day preparation message with specific intentions, purposes, a practical question
+          and a reminder.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify intentions, attempts, accepted offers, reasons and missing practical information in a fresh
+          spoken exchange.
+        origin: program_extension
+      - skill: speaking
+        outcome: Discuss preparation for an unfamiliar activity, clarify procedure and adjust a plan in evolving conversation.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize weak to and linking in connected speech; practise intelligible natural stress with audio-supported
+          feedback.
+        origin: program_extension
+      writing_outcome: Write a fictional preparation message and reply distinguishing planned actions, purpose, accepted
+        offers and unknown information.
+      review_tags:
+      - to_infinitive
+      - purpose
+      - verb_patterns
+      - first_day_language
+      - weak_to_linking
+      content_version: 0.1.0
+      editorial_status: in_review
   - number: 8
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."

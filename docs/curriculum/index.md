@@ -24,6 +24,7 @@ The program follows a source-grounded topic sequence from **Elementary** to **Ad
 | 4 · Progress and everyday tasks | [4A — Present perfect progress updates](../pre_intermediate/unit_04/lesson_a.md) · [4B — Shopping experiences](../pre_intermediate/unit_04/lesson_b.md) · [4C — Indefinite pronouns and reactions](../pre_intermediate/unit_04/lesson_c.md) · [Revise and Check 3–4](../pre_intermediate/unit_04/revise_and_check.md) |
 | 5 · Comparisons and quantities | [5A — Comparative adjectives, adverbs and numbers](../pre_intermediate/unit_05/lesson_a.md) · [5B — Superlatives and town descriptions](../pre_intermediate/unit_05/lesson_b.md) · [5C — Quantities and health language](../pre_intermediate/unit_05/lesson_c.md) · [Practical English 3 — Taking something back to a shop](../pre_intermediate/unit_05/practical_english.md) |
 | 6 · Predictions and commitments | [6A — Will/won’t and opposite verbs](../pre_intermediate/unit_06/lesson_a.md) · [6B — Decisions, offers, promises and verb + back](../pre_intermediate/unit_06/lesson_b.md) · [6C — Verb forms and modifiers](../pre_intermediate/unit_06/lesson_c.md) · [Revise and Check 5–6](../pre_intermediate/unit_06/revise_and_check.md) |
+| 7 · Verb patterns and obligations | [7A — To-infinitive and first-day preparation](../pre_intermediate/unit_07/lesson_a.md) |
 
 The five later levels currently offer introductions.
 

@@ -1,0 +1,28 @@
+# Pre-intermediate Units 7–9 — source map and editorial plan
+
+## Release boundary and evidence
+
+29 December 2026: Pre-intermediate Units 4–6 published; PR #13 squash c5f25a7fa6d2d0b5e0b6e8ab32c125efa7af26fb, tree exactly matching candidate 0b0cd4c93b08eca16eda564decf7c1a323f25928. [Pages](https://github.com/jccabreralosada/english-learning-course/actions/runs/52474323004) and [main quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52474323151) successful. All twelve new learner URLs, Home, Curriculum, level overview and nine Quick Reference URLs returned HTTP 200 with expected headings; all twelve navigation links verified on three overview pages. Published totals: 54 main lessons, 18 units and 18 supplements.
+
+Directly reopened original supplied project contents p. 3 (private image SHA-256 493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831); p. 2 SHA-256 c3fa18b2a937a2f6140df63aff1ee8d29070d5fa63fdadc3bdd5f243547a1be9 also matches. Topic and starting-page evidence only; no claims about unseen bank text or CEFR descriptors. The small phonetic symbols in 8A and 9C are not reliably readable at the supplied resolution; mark exact symbols unverified rather than inferring; the preexisting 8A syllabus transcription is not fresh verification and must be treated as tentative when authoring 8A. Private images remain outside the public repository.
+
+| Section | Start page | Grammar or function | Vocabulary | Pronunciation (tutor) |
+|---|---:|---|---|---|
+| 7A | 54 | Uses of to-infinitive | Verbs + infinitive | Weak form of to, linking |
+| 7B | 56 | Uses of gerund | Verbs + gerund | -ing, letter o |
+| 7C | 58 | Have to, don't have to, must, mustn't | Adjectives + prepositions | Preposition stress |
+| Practical English 4 | 60 | Going to a pharmacy | Feeling ill | Not separately shown |
+| 8A | 62 | Should | Get | Vowel contrasts; exact symbols unverified |
+| 8B | 64 | First conditional | Confusing verbs | Homophones |
+| 8C | 66 | Possessive pronouns | Adverbs of manner | Reading aloud |
+| Revise and Check 7–8 | 68 | Review label/placement only | Not separately shown | Not separately shown |
+| 9A | 70 | Second conditional | Animals and insects | Word stress |
+| 9B | 72 | Present perfect + for and since | Fear words, duration phrases | Sentence stress |
+| 9C | 74 | Present perfect or past simple (2) | Biographies | Word stress; exact vowel symbol unverified |
+| Practical English 5 | 76 | Asking how to get there | Directions | Not separately shown |
+
+Independent teaching plan: useful first-day intentions, gerund patterns and obligations; a language-only pharmacy interaction using fictional information, no treatment recommendations; advice, real future conditions, ownership and manner, cumulative review; hypothetical situations, duration and time-frame contrasts; directions and clarification. Include original purposeful visual tables, writing and tutor protocols. All twelve pages must pass integrated academic and exact-head technical gates before release. No official evaluation or personal data changes.
+
+## Initial increment — 29 December 2026
+
+7A authored in review: to-infinitive functions, selected verb/adjective patterns, purpose versus result, indirect practical questions, negative scope, common Spanish-speaker errors and introductory gerund contrasts; 20 original grammar and 16 vocabulary exercises with rationales, fictional preparation board, guided/free writing, all six skill outcomes and exact-ID tutor operation. Source p. 3 row 7A and starting page 54 directly confirmed. No CEFR claim. Next: check exact draft HEAD, four-mode table QA, semantic review and 7B. Other eleven pages remain pending; no partial publication.

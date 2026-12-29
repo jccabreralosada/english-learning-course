@@ -451,3 +451,9 @@ See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
 Check the helper: do/does/did/will + base; be + -ing; have/has + past participle. Be itself does not take do for ordinary questions. Time markers are clues, not fixed rules. Contrast I saw it yesterday and I've seen it before; future choices depend on purpose.
 
 See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
+
+## Pre-intermediate 7A — to-infinitive and first-day preparation
+
+Verb + to + base (want to join), it + be + adjective + to + base (it is easy to find), purpose (I called to ask), and selected question word + to + base (how to start). No *to* after can, must, should or will. A purpose does not confirm a result.
+
+See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).

@@ -666,3 +666,9 @@ See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
 Common degree modifiers: a bit, a little, fairly, quite, rather, pretty (informal), really, very, extremely, almost, slightly. Too signals excess relative to a purpose, enough sufficiency.
 
 See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
+
+## Pre-intermediate 7A — to-infinitive and first-day preparation
+
+First-day preparation: attend a workshop (asistir a un taller), join a group (unirse a un grupo), organizer (organizador), notebook (cuaderno), entrance (entrada), instructions (instrucciones), feel nervous about (sentir nervios por).
+
+See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).

@@ -49,4 +49,8 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 
 - [Revise and Check 5–6](unit_06/revise_and_check.md): cumulative ungraded practice, shop return communication and connected tutor review.
 
+## Unit 7
+
+- [7A — First day nerves](unit_07/lesson_a.md): to-infinitive functions, first-day intentions, reasons, preparation and linking.
+
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

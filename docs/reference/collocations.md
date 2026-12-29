@@ -340,3 +340,9 @@ See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
 A fairly clear explanation, a rather noisy room, really interesting, absolutely exhausted, much clearer, slightly cheaper, loud enough, too noisy to record, almost ready.
 
 See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
+
+## Pre-intermediate 7A — to-infinitive and first-day preparation
+
+*make a good impression, take notes, check instructions, ask a question, join a group, attend a workshop, arrange to meet, manage to finish, promise to call, remember to bring*.
+
+See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).

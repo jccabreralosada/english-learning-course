@@ -286,3 +286,9 @@ See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
 Very good vs much better; quite good varies by context and variety; a bit cold vs too cold for comfort; enough time vs clear enough; I really like it / I like it very much; read present versus read past have different pronunciations.
 
 See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
+
+## Pre-intermediate 7A — to-infinitive and first-day preparation
+
+*Try to do* = make an effort; *try doing* = test a possible solution. *Manage to do* indicates success. *Remember to do* = remember a task; *remember doing* = recall the earlier action. *To learn* expresses action purpose; *for a lesson* uses for + noun.
+
+See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).

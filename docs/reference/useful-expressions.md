@@ -394,3 +394,9 @@ See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
 What were you doing when it happened? Have you finished it yet? What are you doing tomorrow? Could you speak a little more slowly? It's almost ready. It's clear enough now. I think it'll go well.
 
 See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
+
+## Pre-intermediate 7A — to-infinitive and first-day preparation
+
+*I plan to arrive early. I need to find out where to go. Could you show me how to use this? I hope to meet someone new. Remember to bring a notebook. I managed to finish.*
+
+See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
