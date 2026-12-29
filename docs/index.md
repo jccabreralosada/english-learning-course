@@ -86,7 +86,7 @@ After the Elementary review, advance to [Pre-intermediate](pre_intermediate/inde
 
 - **Unit 4 — Progress and everyday tasks:** [4A — Present perfect progress updates](pre_intermediate/unit_04/lesson_a.md), [4B — Shopping experiences](pre_intermediate/unit_04/lesson_b.md), [4C — Weekend experiences](pre_intermediate/unit_04/lesson_c.md), [Revise and Check 3–4](pre_intermediate/unit_04/revise_and_check.md).
 
-- **Unit 5 — Comparisons and quantities:** [5A — Comparative adjectives, adverbs and numbers](pre_intermediate/unit_05/lesson_a.md), [5B — Superlatives and town descriptions](pre_intermediate/unit_05/lesson_b.md), [5C — Quantities and health language](pre_intermediate/unit_05/lesson_c.md).
+- **Unit 5 — Comparisons and quantities:** [5A — Comparative adjectives, adverbs and numbers](pre_intermediate/unit_05/lesson_a.md), [5B — Superlatives and town descriptions](pre_intermediate/unit_05/lesson_b.md), [5C — Quantities and health language](pre_intermediate/unit_05/lesson_c.md), [Practical English 3 — Taking something back to a shop](pre_intermediate/unit_05/practical_english.md).
 
 ## Six connected skills
 

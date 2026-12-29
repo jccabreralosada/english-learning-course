@@ -72,7 +72,7 @@ A noun may have different countability depending on meaning: *There isn't much r
 
 In everyday affirmative clauses, **a lot of** is often more natural than much: *We've got a lot of time.* Much occurs naturally in negatives and questions (*We don't have much time; how much time do we have?*) and in formal or emphatic phrases (*Much progress has been made; there's so much noise*). Many is possible in affirmative clauses, especially in writing: *Many visitors arrive early*. Lots of is common in informal contexts. Agreement follows the noun: *A lot of chairs are ready; a lot of equipment is ready.*
 
-A few and a little indicate some quantity, often enough for part of a purpose. Few and little emphasize scarcity, often a negative viewpoint. They do not state an exact number.
+A few and a little indicate some quantity; whether it is enough depends on the purpose. Few and little emphasize scarcity, often a negative viewpoint. They do not state an exact number.
 
 - *We have a few spare chairs.* Some are available.
 - *We have few spare chairs.* The spare supply is small, possibly a concern.
@@ -180,7 +180,7 @@ The event coordinator has defined the following logistics requirements. These ar
 | Empty folders | 2 / 2 needed |
 | Display noise | speaker too loud for the recording (reported observation) |
 
-There aren't enough chairs: two more are needed. There are enough forms, with four spare; the board does not say there are too many because there is no stated maximum. There isn't enough setup time; the team needs five more minutes or a changed plan. Two folders are enough. The speaker is too loud **for the recording**, not necessarily too loud for every purpose. The noise observation does not specify a numerical sound level.
+There aren't enough chairs: two more are needed. There are enough forms, with four spare; the board gives no maximum or other reason that would make the extra forms a problem. There isn't enough setup time; the team needs five more minutes or a changed plan. Two folders are enough. The speaker is too loud **for the recording**, not necessarily too loud for every purpose. The noise observation does not specify a numerical sound level.
 
 A fictional visitor says, *My wrist hurts. I've had the pain since yesterday. Could I speak to someone who can help?* The coordinator responds, *I'm sorry to hear that. Could you tell me which wrist?* The visitor says *My left wrist*. The conversation reports a symptom and offers clarification. It does not establish the cause, seriousness or treatment.
 
@@ -319,3 +319,5 @@ Continue with meaningful follow-up questions. After several substantial turns, r
 Check noun type, choose the quantity expression and ask what requirement determines enough or too. Use enough before nouns and after adjectives/adverbs. Describe reported symptoms accurately and clarify uncertainty instead of making a diagnosis.
 
 Explore [Grammar Rules](../../reference/grammar-rules.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Collocations](../../reference/collocations.md), [Phrasal Verbs](../../reference/phrasal-verbs.md), [Useful Expressions](../../reference/useful-expressions.md) and [Confusing Words](../../reference/confusing-words.md). Return to [Pre-intermediate](../index.md).
+
+Continue to [Practical English 3 — Taking something back to a shop](practical_english.md).

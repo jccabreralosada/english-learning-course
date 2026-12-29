@@ -205,3 +205,7 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 ## Write down and fill in/out
 
 *Write down the details / write them down; fill in a form (BrE) / fill out a form (AmE) / fill it in or out.* These separable uses put the object pronoun in the middle. See [Pre-intermediate 5C](../pre_intermediate/unit_05/lesson_c.md).
+
+## Take back, bring back and try on
+
+*Take the shoes back / take them back; bring the shoes back / bring them back; try the shoes on / try them on.* With separable uses put the object pronoun between the verb and particle. See [Practical English 3](../pre_intermediate/unit_05/practical_english.md).

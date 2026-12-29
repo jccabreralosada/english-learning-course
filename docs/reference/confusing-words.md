@@ -264,3 +264,7 @@ Historic implies historical significance, not merely age. Crowded emphasizes man
 ## Few/a few, little/a little, too/very and cold
 
 *A few chairs / a little time* means some; *few chairs / little time* emphasizes scarcity. *Very loud* describes high degree; *too loud* exceeds a limit for a purpose. *Have a cold* describes illness; *feel cold* describes temperature sensation; Spanish constipado often means a cold, not English constipated. See [Pre-intermediate 5C](../pre_intermediate/unit_05/lesson_c.md).
+
+## Return, exchange, refund and store credit
+
+Return = give back the item; exchange = replace it with another; refund = money paid back; store credit = value to spend later with the shop. An offer or request is not the same as a completed outcome. See [Practical English 3](../pre_intermediate/unit_05/practical_english.md).

@@ -372,3 +372,7 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 ## Clarifying quantities and reported symptoms
 
 *How much time do we need? There are too many forms for this folder. Could you repeat the question? Where does it hurt? Could I speak to someone who can help?* Describe and clarify, do not infer diagnosis. See [Pre-intermediate 5C](../pre_intermediate/unit_05/lesson_c.md).
+
+## Asking about a return or exchange
+
+*I’d like to exchange this. Could you check whether you have a larger size? Would I need to pay the difference? Is that a refund or store credit? So the exchange is complete, right?* Confirm the outcome rather than assume a policy or payment. See [Practical English 3](../pre_intermediate/unit_05/practical_english.md).

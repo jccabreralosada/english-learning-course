@@ -644,3 +644,7 @@ Cardinal = count (*six*); ordinal = position (*sixth*); decimal = point notation
 ## Body and reported symptoms
 
 *Wrist, elbow, shoulder, knee, ankle, throat, foot/feet, tooth/teeth. My wrist hurts; I have a sore throat; I feel dizzy; I have a cough.* These are language for reporting, not diagnoses or treatment advice. See [Pre-intermediate 5C](../pre_intermediate/unit_05/lesson_c.md).
+
+## Shopping returns
+
+*Receipt, price tag, size, fit, tight, loose, faulty, damaged, in stock, out of stock, exchange, refund, store credit, price difference.* A refund is money returned, an exchange replaces the item, store credit is value to spend at the shop. See [Practical English 3](../pre_intermediate/unit_05/practical_english.md).

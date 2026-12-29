@@ -37,5 +37,6 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 - [5A — I want it NOW!](unit_05/lesson_a.md): comparative adjectives and adverbs, as ... as, number types and factual recommendations.
 - [5B — Twelve lost wallets](unit_05/lesson_b.md): superlatives with experience up to now, town descriptions and sentence stress.
 - [5C — How much is enough?](unit_05/lesson_c.md): quantifiers, too/enough, body and symptom vocabulary, and language-only requests for help.
+- [Practical English 3 — Taking something back to a shop](unit_05/practical_english.md): explain problems, request an exchange or refund, clarify options and confirm the result.
 
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

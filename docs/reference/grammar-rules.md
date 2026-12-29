@@ -429,3 +429,7 @@ For mixed retrieval of future intentions and arrangements, present perfect and p
 ## Quantifiers, too and enough
 
 Use many/a few/few with countable plurals and much/a little/little with uncountable nouns. A few/a little emphasize some; few/little emphasize scarcity. Too many + countable noun, too much + uncountable noun, too + adjective/adverb indicate excess for a purpose. Enough + noun, adjective/adverb + enough indicate sufficiency. Not enough does not mean zero. See [Pre-intermediate 5C](../pre_intermediate/unit_05/lesson_c.md).
+
+## Polite shop-return requests
+
+*I bought it on Friday; I haven’t used it yet. It is too small. Could I exchange it? Could you tell me whether a larger size is in stock?* Use past simple for finished time, have + participle for experience up to now, and a base verb after could. See [Practical English 3](../pre_intermediate/unit_05/practical_english.md).

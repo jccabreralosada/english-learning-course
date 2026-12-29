@@ -158,3 +158,7 @@ Say a fictional room number such as 214 as *two one four* when clarity is needed
 ## Decimals, fractions and percentages
 
 2.75 = *two point seven five*; 3/4 = *three quarters*; 12.5% = *twelve point five percent*. Say decimal digits separately and clarify international separator conventions. *Two hundred* but *hundreds of*; *twenty-first* for position. See [Pre-intermediate 5A](../pre_intermediate/unit_05/lesson_a.md).
+
+## Return prices and differences
+
+*Thirty-eight pounds and forty-two pounds; four pounds extra; a four-pound difference.* Ask whether you have heard fifteen or fifty, and confirm both amount and timing of a possible refund. See [Practical English 3](../pre_intermediate/unit_05/practical_english.md).
