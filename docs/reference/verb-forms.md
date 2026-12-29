@@ -162,3 +162,9 @@ See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
 Present in a future if-clause: *If she arrives / doesn't arrive*, not ordinary future *if she will arrive*. In the result, will/won't + base: *we'll wait / we won't wait*. Useful irregular forms: bring/brought/brought, take/took/taken, lend/lent/lent, lose/lost/lost, hear/heard/heard, win/won/won.
 
 See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
+
+## Pre-intermediate 8C — possession and manner
+
+Match be to the object, not the owner: *This is mine. Those are mine.* *Belong to* in present simple: *It belongs to her. They belong to us. Who does this belong to?* With a manner adverb: *She checked the label carefully.* Compare linking *The label looks clear* with action *She looked carefully at the label*.
+
+See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).

@@ -376,3 +376,9 @@ See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
 *Miss the bus; lose your keys; lend someone a pen; borrow a pen from someone; remind someone to call; say hello; tell someone the news; wait for the bus; expect rain; win a prize; earn money.* Context determines bring/take and see/watch choices.
 
 See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
+
+## Pre-intermediate 8C — possession and manner
+
+*Check carefully, speak clearly, ask politely, reply calmly, carry gently, write neatly, work hard, read aloud, confirm ownership, identify an owner, return an item*. *A colleague of mine* is a natural introduction to one of my colleagues.
+
+See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).

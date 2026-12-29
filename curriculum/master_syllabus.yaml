@@ -3876,6 +3876,79 @@ levels:
       - homophones
       content_version: 0.1.0
       editorial_status: in_review
+    - id: pre_intermediate.unit_08.lesson_c
+      source_lesson: 8C
+      title: Who is Vivienne?
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image(1).png
+        asset_sha256: 493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831
+        scope: Contents page 3, Unit 8C; textbook starts p. 66; possessive pronouns, adverbs of manner, reading aloud
+        verified_against_user_image: true
+      grammar:
+      - name: possessive pronouns
+        origin: source_index_confirmed
+      - name: possessive adjectives versus independent possessives, whose questions, agreement, named possessives and clear reference
+        origin: program_extension
+      vocabulary:
+      - name: adverbs of manner
+        origin: source_index_confirmed
+      - name: formation, position, irregular forms, adjective contrasts and original ownership and handling expressions
+        origin: program_extension
+      source_pronunciation:
+      - name: reading aloud
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_01.lesson_c
+      - elementary.unit_04.lesson_a
+      - elementary.unit_06.lesson_a
+      - elementary.unit_11.lesson_a
+      - pre_intermediate.unit_08.lesson_b
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Distinguish dependent and independent possessives, ask ownership questions and make reference clear.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Choose manner adverbs by meaning, spelling, position and contrast with adjectives and similar forms.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a fictional ownership message separating confirmed facts from claims and describing actions clearly.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify owners, unconfirmed claims and how actions occurred in a fresh spoken exchange.
+        origin: program_extension
+      - skill: speaking
+        outcome: Ask whose objects they are, reject wrong identification politely and negotiate confirmation.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Read original short passages aloud with meaningful phrase groups, contrastive stress and audio-supported feedback.
+        origin: program_extension
+      writing_outcome: Compose a fictional lost-property message with clear ownership, manner, conditions and clarification.
+      review_tags:
+      - possessive_pronouns
+      - pronoun_reference
+      - manner_adverbs
+      - adjective_adverb_contrast
+      - reading_aloud
+      content_version: 0.1.0
+      editorial_status: in_review
   - number: 9
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."

@@ -487,3 +487,9 @@ See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
 A possible future condition normally uses if + present simple, with will + base for its expected result: *If it rains, we'll move indoors.* Result-first order normally needs no comma. *What will we do if it rains?* Modal or imperative results express different meanings: *If you need help, call me.* Unless can express an exception: *We'll meet outside unless it rains.*
 
 See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
+
+## Pre-intermediate 8C — possession and manner
+
+Possessive adjectives precede nouns (*my bag, her books*); possessive pronouns replace the entire possessive phrase (*mine, yours, his, hers, ours, theirs*). The owner determines the form. *Is this yours? Are these theirs? Whose bag is this?* Named possessives: *It's Maya's*. No apostrophe in hers/ours/theirs. *It belongs to her*, not *to hers*.
+
+See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).

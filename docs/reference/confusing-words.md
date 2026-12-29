@@ -322,3 +322,9 @@ See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
 *Lend* gives temporarily; *borrow* receives temporarily. *Remember* recalls or does not forget; *remind* helps someone remember. *Miss the bus* versus *lose a key*. *Hope* expresses desire; *expect* expresses likelihood. *Wait for* means remain until something happens. *Hear/here* and *write/right* may sound identical; context identifies meaning.
 
 See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
+
+## Pre-intermediate 8C — possession and manner
+
+*My* before a noun versus *mine* alone; *her* before a noun or as object versus *hers* for possession. *Whose* asks possession; *who's* = who is/has. *Its* is possessive; *it's* = it is/has. *Work hard* (effort) versus *hardly work* (almost no work); *arrive late* versus *lately* (recently). *Read aloud* is not necessarily *read loudly*.
+
+See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).

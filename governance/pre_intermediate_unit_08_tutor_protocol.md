@@ -45,3 +45,25 @@ Model independent homophone pairs in original short audio contexts (e.g. see/sea
 ### Feedback and extension
 
 Aim for a sustained conversation of around five minutes or longer if helpful and welcomed. Give two to four prioritized corrections after meaningful turns, invite reformulation and transfer to another context. Address meaning, grammar, naturalness and evidenced pronunciation. No official grade, personal data or progress changes.
+
+## pre_intermediate.unit_08.lesson_c
+
+### Preparation
+
+Retrieve [8C](../docs/pre_intermediate/unit_08/lesson_c.md) by exact ID and the linked prerequisites. Elicit a short contrast between my/mine and an adjective/manner adverb. Adjust difficulty and pace.
+
+### Listening
+
+Create an original spoken exchange about fictional similar objects at a studio, school or shared workspace. Include multiple owners, one unconfirmed claim, two manner adverbs and a request for clarification. Initially withhold transcript in voice mode. Ask the learner to distinguish claims from verified ownership and reconstruct how actions happened. Replay, slow down or rephrase as needed; reveal transcript/key after an attempt.
+
+### Speaking
+
+Role-play a lost-property desk. Let the learner describe objects, ask ownership questions, answer with independent possessives and explain how items were handled. Change one detail, reverse roles, invite clarification and a conditional response. Keep conversation flexible and fictional; do not request personal or sensitive information.
+
+### Pronunciation
+
+Use fresh original short texts with clear contrasts and natural phrase groups. Establish meaning first, model reading aloud at a comprehensible pace, then invite the learner to read, vary stress on contrasting ownership words and retell the meaning without a script. Demonstrate natural chunking rather than requiring pauses at every punctuation mark. No mandatory IPA or accent imitation. Only give acoustic feedback with actual audio; spelling/meaning/chunk planning are text-only alternatives, not evidence of pronunciation.
+
+### Feedback and extension
+
+Sustain conversation around five minutes or longer when useful and welcomed. After meaningful turns give two to four prioritized corrections across meaning, grammar, naturalness and evidenced pronunciation. Prompt reformulation and transfer to a fresh scenario. No official grade or progress/personal-data edits.

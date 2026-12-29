@@ -263,3 +263,9 @@ See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
 *Set up* a table (prepare it), *put off* a meeting (delay it), *find out whether* a room is free (discover), *pick up* a box (collect). With object pronouns: *set it up, put it off, pick it up*. *If the room is free, we'll set it up.*
 
 See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
+
+## Pre-intermediate 8C — possession and manner
+
+*Pick up* a bag (collect/lift), *hand in* a lost object (give to the responsible person), *give back* a borrowed item (return), *look after* materials (take care of them). Pronouns: *pick it up, hand it in, give it back, look after it*. The last pattern is not separable.
+
+See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).

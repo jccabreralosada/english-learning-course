@@ -56,7 +56,7 @@ Review [Elementary 3A — present simple](../../elementary/unit_03/lesson_a.md),
 | If the chairs don't arrive, | we'll stand. |
 | If Leo can't come, | we'll call another volunteer. |
 
-A condition is not a cause that has already happened. *If it rains, we'll move indoors* does not say that rain is certain. The group is expressing a plan for that possibility. In *If you leave now, you'll probably catch the bus*, the result is an expectation, not a guarantee.
+In these future examples, a condition describes a possible situation rather than an established cause. *If it rains, we'll move indoors* does not say that rain is certain. The group is expressing a plan for that possibility. In *If you leave now, you'll probably catch the bus*, the result is an expectation, not a guarantee.
 
 The first conditional is useful for promises, warnings, predictions and arrangements with conditions. The exact meaning depends on the context: *If you need help, I'll come* offers help; *If you miss the last bus, you'll have to walk* predicts a consequence.
 
@@ -172,7 +172,7 @@ Complete or rewrite the sentences. In open items, choose a plausible meaning. Th
 2. If Mira ___ (arrive) early, she'll unlock the gate.
 3. If the tables ___ (not arrive), we'll borrow two.
 4. If Dan ___ (not bring) the signs, we'll make new ones.
-5. If the room is full, we ___ (not stay).
+5. If the room is full, we ___ (not stay). Use will.
 6. Unless the gate ___ (open), we'll use the other entrance.
 7. If the caretaker ___ (be) there, we'll ask for help.
 8. If I find your notebook, I ___ (give) it back. Use will.
@@ -300,4 +300,4 @@ After meaningful turns, request two to four prioritized corrections and reformul
 | lending / borrowing | I'll lend you a pen. Can I borrow it? |
 | homophone clarification | Did you mean hear or here? |
 
-Use [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Confusing Words](../../reference/confusing-words.md), [Collocations](../../reference/collocations.md), [Useful Expressions](../../reference/useful-expressions.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Return to [8A](lesson_a.md) or the [Pre-intermediate route](../index.md).
+Use [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Confusing Words](../../reference/confusing-words.md), [Collocations](../../reference/collocations.md), [Useful Expressions](../../reference/useful-expressions.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Continue with [8C — Possessive pronouns](lesson_c.md). Return to [8A](lesson_a.md) or the [Pre-intermediate route](../index.md).

@@ -702,3 +702,9 @@ See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
 Contingency-plan language: *a reserved hall, a locked gate, a caretaker, a volunteer, a welcome desk, a collection*. *Bring your books here; take the box to the office; wear a coat; carry a bag; watch a match; look at a map*. Learn the viewpoint and common object together.
 
 See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
+
+## Pre-intermediate 8C — possession and manner
+
+Lost-property and handling language: *tag, label, claim, confirmed owner, unknown owner, pencil case, scarf, glass jar*. Manner adverbs: *carefully, quietly, slowly, politely, clearly, easily, gently, well, fast, hard*. Match the adverb to the action.
+
+See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).

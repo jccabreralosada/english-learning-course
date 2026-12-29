@@ -430,3 +430,9 @@ See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
 *What will we do if it rains? If that happens, we'll move indoors. If you need help, call me. We'll meet outside unless it rains. Did you mean right, as in correct, or write, as in a message?* Use these to discuss contingency plans and clarify ambiguous speech.
 
 See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
+
+## Pre-intermediate 8C — possession and manner
+
+*Whose is this? Is the untagged bag yours? It might be hers, but we should check. Which one is yours? Could you describe it clearly? It belongs to the studio. If it's yours, tell us where you left it.*
+
+See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
