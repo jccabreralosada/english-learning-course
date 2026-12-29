@@ -183,7 +183,7 @@ The board is a visual timeline in words. It distinguishes repeated, finished, cu
 | Every Friday | Record interviews. |
 | Yesterday, 7 p.m. | Filming in progress; camera stopped. |
 | Now | Checking the sound. |
-| So far today | Three scenes ready; fourth pending. |
+| So far today | Three scenes finished; fourth pending. |
 | Tomorrow, 11 a.m. | Interview with Jo confirmed. |
 
 Possible update: *We record interviews every Friday. At seven yesterday, we were filming when the camera stopped. We're checking the sound now. We've finished three scenes so far, but we haven't finished the fourth yet. We're interviewing Jo tomorrow at eleven.* The board does not confirm tomorrow's result, so *I think the interview will go well* is a prediction that you can add, not another recorded fact.
@@ -205,7 +205,7 @@ B. Make questions or negative statements.
 6. Ask about someone's regular Sunday routine using work.
 7. Ask whether the team is recording now.
 8. Ask whether Jo visited the club last Tuesday.
-9. Ask whether someone has ever seen a live documentary screening.
+9. Ask whether someone has ever attended a documentary screening.
 10. Say that the team has not finished the fourth scene yet.
 
 C. Repair each error.
@@ -233,7 +233,7 @@ D. Select an appropriate future form or explain the contrast.
     6. Do you work on Sundays? / Does she work on Sundays? — use helper with matching subject.
     7. Is the team recording now? — be before subject. In British English, *Are the team recording now?* may be natural when referring to individuals.
     8. Did Jo visit the club last Tuesday? — did + base.
-    9. Have you ever seen a live documentary screening? — experience, have + participle.
+    9. Have you ever attended a documentary screening? — experience, have + participle. *Have you ever been to a documentary screening?* also works.
     10. The team hasn't finished the fourth scene yet. — progress with pending action. *They haven't finished …* also works.
     11. Did she record it yesterday? — base after did.
     12. He's taken the microphone. — past participle.
@@ -322,3 +322,5 @@ Continue through meaningful questions, role reversal and a fresh scenario. Ask f
 Choose the verb form by time, viewpoint and communicative purpose; check helper and main verb form. Use modifiers for accurate degree, comparisons and polite requests. Listen to ea words in context rather than assuming a single pronunciation.
 
 Explore [Verb Forms](../../reference/verb-forms.md), [Grammar Rules](../../reference/grammar-rules.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Collocations](../../reference/collocations.md), [Confusing Words](../../reference/confusing-words.md), [Phrasal Verbs](../../reference/phrasal-verbs.md) and [Useful Expressions](../../reference/useful-expressions.md). Return to [Pre-intermediate](../index.md).
+
+Next: [Revise and Check 5–6](revise_and_check.md).

@@ -47,4 +47,6 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 
 - [6C — The meaning of dreaming](unit_06/lesson_c.md): present, past and future verb forms, degree modifiers and ea pronunciation.
 
+- [Revise and Check 5–6](unit_06/revise_and_check.md): cumulative ungraded practice, shop return communication and connected tutor review.
+
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).
