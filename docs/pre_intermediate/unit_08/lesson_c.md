@@ -129,7 +129,7 @@ An adjective describes a thing or person: *a careful volunteer*. An adverb of ma
 | fast | fast | walk fast |
 | hard | hard | work hard |
 
-Most manner adverbs add -ly. Common spelling changes include consonant + y becoming -ily (*happy → happily*) and adjective ending in consonant + le becoming -ly (*gentle → gently*). Learn irregular forms as phrases: well, fast, hard. Not every word ending in -ly is an adverb: *friendly* and *lovely* are ordinarily adjectives. Use *in a friendly way* to describe the manner of an action; do not invent *friendlily* as a routine beginner form.
+Most manner adverbs add -ly. Common spelling changes include consonant + y becoming -ily (*happy → happily*) and many adjectives ending in consonant + le dropping the final e and adding y (*gentle → gently*). Learn irregular forms as phrases: well, fast, hard. Not every word ending in -ly is an adverb: *friendly* and *lovely* are ordinarily adjectives. Use *in a friendly way* to describe the manner of an action; do not invent *friendlily* as a routine beginner form.
 
 ### B. Position and meaning
 
@@ -239,7 +239,7 @@ Choose the best form for the specific meaning. Then try reading the completed se
 13. Have you seen Nia (late / lately)? I haven't seen her for weeks.
 14. Correct neutral word order: *She read carefully the note.*
 15. Choose: *He looked (careful / carefully) at the label before returning the bag.*
-16. Choose: *He looked (tired / tiredly) after the long class.*
+16. Choose the word describing his appearance: *He looked (tired / tiredly) after the long class.*
 17. Rewrite *She replied in a polite way* using a manner adverb.
 18. Use a manner adverb and one phrasal verb from this lesson in a clear instruction for handling a found object.
 
@@ -308,4 +308,4 @@ After meaningful turns, request two to four prioritized corrections. Reformulate
 | contrast | work hard / hardly work |
 | oral reading | read aloud, not necessarily loudly |
 
-Use [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Confusing Words](../../reference/confusing-words.md), [Collocations](../../reference/collocations.md), [Useful Expressions](../../reference/useful-expressions.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Return to [8B](lesson_b.md) or the [Pre-intermediate route](../index.md).
+Use [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Confusing Words](../../reference/confusing-words.md), [Collocations](../../reference/collocations.md), [Useful Expressions](../../reference/useful-expressions.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Continue with [Revise and Check 7–8](revise_and_check.md). Return to [8B](lesson_b.md) or the [Pre-intermediate route](../index.md).

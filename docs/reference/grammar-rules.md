@@ -493,3 +493,9 @@ See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
 Possessive adjectives precede nouns (*my bag, her books*); possessive pronouns replace the entire possessive phrase (*mine, yours, his, hers, ours, theirs*). The owner determines the form. *Is this yours? Are these theirs? Whose bag is this?* Named possessives: *It's Maya's*. No apostrophe in hers/ours/theirs. *It belongs to her*, not *to hers*.
 
 See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
+
+## Pre-intermediate Revise and Check 7–8
+
+Integrated recall: *hope to help / enjoy helping / interested in helping; mustn't enter / don't have to bring tools; should arrive early; if it rains, we'll move inside; my bag / mine; a clear sign / explain clearly*. Use the review to rebuild meaning before choosing forms.
+
+See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).

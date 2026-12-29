@@ -382,3 +382,9 @@ See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
 *Check carefully, speak clearly, ask politely, reply calmly, carry gently, write neatly, work hard, read aloud, confirm ownership, identify an owner, return an item*. *A colleague of mine* is a natural introduction to one of my colleagues.
 
 See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
+
+## Pre-intermediate Revise and Check 7–8
+
+Review *interested in learning, good at fixing, worried about a problem, get to the hall, get a message, borrow a pen, remind someone to call, handle carefully, confirm ownership*. Practise these in connected messages.
+
+See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).

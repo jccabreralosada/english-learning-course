@@ -708,3 +708,9 @@ See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
 Lost-property and handling language: *tag, label, claim, confirmed owner, unknown owner, pencil case, scarf, glass jar*. Manner adverbs: *carefully, quietly, slowly, politely, clearly, easily, gently, well, fast, hard*. Match the adverb to the action.
 
 See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
+
+## Pre-intermediate Revise and Check 7–8
+
+Review event and lost-property language: *spare tools, reserved hall, visitor, volunteer, tag, claim, confirmed owner, handle carefully*. Pharmacy communication is language-only: describe a fictional sensation and timing, ask for repetition and clarify staff availability.
+
+See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).

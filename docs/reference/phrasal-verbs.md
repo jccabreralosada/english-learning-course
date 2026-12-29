@@ -269,3 +269,9 @@ See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
 *Pick up* a bag (collect/lift), *hand in* a lost object (give to the responsible person), *give back* a borrowed item (return), *look after* materials (take care of them). Pronouns: *pick it up, hand it in, give it back, look after it*. The last pattern is not separable.
 
 See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
+
+## Pre-intermediate Revise and Check 7–8
+
+Review *get there, get back, set up, put off, pick up, hand in, give back, look after*. Object pronouns: *set it up, pick it up, hand it in, give it back, look after it*. Use a conditional instruction: *If the tag matches, give it back to the owner.*
+
+See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).

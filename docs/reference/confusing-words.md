@@ -328,3 +328,9 @@ See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
 *My* before a noun versus *mine* alone; *her* before a noun or as object versus *hers* for possession. *Whose* asks possession; *who's* = who is/has. *Its* is possessive; *it's* = it is/has. *Work hard* (effort) versus *hardly work* (almost no work); *arrive late* versus *lately* (recently). *Read aloud* is not necessarily *read loudly*.
 
 See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
+
+## Pre-intermediate Revise and Check 7–8
+
+Review *mustn't* (prohibited) versus *don't have to* (optional); *lend/borrow*, *remember/remind*, *say/tell*, *hear/listen to*, *whose/who's*, *her/hers*, *hard/hardly*. Choose according to context rather than one Spanish translation.
+
+See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).

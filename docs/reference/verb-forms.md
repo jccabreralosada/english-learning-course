@@ -168,3 +168,9 @@ See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
 Match be to the object, not the owner: *This is mine. Those are mine.* *Belong to* in present simple: *It belongs to her. They belong to us. Who does this belong to?* With a manner adverb: *She checked the label carefully.* Compare linking *The label looks clear* with action *She looked carefully at the label*.
 
 See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
+
+## Pre-intermediate Revise and Check 7–8
+
+Review verb patterns and question order: *want to learn, finish working, stop to ask / stop asking; Do we have to arrive early? What will we do if the room is full?* Use present in an ordinary future condition, and the base verb after will/should/must.
+
+See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).

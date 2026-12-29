@@ -436,3 +436,9 @@ See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
 *Whose is this? Is the untagged bag yours? It might be hers, but we should check. Which one is yours? Could you describe it clearly? It belongs to the studio. If it's yours, tell us where you left it.*
 
 See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
+
+## Pre-intermediate Revise and Check 7–8
+
+Review *Do we have to bring tools? You don't have to. What will we do if it rains? Whose is this? Could you explain that again, please? Is the pharmacist available?* Distinguish actual confirmation from an offer or an unresolved question.
+
+See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
