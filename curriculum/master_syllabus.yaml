@@ -2787,7 +2787,7 @@ levels:
       - make_do
       - letters_y_j
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
     - id: pre_intermediate.unit_04.lesson_b
       source_lesson: 4B
       title: In your basket
@@ -2859,7 +2859,7 @@ levels:
       - shopping_collocations
       - letters_c_ch
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
     - id: pre_intermediate.unit_04.lesson_c
       source_lesson: 4C
       title: "#greatweekend"
@@ -2931,7 +2931,7 @@ levels:
       - weekend_experiences
       - vowel_contrasts
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
   - number: 5
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; 5A–C and Practical English 3 authored in review."
@@ -3038,7 +3038,7 @@ levels:
       - number_types
       - vowel_clarity
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
     - id: pre_intermediate.unit_05.lesson_b
       source_lesson: 5B
       title: Twelve lost wallets
@@ -3110,7 +3110,7 @@ levels:
       - town_city_vocabulary
       - sentence_stress
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
     - id: pre_intermediate.unit_05.lesson_c
       source_lesson: 5C
       title: How much is enough?
@@ -3184,7 +3184,7 @@ levels:
       - health_body_vocabulary
       - vowel_clarity
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
   - number: 6
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."
@@ -3291,7 +3291,7 @@ levels:
       - opposite_verbs
       - contractions
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
     - id: pre_intermediate.unit_06.lesson_b
       source_lesson: 6B
       title: I'll always love you
@@ -3363,7 +3363,7 @@ levels:
       - verb_back
       - word_stress
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
     - id: pre_intermediate.unit_06.lesson_c
       source_lesson: 6C
       title: The meaning of dreaming
@@ -3443,7 +3443,7 @@ levels:
       - future_functions
       - ea_spellings
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
   - number: 7
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."
@@ -3753,7 +3753,7 @@ levels:
     - pre_intermediate.unit_04.lesson_c
     path: docs/pre_intermediate/unit_04/revise_and_check.md
     tutor_protocol: governance/pre_intermediate_unit_04_revise_and_check_protocol.md
-    editorial_status: in_review
+    editorial_status: published
     content_version: 0.1.0
   - after_unit: 5
     type: practical_english
@@ -3776,7 +3776,7 @@ levels:
     prerequisites: ["elementary.unit_05.lesson_a", "pre_intermediate.unit_04.lesson_b", "pre_intermediate.unit_05.lesson_a", "pre_intermediate.unit_05.lesson_b", "pre_intermediate.unit_05.lesson_c"]
     path: docs/pre_intermediate/unit_05/practical_english.md
     tutor_protocol: governance/pre_intermediate_unit_05_practical_english_protocol.md
-    editorial_status: in_review
+    editorial_status: published
     content_version: "0.1.0"
   - after_unit: 6
     type: revise_and_check
@@ -3808,7 +3808,7 @@ levels:
     - pre_intermediate.unit_06.lesson_c
     path: docs/pre_intermediate/unit_06/revise_and_check.md
     tutor_protocol: governance/pre_intermediate_unit_06_revise_and_check_protocol.md
-    editorial_status: in_review
+    editorial_status: published
     content_version: 0.1.0
   - {after_unit: 7, type: practical_english, episode: 4, topic: "going to a pharmacy", page: 60}
   - {after_unit: 8, type: revise_and_check, scope: "7&8", page: 68}

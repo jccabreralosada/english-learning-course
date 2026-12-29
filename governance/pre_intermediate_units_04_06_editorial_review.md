@@ -8,8 +8,9 @@ Draft PR #13, branch feature/pre-intermediate-units-04-06. All nine main lessons
 - [x] Unit 5: 5A–5C and Practical English 3.
 - [x] Unit 6: 6A–6C and Revise and Check 5–6.
 - [x] Integrated academic review of practice keys, source crosswalk, prerequisites, six skills, progression and navigation.
-- [ ] Exact corrected draft HEAD quality, strict build, visual and UX checks.
-- [ ] Synchronize twelve records to published; local release gate; ready-state exact HEAD green Actions and protected squash merge.
+- [x] Exact corrected draft HEAD quality, strict build, visual and UX checks.
+- [x] Synchronize all twelve records to published; local release gate.
+- [ ] Ready-state exact HEAD green Actions and protected squash merge.
 - [ ] Pages workflow at merge revision and live URLs/content verified.
 
 ## Sources and boundaries
@@ -42,3 +43,9 @@ The nine lessons each offer twenty original grammar items; explanations, rationa
 Completed authoring HEAD dc1b0f8414c70c597f9738f5df3dd8d4efd6c9fa passed [push quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52450178516), [PR quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52450183676), [visual pilot](https://github.com/jccabreralosada/english-learning-course/actions/runs/52450183691) and [public UX](https://github.com/jccabreralosada/english-learning-course/actions/runs/52450183701). Verified downloaded artifact 18115745526 SHA-256 e189cba14ed9ca99791da66c391278d7d6712dbd5f63589ba0768015d3edc3c6: 90 pages, 360 viewport/theme checks, 3,808 rendered links/anchors, zero reported problems. Visually inspected the full final review board in desktop/mobile light/dark; prior page-specific visual evidence is in the source plan.
 
 Local validator and 24 tests pass after the final corrections, as does Python compilation. Release gate correctly rejects the twelve in_review records; no publication has been attempted. MkDocs is unavailable in the local Python environment; require exact corrected HEAD strict build in Actions plus new UX evidence before promotion. Live Home and published Practical English restaurant page returned HTTP 200; draft final review returned 404. Current main remains 1b08941ecf4fbee254174988c72a1552d3f4fe1e. No new learner pages published in this increment.
+
+## Release candidate — 29 December 2026
+
+Exact corrected draft HEAD `dd986ba87f4de84ca84d5c0bbb8d905bf8433f14` passed [push quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52458968400), [PR quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52458974693), [visual pilot](https://github.com/jccabreralosada/english-learning-course/actions/runs/52458974676) and [public UX](https://github.com/jccabreralosada/english-learning-course/actions/runs/52458974741), including strict MkDocs build. Verified artifact 18118063096 SHA-256 `c8125095aebfce97064292985eb14a2b9440dc17dcc594c2972fb4945e404394`: 90 pages, 360 viewport/theme configurations, 3,808 links/anchors, zero problems. All twelve new paths included. Reinspected the corrected venue table in all four desktop/mobile light/dark captures; all information fits and remains legible. Private source fingerprints reconfirmed. Previous Pages workflow 52327142218 succeeded at main 1b08941ecf4fbee254174988c72a1552d3f4fe1e; live Home and restaurant HTTP 200, draft final review HTTP 404.
+
+Synchronized nine lesson and three supplementary statuses in syllabus/frontmatter as one candidate. Local validator, release gate, all 24 tests and compilation pass; MkDocs remains unavailable locally, but the corrected draft HEAD build succeeded in Actions. Candidate exact-head checks after ready transition must succeed before protected squash. These statuses describe the release candidate, not actual live availability. No assessment, private progress or unrelated changes.
