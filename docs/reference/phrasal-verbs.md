@@ -221,3 +221,9 @@ See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).
 Call Maya back / call her back, give back the keys / give them back, put it back, pay you back. With separable forms the pronoun precedes back. Get back to her and write back to her keep the object after to. Go back home / go back to the office.
 
 See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
+
+## Pre-intermediate 6C — verb forms and modifiers
+
+Turn the music down / turn it down, set up the equipment / set it up, check the sound, get back to someone. Use context and appropriate degree: Could you turn it down a little?
+
+See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).

@@ -120,3 +120,9 @@ See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).
 I'll help (offer or decision); I won't forget (promise); Will you call me back? (request); Shall I help? (offer); Shall we leave? (suggestion). Same base form after each modal. I'll call when I arrive (present form in future time clause).
 
 See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
+
+## Pre-intermediate 6C — verb forms and modifiers
+
+Choose by viewpoint: she works (habit), is working (activity), worked (finished past), was working (past activity), has worked (past connected to now), is going to work (intention/prediction), will work (prediction/decision/commitment). She is meeting us tomorrow (arrangement).
+
+See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).

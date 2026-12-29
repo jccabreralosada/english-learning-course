@@ -41,3 +41,23 @@ Model original examples in meaningful short turns: reTURN, deCIDE, aRRIVE, forGE
 Aim flexibly for around five minutes or longer when useful and welcomed, never a threshold. Continue with a changed constraint, role reversal, learner-led clarification and recap. After substantive turns batch two to four high-value corrections, label mistakes versus optional improvements, invite reformulation and transfer to a fresh scenario. Revisit 6A, 3B or Practical English 3 when needed. No unsupported duration, mastery or acoustic claims; no official assessment or private progress edits.
 
 Source boundary: private contents p. 2 confirms textbook p. 48, will/won't/shall (other uses), verb + back and word stress in two-syllable verbs. The explanations, examples, board, practice and operational audio procedure are original program extensions.
+
+## pre_intermediate.unit_06.lesson_c
+
+### Listening — reconstruct time and viewpoint
+
+Create a fresh original spoken update about an invented class, trip or club (not the published film board). Include routine versus current activity, a finished past incident with background, current progress and something pending, a schedule or arrangement, and a prediction or decision. Include modifiers that qualify a comparison, criticism or requirement. Deliver at accessible natural speed, hiding transcript initially if voice is available. Ask the learner to reconstruct time, who did what, what is finished or continuing, what is confirmed versus expected, and what the modifier means in context. Invite a clarification question; repeat, slow, paraphrase, or use brief Spanish support as needed, then present another scenario. Text preparation alone is not listening evidence.
+
+### Speaking — update a story and plan
+
+Let the learner construct a fictional daily routine, unexpected past event with background, current situation and plan. Ask follow-up questions across time reference; elicit present simple/continuous, past simple/continuous, present perfect and appropriate future forms. Ask them to describe quality and degree, compare two options, or explain why a resource is too much/not enough. Introduce a changed fact; have the learner revise the prediction or arrangement and summarize. Reverse roles and allow learner-led clarification. Accept valid regional or contextual alternatives; prioritize meaning and explain a controlled target if isolating a specific form. Do not treat time marker words as mechanical tense triggers. Dream contexts may be fictional narratives; do not interpret dreams as evidence of future events or diagnose.
+
+### Pronunciation — letters ea
+
+Model independently selected words in meaningful short phrases: team/clean/speak, bread/head/ready, great/break, and read (base/present versus past/participle). Show that spelling ea does not map to a single vowel. Invite sound recognition, short repetitions and reuse within an exchange, e.g. *I read every day; I read that email yesterday*. Make the time reference audible and clarify any ambiguous word through a natural follow-up. Accept accent variation and prioritize intelligibility. No mandatory IPA; give sound-specific feedback only using accessible actual audio, not text or transcript alone. Defer acoustic feedback if audio is unavailable.
+
+### Connected oral consolidation
+
+Aim flexibly for about five minutes or longer if welcomed, never a threshold. Sustain role changes, new facts and a connected recap. After several meaningful turns batch two to four prioritized corrections, distinguish language errors from natural alternatives and unsupported inferences, invite reformulation and reuse. Revisit relevant exact IDs from Units 1–6 when needed. No unsupported duration, acoustic or mastery claims, formal assessment or learner-progress edits.
+
+Source boundary: private contents p. 2 confirms textbook p. 50, review of present, past and future verb forms, modifiers and the letters ea. Original explanations, contexts, exercise items and selected audio examples are program extensions.

@@ -388,3 +388,9 @@ See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).
 Shall I call them? Shall we meet at nine? Yes, please. No, thanks. That would be a great help. I'll get back to you tomorrow. I'll try, but I can't promise. Thanks for agreeing to help.
 
 See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
+
+## Pre-intermediate 6C — verb forms and modifiers
+
+What were you doing when it happened? Have you finished it yet? What are you doing tomorrow? Could you speak a little more slowly? It's almost ready. It's clear enough now. I think it'll go well.
+
+See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).

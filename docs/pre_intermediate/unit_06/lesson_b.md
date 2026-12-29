@@ -138,7 +138,7 @@ Direction depends on perspective: your friend is at home, you are at a café, an
 
 ### Objects and word order
 
-When the meaning permits a separable object, a noun can usually go either before or after back:
+With many separable expressions, a noun can go either before or after back. Some combinations strongly prefer one order:
 
 - *I’ll call Maya back* (especially natural for returning her call).
 - *I'll give the keys back / I'll give back the keys.*
@@ -268,7 +268,7 @@ Complete using a natural verb + back expression. Change the form as necessary.
 Write a 60–90 word message to the fictional moving-day team. Confirm one accepted task, make one offer and one joint suggestion, explain a conditional commitment, and ask a question about the unknown delivery. Use three verb + back expressions if possible.
 
 ??? example "One possible message"
-    Hi Leo, I'll bring the keys back at ten as agreed. Thanks for agreeing to call the van company. Shall I call them back later if we need to change the time? Shall we put the empty boxes back in the hall before lunch? I'll pay you back when I get paid, but I don't know the exact date yet. Will the table really arrive at noon, or is that just an estimate?
+    Hi Leo, I'll bring the keys back at ten as agreed. Thanks for agreeing to call the van company. Shall I call them back after your call if we need to change the time? Shall we put the empty boxes back in the hall before lunch? I'll pay you back when I get paid, but I don't know the exact date yet. Will the table really arrive at noon, or is that just an estimate?
 
 ### Free writing
 
@@ -296,3 +296,5 @@ Continue with connected turns, learner-led questions and changed conditions. Ask
 Will/won't can express decisions, offers, promises, requests, refusal or predictions. Shall I/we can offer or suggest an action. Use context, appropriate politeness, realistic commitments and clear responsibility. With separable verb + back expressions, place object pronouns before back.
 
 Explore [Verb Forms](../../reference/verb-forms.md), [Grammar Rules](../../reference/grammar-rules.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Collocations](../../reference/collocations.md), [Confusing Words](../../reference/confusing-words.md), [Phrasal Verbs](../../reference/phrasal-verbs.md) and [Useful Expressions](../../reference/useful-expressions.md). Return to [Pre-intermediate](../index.md).
+
+Next: [6C — The meaning of dreaming](lesson_c.md).

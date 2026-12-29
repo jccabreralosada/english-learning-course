@@ -445,3 +445,9 @@ See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).
 Will/won't also express decisions, offers, promises, requests and willingness/refusal; context distinguishes them from predictions. Shall I/we + base often asks about an offered or shared action. Use a present form in future time clauses: I'll call when I arrive, but Do you know when you'll arrive? is an embedded question.
 
 See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
+
+## Pre-intermediate 6C — verb forms and modifiers
+
+Check the helper: do/does/did/will + base; be + -ing; have/has + past participle. Be itself does not take do for ordinary questions. Time markers are clues, not fixed rules. Contrast I saw it yesterday and I've seen it before; future choices depend on purpose.
+
+See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).

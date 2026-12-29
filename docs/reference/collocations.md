@@ -334,3 +334,9 @@ See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).
 Make a promise, keep a promise, offer help, accept an offer, return the keys, call someone back, pay someone back, get back to someone, put the tools back.
 
 See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
+
+## Pre-intermediate 6C — verb forms and modifiers
+
+A fairly clear explanation, a rather noisy room, really interesting, absolutely exhausted, much clearer, slightly cheaper, loud enough, too noisy to record, almost ready.
+
+See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).

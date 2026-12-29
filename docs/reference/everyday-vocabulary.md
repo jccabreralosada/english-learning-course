@@ -660,3 +660,9 @@ See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).
 Go/come back, bring/take back, give back (return an item), pay back (repay), call/write back (respond), put back (restore position), get back to (respond later).
 
 See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
+
+## Pre-intermediate 6C — verb forms and modifiers
+
+Common degree modifiers: a bit, a little, fairly, quite, rather, pretty (informal), really, very, extremely, almost, slightly. Too signals excess relative to a purpose, enough sufficiency.
+
+See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).

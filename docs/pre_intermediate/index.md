@@ -45,4 +45,6 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 
 - [6B — I'll always love you](unit_06/lesson_b.md): will/won’t/shall for decisions, offers, promises, suggestions and verb + back.
 
+- [6C — The meaning of dreaming](unit_06/lesson_c.md): present, past and future verb forms, degree modifiers and ea pronunciation.
+
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).
