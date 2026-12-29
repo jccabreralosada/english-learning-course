@@ -352,3 +352,9 @@ See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
 Spend time outdoors, share ideas, take a break, make a mess, take part in an activity, clear up the room, practise speaking and enjoy making things.
 
 See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
+
+## Pre-intermediate 7C — obligations and prohibitions
+
+Follow the rules, check the instructions, show a pass, meet a requirement, take responsibility for, ask for permission. Learn *good at*, *interested in*, *worried about*, *responsible for* with nouns or -ing activities.
+
+See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).

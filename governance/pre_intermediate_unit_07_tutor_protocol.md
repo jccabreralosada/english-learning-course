@@ -45,3 +45,25 @@ Model -ing in original phrases and contrast final sounds in sing/sin with genuin
 ### Feedback and extension
 
 Aim flexibly for around five minutes or more of effective dialogue if useful and welcomed. Give two to four prioritized corrections after substantive turns; distinguish grammar, meaning, naturalness and evidenced pronunciation. Ask the learner to reformulate and apply the correction in a new situation. Revisit 7A or Elementary 6B if needed. Respect stop requests; no formal grades, private details or unsupported mastery claims.
+
+## pre_intermediate.unit_07.lesson_c
+
+### Preparation
+
+Retrieve [7C](../docs/pre_intermediate/unit_07/lesson_c.md) and prerequisites. Begin with *can/can't*, *have to*, *mustn't* and *don't have to* in a fictional rule context; ask the learner to explain the difference. Use English adjusted to comprehension.
+
+### Listening
+
+Create a new original spoken induction with two requirements, optional actions, prohibitions and one changed past or future requirement. Read naturally and clearly, without showing a transcript. Ask what a participant must do, can choose or must not do, and what changed. Replay, slow, paraphrase and offer brief Spanish support as needed. Reveal the transcript or key after an attempt.
+
+### Speaking
+
+Role-play a fictional training or club introduction. Let the learner ask questions, clarify permission, compare optional and forbidden actions, explain a concern using adjective + preposition and recap. Swap roles; change one requirement and ask what participants had to or will have to do. Include follow-up questions based on the learner's responses rather than finishing after a fixed list. Use safe language-only scenarios, not real operational instructions.
+
+### Pronunciation
+
+Model common adjective + preposition phrases at normal and slower speeds. Contrast low prominence in ordinary phrases with deliberate contrastive stress in a short exchange (on Friday versus before Friday). Do not require accent imitation or IPA. Evaluate intelligibility and intended emphasis using genuine audio; text/ASR alone cannot establish acoustic performance.
+
+### Feedback and extension
+
+Aim flexibly for around five minutes or more of interaction when welcomed. Give two to four high-value corrections after meaningful turns; distinguish meaning, grammar, optional naturalness and audio-supported pronunciation. Prompt reformulation and reuse in a changed context. Revisit 7A/7B or Elementary 5A if appropriate. Respect stop requests; never assign formal grades or record private details.

@@ -463,3 +463,9 @@ See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
 Use -ing for an activity as a subject (*Reading helps*), after selected verbs (*enjoy reading*) and prepositions (*interested in reading*). In *I am reading*, the form belongs to the continuous tense. Contrast *stop reading* (end) with *stop to read* (pause for a purpose).
 
 See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
+
+## Pre-intermediate 7C — obligations and prohibitions
+
+Must / have to express obligation; don’t have to means no obligation, not a prohibition. Mustn’t expresses a strong instruction not to do something. Use modal + base (*she must sign*) and do/does + have to for questions. Past obligation: *had to*; future: *will have to*.
+
+See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).

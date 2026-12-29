@@ -239,3 +239,9 @@ See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
 Give up + -ing = stop doing something (*give up collecting stamps*). Carry on + -ing = continue (*carry on drawing*). Look forward to + -ing = anticipate positively (*look forward to seeing you*).
 
 See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
+
+## Pre-intermediate 7C — obligations and prohibitions
+
+*Sign in* records arrival; *fill in/out a form* means complete it (fill it in/out); *look after equipment* means take care of it (look after it).
+
+See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).

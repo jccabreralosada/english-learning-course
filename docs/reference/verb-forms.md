@@ -138,3 +138,9 @@ See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
 Form -ing: read → reading, make → making, sit → sitting, lie → lying. Change the main verb for tense and agreement (*she enjoys reading*). Negate the activity with *not reading*. British travelling and American traveling are both correct.
 
 See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
+
+## Pre-intermediate 7C — obligations and prohibitions
+
+Have to: I/we/they have to, she has to; does she have to? Past had to and didn’t have to; future will have to. Must is invariant and takes the base verb without to.
+
+See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).

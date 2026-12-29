@@ -678,3 +678,9 @@ See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
 Describe activities and preferences: painting, making things by hand, playing board games, chatting, spending time outdoors, avoiding noise, sharing tools, and taking part in an activity.
 
 See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
+
+## Pre-intermediate 7C — obligations and prohibitions
+
+Rules and practical requirements: required, optional, forbidden, booking code, visitor badge, permission, induction, exception and responsibility. Feeling chunks: afraid of, excited about, pleased with, proud of.
+
+See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).

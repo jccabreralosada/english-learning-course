@@ -298,3 +298,9 @@ See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
 *Remember locking* refers to a memory; *remember to lock* refers to a task. *Try opening* tests a solution; *try to open* describes effort. Context may allow both. *Enjoy doing* versus *would like to do*.
 
 See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
+
+## Pre-intermediate 7C — obligations and prohibitions
+
+*Mustn’t* (not allowed or strongly instructed not to) versus *don’t have to* (optional). *Good at* indicates ability, *good for* benefit, *good with* skill interacting with someone/something. *Ready for the talk* versus *ready to start*.
+
+See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).

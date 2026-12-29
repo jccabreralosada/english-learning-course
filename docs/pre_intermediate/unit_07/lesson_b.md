@@ -202,7 +202,7 @@ Complete or rewrite each sentence. Use the intended meaning in brackets where gi
 20. Explain the difference between *I enjoy reading* and *I am reading*. Give another example of each pattern.
 
 ??? example "Answers and explanations"
-    1. Making — the activity is the subject.
+    1. Making — the activity is the subject; *To make things by hand is satisfying* is grammatical too, but the -ing form is the target.
     2. cooking — enjoy selects -ing.
     3. painting — finish selects -ing; finished marks past.
     4. waiting — mind selects -ing.
@@ -220,7 +220,7 @@ Complete or rewrite each sentence. Use the intended meaning in brackets where gi
     16. We discussed not using phones. *We discussed not using any phones* is also natural; not modifies using.
     17. talking — we ended the conversation, so *stopped talking*.
     18. We stopped to drink (some water). — drinking was the purpose of the pause. *We stopped walking to drink water* also expresses the full situation.
-    19. Remember to lock; remember locking. — task versus memory; *I remember that I locked it* also works.
+    19. Remember to lock; I clearly remember locking. — task versus memory; *I remember that I locked it* also works.
     20. The first describes enjoyment of an activity; the second describes an action in progress (often now). Example: *I enjoy painting. I'm painting a box now.*
 
 ## 7. Vocabulary practice — 16 original items
@@ -305,4 +305,4 @@ Request a flexible sustained conversation and two to four prioritized correction
 | to-infinitive | We decided to walk. |
 | continuous | We're walking now. |
 
-Use [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Collocations](../../reference/collocations.md), [Useful Expressions](../../reference/useful-expressions.md), [Confusing Words](../../reference/confusing-words.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Return to [7A](lesson_a.md) or the [Pre-intermediate route](../index.md).
+Use [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Collocations](../../reference/collocations.md), [Useful Expressions](../../reference/useful-expressions.md), [Confusing Words](../../reference/confusing-words.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Continue with [7C — obligations and prohibitions](lesson_c.md), or revisit [7A](lesson_a.md) and the [Pre-intermediate route](../index.md).

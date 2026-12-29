@@ -406,3 +406,9 @@ See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
 *Do you mind waiting?* asks about an objection; *No, not at all* signals agreement to wait. *I feel like walking*, *I suggest meeting at noon*, *I look forward to seeing you* express preferences, proposals and anticipation.
 
 See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
+
+## Pre-intermediate 7C — obligations and prohibitions
+
+*Do I have to sign in?*, *Are we allowed to...?*, *Is it necessary to...?*, *You don’t have to bring a notebook*, *I’m worried about arriving late*. Clarify whether an action is optional or forbidden.
+
+See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
