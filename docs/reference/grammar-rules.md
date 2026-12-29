@@ -469,3 +469,9 @@ See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
 Must / have to express obligation; don’t have to means no obligation, not a prohibition. Mustn’t expresses a strong instruction not to do something. Use modal + base (*she must sign*) and do/does + have to for questions. Past obligation: *had to*; future: *will have to*.
 
 See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
+
+## Pre-intermediate Practical English 4 — pharmacy communication
+
+For reported sensations, use *feel + adjective*, *have + noun phrase*, or *body part + hurt(s)*. Ask *When did it start?*, *Could I speak to the pharmacist?* and *Could you tell me where the pharmacist is?*. The embedded question uses statement order.
+
+See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).

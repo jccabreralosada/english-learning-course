@@ -304,3 +304,9 @@ See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
 *Mustn’t* (not allowed or strongly instructed not to) versus *don’t have to* (optional). *Good at* indicates ability, *good for* benefit, *good with* skill interacting with someone/something. *Ready for the talk* versus *ready to start*.
 
 See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
+
+## Pre-intermediate Practical English 4 — pharmacy communication
+
+*Prescription* = receta médica; *recipe* = receta de cocina. *Pharmacy* is a place; *pharmacist* a person. *Feel sick* can mean nauseous or generally unwell depending on variety and context.
+
+See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).

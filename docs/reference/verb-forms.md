@@ -144,3 +144,9 @@ See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
 Have to: I/we/they have to, she has to; does she have to? Past had to and didn’t have to; future will have to. Must is invariant and takes the base verb without to.
 
 See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
+
+## Pre-intermediate Practical English 4 — pharmacy communication
+
+Present: I feel / she feels, I have / she has, my throat hurts / my ears hurt. Past starting event: *It started yesterday*. Modal requests use the base form: *Could you explain?*; would like + to-infinitive.
+
+See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).

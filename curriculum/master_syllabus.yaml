@@ -4032,7 +4032,34 @@ levels:
     tutor_protocol: governance/pre_intermediate_unit_06_revise_and_check_protocol.md
     editorial_status: published
     content_version: 0.1.0
-  - {after_unit: 7, type: practical_english, episode: 4, topic: "going to a pharmacy", page: 60}
+  - after_unit: 7
+    type: practical_english
+    episode: 4
+    topic: going to a pharmacy
+    page: 60
+    vocabulary: feeling ill
+    pronunciation: null
+    source_topic_gaps: [pronunciation]
+    origin: source_index_confirmed
+    source_references:
+    - type: user_supplied_index
+      title: English File Pre-intermediate Fourth Edition original contents (project source)
+      asset: image(1).png
+      asset_sha256: 493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831
+      scope: Contents page 3, Practical English Episode 4, textbook page 60; going to a pharmacy; feeling ill vocabulary; separate pronunciation topic not shown
+      verified_against_user_image: true
+    practice_scope_origin: program_extension
+    activity_id: pre_intermediate.unit_07.practical_english
+    prerequisites:
+    - elementary.unit_05.lesson_a
+    - pre_intermediate.unit_01.lesson_a
+    - pre_intermediate.unit_07.lesson_a
+    - pre_intermediate.unit_07.lesson_b
+    - pre_intermediate.unit_07.lesson_c
+    path: docs/pre_intermediate/unit_07/practical_english.md
+    tutor_protocol: governance/pre_intermediate_unit_07_practical_english_protocol.md
+    editorial_status: in_review
+    content_version: 0.1.0
   - {after_unit: 8, type: revise_and_check, scope: "7&8", page: 68}
   - {after_unit: 9, type: practical_english, episode: 5, topic: "asking how to get there", page: 76}
   - {after_unit: 10, type: revise_and_check, scope: "9&10", page: 84}

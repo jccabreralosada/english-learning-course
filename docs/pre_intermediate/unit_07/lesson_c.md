@@ -175,9 +175,9 @@ Use the meaning in the prompt. For open questions, other natural answers that pr
 3. Mia ___ (not have to) attend the extra tour.
 4. ___ they ___ (have to) register today?
 5. ___ Leo ___ (have to) bring a notebook?
-6. Choose *must / mustn't*: The notice says no photographs here.
-7. Choose *mustn't / don't have to*: Bringing a notebook is optional.
-8. Choose *must / don't have to*: The booking code is required.
+6. Choose *must / mustn't*: The notice says no photographs here. You ___ take photographs.
+7. Choose *mustn't / don't have to*: Bringing your own notebook is optional. You ___ bring your own notebook.
+8. Choose *must / don't have to*: The booking code is required. You ___ show it.
 9. Complete: We ___ (have to, past) wait yesterday.
 10. Complete: We ___ (not have to, past) pay last time.
 11. Complete: Next week I ___ (have to, future with will) complete a new form.
@@ -259,7 +259,7 @@ Complete the phrase or select the expression that matches the context.
 Write 75–110 words to a fictional visitor about the induction notice. Include two requirements, two optional actions, two prohibited actions, one concern and one practical question. Keep the rules faithful to the notice.
 
 ??? example "One possible message"
-    Hi Alex, you have to show your booking code and attend the introductory talk. You don't have to bring a notebook, and you can choose whether to stay for the extra tour. You mustn't enter staff-only storage or photograph the private sign-in list. I'm a little worried about finding the entrance, but I'm good at reading maps. Are you ready for the induction? Can we meet outside the community centre ten minutes before it starts?
+    Hi Alex, you have to show your booking code and attend the introductory talk. You don't have to bring your own notebook, and you can choose whether to stay for the extra tour. You mustn't enter staff-only storage or photograph the private sign-in list. I'm a little worried about finding the entrance, but I'm good at reading maps. Are you ready for the induction? Can we meet outside the community centre ten minutes before it starts?
 
 ### Free writing
 
@@ -295,4 +295,4 @@ Aim for sustained, flexible interaction. Request repetition, slower delivery or 
 | It will be required. | We'll have to sign. |
 | An ability or concern | good at / worried about + noun or -ing |
 
-Use [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Collocations](../../reference/collocations.md), [Useful Expressions](../../reference/useful-expressions.md), [Confusing Words](../../reference/confusing-words.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Return to [7B](lesson_b.md) or the [Pre-intermediate route](../index.md).
+Use [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Collocations](../../reference/collocations.md), [Useful Expressions](../../reference/useful-expressions.md), [Confusing Words](../../reference/confusing-words.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Continue with [Practical English 4 — Going to a pharmacy](practical_english.md), revisit [7B](lesson_b.md) or return to the [Pre-intermediate route](../index.md).

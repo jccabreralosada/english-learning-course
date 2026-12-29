@@ -358,3 +358,9 @@ See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
 Follow the rules, check the instructions, show a pass, meet a requirement, take responsibility for, ask for permission. Learn *good at*, *interested in*, *worried about*, *responsible for* with nouns or -ing activities.
 
 See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
+
+## Pre-intermediate Practical English 4 — pharmacy communication
+
+*Have a headache, have a sore throat, feel dizzy, speak to the pharmacist, ask for advice, check a label, read the instructions, ask for clarification.* These are language chunks, not recommendations.
+
+See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).

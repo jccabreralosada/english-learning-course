@@ -245,3 +245,9 @@ See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
 *Sign in* records arrival; *fill in/out a form* means complete it (fill it in/out); *look after equipment* means take care of it (look after it).
 
 See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
+
+## Pre-intermediate Practical English 4 — pharmacy communication
+
+*Write down a question* = record it (write it down); *look up a word* = consult a reference (look it up); *find out* = discover information. Ask for clarification instead of guessing.
+
+See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).

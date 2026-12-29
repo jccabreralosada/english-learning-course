@@ -54,5 +54,6 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 - [7A — First day nerves](unit_07/lesson_a.md): to-infinitive functions, first-day intentions, reasons, preparation and linking.
 - [7B — Happiness is...](unit_07/lesson_b.md): gerunds, activity preferences, suggestions and -ing pronunciation.
 - [7C — Could you pass the test?](unit_07/lesson_c.md): obligations, options, prohibitions, adjective + preposition and contrastive stress.
+- [Practical English 4 — Going to a pharmacy](unit_07/practical_english.md): describe fictional sensations, make polite requests and clarify information.
 
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

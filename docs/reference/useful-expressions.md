@@ -412,3 +412,9 @@ See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
 *Do I have to sign in?*, *Are we allowed to...?*, *Is it necessary to...?*, *You don’t have to bring a notebook*, *I’m worried about arriving late*. Clarify whether an action is optional or forbidden.
 
 See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
+
+## Pre-intermediate Practical English 4 — pharmacy communication
+
+*Could I speak to the pharmacist, please?*, *When did it start?*, *I’m not sure about the exact time*, *Could you explain that word?*, *Is that right?* Practise distinguishing a question from a confirmed answer.
+
+See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).

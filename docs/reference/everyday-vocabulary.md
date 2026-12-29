@@ -684,3 +684,9 @@ See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
 Rules and practical requirements: required, optional, forbidden, booking code, visitor badge, permission, induction, exception and responsibility. Feeling chunks: afraid of, excited about, pleased with, proud of.
 
 See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
+
+## Pre-intermediate Practical English 4 — pharmacy communication
+
+Fictional symptom descriptions: headache, sore throat, cough, runny nose, stomach ache, feel dizzy, feel tired, feel unwell. Pharmacy communication: pharmacist, prescription, label, instructions, question, appointment. This is vocabulary practice, not healthcare guidance.
+
+See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
