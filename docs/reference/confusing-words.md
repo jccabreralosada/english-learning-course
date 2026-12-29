@@ -274,3 +274,9 @@ Return = give back the item; exchange = replace it with another; refund = money 
 Borrow = receive temporarily; lend = give temporarily. Buy from / sell to describe the same purchase from opposite sides. Lose a bag vs miss a bus. I hope we’ll win = desire; I think we’ll win = expectation.
 
 See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).
+
+## Pre-intermediate 6B — decisions, offers and verb + back
+
+Shall I carry it? = offer; Will you carry it? = request. Won't help may be refusal; can't help indicates inability. Go back versus come back depends on viewpoint. Be back by eight (deadline) vs in eight minutes (elapsed time).
+
+See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).

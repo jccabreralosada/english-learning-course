@@ -382,3 +382,9 @@ See [Practical English 5](../elementary/unit_09/practical_english.md).
 I think it’ll work. It probably won’t rain. Maybe we’ll need help. I’m not sure yet. What do you think will happen? What if the forecast changes? I hope we’ll win.
 
 See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).
+
+## Pre-intermediate 6B — decisions, offers and verb + back
+
+Shall I call them? Shall we meet at nine? Yes, please. No, thanks. That would be a great help. I'll get back to you tomorrow. I'll try, but I can't promise. Thanks for agreeing to help.
+
+See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).

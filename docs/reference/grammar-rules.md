@@ -439,3 +439,9 @@ Use many/a few/few with countable plurals and much/a little/little with uncounta
 Predictions use will/won’t + base. Use probably before won’t (probably won’t rain), or after will (will probably rain). Maybe it will rain / It might rain express possibility; do not combine will and might. Compare future arrangements and schedules with predictions; both will and going to can express predictions.
 
 See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).
+
+## Pre-intermediate 6B — decisions, offers and verb + back
+
+Will/won't also express decisions, offers, promises, requests and willingness/refusal; context distinguishes them from predictions. Shall I/we + base often asks about an offered or shared action. Use a present form in future time clauses: I'll call when I arrive, but Do you know when you'll arrive? is an embedded question.
+
+See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).

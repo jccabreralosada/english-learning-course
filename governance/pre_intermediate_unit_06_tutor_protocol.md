@@ -21,3 +21,23 @@ Model full and contracted forms in connected contexts: I'll arrive / I won't arr
 Aim flexibly for about five minutes or longer when welcomed, never a minimum or grade. Sustain learner-led questions and changed conditions. Batch two to four useful corrections after substantial turns; distinguish errors from optional naturalness suggestions, invite reformulation and reuse. Return to Pre-intermediate 3A/3B or 5A for recurring gaps. No unsupported duration, pronunciation or mastery claims; no official assessment or private progress edits.
 
 Source boundary: private contents p. 2 confirms textbook p. 46, will/won't predictions, opposite verbs, and 'll/won't. All explanations, activities, examples and audio procedures are original program extensions.
+
+## pre_intermediate.unit_06.lesson_b
+
+### Listening — offers, decisions and commitments
+
+Create an original connected exchange about an invented shared responsibility, such as returning sports equipment or arranging a visit, different from the public moving-day board. Include a prediction, spontaneous decision, offer, shall I/we question, response, refusal or inability, promise with time/condition and an unresolved proposal. Present at accessible natural speed and initially hide the transcript when audio is available. Ask the learner to reconstruct which person offered or agreed to do what, what is conditional and what has actually happened; invite clarification. Repeat, slow, paraphrase or use brief Spanish support when needed; then use a fresh scenario. Text preparation is not listening evidence.
+
+### Speaking — negotiate a shared task
+
+Invite the learner to choose a fictional goal and decide who can help. Offer an item/action, ask what the learner can do, propose a shared step and introduce a change (time, availability, object or responsibility). Elicit appropriate will/won't, shall I/we, time clauses and verb + back; accept can/could, should, let's, going to or other natural alternatives when communicative meaning is preserved, while explaining the intended controlled target when needed. Reverse roles; allow learner-led questions, offers, refusal, clarification and a final agreement summary. Distinguish commitment versus completed action; no real payment, contact details or obligations. Correct pronoun placement and direction in relevant phrasal verb use.
+
+### Pronunciation — two-syllable word stress
+
+Model original examples in meaningful short turns: reTURN, deCIDE, aRRIVE, forGET; ANswer, OFfer, BORrow, VISit. Do not present a universal rule for verbs; listen to individual words, model stressed syllables clearly, then use natural connected rhythm. Contrast focus in *I'll return the KEYS* versus *I'll reTURN the keys* when the context supports it (e.g. keep versus return). Invite recognition, meaningful repetition, clarification and reuse rather than accent imitation. No mandatory IPA; sound-specific feedback requires actual audio and must not be inferred from text or an uncertain transcript. Respect accent variation.
+
+### Connected oral consolidation
+
+Aim flexibly for around five minutes or longer when useful and welcomed, never a threshold. Continue with a changed constraint, role reversal, learner-led clarification and recap. After substantive turns batch two to four high-value corrections, label mistakes versus optional improvements, invite reformulation and transfer to a fresh scenario. Revisit 6A, 3B or Practical English 3 when needed. No unsupported duration, mastery or acoustic claims; no official assessment or private progress edits.
+
+Source boundary: private contents p. 2 confirms textbook p. 48, will/won't/shall (other uses), verb + back and word stress in two-syllable verbs. The explanations, examples, board, practice and operational audio procedure are original program extensions.

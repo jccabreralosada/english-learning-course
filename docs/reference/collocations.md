@@ -328,3 +328,9 @@ Charge a phone; make/answer a call; send a message/text/email; take a photo; ope
 Win a match, pass a test, borrow a pen from a friend, lend a friend a pen, spend money on transport, arrive at a station, leave for home, make a prediction.
 
 See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).
+
+## Pre-intermediate 6B — decisions, offers and verb + back
+
+Make a promise, keep a promise, offer help, accept an offer, return the keys, call someone back, pay someone back, get back to someone, put the tools back.
+
+See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).

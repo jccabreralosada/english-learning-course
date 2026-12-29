@@ -43,4 +43,6 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 
 - [6A — Think positive - or negative?](unit_06/lesson_a.md): will/won’t predictions, opposite verbs and uncertainty.
 
+- [6B — I'll always love you](unit_06/lesson_b.md): will/won’t/shall for decisions, offers, promises, suggestions and verb + back.
+
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

@@ -114,3 +114,9 @@ Group identical forms (*put/put/put*), equal past/participle (*catch/caught/caug
 Will + base: I will arrive; she will arrive; it will be fine. Negative: won’t arrive. Question: Will they arrive? The form stays the same for all subjects. Full will in affirmative short answers: Yes, they will.
 
 See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).
+
+## Pre-intermediate 6B — decisions, offers and verb + back
+
+I'll help (offer or decision); I won't forget (promise); Will you call me back? (request); Shall I help? (offer); Shall we leave? (suggestion). Same base form after each modal. I'll call when I arrive (present form in future time clause).
+
+See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).

@@ -215,3 +215,9 @@ With separable verbs, an object pronoun goes between verb and particle: *pick it
 Turn on/off the lights; turn them on/off (pronoun between verb and particle). Put on/take off a jacket; a plane takes off (different meaning). Run out of boxes = have none left.
 
 See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).
+
+## Pre-intermediate 6B — decisions, offers and verb + back
+
+Call Maya back / call her back, give back the keys / give them back, put it back, pay you back. With separable forms the pronoun precedes back. Get back to her and write back to her keep the object after to. Go back home / go back to the office.
+
+See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).

@@ -141,7 +141,7 @@ Buy and sell, lend and borrow describe the same transfer from different viewpoin
 
 *Arrive at the station / arrive in Madrid / arrive home*; *leave the station / leave Madrid / leave home / leave for Madrid*. The last expression means Madrid is the destination, not the point of departure. *Spend money on a ticket* vs *pay for a ticket*; you can *save money* by spending less.
 
-Phrasal verbs: *turn the lights on / turn on the lights / turn them on*. A pronoun goes between the verb and particle. *Put on a jacket / take off a jacket* also contrast, but *take off* can mean a plane leaves the ground. Context matters. Use simple modal phrases to qualify plans: *We might run out of boxes. We should check the stock.* *Run out of* means have none left.
+Phrasal verbs: *turn the lights on / turn on the lights / turn them on*. In separable expressions like turn on/off, a pronoun goes between the verb and particle. *Put on a jacket / take off a jacket* also contrast, but *take off* can mean a plane leaves the ground. Context matters. Use simple modal phrases to qualify plans: *We might run out of boxes. We should check the stock.* *Run out of* means have none left.
 
 ## 5. Read the forecast board
 
@@ -261,6 +261,8 @@ Write 60–90 words to the repair fair organizer. State two known details from t
 ??? example "One possible message"
     We've sold forty tickets, and the room holds sixty people. I think we'll sell more before Saturday, but we probably won't fill the room. We've got ten boxes, so I don't think we'll have enough for twelve requests. Maybe two more volunteers will come and bring boxes. Will the bus arrive before the fair starts? I'm not sure about the weather yet, so I'll check the forecast again.
 
+    The final *I'll check* is a decision to act rather than a weather prediction; 6B develops this distinction.
+
 ### Free writing
 
 Choose a fictional weekend event, a short trip or a team project (for example, a small data-dashboard launch). Invent three known details and two unknowns. Write 90–120 words with predictions, reasons, contrasts and a question. Then add a two-sentence update after one fact changes. Do not present the outcome as already achieved.
@@ -286,3 +288,5 @@ Ask for two to four helpful corrections after substantial turns. Reformulate and
 Will/won't + base expresses a prediction; probably, maybe, think and might help show uncertainty. Use a reason and keep facts, intentions and estimates separate. Choose opposite verbs in context and check the direction of a transfer. 
 
 Explore [Verb Forms](../../reference/verb-forms.md), [Grammar Rules](../../reference/grammar-rules.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Collocations](../../reference/collocations.md), [Confusing Words](../../reference/confusing-words.md), [Phrasal Verbs](../../reference/phrasal-verbs.md) and [Useful Expressions](../../reference/useful-expressions.md). Return to [Pre-intermediate](../index.md).
+
+Next: [6B — I'll always love you](lesson_b.md).

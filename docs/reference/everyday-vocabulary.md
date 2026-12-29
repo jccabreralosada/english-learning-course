@@ -654,3 +654,9 @@ Cardinal = count (*six*); ordinal = position (*sixth*); decimal = point notation
 Opposite verbs in context: win/lose a match, pass/fail an exam, buy/sell a ticket, lend/borrow a tool, start/finish work, catch/miss a bus, increase/decrease a price.
 
 See [Pre-intermediate 6A](../pre_intermediate/unit_06/lesson_a.md).
+
+## Pre-intermediate 6B — decisions, offers and verb + back
+
+Go/come back, bring/take back, give back (return an item), pay back (repay), call/write back (respond), put back (restore position), get back to (respond later).
+
+See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
