@@ -61,19 +61,19 @@ Help a fictional neighbourhood club plan a weekend exhibition. Compare venues, c
 
 ## 2. Read and reconstruct — the club exhibition
 
-Three fictional venues are available. Prices are for the same two-hour booking; all figures are invented.
+Three fictional venues are being considered; availability is not yet confirmed. Prices are for the same two-hour booking, and all walking times are from the club. All figures are invented.
 
 | Practice venue record | Details |
 |---|---|
 | Oak Hall | £48; 40 seats; 15-minute walk |
 | Park Room | £42; 30 seats; 10-minute walk |
 | Lake Studio | £42; 36 seats; 20-minute walk |
-| Club requirement | 34 seats; maximum £50 |
+| Club requirement | At least 34 seats (current minimum); maximum £50 |
 | Booking status | No venue booked yet |
 
 At 10 a.m. on Friday, the club sends this update:
 
-> We've already sold twenty-eight tickets and expect to sell a few more. We need at least thirty-four seats for the current ticket holders and six possible visitors without tickets; if more tickets sell, we will need to check capacity again. Park Room is as cheap as Lake Studio and closer, but it doesn't have enough seats. Oak Hall has the most seats. Lake Studio is cheaper than Oak Hall and has enough space for the stated requirement. We'll ask whether it is available tomorrow. 
+> We've already sold twenty-eight tickets and expect to sell a few more. We need at least thirty-four seats for the current ticket holders and six possible visitors without tickets; if more tickets sell, we will need to check capacity again. Park Room is as cheap as Lake Studio and closer, but it doesn't have enough seats. Oak Hall has the most seats. Lake Studio is cheaper than Oak Hall and has enough space for the stated requirement. We’ll ask whether it is available for tomorrow’s event. 
 >
 > Yesterday we were setting up the equipment when a lamp stopped working. We bought it last Tuesday and have kept the receipt. Maya says, “Shall I take it back to the shop this afternoon?” Leo replies, “Yes, please. I'll call the venue while you're there.” They have agreed to do these things, but neither action has happened yet. Maya also says that her shoulder hurts. Leo asks which shoulder and whether she wants to speak to someone who can help. There is no further information about the cause or severity.
 
@@ -81,7 +81,7 @@ At 10 a.m. on Friday, the club sends this update:
 
 1. Which two rooms cost the same?
 2. Which venue has the shortest walk? Does it meet the seat requirement?
-3. Which of the two venues meeting the stated capacity is cheaper?
+3. Which venue is cheaper among those meeting the current minimum capacity? What must the club check if more tickets sell?
 4. How many more tickets have actually been sold beyond twenty-eight?
 5. Has the team booked a room? Which action is planned?
 6. What was happening when the lamp stopped working? When was it bought?
@@ -91,8 +91,8 @@ At 10 a.m. on Friday, the club sends this update:
 ??? success "Suggested answers and reasons"
     1. Park Room and Lake Studio — both cost £42 for the same duration.
     2. Park Room, ten minutes. No, it has only thirty seats and the requirement is thirty-four.
-    3. Lake Studio (£42, 36 seats) rather than Oak Hall (£48, 40 seats). Both meet 34 seats and the stated budget.
-    4. None is confirmed beyond twenty-eight. The team expects more sales, but the forecast is not evidence of sales.
+    3. Lake Studio (£42, 36 seats) rather than Oak Hall (£48, 40 seats). Both meet the current minimum of 34 seats and the stated budget. Check the updated headcount before committing.
+    4. The number is unknown: no additional sale is confirmed beyond twenty-eight. The team expects more sales, but the forecast is not evidence of sales.
     5. No. They intend to ask about Lake Studio's availability; no booking or availability is confirmed.
     6. They were setting up the equipment. They bought the lamp last Tuesday.
     7. Maya offered to take the lamp back; Leo agreed to call the venue. Both actions are pending.
@@ -197,7 +197,7 @@ Read this independent fictional exchange. The store's options are invented for p
 
 **Assistant:** Yes, it is. Do you want me to check the return details?
 
-**Maya:** Yes, please. Is there anything else you need?
+**Maya:** Yes, please. I’d prefer the white model if an exchange is possible. Is there anything else you need?
 
 **Assistant:** I'll check the receipt first.
 
@@ -218,10 +218,10 @@ Alternative requests, such as asking about a refund, are valid. Do not invent a 
 
 ### Guided writing
 
-Write 90–120 words to the fictional club. Compare at least two venues, explain the seat requirement, state what happened to the lamp, describe progress, and make an offer or commitment with a question. Use a modifier and one verb + back expression.
+Write 90–120 words to the fictional club after the shop conversation, while the return and venue booking are still pending. Compare at least two venues, explain the seat requirement, state what happened to the lamp, describe progress, and make an offer or commitment with a question. Use a modifier and one verb + back expression.
 
 ??? example "One possible message"
-    Hi everyone, Lake Studio is cheaper than Oak Hall and has more seats than Park Room. It has thirty-six seats, which is enough for our stated requirement. The walk is a little longer than the walk to Oak Hall, but the price is six pounds lower. We haven't booked a room yet. Yesterday we were setting up the equipment when the lamp stopped working. Maya has agreed to take it back, but the shop hasn't confirmed an exchange. I'll check if Lake Studio is available. Shall we meet outside the studio tomorrow if we can book it?
+    Hi everyone, Lake Studio is cheaper than Oak Hall and has more seats than Park Room. It has thirty-six seats, which is enough for our stated requirement. The walk is five minutes longer than the walk to Oak Hall, but the price is six pounds lower. We haven't booked a room yet. Yesterday we were setting up the equipment when the lamp stopped working. Maya has agreed to take it back, but the shop hasn't confirmed an exchange. I'll check if Lake Studio is available. Shall we meet outside the studio tomorrow if we can book it?
 
 ### Free writing
 

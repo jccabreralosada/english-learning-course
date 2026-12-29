@@ -217,7 +217,7 @@ D. Choose a natural expression for the intended meaning.
 
 Choose the appropriate verb, changing the form if necessary.
 
-1. A team scores more goals than its opponent: it wins / loses.
+1. At the final whistle, a team has scored more goals than its opponent: it wins / loses.
 2. A customer gives a shop £12 for a bag: she buys / sells it.
 3. The shop ___ the bag to her.
 4. I need your pencil temporarily. Can I lend / borrow it?

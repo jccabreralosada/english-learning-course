@@ -249,7 +249,7 @@ Complete using a natural verb + back expression. Change the form as necessary.
     3. give … back — return to the owner.
     4. pay … back — repay borrowed money.
     5. call … back — return the call.
-    6. write back / reply — respond in writing.
+    6. write back — respond in writing. If rewriting the whole sentence, “Please reply soon” is also natural.
     7. Put … back — return to the original position.
     8. be back — be here again after ten minutes.
     9. got back / came back — returned; either may be natural given the speaker's perspective.
@@ -259,7 +259,7 @@ Complete using a natural verb + back expression. Change the form as necessary.
     13. No preposition: going back home.
     14. to — go back to the office.
     15. by — no later than eight; *at eight* indicates the intended time, not a deadline.
-    16. Example: “Shall I bring your book back tomorrow?” “Yes, please. I'll call you back tonight to confirm the time.” Accept other natural, coherent exchanges.
+    16. Example (on the phone): “Shall I bring your book back tomorrow?” “Yes, please. I'll call you back tonight to confirm the time.” Accept other natural, coherent exchanges.
 
 ## 8. Writing — confirm a plan
 
