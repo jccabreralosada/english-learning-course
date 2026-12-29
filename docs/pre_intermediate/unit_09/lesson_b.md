@@ -181,7 +181,7 @@ The story is set on 1 June 2026. Use the table to reconstruct intervals; it is a
     2. He started feeling nervous on 1 May. He's been nervous for a month.
     3. She's known Mia for six months / since 1 December 2025.
     4. Leo's had the costume for three years / since 1 June 2023.
-    5. The stay ended on 17 May; the past simple describes a finished interval.
+    5. The stay ended on 17 May; seven nights from 10 to 17 May form a finished week-long interval.
 
 ## 6. Grammar practice — 20 original items
 
@@ -314,4 +314,4 @@ Ask for two to four prioritized corrections after meaningful turns and reformula
 | Feeling | He's nervous about the performance. |
 | Change of state | She got scared by the noise. |
 
-Use [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Confusing Words](../../reference/confusing-words.md), [Collocations](../../reference/collocations.md), [Useful Expressions](../../reference/useful-expressions.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Return to [9A — second conditional](lesson_a.md) or the [Pre-intermediate route](../index.md).
+Use [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Confusing Words](../../reference/confusing-words.md), [Collocations](../../reference/collocations.md), [Useful Expressions](../../reference/useful-expressions.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Return to [9A — second conditional](lesson_a.md) or the [Pre-intermediate route](../index.md). Continue with [9C — biographies and time frames](lesson_c.md).

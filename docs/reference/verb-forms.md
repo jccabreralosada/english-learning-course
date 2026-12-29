@@ -191,3 +191,18 @@ See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).
 | live | lived | lived | We have lived here since 2024. |
 
 See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
+
+## Biographical past forms and participles
+
+| Base | Past | Participle |
+|---|---|---|
+| write | wrote | written |
+| win | won | won |
+| become | became | become |
+| begin | began | begun |
+| teach | taught | taught |
+| give | gave | given |
+
+*Did she write it? Has she written it?*
+
+See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).

@@ -406,3 +406,15 @@ See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).
 | for a long time | known her for a long time |
 
 See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
+
+## Biography combinations
+
+| Expression | Example |
+|---|---|
+| be born | was born in 1994 |
+| graduate from | graduated from college |
+| win an award | won a festival award |
+| build a career | built a career in film |
+| take part in | took part in a festival |
+
+See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).

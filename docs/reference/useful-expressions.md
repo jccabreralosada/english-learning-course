@@ -454,3 +454,9 @@ See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).
 *How long have you known her?* — ask about an ongoing relationship. *Since May / for a year* — indicate the beginning or period. *When did you meet?* — ask for the completed starting event. *Would you like to talk about it?* — invite, without pressure.
 
 See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
+
+## Career interview questions
+
+*Have you ever worked on a film?* — experience up to now. *When did you work on it?* — ask for the past event. *How many films have you made so far?* — open total. *At the age of 20 / when she was 20* — age at an event.
+
+See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).

@@ -518,3 +518,17 @@ See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).
 For + length; since + starting point. For can also occur with past simple when the interval is finished.
 
 See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
+
+## Biography time frames
+
+| Viewpoint | Example |
+|---|---|
+| Open experience | Has she ever won an award? |
+| Finished time | She won it in 2018. |
+| Open total | She has made four films so far. |
+| Finished career | He made nine films before retiring. |
+| Continuing state | She has taught here since 2024. |
+
+Choose by context, not merely by recency; today can contain both open periods and specific completed events.
+
+See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).

@@ -726,3 +726,9 @@ See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).
 *Afraid, scared, frightened* (fear); *nervous, worried* (unease or concern); *confident* (sure); *relieved* (less worried after a concern ends). *Terrified* describes strong fear; it is not a diagnosis.
 
 See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
+
+## Biography and creative work
+
+A *director* directs a film, a *screenwriter* writes its script, an *actor* plays a role, an *editor* edits recorded material and an *audience* watches the performance. An *achievement* is an accomplishment, not necessarily an award.
+
+See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).

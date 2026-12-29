@@ -3979,7 +3979,7 @@ levels:
       title: "Scream queens"
       grammar: "present perfect or past simple? (2)"
       vocabulary: "biographies"
-      pronunciation: "word stress; vowel sound (see source image)"
+      pronunciation: "word stress; vowel sound (exact printed symbol unverified)"
       source: user_supplied_index
       source_page: 3
     lessons:
@@ -4125,6 +4125,78 @@ levels:
       - for_since
       - fear_vocabulary
       - sentence_stress
+      content_version: 0.1.0
+      editorial_status: in_review
+    - id: pre_intermediate.unit_09.lesson_c
+      source_lesson: 9C
+      title: Scream queens
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image(1).png
+        asset_sha256: 493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831
+        scope: Contents page 3, Unit 9C; textbook starts p. 74; present perfect versus past simple (2), biographies, word stress; exact printed vowel symbol unverified
+        verified_against_user_image: true
+      grammar:
+      - name: present perfect or past simple? (2)
+        origin: source_index_confirmed
+      - name: open and closed time frames, lifetime and career perspective, experience questions and finished-event follow-ups
+        origin: program_extension
+      vocabulary:
+      - name: biographies
+        origin: source_index_confirmed
+      - name: original life events, career and film vocabulary, collocations and time connectors
+        origin: program_extension
+      source_pronunciation:
+      - name: word stress; vowel sound (exact printed symbol unverified)
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_07.lesson_c
+      - elementary.unit_12.lesson_b
+      - pre_intermediate.unit_04.lesson_a
+      - pre_intermediate.unit_04.lesson_b
+      - pre_intermediate.unit_09.lesson_b
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Select present perfect or past simple according to open and closed time frames in biographies and follow-up questions.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Describe life events, careers and achievements with natural combinations and temporal connectors.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a coherent fictional biography with completed events, continuing states and open totals.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify and reconstruct distinct time frames and career facts from fresh spoken biographies.
+        origin: program_extension
+      - skill: speaking
+        outcome: Exchange biography facts, ask experience and finished-event questions, clarify uncertainties and summarize.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Practise word stress in career vocabulary and independently selected vowel contrasts with audio, without claiming an exact printed vowel target.
+        origin: program_extension
+      writing_outcome: Compose a fictional biography with consistent time frames, natural career phrases and follow-up questions.
+      review_tags:
+      - present_perfect_past_simple
+      - biography_timeline
+      - career_vocabulary
+      - word_stress
       content_version: 0.1.0
       editorial_status: in_review
   - number: 10

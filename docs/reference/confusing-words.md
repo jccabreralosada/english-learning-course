@@ -346,3 +346,9 @@ See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).
 For gives a duration (*for two months*); since gives a starting point (*since March*); ago locates a completed event relative to now (*I moved two months ago*). Compare *scared* (person feeling fear) and *scary* (something that causes fear).
 
 See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
+
+## Career, job and role
+
+A *career* is a professional path over time; a *job* is a position; a *role* is a function or an actor’s part. Compare *work as* an editor, *work for* an employer, *work with* a collaborator and *work on* a project.
+
+See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).

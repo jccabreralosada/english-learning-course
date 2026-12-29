@@ -287,3 +287,9 @@ See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).
 *Calm down* — become calmer; *find out* — discover information; *talk about* — discuss a topic (verb + preposition). *Get scared* is get + adjective, not a phrasal verb.
 
 See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
+
+## Life and career changes
+
+*Grow up* — become an adult; *set up* — establish (set up a studio); *carry on working* — continue working; *look back on* — reflect on a past period.
+
+See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
