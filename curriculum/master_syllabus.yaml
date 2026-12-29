@@ -3715,7 +3715,7 @@ levels:
       title: "Should I stay or should I go?"
       grammar: "should"
       vocabulary: "get"
-      pronunciation: "/ʊ/ and /uː/"
+      pronunciation: "Vowel contrast; exact printed symbols unverified"
       source: user_supplied_index
       source_page: 3
     - source_lesson: "8B"
@@ -3732,6 +3732,79 @@ levels:
       pronunciation: "reading aloud"
       source: user_supplied_index
       source_page: 3
+    lessons:
+    - id: pre_intermediate.unit_08.lesson_a
+      source_lesson: 8A
+      title: Should I stay or should I go?
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image(1).png
+        asset_sha256: 493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831
+        scope: Contents page 3, Unit 8A; textbook starts p. 62; should; get; vowel contrast visible but exact printed symbols unverified
+        verified_against_user_image: true
+      grammar:
+      - name: should
+        origin: source_index_confirmed
+      - name: advice, negative advice, modal contrasts, question patterns and expectations
+        origin: program_extension
+      vocabulary:
+      - name: get
+        origin: source_index_confirmed
+      - name: get patterns for acquisition, change, arrival, transport and selected everyday phrasal verbs
+        origin: program_extension
+      source_pronunciation:
+      - name: vowel contrast (exact printed symbols unverified)
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_05.lesson_a
+      - pre_intermediate.unit_06.lesson_b
+      - pre_intermediate.unit_07.lesson_a
+      - pre_intermediate.unit_07.lesson_c
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Give and ask for advice with should; contrast advice, necessity, possibility and expectations.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Choose natural get patterns for acquisition, changes, arrival and everyday activities.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write an informal recommendation comparing options, reasons and constraints without inventing a decision.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify recommendations, constraints, expectations and unresolved decisions in fresh spoken advice.
+        origin: program_extension
+      - skill: speaking
+        outcome: Ask and give advice, compare options and adapt a choice to changed conditions.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and practise independently selected vowel contrasts with actual audio; exact source contrast unverified.
+        origin: program_extension
+      writing_outcome: Compose a fictional decision message and compare options, recommendations and constraints using get phrases.
+      review_tags:
+      - should_advice
+      - modal_contrasts
+      - get_patterns
+      - decision_language
+      - vowel_listening
+      content_version: 0.1.0
+      editorial_status: in_review
   - number: 9
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."

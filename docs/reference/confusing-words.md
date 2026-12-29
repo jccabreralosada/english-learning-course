@@ -310,3 +310,9 @@ See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
 *Prescription* = receta médica; *recipe* = receta de cocina. *Pharmacy* is a place; *pharmacist* a person. *Feel sick* can mean nauseous or generally unwell depending on variety and context.
 
 See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
+
+## Pre-intermediate 8A — advice and get
+
+*Should* (advice or expectation) versus *have to* (necessity); *shouldn’t* is not the same as *don’t have to*. *Get ready* describes preparation, *be ready* a state; *get to the station* but *get home/there*.
+
+See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).

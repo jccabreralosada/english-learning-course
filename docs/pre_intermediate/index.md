@@ -56,4 +56,8 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 - [7C — Could you pass the test?](unit_07/lesson_c.md): obligations, options, prohibitions, adjective + preposition and contrastive stress.
 - [Practical English 4 — Going to a pharmacy](unit_07/practical_english.md): describe fictional sensations, make polite requests and clarify information.
 
+## Unit 8
+
+- [8A — Should I stay or should I go?](unit_08/lesson_a.md): advice, modal contrasts, get patterns and useful vowel practice.
+
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

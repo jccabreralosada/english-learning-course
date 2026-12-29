@@ -251,3 +251,9 @@ See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
 *Write down a question* = record it (write it down); *look up a word* = consult a reference (look it up); *find out* = discover information. Ask for clarification instead of guessing.
 
 See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
+
+## Pre-intermediate 8A — advice and get
+
+*Get on/off the bus*, *get in/out of the car*, *get up* (rise), *get back* (return), *get on well with* (have a good relationship; also get along with). Learn them as whole phrases.
+
+See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).

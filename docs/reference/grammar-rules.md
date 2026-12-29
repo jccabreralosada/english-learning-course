@@ -475,3 +475,9 @@ See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
 For reported sensations, use *feel + adjective*, *have + noun phrase*, or *body part + hurt(s)*. Ask *When did it start?*, *Could I speak to the pharmacist?* and *Could you tell me where the pharmacist is?*. The embedded question uses statement order.
 
 See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
+
+## Pre-intermediate 8A — advice and get
+
+Should + base expresses advice or expectation; shouldn’t is negative advice. Ask *Should I call? What should I do?* No do/does or to. Contrast *should*, *could* (option), *have to* (necessity) and *mustn’t* (prohibition).
+
+See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).

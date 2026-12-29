@@ -364,3 +364,9 @@ See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
 *Have a headache, have a sore throat, feel dizzy, speak to the pharmacist, ask for advice, check a label, read the instructions, ask for clarification.* These are language chunks, not recommendations.
 
 See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
+
+## Pre-intermediate 8A — advice and get
+
+Get a message, get a ticket, get ready, get tired, get to the station, get home, get a bus. Ask for advice, take advice, make a decision, weigh up options and check a timetable.
+
+See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).

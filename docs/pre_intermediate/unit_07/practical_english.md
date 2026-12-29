@@ -177,7 +177,7 @@ Use this table to separate known, uncertain and pending details. It is not a cli
     1. A sore throat and a headache.
     2. No. They think it started yesterday afternoon, but they are unsure of the exact time.
     3. No. The explanation is still pending.
-    4. *Could you explain what the word allergies means on this form, please?* or *Could you explain that word again?* if the explanation has already begun.
+    4. *Could you explain what the word “allergies” means on this form, please?* or *Could you explain that word again?* if the explanation has already begun.
 
 ## 6. Language practice — 16 original items
 
@@ -254,7 +254,7 @@ Complete, choose or reformulate. These are language questions, not clinical deci
 Write 65–90 words using the fictional communication note. Include the two reported sensations, approximate start time, uncertainty, request to speak to the pharmacist and a clarification question. Do not add a diagnosis, medicine or invented professional response.
 
 ??? example "One possible message"
-    Hello, I'd like to speak to the pharmacist, please. I've got a sore throat and a headache. I started feeling unwell yesterday afternoon, but I'm not sure about the exact time. I have a question about the word allergies on this form. Could you explain what information you need from me? I would like to check that I understand the questions before I continue. Thank you for your help.
+    Hello, I'd like to speak to the pharmacist, please. I've got a sore throat and a headache. I started feeling unwell yesterday afternoon, but I'm not sure about the exact time. I have a question about the word “allergies” on this form. Could you explain what information you need from me? I would like to check that I understand the questions before I continue. Thank you for your help.
 
 ### Free writing
 
@@ -291,4 +291,4 @@ Aim for a sustained, flexible conversation with learner-led questions. After sub
 | Express uncertainty | I'm not sure. |
 | Confirm | Is that right? |
 
-Use [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Useful Expressions](../../reference/useful-expressions.md), [Grammar Rules](../../reference/grammar-rules.md), [Collocations](../../reference/collocations.md), [Confusing Words](../../reference/confusing-words.md), [Verb Forms](../../reference/verb-forms.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Revisit [7C](lesson_c.md) or return to the [Pre-intermediate route](../index.md).
+Use [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Useful Expressions](../../reference/useful-expressions.md), [Grammar Rules](../../reference/grammar-rules.md), [Collocations](../../reference/collocations.md), [Confusing Words](../../reference/confusing-words.md), [Verb Forms](../../reference/verb-forms.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Continue with [8A — Advice and get](../unit_08/lesson_a.md), revisit [7C](lesson_c.md) or return to the [Pre-intermediate route](../index.md).

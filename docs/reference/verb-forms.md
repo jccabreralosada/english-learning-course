@@ -150,3 +150,9 @@ See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
 Present: I feel / she feels, I have / she has, my throat hurts / my ears hurt. Past starting event: *It started yesterday*. Modal requests use the base form: *Could you explain?*; would like + to-infinitive.
 
 See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
+
+## Pre-intermediate 8A — advice and get
+
+Should is invariant: she should go, they shouldn’t go. Get → got → got (common British English) / gotten (common American English for dynamic meanings). After a modal use get; getting describes an ongoing change in *It’s getting dark*.
+
+See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).

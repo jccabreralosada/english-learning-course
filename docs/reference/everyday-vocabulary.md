@@ -690,3 +690,9 @@ See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
 Fictional symptom descriptions: headache, sore throat, cough, runny nose, stomach ache, feel dizzy, feel tired, feel unwell. Pharmacy communication: pharmacist, prescription, label, instructions, question, appointment. This is vocabulary practice, not healthcare guidance.
 
 See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
+
+## Pre-intermediate 8A — advice and get
+
+Get can mean acquire, receive, become, arrive, take transport or (informally) understand: *get a ticket, get a message, get cold, get home, get the bus, get the joke*. Context determines the meaning.
+
+See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).

@@ -418,3 +418,9 @@ See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
 *Could I speak to the pharmacist, please?*, *When did it start?*, *I’m not sure about the exact time*, *Could you explain that word?*, *Is that right?* Practise distinguishing a question from a confirmed answer.
 
 See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
+
+## Pre-intermediate 8A — advice and get
+
+*What should I do?*, *I think you should ask*, *You could try the daytime session*, *It depends*, *I don’t think you should rush*. Give a reason and check what is actually decided.
+
+See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
