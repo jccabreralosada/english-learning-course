@@ -388,3 +388,9 @@ See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
 Review *interested in learning, good at fixing, worried about a problem, get to the hall, get a message, borrow a pen, remind someone to call, handle carefully, confirm ownership*. Practise these in connected messages.
 
 See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
+
+## Pre-intermediate 9A — hypothetical situations and animals
+
+*A pet rabbit, a herd of cows, a flock of sheep, a pair of wings, soft fur, brown feathers, a curved beak, live in a forest, build a nest, identify a species, a photo of a fox*. Use accurate descriptions rather than unsupported generalizations.
+
+See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).

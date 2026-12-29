@@ -442,3 +442,9 @@ See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
 Review *Do we have to bring tools? You don't have to. What will we do if it rains? Whose is this? Could you explain that again, please? Is the pharmacist available?* Distinguish actual confirmation from an offer or an unresolved question.
 
 See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
+
+## Pre-intermediate 9A — hypothetical situations and animals
+
+*What would you choose if you had more space? If I were you, I'd use bigger pictures. If we had another board, we could add a panel. More visitors might be interested.* Distinguish an imagined option from an actual plan.
+
+See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).

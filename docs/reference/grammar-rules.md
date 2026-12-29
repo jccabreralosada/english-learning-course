@@ -499,3 +499,9 @@ See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
 Integrated recall: *hope to help / enjoy helping / interested in helping; mustn't enter / don't have to bring tools; should arrive early; if it rains, we'll move inside; my bag / mine; a clear sign / explain clearly*. Use the review to rebuild meaning before choosing forms.
 
 See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
+
+## Pre-intermediate 9A — hypothetical situations and animals
+
+Second conditional: *If we had another room, we would display more photos*. Past simple in the if-clause marks hypothetical distance, not necessarily past time; would + base in the result. Compare first conditional *If we get a room, we'll use it*. Use *If I were you, I'd...* for tentative advice; could/might can express an imagined option or uncertainty.
+
+See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).

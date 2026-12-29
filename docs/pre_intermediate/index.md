@@ -63,4 +63,8 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 - [8C — Who is Vivienne?](unit_08/lesson_c.md): possessive pronouns, manner adverbs, ownership clarification and reading aloud.
 - [Revise and Check 7–8](unit_08/revise_and_check.md): ungraded integrated practice, pharmacy communication and flexible tutor review.
 
+## Unit 9
+
+- [9A — Beware of the dog](unit_09/lesson_a.md): second conditional, animals and insects, hypothetical alternatives and word stress.
+
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

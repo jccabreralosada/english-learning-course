@@ -275,3 +275,9 @@ See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
 Review *get there, get back, set up, put off, pick up, hand in, give back, look after*. Object pronouns: *set it up, pick it up, hand it in, give it back, look after it*. Use a conditional instruction: *If the tag matches, give it back to the owner.*
 
 See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
+
+## Pre-intermediate 9A — hypothetical situations and animals
+
+*Look after* a pet (care for it), *find out about* a species (learn information), *grow up* (become an adult), *feed on* (eat a type of food). *If I had more time, I'd find out about local birds.*
+
+See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).

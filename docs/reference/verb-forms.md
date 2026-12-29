@@ -174,3 +174,9 @@ See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
 Review verb patterns and question order: *want to learn, finish working, stop to ask / stop asking; Do we have to arrive early? What will we do if the room is full?* Use present in an ordinary future condition, and the base verb after will/should/must.
 
 See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
+
+## Pre-intermediate 9A — hypothetical situations and animals
+
+Hypothetical past forms: *have/had, know/knew, live/lived, be/were, do/did*. Negative: *If we didn't have space, we wouldn't use it*. After would/could/might use the base form. *I'd visit* = I would visit here; *What would you choose if you had more space?*
+
+See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).

@@ -334,3 +334,9 @@ See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
 Review *mustn't* (prohibited) versus *don't have to* (optional); *lend/borrow*, *remember/remind*, *say/tell*, *hear/listen to*, *whose/who's*, *her/hers*, *hard/hardly*. Choose according to context rather than one Spanish translation.
 
 See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
+
+## Pre-intermediate 9A — hypothetical situations and animals
+
+*If we get a room, we'll use it* presents an open future option; *If we got a room, we'd use it* presents a hypothetical alternative. *Animal* includes insects; spiders are animals but not insects. *Pet* describes a companion animal, not a biological group. *Bite* and *sting* describe different actions.
+
+See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).

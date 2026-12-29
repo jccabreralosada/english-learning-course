@@ -152,7 +152,7 @@ Choose natural phrases, not individual translations. Say why the other option ha
 8. Please (lend / borrow) me your ruler for a minute.
 9. May I (lend / borrow) a ruler from the club?
 10. Please (remind / remember) me to call the caretaker.
-11. I (missed / lost) my bus this morning.
+11. I got to the stop too late. I (missed / lost) my bus this morning.
 12. He (said / told) me where the table was.
 13. Please (hear / listen to) the announcement carefully.
 14. I'm at the courtyard. Can you (bring / take) the sign here?
@@ -252,4 +252,4 @@ Continue naturally beyond the first few questions as long as useful and welcomed
 
 ## 8. Where to go next
 
-Use the review map to revisit the patterns you need, explain the distinction in your own words, make a new example and discuss it with your tutor. Use [English Quick Reference](../../reference/index.md), [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Collocations](../../reference/collocations.md), [Confusing Words](../../reference/confusing-words.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Phrasal Verbs](../../reference/phrasal-verbs.md) and [Useful Expressions](../../reference/useful-expressions.md). Return to the [Pre-intermediate route](../index.md).
+Use the review map to revisit the patterns you need, explain the distinction in your own words, make a new example and discuss it with your tutor. Use [English Quick Reference](../../reference/index.md), [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Collocations](../../reference/collocations.md), [Confusing Words](../../reference/confusing-words.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Phrasal Verbs](../../reference/phrasal-verbs.md) and [Useful Expressions](../../reference/useful-expressions.md). Continue with [9A — Second conditional](../unit_09/lesson_a.md). Return to the [Pre-intermediate route](../index.md).

@@ -714,3 +714,9 @@ See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
 Review event and lost-property language: *spare tools, reserved hall, visitor, volunteer, tag, claim, confirmed owner, handle carefully*. Pharmacy communication is language-only: describe a fictional sensation and timing, ask for repetition and clarify staff availability.
 
 See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
+
+## Pre-intermediate 9A — hypothetical situations and animals
+
+Animals and insects: *dog, cat, rabbit, sheep, deer, fox, owl, duck, snake, frog, bee, butterfly, ant, beetle, mosquito*. Plurals: sheep, deer, mice, butterflies. Features: fur, feathers, scales, wings, tail, paws, claws, beak; habitat, nest, burrow. Movement: fly, swim, crawl, hop.
+
+See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).
