@@ -150,7 +150,6 @@ def main():
                     "pre_intermediate/unit_09/lesson_a/": ("Practice exhibit board", "pre-intermediate-exhibit-board"),
                     "pre_intermediate/unit_09/lesson_b/": ("Character timeline", "pre-intermediate-character-timeline"),
                     "pre_intermediate/unit_09/lesson_c/": ("Festival biography record", "pre-intermediate-festival-biography"),
-                    "pre_intermediate/unit_09/practical_english/": ("Street map", "pre-intermediate-street-map"),
                 }.get(path)
                 if pre_intermediate_target:
                     marker, slug = pre_intermediate_target
@@ -169,6 +168,18 @@ def main():
                             problems.append(f"{label} {path}: {slug} not fully visible")
                         else:
                             pattern.screenshot(path=str(output/f"{slug}-{label}.png"))
+                if path == "pre_intermediate/unit_09/practical_english/":
+                    street_map = page.locator('article img[src*="street_network.svg"]')
+                    if street_map.count() != 1:
+                        problems.append(f"{label} {path}: expected one pre-intermediate-street-map image")
+                    else:
+                        street_map.evaluate("(img) => img.scrollIntoView({block: 'center', inline: 'nearest', behavior: 'instant'})")
+                        page.wait_for_timeout(350)
+                        fits = street_map.evaluate("(img) => { const r = img.getBoundingClientRect(); return img.complete && img.naturalWidth > 0 && !!img.getAttribute('alt') && r.left >= -1 && r.right <= innerWidth + 1 && r.top >= 56 && r.bottom <= innerHeight + 1; }")
+                        if not fits:
+                            problems.append(f"{label} {path}: pre-intermediate-street-map not fully visible")
+                        else:
+                            street_map.screenshot(path=str(output/f"pre-intermediate-street-map-{label}.png"))
                 # Capture the teaching diagrams themselves, not just the page header.
                 diagram = {
                     "elementary/unit_01/lesson_a/": ("be_subject_map.svg", "be-subject-map"),

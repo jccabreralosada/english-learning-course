@@ -145,13 +145,17 @@ A brief recap is more reliable than saying yes when you do not understand. To di
 
 ## 4. Read and interpret — fictional street network
 
-This practice map is entirely invented. It represents walking connections at street junctions, not real distances or travel advice. North is toward the top. Each cell is a landmark at the named intersection; adjacent cells in the same row or column are connected by the streets shown. No diagonal shortcuts are assumed. The compact map uses Oak = Oak Street, Pine = Pine Avenue, Elm = Elm Street, Park = Park Road, Market = Market Road and Station = Station Road. Info desk means information desk and Clock means clock tower.
+This practice map is entirely invented. It represents walking connections at street junctions, not real distances or travel advice. North is toward the top. Each labelled box is a landmark at the named intersection; adjacent boxes in the same row or column are connected by the streets shown. No diagonal shortcuts are assumed. The compact map uses Oak = Oak Street, Pine = Pine Avenue, Elm = Elm Street, Park = Park Road, Market = Market Road and Station = Station Road. Info desk means information desk and Clock means clock tower.
 
-| Street map | Oak | Pine | Elm |
-|---|---|---|---|
-| Park | Library | Cinema | Gallery |
-| Market | Café | Info desk | Bank |
-| Station | Station | Clock | Bus stop |
+![Fictional walking grid, north at the top: Park Road joins the library, cinema and gallery; Market Road joins the café, information desk and bank; Station Road joins the station, clock tower and bus stop. The cinema has a south entrance.](assets/street_network.svg)
+
+**Text equivalent (west to east):**
+
+- Park Road: Library → Cinema → Gallery.
+- Market Road: Café → Information desk → Bank.
+- Station Road: Station → Clock tower → Bus stop.
+
+Each list follows the same street order: Oak Street, Pine Avenue, Elm Street. Adjacent landmarks in the same row or column connect directly.
 
 Read the map without relying on colour: the station is at Oak Street and Station Road; the cinema is one block north of the information desk on Pine Avenue. The cinema has a south entrance, facing the information desk. The north–south streets run from west to east in the order Oak, Pine, Elm; the east–west roads run from north to south in the order Park, Market, Station. Facing north from the station, Pine Avenue is to your right (east). If you face south, the same direction is to your left.
 
