@@ -4622,6 +4622,77 @@ levels:
       - vowel_glides
       content_version: 0.1.0
       editorial_status: in_review
+    - id: pre_intermediate.unit_11.lesson_c
+      source_lesson: 11C
+      title: Finding similarities and differences
+      source_verification: external_index_confirmed
+      source_references:
+      - type: other_authoritative_index
+        title: Mardin Artuklu University School of Foreign Languages — English Preparatory Program, Main Course syllabus (English File Fourth Edition Pre-intermediate)
+        scope: Section-specific 11C row on PDF page 14 previously inspected 2026-12-30 confirms so/neither with auxiliaries, similarities and differences, and two th sounds. Private row unavailable; no claim of private image verification or official CEFR alignment.
+        url: https://www.artuklu.edu.tr/upload/yabanci_diller_yuksek/yuzdeotuz_ingilizce/MC_SYLLABUS_FOR0_PROGRAMME_sona2.pdf
+        verified_against_user_image: false
+      grammar:
+      - name: so and neither with auxiliaries
+        origin: source_index_confirmed
+      - name: auxiliary selection, polarity, subject agreement and conversational alternatives
+        origin: program_extension
+      vocabulary:
+      - name: similarities and differences
+        origin: source_index_confirmed
+      - name: comparison phrases, both and neither, shared interests and friendly contrasts
+        origin: program_extension
+      source_pronunciation:
+      - name: two th sounds
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_01.lesson_b
+      - elementary.unit_03.lesson_b
+      - pre_intermediate.unit_04.lesson_a
+      - pre_intermediate.unit_11.lesson_a
+      - pre_intermediate.unit_11.lesson_b
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Respond to affirmative and negative statements with so/neither and a matching auxiliary.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Describe shared interests and differences using natural comparison phrases.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a clear evidence-based comparison of two fictional people.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify shared affirmative and negative facts, contrasts and missing details in an original spoken exchange.
+        origin: program_extension
+      - skill: speaking
+        outcome: Sustain a conversation using agreement, friendly contrast and follow-up questions.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Hear and practise the two common th sounds with actual audio in meaningful chunks.
+        origin: program_extension
+      writing_outcome: Write a coherent comparison using auxiliary agreement, comparison phrases and evidence from fictional profiles.
+      review_tags:
+      - so_neither_agreement
+      - auxiliary_selection
+      - similarities_differences
+      - th_contrast
+      content_version: 0.1.0
+      editorial_status: in_review
   - number: 12
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."

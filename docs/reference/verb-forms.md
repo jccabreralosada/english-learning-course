@@ -261,3 +261,7 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 ## Might
 
 *I might go; she might go; they might not go.* A modal takes the base form, without to or third-person -s. *The meeting might be moved* is a passive possibility. [Study 11B](../pre_intermediate/unit_11/lesson_b.md).
+
+## Auxiliaries in agreement
+
+Present simple do/does, past simple did, present/past be, perfect have/has and modals match the original tense and new subject: *I’ve finished — So has Leo; I didn’t go — Neither did she*. Lexical have uses do in simple present. [Study 11C](../pre_intermediate/unit_11/lesson_c.md).

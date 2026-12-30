@@ -39,3 +39,23 @@ Using actual audio, model moving vowels in might/light, day/way, go/no and now/h
 ### Feedback and extension
 
 Sustain flexible conversation for about five minutes or longer if useful, never insist on a minimum. After meaningful turns, give two to four prioritized corrections: modal + base, negative and question wording, uncertainty versus commitment, noun form/countability or natural collocations. Distinguish errors from optional style. Invite reformulation and a new planning scenario to retrieve the corrected language. Revisit 6A, 8A, 10B or 11A as needed. No grades, official assessment or private progress changes.
+
+## pre_intermediate.unit_11.lesson_c
+
+Retrieve this exact identifier, lesson and prerequisites. Use invented profiles or voluntarily disclosed neutral preferences; never require personal identifiers. Formative practice only.
+
+### Listening
+
+Create a fresh spoken dialogue between two club members with at least two shared affirmative facts, two shared negative facts, a real contrast and one unresolved detail. Vary the auxiliaries (do, be, past simple, perfect have and a modal). With audio available, initially withhold the transcript. Ask which facts apply to both, which apply to one, and how they know. Replay or rephrase as needed, slow natural audio, then disclose the script. Ask for a follow-up to the unresolved detail.
+
+### Speaking
+
+Start with a preference and respond naturally to the learner's response. Ask open follow-ups; alternate roles, introduce another fictional person (to elicit subject-dependent auxiliary forms), and change time frames. Invite both affirmative and negative agreement, and at least one respectful disagreement or contrast. Accept natural Me too, Me neither, nor and either alternatives when meaning is clear; elicit the target structure when needed. Avoid pretending to share real-world personal experiences: use the character role. Encourage longer turns comparing two people with the same as, similar to, different from, both, neither and have in common.
+
+### Pronunciation
+
+With actual audio, model the two th sounds in think/three/Thursday versus this/that/those; demonstrate continuous air and optional gentle voicing check, without mandatory IPA. Use fresh meaningful phrases: I think so, both of them, that's different, neither do I. Check perception before production and use natural regional variants of neither. No acoustic evaluation from text alone.
+
+### Feedback and extension
+
+Aim for flexible sustained conversation around five minutes or more when useful, not a performance threshold. After substantive turns select two to four high-value corrections: auxiliary choice and agreement, inversion, negative polarity, comparison collocations or audio-supported intelligibility. Distinguish necessary corrections from optional style, invite reformulation and transfer to a fresh comparison. Revisit 1B/3B Elementary or 4A/11A/11B Pre-intermediate as appropriate. No grades, mastery claim or private progress changes.

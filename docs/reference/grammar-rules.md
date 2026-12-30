@@ -595,3 +595,7 @@ Use used to + base; after did/didn't use use to + base. A past simple habit is p
 ## Possibility with might
 
 *Might + base*: She might come. *Might not + base*: She might not come. *Do you think she might come?* is a natural tentative question. Present or future context gives the time. *Might not* is uncertainty, *mustn't* is prohibition, *don't have to* means not necessary. [Study 11B](../pre_intermediate/unit_11/lesson_b.md).
+
+## Short agreement with so and neither
+
+Use so + auxiliary + subject after affirmative statements (*So do I*); neither/nor + affirmative auxiliary + subject after negative statements (*Neither can she*). Match the tense and new subject: *So does Leo; Neither were they*. For contrast, use *I do / I don’t*. [Study 11C](../pre_intermediate/unit_11/lesson_c.md).

@@ -463,3 +463,7 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 ## Options and decisions
 
 *Make a decision; reach an agreement; give an explanation; ask for information; make a suggestion; have a discussion.* [Study 11B](../pre_intermediate/unit_11/lesson_b.md).
+
+## Shared interests
+
+Share an interest in, have a lot in common, have similar taste in music, agree with someone, agree on a time, agree to a plan. [Study 11C](../pre_intermediate/unit_11/lesson_c.md).

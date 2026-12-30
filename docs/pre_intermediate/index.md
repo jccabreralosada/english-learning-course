@@ -82,5 +82,6 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 - [11A — Past habits and school subjects](unit_11/lesson_a.md): used to, changed routines, school subjects and connected speech.
 
 - [11B — Possibilities and noun formation](unit_11/lesson_b.md): might, uncertainty, noun families and moving vowel sounds.
+- [11C — Finding similarities and differences](unit_11/lesson_c.md): so/neither, auxiliary agreement, comparison phrases and th sounds.
 
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

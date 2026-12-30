@@ -388,3 +388,7 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 ## Maybe / may be; advice / suggestion
 
 *Maybe it's ready* uses an adverb; *It may be ready* uses modal + be. *Some advice* or *a piece of advice*, but *a suggestion/two suggestions*. *Actually* means in fact; *currently* means at present. [Study 11B](../pre_intermediate/unit_11/lesson_b.md).
+
+## Similar, same and different
+
+Use similar to, the same as and different from (different to in British English is also common). *What does she look like?* asks appearance; *What is she like?* asks description; *What does she like?* asks preferences. [Study 11C](../pre_intermediate/unit_11/lesson_c.md).

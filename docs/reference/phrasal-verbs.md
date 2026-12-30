@@ -329,3 +329,7 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 ## Exploring options
 
 *Look into an option / look into it*: investigate. *Rule out an option / rule it out*: eliminate a possibility. *Make up your mind*: decide. [Study 11B](../pre_intermediate/unit_11/lesson_b.md).
+
+## Finding shared interests
+
+*Get along with* (British also *get on with*): have a friendly relationship. *Find out*: discover information. *Find out what the club offers.* [Study 11C](../pre_intermediate/unit_11/lesson_c.md).

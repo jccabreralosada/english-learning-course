@@ -496,3 +496,7 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 ## Uncertain plans
 
 *We might meet outside. We might not have enough time. Do you think the room might be free? I'm not sure yet. I'll find out before we decide.* [Study 11B](../pre_intermediate/unit_11/lesson_b.md).
+
+## Joining a conversation
+
+*So do I / Me too / I do too* (affirmative agreement); *Neither do I / Me neither / I don’t either* (negative agreement). A friendly contrast: *I do, actually. What do you prefer?* [Study 11C](../pre_intermediate/unit_11/lesson_c.md).

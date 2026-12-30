@@ -310,4 +310,4 @@ Ask for two to four prioritized corrections after several meaningful turns; refo
 - Maybe is an adverb; may be is modal + base.
 - Learn noun families with spelling, countability and combinations: make a decision, ask for information, reach an agreement.
 
-Review [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Collocations](../../reference/collocations.md), [Confusing Words](../../reference/confusing-words.md) and [11A](lesson_a.md), or return to [Pre-intermediate](../index.md).
+Review [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Collocations](../../reference/collocations.md), [Confusing Words](../../reference/confusing-words.md) and [11A](lesson_a.md), continue to [11C — Finding similarities and differences](lesson_c.md), or return to [Pre-intermediate](../index.md).

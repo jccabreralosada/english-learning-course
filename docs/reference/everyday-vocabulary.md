@@ -771,3 +771,7 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 ## Noun families
 
 *Decide → decision* (decidir → decisión); *invite → invitation* (invitar → invitación); *improve → improvement* (mejorar → mejora); *happy → happiness* (feliz → felicidad); *choose → choice* (elegir → elección). Learn each whole word; not one suffix for every base. [Study 11B](../pre_intermediate/unit_11/lesson_b.md).
+
+## Similarities and differences
+
+Both, neither, the same as, similar to, different from, unlike, whereas, look alike and have something in common help describe shared features and differences. [Study 11C](../pre_intermediate/unit_11/lesson_c.md).
