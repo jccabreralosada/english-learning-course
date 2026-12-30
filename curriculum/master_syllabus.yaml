@@ -3556,7 +3556,7 @@ levels:
       - first_day_language
       - weak_to_linking
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
     - id: pre_intermediate.unit_07.lesson_b
       source_lesson: 7B
       title: Happiness is...
@@ -3627,7 +3627,7 @@ levels:
       - ing_spelling
       - letter_o
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
     - id: pre_intermediate.unit_07.lesson_c
       source_lesson: 7C
       title: Could you pass the test?
@@ -3698,7 +3698,7 @@ levels:
       - adjective_preposition
       - preposition_stress
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
   - number: 8
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."
@@ -3804,7 +3804,7 @@ levels:
       - decision_language
       - vowel_listening
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
     - id: pre_intermediate.unit_08.lesson_b
       source_lesson: 8B
       title: Murphy's Law
@@ -3875,7 +3875,7 @@ levels:
       - contingency_plans
       - homophones
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
     - id: pre_intermediate.unit_08.lesson_c
       source_lesson: 8C
       title: Who is Vivienne?
@@ -3948,7 +3948,7 @@ levels:
       - adjective_adverb_contrast
       - reading_aloud
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
   - number: 9
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."
@@ -4055,7 +4055,7 @@ levels:
       - animals_insects
       - word_stress
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
     - id: pre_intermediate.unit_09.lesson_b
       source_lesson: 9B
       title: Fearof.net
@@ -4126,7 +4126,7 @@ levels:
       - fear_vocabulary
       - sentence_stress
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
     - id: pre_intermediate.unit_09.lesson_c
       source_lesson: 9C
       title: Scream queens
@@ -4198,7 +4198,7 @@ levels:
       - career_vocabulary
       - word_stress
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
   - number: 10
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."
@@ -4492,7 +4492,7 @@ levels:
     - pre_intermediate.unit_07.lesson_c
     path: docs/pre_intermediate/unit_07/practical_english.md
     tutor_protocol: governance/pre_intermediate_unit_07_practical_english_protocol.md
-    editorial_status: in_review
+    editorial_status: published
     content_version: 0.1.0
   - after_unit: 8
     type: revise_and_check
@@ -4524,7 +4524,7 @@ levels:
     - pre_intermediate.unit_08.lesson_c
     path: docs/pre_intermediate/unit_08/revise_and_check.md
     tutor_protocol: governance/pre_intermediate_unit_08_revise_and_check_protocol.md
-    editorial_status: in_review
+    editorial_status: published
     content_version: 0.1.0
   - after_unit: 9
     type: practical_english
@@ -4553,7 +4553,7 @@ levels:
     - pre_intermediate.unit_09.lesson_a
     path: docs/pre_intermediate/unit_09/practical_english.md
     tutor_protocol: governance/pre_intermediate_unit_09_practical_english_protocol.md
-    editorial_status: in_review
+    editorial_status: published
     content_version: 0.1.0
   - {after_unit: 10, type: revise_and_check, scope: "9&10", page: 84}
   - {after_unit: 11, type: practical_english, episode: 6, topic: "on the phone", page: 92}

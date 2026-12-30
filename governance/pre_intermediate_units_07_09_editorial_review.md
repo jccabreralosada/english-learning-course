@@ -8,8 +8,8 @@ Draft PR #14, branch feature/pre-intermediate-units-07-09. All nine lessons and 
 - [x] Unit 8: 8A–8C and Revise and Check 7–8.
 - [x] Unit 9: 9A–9C and Practical English 5.
 - [x] Integrated academic review, source crosswalk, prerequisite sequence, six skill coverage and navigation.
-- [ ] Exact corrected draft HEAD quality, strict build, visual and UX checks (including the repaired mobile direction map).
-- [ ] Synchronize all twelve records to published; local release gate.
+- [x] Exact corrected draft HEAD quality, strict build, visual and UX checks (including the repaired mobile direction map).
+- [x] Synchronize all twelve records to published; local release gate.
 - [ ] Ready-state exact HEAD green Actions and protected squash merge.
 - [ ] Pages workflow at merge revision and live URLs/content verified.
 
@@ -53,3 +53,13 @@ Exact HEAD 9d0bcd6e0d469055f4da0b69e71ae7d49e2f74ef passed push and PR quality a
 Replaced the table with an original responsive SVG street network: nine landmarks, three north-south streets, three east-west roads, compass arrow, south entrance and connecting lines. All labels and route answers are unchanged in meaning; an adjacent accessible text equivalent names every landmark in row order and includes the full street-name mapping. The screenshot assertion still requires complete visibility within the viewport; it now targets the image, also requiring a loaded image and nonempty alt. Local XML/label/alt checks and a 320px raster preview passed visual inspection; this is not a real browser-mode pass. Full exact-HEAD CI and four new screenshots are required before promotion. No source scope changed; the project source fingerprints checked previously in this batch remain the documented evidence. No release status changed.
 
 The current private scratch-copy bytes differ from historical fingerprints; direct visual recheck of the current p. 3 still confirms the PE5 function and vocabulary. See source plan for both observed hashes and scope. Historical fingerprints were retained rather than claiming binary identity. Exact HEAD archive verified against all 189 remote blob hashes; full local validator, 24 tests and Python compilation passed. The release gate correctly rejected all twelve in_review records. Local MkDocs and Chromium runtime unavailable; no browser acceptance claimed. Live Home 200, draft PE5 404.
+
+## Release candidate — 29 December 2026
+
+Exact corrected draft HEAD b57a2eff6071ff694c3a1e5ed2fa93fe0d246962 passed [push quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52673208911), [PR quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52673213603), [visual pilot](https://github.com/jccabreralosada/english-learning-course/actions/runs/52673213597) and [public UX](https://github.com/jccabreralosada/english-learning-course/actions/runs/52673213587), including strict MkDocs builds. Verified artifact 18209745410 SHA-256 26d3f5751f717b547914431c18002b92a5229a91a69c5a3a1c02bd7ea4df77a8: 102 pages, 408 viewport/theme checks, 4,434 rendered links/anchors, zero problems. Inspected all four corrected PE5 map screenshots: all nine labelled landmarks, connectivity, orientation and south entrance visible in desktop/mobile light/dark; the previously failing mobile gate passed without relaxing its fit requirement. All twelve learner paths included.
+
+The current private scratch-copy fingerprints match the observations in the preceding increment, not the historical original-copy hashes; no new attribution or inferred CEFR. Existing source scope and explicit unresolved details remain unchanged. Previous Pages workflow 52474323004 and main quality 52474323151 succeeded at main c5f25a7fa6d2d0b5e0b6e8ab32c125efa7af26fb. Rehydrated and verified all 190 base blob identities before changes.
+
+All nine lesson and three supplement statuses synchronized in syllabus and frontmatter as one release candidate. Candidate exact-head checks must succeed in ready state before protected squash. The candidate status is not a claim of live publication. No assessment or personal progress changes.
+
+Local course validator, 24 tests, Python compilation and release gate all passed after synchronization. Local MkDocs remains unavailable; the exact corrected draft built strictly in Actions, and fresh candidate CI is mandatory. Live Home and Unit 6 review HTTP 200; draft PE5 HTTP 404. No new pages published in this increment.
