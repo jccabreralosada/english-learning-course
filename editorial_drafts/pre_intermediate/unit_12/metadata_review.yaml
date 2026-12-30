@@ -1,0 +1,32 @@
+# Proposed source_sections entry; not registered or active.
+  - after_unit: 12
+    type: revise_and_check
+    scope: "11&12"
+    page: null
+    grammar: null
+    vocabulary: null
+    pronunciation: null
+    source_topic_gaps:
+    - grammar
+    - vocabulary
+    - pronunciation
+    origin: external_index_confirmed
+    source_references:
+    - type: other_authoritative_index
+      title: Mardin Artuklu University School of Foreign Languages — English Preparatory Program Main Course syllabus (English File Fourth Edition Pre-intermediate)
+      scope: Previously inspected 2026-12-30 programme corroborates review placement after Unit 12; exact textbook page and separate review topic cells unavailable for direct verification.
+      url: https://www.artuklu.edu.tr/upload/yabanci_diller_yuksek/yuzdeotuz_ingilizce/MC_SYLLABUS_FOR0_PROGRAMME_sona2.pdf
+      verified_against_user_image: false
+    practice_scope_origin: program_extension
+    activity_id: pre_intermediate.unit_12.revise_and_check
+    prerequisites:
+    - pre_intermediate.unit_11.lesson_a
+    - pre_intermediate.unit_11.lesson_b
+    - pre_intermediate.unit_11.lesson_c
+    - pre_intermediate.unit_12.lesson_a
+    - pre_intermediate.unit_12.lesson_b
+    - pre_intermediate.unit_12.lesson_c
+    path: docs/pre_intermediate/unit_12/revise_and_check.md
+    tutor_protocol: governance/pre_intermediate_unit_12_revise_and_check_protocol.md
+    editorial_status: in_review
+    content_version: 0.1.0
