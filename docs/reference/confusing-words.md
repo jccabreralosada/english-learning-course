@@ -380,3 +380,7 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 *Made by a team* names the agent; *made of metal* names the material; *made in Bogotá* names the place. *Invent* (create something new) and *discover* (find or learn) describe different actions.
 
 [Study 10C](../pre_intermediate/unit_10/lesson_c.md) · [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).
+
+## Used to / be used to; study / learn
+
+*I used to study at night* (old habit); *I'm used to studying at night* (familiarity). *Study* is the activity; *learn* means gain knowledge or ability; *teach* means help another person learn. *Take an exam* is not necessarily *pass an exam*. [Study 11A](../pre_intermediate/unit_11/lesson_a.md).

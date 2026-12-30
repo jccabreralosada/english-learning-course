@@ -92,7 +92,7 @@ Imagine the date is 1 June 2026. All information below is invented for language 
 2. If she saw a snake, she ___ (keep) her distance. Use would.
 3. Write a question with would about an imaginary free day.
 4. Mina has volunteered here (for / since) two years.
-5. Mina has been a member (for / since) 1 June 2024.
+5. Mina has been a volunteer (for / since) 1 June 2024.
 6. Choose: Eli (worked / has worked) there from 2020 to 2022 and then left.
 7. Correct: *She has joined the centre in 2024.*
 8. Ask about duration: *how long / you / know / the coordinator?*
@@ -217,4 +217,4 @@ Request **pre_intermediate.unit_10.revise_and_check**.
 
 Ask for two to four prioritized corrections after meaningful exchanges; repeat or rephrase, then transfer the corrected language to a new context. No official score.
 
-Return to the [Pre-intermediate route](../index.md), [Unit 9](../unit_09/lesson_a.md) or [Unit 10](lesson_a.md). Use [Grammar Rules](../../reference/grammar-rules.md), [Phrasal Verbs](../../reference/phrasal-verbs.md), [Useful Expressions](../../reference/useful-expressions.md) and [Confusing Words](../../reference/confusing-words.md) for quick retrieval.
+Continue to [11A — Past habits and school subjects](../unit_11/lesson_a.md), or return to the [Pre-intermediate route](../index.md), [Unit 9](../unit_09/lesson_a.md) or [Unit 10](lesson_a.md). Use [Grammar Rules](../../reference/grammar-rules.md), [Phrasal Verbs](../../reference/phrasal-verbs.md), [Useful Expressions](../../reference/useful-expressions.md) and [Confusing Words](../../reference/confusing-words.md) for quick retrieval.

@@ -488,3 +488,7 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 *Where was it made? Who was it designed by? How is it checked? Do we know who built it?*
 
 [Study 10C](../pre_intermediate/unit_10/lesson_c.md) · [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).
+
+## Comparing old and current routines
+
+*What did you use to do after class? I used to take notes by hand, but now I type them. I didn't use to like history. What changed?* [Study 11A](../pre_intermediate/unit_11/lesson_a.md).

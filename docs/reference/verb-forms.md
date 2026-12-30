@@ -253,3 +253,7 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 | speak | spoke | spoken |
 
 [Study 10C](../pre_intermediate/unit_10/lesson_c.md) · [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).
+
+## Used to
+
+*I used to study; she used to study; they didn't use to study; did he use to study?* Use the base form after to; don't add a second past marker. A familiarity pattern is different: *I'm used to studying*. [Study 11A](../pre_intermediate/unit_11/lesson_a.md).

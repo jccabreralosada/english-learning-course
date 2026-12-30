@@ -145,12 +145,12 @@ For personal introductions, *I'm from Japan* and *I'm Japanese* can both be natu
 
 ## 4. Read and interpret — fictional exhibition record
 
-| Practice exhibit | Place / time | Recorded action | Recorded agent |
-|---|---|---|---|
-| Wooden lamp | Bogotá; every week | check each lamp | unnamed |
-| Travel guide | Montréal; last May | write the guide | team of volunteers |
-| Model bridge | Osaka; 2024 | build the model | unnamed |
-| Visitor cards | Madrid; every morning | print the cards | staff |
+| Practice exhibit | Recorded information |
+|---|---|
+| Wooden lamp | Bogotá; weekly; check lamp; agent unknown |
+| Travel guide | Montréal; last May; write guide; volunteers |
+| Model bridge | Osaka; 2024; build model; agent unknown |
+| Visitor cards | Madrid; every morning; print cards; staff |
 
 1. Write a passive sentence about each object. Keep the time and use by only where a useful agent is given.
 2. Can you determine the makers' nationalities from the places? Why not?
@@ -161,7 +161,7 @@ For personal introductions, *I'm from Japan* and *I'm Japanese* can both be natu
     2. No. Place of work or manufacture does not establish nationality.
     3. The travel guide was written by a team of volunteers. A team of volunteers wrote the travel guide last May. No other person should be inferred.
 
-The table separates time, action and agent; its text is the evidence. No colour or picture is required to interpret the records.
+Each record gives place, time, action and agent in that order; its text is the evidence. No colour or picture is required to interpret the records.
 
 ## 5. Grammar practice — 20 original items
 
@@ -252,7 +252,7 @@ The table separates time, action and agent; its text is the evidence. No colour 
 Write a short label of 70–100 words for two fictional objects. Use the exhibition record, include one present and one past passive, a known agent only where given, and one location. Distinguish what is known from what is not.
 
 ??? example "One possible label"
-    These objects come from two workshops. The wooden lamp is checked every week in Bogotá before it is displayed. The model bridge was built in Osaka in 2024. We know where it was built, but we don't know who built it. A visitor can find out about the materials at the information desk. The labels are printed every morning. The lamp and bridge show different ways of working with materials.
+    These two objects are described in the exhibition records. The wooden lamp is checked every week in Bogotá. The model bridge was built in Osaka in 2024. We know where it was built, but we don't know who built it. The lamp and bridge have different purposes, and the records give different kinds of information about them. The first record describes a regular action; the second describes a finished action. Neither record tells us the maker's nationality.
 
 ### Free writing
 

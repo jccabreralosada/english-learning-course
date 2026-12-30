@@ -77,4 +77,8 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 - [10C — The passive and people from different countries](unit_10/lesson_c.md): passive voice, nationality and language expressions, sound contrasts.
 - [Revise and Check 9–10](unit_10/revise_and_check.md): cumulative hypothetical situations, duration, movement, multiword verbs and passive.
 
+## Unit 11
+
+- [11A — Past habits and school subjects](unit_11/lesson_a.md): used to, changed routines, school subjects and connected speech.
+
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

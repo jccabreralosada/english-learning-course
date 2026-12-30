@@ -581,3 +581,13 @@ The verb carries tense: *She turned it on; did she turn it on?*
 Questions invert be: *Was it printed?* Active focuses on the agent; passive on the receiver.
 
 [Study 10C](../pre_intermediate/unit_10/lesson_c.md) · [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).
+
+## Past habits and states
+| Meaning | Example |
+|---|---|
+| Past habit | I used to walk to school. |
+| Negative | I didn't use to like history. |
+| Question | Did you use to take notes? |
+| Single past event | I took an exam yesterday. |
+
+Use used to + base; after did/didn't use use to + base. A past simple habit is possible with an explicit past time/frequency frame. [Study 11A](../pre_intermediate/unit_11/lesson_a.md).

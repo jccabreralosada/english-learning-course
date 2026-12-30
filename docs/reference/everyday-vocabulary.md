@@ -763,3 +763,7 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 *Colombia – Colombian; Canada – Canadian; Japan – Japanese; France – French; Spain – Spanish.* Capitalize country, nationality and language names. Being based in a country or speaking a language does not establish nationality.
 
 [Study 10C](../pre_intermediate/unit_10/lesson_c.md) · [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).
+
+## School subjects
+
+*Maths/math* — matemáticas; *history* — historia; *geography* — geografía; *biology* — biología; *chemistry* — química; *physics* — física; *art* — arte; *PE* — educación física. Language names take capitals: *English*. [Study 11A](../pre_intermediate/unit_11/lesson_a.md).

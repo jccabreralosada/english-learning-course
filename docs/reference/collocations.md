@@ -455,3 +455,7 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 *Design a model; build a bridge; translate a guide into Spanish; print labels; check a machine; be based in a city.*
 
 [Study 10C](../pre_intermediate/unit_10/lesson_c.md) · [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).
+
+## Study routines
+
+*Do homework; take notes; sit/take an exam; pass an exam; revise/study for a test; hand in an assignment; be good at maths.* [Study 11A](../pre_intermediate/unit_11/lesson_a.md).
