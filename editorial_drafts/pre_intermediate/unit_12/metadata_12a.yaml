@@ -1,0 +1,74 @@
+# Proposed lesson record; not registered or active.
+id: pre_intermediate.unit_12.lesson_a
+source_lesson: 12A
+title: What had happened before?
+source_verification: external_index_confirmed
+source_references:
+- type: other_authoritative_index
+  title: Mardin Artuklu University School of Foreign Languages — English Preparatory Program, Main Course syllabus (English File Fourth Edition Pre-intermediate)
+  scope: Section-specific 12A row previously inspected 2026-12-30 confirms past perfect, time expressions and sounds of letter i. No direct private image verification or original textbook page confirmed.
+  url: https://www.artuklu.edu.tr/upload/yabanci_diller_yuksek/yuzdeotuz_ingilizce/MC_SYLLABUS_FOR0_PROGRAMME_sona2.pdf
+  verified_against_user_image: false
+grammar:
+- name: past perfect
+  origin: source_index_confirmed
+- name: earlier past reference, participles, earlier completion and narrative tense contrasts
+  origin: program_extension
+vocabulary:
+- name: time expressions
+  origin: source_index_confirmed
+- name: deadlines, narrative connectors, everyday problem-solving collocations and phrasal verbs
+  origin: program_extension
+source_pronunciation:
+- name: the letter i
+  origin: source_index_confirmed
+prerequisites:
+- elementary.unit_07.lesson_c
+- elementary.unit_12.lesson_a
+- pre_intermediate.unit_02.lesson_a
+- pre_intermediate.unit_02.lesson_b
+- pre_intermediate.unit_02.lesson_c
+- pre_intermediate.unit_09.lesson_c
+skills:
+- grammar
+- vocabulary
+- writing
+- listening
+- speaking
+- pronunciation
+cefr:
+  target_band: null
+  alignment: not_mapped
+  descriptor_reference: null
+objectives:
+- skill: grammar
+  text: Use past perfect with a clear past reference point and contrast it with past simple and past continuous.
+  origin: program_extension
+  verification: provisional
+- skill: vocabulary
+  text: Use time expressions and natural narrative collocations to describe the sequence and outcome of events.
+  origin: program_extension
+  verification: provisional
+- skill: writing
+  text: Write an original evidence-based account of a fictional unexpected event with a clear chronology.
+  origin: program_extension
+  verification: provisional
+oral_activities:
+- skill: listening
+  outcome: Reconstruct earlier and later events, ongoing background and an unknown fact from a new spoken story.
+  origin: program_extension
+- skill: speaking
+  outcome: Explain an unexpected event and retell the sequence with a changed viewpoint and clear past reference points.
+  origin: program_extension
+- skill: pronunciation
+  outcome: Hear and practise common sounds represented by letter i in meaningful words and phrases with actual audio.
+  origin: program_extension
+writing_outcome: Write a coherent past narrative distinguishing an earlier cause, reference event, background and subsequent outcome.
+review_tags:
+- past_perfect
+- earlier_past_reference
+- narrative_tense_contrast
+- past_time_expressions
+- letter_i_sounds
+content_version: 0.1.0
+editorial_status: in_review
