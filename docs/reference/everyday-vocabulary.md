@@ -732,3 +732,9 @@ See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
 A *director* directs a film, a *screenwriter* writes its script, an *actor* plays a role, an *editor* edits recorded material and an *audience* watches the performance. An *achievement* is an accomplishment, not necessarily an award.
 
 See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
+
+## Landmarks and entrances
+
+*Corner, junction/intersection, roundabout, pedestrian crossing/crosswalk, entrance, exit, pavement/sidewalk, block.* *Opposite/across from* means on the facing side; *beside/next to* means adjacent.
+
+See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).

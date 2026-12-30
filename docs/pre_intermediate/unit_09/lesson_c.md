@@ -184,7 +184,7 @@ Reference date: 1 June 2026. The following people and facts are invented. The sa
 |---|---|---|
 | Birth | 1994, Porto | 1971, Leeds |
 | Training | 2013–2016, design | 1990–1993, sound |
-| First film | 2018 | 1995 |
+| First film directed | 2018 | 1995 |
 | Career status now | still directing films | retired from film work in 2021 |
 | Films directed | four so far | nine before retirement |
 | Award | 2018 festival award | 2010 festival award |
@@ -334,4 +334,4 @@ Ask for two to four prioritized corrections after meaningful turns; reformulate 
 | Ongoing activity | She's taught here since 2024. |
 | Biography phrase | work as an editor; win an award |
 
-Use [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Confusing Words](../../reference/confusing-words.md), [Collocations](../../reference/collocations.md), [Useful Expressions](../../reference/useful-expressions.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Return to [9B — present perfect for duration](lesson_b.md) or the [Pre-intermediate route](../index.md).
+Use [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Confusing Words](../../reference/confusing-words.md), [Collocations](../../reference/collocations.md), [Useful Expressions](../../reference/useful-expressions.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md) and [Phrasal Verbs](../../reference/phrasal-verbs.md). Return to [9B — present perfect for duration](lesson_b.md) or the [Pre-intermediate route](../index.md). Continue with [Practical English 5 — Asking how to get there](practical_english.md).

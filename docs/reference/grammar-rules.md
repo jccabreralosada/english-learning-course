@@ -532,3 +532,15 @@ See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
 Choose by context, not merely by recency; today can contain both open periods and specific completed events.
 
 See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
+
+## Polite questions and directions
+
+| Direct | Polite embedded question |
+|---|---|
+| Where is the cinema? | Could you tell me where the cinema is? |
+| Is the gate open? | Do you know if the gate is open? |
+| How do I get there? | Could you tell me how to get there? |
+
+Use base verb for instructions (*Turn left*), do not + base for negative instructions, and present form in open if-clauses (*If it is closed, ask at reception*).
+
+See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).

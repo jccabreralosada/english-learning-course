@@ -352,3 +352,9 @@ See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
 A *career* is a professional path over time; a *job* is a position; a *role* is a function or an actor’s part. Compare *work as* an editor, *work for* an employer, *work with* a collaborator and *work on* a project.
 
 See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
+
+## Movement and position
+
+*Go past* = move beyond; *be opposite* = face or be across from; *turn left* = change direction, *on your left* = position relative to your facing direction. *How far?* asks distance; *How long?* asks duration.
+
+See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).

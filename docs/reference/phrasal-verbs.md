@@ -293,3 +293,9 @@ See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
 *Grow up* — become an adult; *set up* — establish (set up a studio); *carry on working* — continue working; *look back on* — reflect on a past period.
 
 See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
+
+## Movement and direction repair
+
+*Get on/off* a bus; *get in/out of* a car; *go back* — return; *carry on* — continue; *look out for* a landmark — try to notice it. *Get to* a destination, but *get there/home/here*.
+
+See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).

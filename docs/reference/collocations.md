@@ -418,3 +418,16 @@ See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
 | take part in | took part in a festival |
 
 See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
+
+## Directions and route phrases
+
+| Combination | Example |
+|---|---|
+| turn left at | turn left at the café |
+| go straight along | go straight along Oak Street |
+| walk one block | walk one block to the bank |
+| on foot | get there on foot |
+| arrive at | arrive at the station |
+| arrive in | arrive in a city |
+
+See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).

@@ -460,3 +460,9 @@ See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
 *Have you ever worked on a film?* — experience up to now. *When did you work on it?* — ask for the past event. *How many films have you made so far?* — open total. *At the age of 20 / when she was 20* — age at an event.
 
 See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
+
+## Ask, clarify and confirm directions
+
+*Excuse me, could you tell me how to get there?* · *How far is it?* · *How long does it take to walk there?* · *Did you say left or right?* · *So I turn left at the next corner, right?* · *Thanks very much.*
+
+See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).

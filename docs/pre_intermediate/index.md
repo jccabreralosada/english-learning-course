@@ -68,5 +68,6 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 - [9A — Beware of the dog](unit_09/lesson_a.md): second conditional, animals and insects, hypothetical alternatives and word stress.
 - [9B — Fearof.net](unit_09/lesson_b.md): present perfect for duration, fear words, for/since phrases and sentence stress.
 - [9C — Scream queens](unit_09/lesson_c.md): present perfect versus past simple, biographies, career vocabulary and word stress.
+- [Practical English 5 — Asking how to get there](unit_09/practical_english.md): polite questions, directions, clarification and alternative routes.
 
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

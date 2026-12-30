@@ -206,3 +206,16 @@ See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
 *Did she write it? Has she written it?*
 
 See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
+
+## Direction and travel verbs
+
+| Base | Past | Participle |
+|---|---|---|
+| get | got | got (UK); got/gotten (US, depends on meaning) |
+| take | took | taken |
+| go | went | gone |
+| turn | turned | turned |
+
+*Get there; take the next left; go past the café; turn at the corner.*
+
+See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).
