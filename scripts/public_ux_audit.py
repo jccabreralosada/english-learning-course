@@ -150,7 +150,7 @@ def main():
                     "pre_intermediate/unit_09/lesson_a/": ("Practice exhibit board", "pre-intermediate-exhibit-board"),
                     "pre_intermediate/unit_09/lesson_b/": ("Character timeline", "pre-intermediate-character-timeline"),
                     "pre_intermediate/unit_09/lesson_c/": ("Festival biography record", "pre-intermediate-festival-biography"),
-                    "pre_intermediate/unit_09/practical_english/": ("Fictional street map (north at top)", "pre-intermediate-street-map"),
+                    "pre_intermediate/unit_09/practical_english/": ("Street map", "pre-intermediate-street-map"),
                 }.get(path)
                 if pre_intermediate_target:
                     marker, slug = pre_intermediate_target

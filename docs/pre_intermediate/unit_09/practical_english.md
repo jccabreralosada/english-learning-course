@@ -145,15 +145,15 @@ A brief recap is more reliable than saying yes when you do not understand. To di
 
 ## 4. Read and interpret — fictional street network
 
-This practice map is entirely invented. It represents walking connections at street junctions, not real distances or travel advice. North is toward the top. Each cell is a landmark at the named intersection; adjacent cells in the same row or column are connected by the streets shown. No diagonal shortcuts are assumed.
+This practice map is entirely invented. It represents walking connections at street junctions, not real distances or travel advice. North is toward the top. Each cell is a landmark at the named intersection; adjacent cells in the same row or column are connected by the streets shown. No diagonal shortcuts are assumed. The compact map uses Oak = Oak Street, Pine = Pine Avenue, Elm = Elm Street, Park = Park Road, Market = Market Road and Station = Station Road. Info desk means information desk and Clock means clock tower.
 
-| Fictional street map (north at top) | Oak Street (west) | Pine Avenue (centre) | Elm Street (east) |
+| Street map | Oak | Pine | Elm |
 |---|---|---|---|
-| Park Road (north) | Library | Cinema — south entrance | Gallery |
-| Market Road (middle) | Café | Information desk | Bank |
-| Station Road (south) | Station | Clock tower | Bus stop |
+| Park | Library | Cinema | Gallery |
+| Market | Café | Info desk | Bank |
+| Station | Station | Clock | Bus stop |
 
-Read the map without relying on colour: the station is at Oak Street and Station Road; the cinema is one block north of the information desk on Pine Avenue. The cinema entrance faces south, towards the information desk. Facing north from the station, Pine Avenue is to your right (east). If you face south, the same direction is to your left.
+Read the map without relying on colour: the station is at Oak Street and Station Road; the cinema is one block north of the information desk on Pine Avenue. The cinema has a south entrance, facing the information desk. The north–south streets run from west to east in the order Oak, Pine, Elm; the east–west roads run from north to south in the order Park, Market, Station. Facing north from the station, Pine Avenue is to your right (east). If you face south, the same direction is to your left.
 
 ### Model conversation
 
@@ -197,7 +197,7 @@ Read the map without relying on colour: the station is at Oak Street and Station
 12. Ask for the distance using *How far...?*
 13. Choose: *You (don't have to / mustn't) take a bus; you can walk instead.*
 14. Choose: *If the gate (is / will be) closed, ask at reception.*
-15. Correct: *Which stop should I get off?* Add the missing preposition.
+15. Complete the target route question: *Which stop should I get off ___?*
 16. Someone says “Pine Avenue,” but you hear “Park Road.” Ask for clarification.
 17. Create a recap beginning *So I...* to check the turns in the model conversation.
 18. Ask about a hypothetical bus alternative with *If I took...*, then ask one concrete follow-up question about the stop.
@@ -217,7 +217,7 @@ Read the map without relying on colour: the station is at Oak Street and Station
     12. How far is it? / How far is the cinema from here? — distance.
     13. don't have to — walking is an option, not a prohibition.
     14. is — present form in the open if-clause.
-    15. Which stop should I get off at? — at the stop; *At which stop should I get off?* is more formal.
+    15. at — at the stop; *Which stop should I get off at?* is natural; *At which stop should I get off?* is more formal.
     16. Sorry, did you say Pine Avenue or Park Road? — specific repair; other polite clarifications work.
     17. So I turn right at the café and left at the information desk, right? — confirms both turns, not just one.
     18. If I took a bus instead, where would I get off? Which stop is nearest the south entrance? — hypothetical then concrete information; accept coherent alternatives.
