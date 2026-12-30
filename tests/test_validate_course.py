@@ -318,6 +318,24 @@ class TestCourseValidation(unittest.TestCase):
         finally:
             course.ERRORS[:] = old_errors
 
+    def test_external_supplementary_source_cannot_claim_private_verification(self):
+        syllabus = course.load_yaml(ROOT / "curriculum/master_syllabus.yaml")
+        config = course.load_yaml(ROOT / "mkdocs.yml")
+        level = next(x for x in syllabus["levels"] if x["id"] == "pre_intermediate")
+        record = next(x for x in level["source_sections"] if x.get("activity_id") == "pre_intermediate.unit_10.revise_and_check")
+        old_errors = list(course.ERRORS)
+        try:
+            record["source_references"][0]["verified_against_user_image"] = True
+            record["grammar"] = "unsupported topic"
+            record["practice_scope_origin"] = "source_index_confirmed"
+            course.ERRORS.clear()
+            course.check_supplementary_activities(syllabus, config)
+            self.assertTrue(any("authoritative URL, scope" in e for e in course.ERRORS))
+            self.assertTrue(any("unsupported supplementary source topic" in e for e in course.ERRORS))
+            self.assertTrue(any("distinguished from index topics" in e for e in course.ERRORS))
+        finally:
+            course.ERRORS[:] = old_errors
+
     def test_external_link_is_not_local(self):
         self.assertIsNone(course.local_target(ROOT / "docs/index.md", "https://example.org/external"))
 

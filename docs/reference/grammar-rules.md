@@ -569,3 +569,15 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 The verb carries tense: *She turned it on; did she turn it on?*
 
 [Study 10B](../pre_intermediate/unit_10/lesson_b.md).
+
+## Passive voice
+
+| Time | Structure | Example |
+|---|---|---|
+| Present | am/is/are + participle | The labels are printed. |
+| Past | was/were + participle | The label was printed. |
+| Modal | modal + be + participle | The label must be printed. |
+
+Questions invert be: *Was it printed?* Active focuses on the agent; passive on the receiver.
+
+[Study 10C](../pre_intermediate/unit_10/lesson_c.md) · [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).

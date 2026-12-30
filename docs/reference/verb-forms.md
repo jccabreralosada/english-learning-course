@@ -241,3 +241,15 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 | put | put | put | put away |
 
 [Study 10B](../pre_intermediate/unit_10/lesson_b.md).
+
+## Passive participles
+
+| Base | Past | Participle |
+|---|---|---|
+| build | built | built |
+| write | wrote | written |
+| take | took | taken |
+| choose | chose | chosen |
+| speak | spoke | spoken |
+
+[Study 10C](../pre_intermediate/unit_10/lesson_c.md) · [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).

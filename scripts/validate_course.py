@@ -333,6 +333,20 @@ def check_supplementary_activities(syllabus, config, require_published=False):
                 fail(f"{aid}: confirmed supplementary activity needs original-index fingerprint and scope")
             if record.get("practice_scope_origin") != "program_extension":
                 fail(f"{aid}: supplementary practice must be distinguished from index topics")
+        elif record.get("origin") == "external_index_confirmed":
+            if front.get("source_origin") != "external_index_confirmed":
+                fail(f"{aid}: supplementary source origin differs from curriculum")
+            if not any(src.get("type") in {"other_authoritative_index", "published_sample_index"}
+                       and src.get("verified_against_user_image") is False
+                       and re.fullmatch(r"https://[^\s]+", src.get("url", ""))
+                       and src.get("scope") and not src.get("asset_sha256")
+                       for src in record.get("source_references", [])):
+                fail(f"{aid}: externally confirmed supplementary activity needs authoritative URL, scope and explicit non-private verification")
+            if record.get("practice_scope_origin") != "program_extension":
+                fail(f"{aid}: supplementary practice must be distinguished from index topics")
+            for gap in record.get("source_topic_gaps", []):
+                if record.get(gap) is not None:
+                    fail(f"{aid}: unsupported supplementary source topic must remain empty: {gap}")
         deps = record.get("prerequisites", [])
         if not deps or deps != front.get("prerequisites") or any(dep not in lesson_ids for dep in deps):
             fail(f"{aid}: invalid or mismatched supplementary prerequisites")

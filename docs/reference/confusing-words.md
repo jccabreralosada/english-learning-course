@@ -374,3 +374,9 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 *Look for* a missing cable (search); *find* the cable (locate it); *look up* an address (consult information); *find out* why the office is closed (discover a fact).
 
 [Study 10B](../pre_intermediate/unit_10/lesson_b.md).
+
+## Agent, material and place
+
+*Made by a team* names the agent; *made of metal* names the material; *made in Bogotá* names the place. *Invent* (create something new) and *discover* (find or learn) describe different actions.
+
+[Study 10C](../pre_intermediate/unit_10/lesson_c.md) · [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).

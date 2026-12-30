@@ -263,4 +263,4 @@ After several meaningful turns, ask for two to four prioritized corrections, ref
 | If fixed order, where does the object go? | Look after it. |
 | What changes with time? | The verb: takes off / took off. |
 
-Review [Phrasal Verbs](../../reference/phrasal-verbs.md), [Grammar Rules](../../reference/grammar-rules.md), [Confusing Words](../../reference/confusing-words.md), [Verb Forms](../../reference/verb-forms.md) and [10A — movement and sports](lesson_a.md). Return to [Pre-intermediate](../index.md).
+Review [Phrasal Verbs](../../reference/phrasal-verbs.md), [Grammar Rules](../../reference/grammar-rules.md), [Confusing Words](../../reference/confusing-words.md), [Verb Forms](../../reference/verb-forms.md) and [10A — movement and sports](lesson_a.md). Continue to [10C — the passive](lesson_c.md), or return to [Pre-intermediate](../index.md).

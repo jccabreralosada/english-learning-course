@@ -315,3 +315,9 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 *Set up* a table, *put away* tools, *fill in/out* a form, *look up* a word, *look for* a key, *look after* a plant, *run out of* paper. Remember *set it up* but *look for it*.
 
 [Study 10B](../pre_intermediate/unit_10/lesson_b.md).
+
+## Multiword verbs in passive notices
+
+*The kit is put together here. The cards are handed out at the entrance. The display was set up yesterday.* Keep the particle with the verb.
+
+[Study 10C](../pre_intermediate/unit_10/lesson_c.md) · [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).

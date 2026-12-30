@@ -482,3 +482,9 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 *Could you turn it off? Which one do you mean? Have you set it up yet? I can look after it until tomorrow.*
 
 [Study 10B](../pre_intermediate/unit_10/lesson_b.md).
+
+## Clarify facts about an object
+
+*Where was it made? Who was it designed by? How is it checked? Do we know who built it?*
+
+[Study 10C](../pre_intermediate/unit_10/lesson_c.md) · [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).

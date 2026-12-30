@@ -39,3 +39,23 @@ With audio, model connected chunks such as turn it off, pick it up, look after h
 ### Feedback and extension
 
 Sustain learner-led exchange for about five minutes or longer if useful. Batch two to four high-value corrections after meaningful turns; contrast word-order errors, unclear referents, wrong meanings and optional register preferences. Invite reformulation and transfer to a new problem. Review Elementary 4B, 8C and 10A as needed. No grades, scoring or private progress changes.
+
+## pre_intermediate.unit_10.lesson_c
+
+Retrieve the exact ID, page and prerequisites. Use an imaginary object or process; do not invent real inventors, nationality or origins. Formative practice only.
+
+### Listening
+
+Create a fresh short spoken exhibit description with a present passive routine, a dated past passive, a named agent and an unnamed agent, and a location. Ask the learner to reconstruct who/what/when/where without guessing missing facts. If real audio is available, withhold written text initially; repeat, slow down, rephrase, then offer Spanish support and reveal the script. Ask why a given active or passive focus fits the message.
+
+### Speaking
+
+Role-play an exhibition tour. Ask how a fictional object is made, when it was repaired, by whom if known, and whether a feature can be changed. Swap the active/passive focus while preserving facts and time. Use a nationality/language clarification respectfully; do not assume identity, and accept fictional names or refusal to discuss personal information. Add a new object or an incomplete record and invite clarification.
+
+### Pronunciation
+
+With actual audio, model the initial contrasts in shop/chop, shoes/choose and cheap/jeep, then short relevant utterances. Use listening discrimination, slow modeling and meaningful reuse. Explain continuous sh versus the brief closure in ch, and voicing for j only if helpful. Accept intelligible accents, no required IPA; do not diagnose sound production from a text transcript.
+
+### Feedback and extension
+
+Sustain flexible interaction for about five minutes or longer when useful. Batch two to four prioritized corrections after meaningful turns: missing be, incorrect participle, tense/agreement, ambiguity or unsupported attribution, and optional naturalness as relevant. Invite reformulation, then a new process. Review earlier verb forms or 10B as needed. No grades, official assessment or private progress updates.

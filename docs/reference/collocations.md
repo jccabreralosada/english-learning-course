@@ -449,3 +449,9 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 *Set up a table; fill in a form; put off a meeting; run out of tape; pick up a parcel.*
 
 [Study 10B](../pre_intermediate/unit_10/lesson_b.md).
+
+## Exhibitions and processes
+
+*Design a model; build a bridge; translate a guide into Spanish; print labels; check a machine; be based in a city.*
+
+[Study 10C](../pre_intermediate/unit_10/lesson_c.md) · [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).
