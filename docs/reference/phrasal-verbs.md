@@ -227,3 +227,75 @@ See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
 Turn the music down / turn it down, set up the equipment / set it up, check the sound, get back to someone. Use context and appropriate degree: Could you turn it down a little?
 
 See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
+
+## Pre-intermediate 7A — to-infinitive and first-day preparation
+
+*Show someone around* = guide them through a place; *write it down* = make a written note; *turn up* = arrive (informal); *find out* = discover information. *Look forward to meeting you* uses preposition to + -ing.
+
+See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
+
+## Pre-intermediate 7B — gerund and activity preferences
+
+Give up + -ing = stop doing something (*give up collecting stamps*). Carry on + -ing = continue (*carry on drawing*). Look forward to + -ing = anticipate positively (*look forward to seeing you*).
+
+See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
+
+## Pre-intermediate 7C — obligations and prohibitions
+
+*Sign in* records arrival; *fill in/out a form* means complete it (fill it in/out); *look after equipment* means take care of it (look after it).
+
+See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
+
+## Pre-intermediate Practical English 4 — pharmacy communication
+
+*Write down a question* = record it (write it down); *look up a word* = consult a reference (look it up); *find out* = discover information. Ask for clarification instead of guessing.
+
+See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
+
+## Pre-intermediate 8A — advice and get
+
+*Get on/off the bus*, *get in/out of the car*, *get up* (rise), *get back* (return), *get on well with* (have a good relationship; also get along with). Learn them as whole phrases.
+
+See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
+
+## Pre-intermediate 8B — future conditions and confusing verbs
+
+*Set up* a table (prepare it), *put off* a meeting (delay it), *find out whether* a room is free (discover), *pick up* a box (collect). With object pronouns: *set it up, put it off, pick it up*. *If the room is free, we'll set it up.*
+
+See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
+
+## Pre-intermediate 8C — possession and manner
+
+*Pick up* a bag (collect/lift), *hand in* a lost object (give to the responsible person), *give back* a borrowed item (return), *look after* materials (take care of them). Pronouns: *pick it up, hand it in, give it back, look after it*. The last pattern is not separable.
+
+See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
+
+## Pre-intermediate Revise and Check 7–8
+
+Review *get there, get back, set up, put off, pick up, hand in, give back, look after*. Object pronouns: *set it up, pick it up, hand it in, give it back, look after it*. Use a conditional instruction: *If the tag matches, give it back to the owner.*
+
+See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
+
+## Pre-intermediate 9A — hypothetical situations and animals
+
+*Look after* a pet (care for it), *find out about* a species (learn information), *grow up* (become an adult), *feed on* (eat a type of food). *If I had more time, I'd find out about local birds.*
+
+See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).
+
+## Feelings and clarification
+
+*Calm down* — become calmer; *find out* — discover information; *talk about* — discuss a topic (verb + preposition). *Get scared* is get + adjective, not a phrasal verb.
+
+See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
+
+## Life and career changes
+
+*Grow up* — become an adult; *set up* — establish (set up a studio); *carry on working* — continue working; *look back on* — reflect on a past period.
+
+See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
+
+## Movement and direction repair
+
+*Get on/off* a bus; *get in/out of* a car; *go back* — return; *carry on* — continue; *look out for* a landmark — try to notice it. *Get to* a destination, but *get there/home/here*.
+
+See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).

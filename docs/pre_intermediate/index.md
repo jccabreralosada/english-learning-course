@@ -49,4 +49,25 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 
 - [Revise and Check 5–6](unit_06/revise_and_check.md): cumulative ungraded practice, shop return communication and connected tutor review.
 
+## Unit 7
+
+- [7A — First day nerves](unit_07/lesson_a.md): to-infinitive functions, first-day intentions, reasons, preparation and linking.
+- [7B — Happiness is...](unit_07/lesson_b.md): gerunds, activity preferences, suggestions and -ing pronunciation.
+- [7C — Could you pass the test?](unit_07/lesson_c.md): obligations, options, prohibitions, adjective + preposition and contrastive stress.
+- [Practical English 4 — Going to a pharmacy](unit_07/practical_english.md): describe fictional sensations, make polite requests and clarify information.
+
+## Unit 8
+
+- [8A — Should I stay or should I go?](unit_08/lesson_a.md): advice, modal contrasts, get patterns and useful vowel practice.
+- [8B — Murphy's Law](unit_08/lesson_b.md): possible future conditions, confusing verbs, contingencies and homophones.
+- [8C — Who is Vivienne?](unit_08/lesson_c.md): possessive pronouns, manner adverbs, ownership clarification and reading aloud.
+- [Revise and Check 7–8](unit_08/revise_and_check.md): ungraded integrated practice, pharmacy communication and flexible tutor review.
+
+## Unit 9
+
+- [9A — Beware of the dog](unit_09/lesson_a.md): second conditional, animals and insects, hypothetical alternatives and word stress.
+- [9B — Fearof.net](unit_09/lesson_b.md): present perfect for duration, fear words, for/since phrases and sentence stress.
+- [9C — Scream queens](unit_09/lesson_c.md): present perfect versus past simple, biographies, career vocabulary and word stress.
+- [Practical English 5 — Asking how to get there](unit_09/practical_english.md): polite questions, directions, clarification and alternative routes.
+
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

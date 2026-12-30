@@ -286,3 +286,75 @@ See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
 Very good vs much better; quite good varies by context and variety; a bit cold vs too cold for comfort; enough time vs clear enough; I really like it / I like it very much; read present versus read past have different pronunciations.
 
 See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
+
+## Pre-intermediate 7A — to-infinitive and first-day preparation
+
+*Try to do* = make an effort; *try doing* = test a possible solution. *Manage to do* indicates success. *Remember to do* = remember a task; *remember doing* = recall the earlier action. *To learn* expresses action purpose; *for a lesson* uses for + noun.
+
+See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
+
+## Pre-intermediate 7B — gerund and activity preferences
+
+*Remember locking* refers to a memory; *remember to lock* refers to a task. *Try opening* tests a solution; *try to open* describes effort. Context may allow both. *Enjoy doing* versus *would like to do*.
+
+See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
+
+## Pre-intermediate 7C — obligations and prohibitions
+
+*Mustn’t* (not allowed or strongly instructed not to) versus *don’t have to* (optional). *Good at* indicates ability, *good for* benefit, *good with* skill interacting with someone/something. *Ready for the talk* versus *ready to start*.
+
+See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
+
+## Pre-intermediate Practical English 4 — pharmacy communication
+
+*Prescription* = receta médica; *recipe* = receta de cocina. *Pharmacy* is a place; *pharmacist* a person. *Feel sick* can mean nauseous or generally unwell depending on variety and context.
+
+See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
+
+## Pre-intermediate 8A — advice and get
+
+*Should* (advice or expectation) versus *have to* (necessity); *shouldn’t* is not the same as *don’t have to*. *Get ready* describes preparation, *be ready* a state; *get to the station* but *get home/there*.
+
+See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
+
+## Pre-intermediate 8B — future conditions and confusing verbs
+
+*Lend* gives temporarily; *borrow* receives temporarily. *Remember* recalls or does not forget; *remind* helps someone remember. *Miss the bus* versus *lose a key*. *Hope* expresses desire; *expect* expresses likelihood. *Wait for* means remain until something happens. *Hear/here* and *write/right* may sound identical; context identifies meaning.
+
+See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
+
+## Pre-intermediate 8C — possession and manner
+
+*My* before a noun versus *mine* alone; *her* before a noun or as object versus *hers* for possession. *Whose* asks possession; *who's* = who is/has. *Its* is possessive; *it's* = it is/has. *Work hard* (effort) versus *hardly work* (almost no work); *arrive late* versus *lately* (recently). *Read aloud* is not necessarily *read loudly*.
+
+See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
+
+## Pre-intermediate Revise and Check 7–8
+
+Review *mustn't* (prohibited) versus *don't have to* (optional); *lend/borrow*, *remember/remind*, *say/tell*, *hear/listen to*, *whose/who's*, *her/hers*, *hard/hardly*. Choose according to context rather than one Spanish translation.
+
+See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
+
+## Pre-intermediate 9A — hypothetical situations and animals
+
+*If we get a room, we'll use it* presents an open future option; *If we got a room, we'd use it* presents a hypothetical alternative. *Animal* includes insects; spiders are animals but not insects. *Pet* describes a companion animal, not a biological group. *Bite* and *sting* describe different actions.
+
+See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).
+
+## For, since and ago
+
+For gives a duration (*for two months*); since gives a starting point (*since March*); ago locates a completed event relative to now (*I moved two months ago*). Compare *scared* (person feeling fear) and *scary* (something that causes fear).
+
+See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
+
+## Career, job and role
+
+A *career* is a professional path over time; a *job* is a position; a *role* is a function or an actor’s part. Compare *work as* an editor, *work for* an employer, *work with* a collaborator and *work on* a project.
+
+See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
+
+## Movement and position
+
+*Go past* = move beyond; *be opposite* = face or be across from; *turn left* = change direction, *on your left* = position relative to your facing direction. *How far?* asks distance; *How long?* asks duration.
+
+See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).

@@ -451,3 +451,96 @@ See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
 Check the helper: do/does/did/will + base; be + -ing; have/has + past participle. Be itself does not take do for ordinary questions. Time markers are clues, not fixed rules. Contrast I saw it yesterday and I've seen it before; future choices depend on purpose.
 
 See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
+
+## Pre-intermediate 7A — to-infinitive and first-day preparation
+
+Verb + to + base (want to join), it + be + adjective + to + base (it is easy to find), purpose (I called to ask), and selected question word + to + base (how to start). No *to* after can, must, should or will. A purpose does not confirm a result.
+
+See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
+
+## Pre-intermediate 7B — gerund and activity preferences
+
+Use -ing for an activity as a subject (*Reading helps*), after selected verbs (*enjoy reading*) and prepositions (*interested in reading*). In *I am reading*, the form belongs to the continuous tense. Contrast *stop reading* (end) with *stop to read* (pause for a purpose).
+
+See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
+
+## Pre-intermediate 7C — obligations and prohibitions
+
+Must / have to express obligation; don’t have to means no obligation, not a prohibition. Mustn’t expresses a strong instruction not to do something. Use modal + base (*she must sign*) and do/does + have to for questions. Past obligation: *had to*; future: *will have to*.
+
+See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
+
+## Pre-intermediate Practical English 4 — pharmacy communication
+
+For reported sensations, use *feel + adjective*, *have + noun phrase*, or *body part + hurt(s)*. Ask *When did it start?*, *Could I speak to the pharmacist?* and *Could you tell me where the pharmacist is?*. The embedded question uses statement order.
+
+See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
+
+## Pre-intermediate 8A — advice and get
+
+Should + base expresses advice or expectation; shouldn’t is negative advice. Ask *Should I call? What should I do?* No do/does or to. Contrast *should*, *could* (option), *have to* (necessity) and *mustn’t* (prohibition).
+
+See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
+
+## Pre-intermediate 8B — future conditions and confusing verbs
+
+A possible future condition normally uses if + present simple, with will + base for its expected result: *If it rains, we'll move indoors.* Result-first order normally needs no comma. *What will we do if it rains?* Modal or imperative results express different meanings: *If you need help, call me.* Unless can express an exception: *We'll meet outside unless it rains.*
+
+See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
+
+## Pre-intermediate 8C — possession and manner
+
+Possessive adjectives precede nouns (*my bag, her books*); possessive pronouns replace the entire possessive phrase (*mine, yours, his, hers, ours, theirs*). The owner determines the form. *Is this yours? Are these theirs? Whose bag is this?* Named possessives: *It's Maya's*. No apostrophe in hers/ours/theirs. *It belongs to her*, not *to hers*.
+
+See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
+
+## Pre-intermediate Revise and Check 7–8
+
+Integrated recall: *hope to help / enjoy helping / interested in helping; mustn't enter / don't have to bring tools; should arrive early; if it rains, we'll move inside; my bag / mine; a clear sign / explain clearly*. Use the review to rebuild meaning before choosing forms.
+
+See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
+
+## Pre-intermediate 9A — hypothetical situations and animals
+
+Second conditional: *If we had another room, we would display more photos*. Past simple in the if-clause marks hypothetical distance, not necessarily past time; would + base in the result. Compare first conditional *If we get a room, we'll use it*. Use *If I were you, I'd...* for tentative advice; could/might can express an imagined option or uncertainty.
+
+See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).
+
+## Continuing states — present perfect with for and since
+
+| Meaning | Example |
+|---|---|
+| Duration to now | I have known her for two years. |
+| Beginning to now | She has been here since Monday. |
+| Question | How long have you had it? |
+| Finished beginning | I bought it two years ago. |
+
+For + length; since + starting point. For can also occur with past simple when the interval is finished.
+
+See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
+
+## Biography time frames
+
+| Viewpoint | Example |
+|---|---|
+| Open experience | Has she ever won an award? |
+| Finished time | She won it in 2018. |
+| Open total | She has made four films so far. |
+| Finished career | He made nine films before retiring. |
+| Continuing state | She has taught here since 2024. |
+
+Choose by context, not merely by recency; today can contain both open periods and specific completed events.
+
+See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
+
+## Polite questions and directions
+
+| Direct | Polite embedded question |
+|---|---|
+| Where is the cinema? | Could you tell me where the cinema is? |
+| Is the gate open? | Do you know if the gate is open? |
+| How do I get there? | Could you tell me how to get there? |
+
+Use base verb for instructions (*Turn left*), do not + base for negative instructions, and present form in open if-clauses (*If it is closed, ask at reception*).
+
+See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).

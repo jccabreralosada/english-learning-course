@@ -89,6 +89,10 @@ After the Elementary review, advance to [Pre-intermediate](pre_intermediate/inde
 - **Unit 5 — Comparisons and quantities:** [5A — Comparative adjectives, adverbs and numbers](pre_intermediate/unit_05/lesson_a.md), [5B — Superlatives and town descriptions](pre_intermediate/unit_05/lesson_b.md), [5C — Quantities and health language](pre_intermediate/unit_05/lesson_c.md), [Practical English 3 — Taking something back to a shop](pre_intermediate/unit_05/practical_english.md).
 
 - **Unit 6 — Predictions, commitments and verb forms:** [6A — Will/won’t and opposite verbs](pre_intermediate/unit_06/lesson_a.md), [6B — Decisions, offers, promises and verb + back](pre_intermediate/unit_06/lesson_b.md), [6C — Verb forms and modifiers](pre_intermediate/unit_06/lesson_c.md), [Revise and Check 5–6](pre_intermediate/unit_06/revise_and_check.md).
+- **Unit 7 — Verb patterns and obligations:** [7A — To-infinitive and first-day preparation](pre_intermediate/unit_07/lesson_a.md), [7B — Gerund and activity preferences](pre_intermediate/unit_07/lesson_b.md), [7C — Obligations and prohibitions](pre_intermediate/unit_07/lesson_c.md), [Practical English 4 — Going to a pharmacy](pre_intermediate/unit_07/practical_english.md).
+
+- **Unit 8 — Advice and choices:** [8A — Advice and get](pre_intermediate/unit_08/lesson_a.md), [8B — First conditional](pre_intermediate/unit_08/lesson_b.md), [8C — Possessive pronouns](pre_intermediate/unit_08/lesson_c.md), [Revise and Check 7–8](pre_intermediate/unit_08/revise_and_check.md).
+- **Unit 9 — Hypothetical situations:** [9A — Second conditional and animals](pre_intermediate/unit_09/lesson_a.md), [9B — Present perfect duration and feelings](pre_intermediate/unit_09/lesson_b.md), [9C — Biographies and time frames](pre_intermediate/unit_09/lesson_c.md), [Practical English 5 — Asking how to get there](pre_intermediate/unit_09/practical_english.md).
 
 ## Six connected skills
 

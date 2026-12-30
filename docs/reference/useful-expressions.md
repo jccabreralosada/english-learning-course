@@ -394,3 +394,75 @@ See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
 What were you doing when it happened? Have you finished it yet? What are you doing tomorrow? Could you speak a little more slowly? It's almost ready. It's clear enough now. I think it'll go well.
 
 See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
+
+## Pre-intermediate 7A — to-infinitive and first-day preparation
+
+*I plan to arrive early. I need to find out where to go. Could you show me how to use this? I hope to meet someone new. Remember to bring a notebook. I managed to finish.*
+
+See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
+
+## Pre-intermediate 7B — gerund and activity preferences
+
+*Do you mind waiting?* asks about an objection; *No, not at all* signals agreement to wait. *I feel like walking*, *I suggest meeting at noon*, *I look forward to seeing you* express preferences, proposals and anticipation.
+
+See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
+
+## Pre-intermediate 7C — obligations and prohibitions
+
+*Do I have to sign in?*, *Are we allowed to...?*, *Is it necessary to...?*, *You don’t have to bring a notebook*, *I’m worried about arriving late*. Clarify whether an action is optional or forbidden.
+
+See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
+
+## Pre-intermediate Practical English 4 — pharmacy communication
+
+*Could I speak to the pharmacist, please?*, *When did it start?*, *I’m not sure about the exact time*, *Could you explain that word?*, *Is that right?* Practise distinguishing a question from a confirmed answer.
+
+See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
+
+## Pre-intermediate 8A — advice and get
+
+*What should I do?*, *I think you should ask*, *You could try the daytime session*, *It depends*, *I don’t think you should rush*. Give a reason and check what is actually decided.
+
+See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
+
+## Pre-intermediate 8B — future conditions and confusing verbs
+
+*What will we do if it rains? If that happens, we'll move indoors. If you need help, call me. We'll meet outside unless it rains. Did you mean right, as in correct, or write, as in a message?* Use these to discuss contingency plans and clarify ambiguous speech.
+
+See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
+
+## Pre-intermediate 8C — possession and manner
+
+*Whose is this? Is the untagged bag yours? It might be hers, but we should check. Which one is yours? Could you describe it clearly? It belongs to the studio. If it's yours, tell us where you left it.*
+
+See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
+
+## Pre-intermediate Revise and Check 7–8
+
+Review *Do we have to bring tools? You don't have to. What will we do if it rains? Whose is this? Could you explain that again, please? Is the pharmacist available?* Distinguish actual confirmation from an offer or an unresolved question.
+
+See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
+
+## Pre-intermediate 9A — hypothetical situations and animals
+
+*What would you choose if you had more space? If I were you, I'd use bigger pictures. If we had another board, we could add a panel. More visitors might be interested.* Distinguish an imagined option from an actual plan.
+
+See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).
+
+## Asking about duration
+
+*How long have you known her?* — ask about an ongoing relationship. *Since May / for a year* — indicate the beginning or period. *When did you meet?* — ask for the completed starting event. *Would you like to talk about it?* — invite, without pressure.
+
+See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
+
+## Career interview questions
+
+*Have you ever worked on a film?* — experience up to now. *When did you work on it?* — ask for the past event. *How many films have you made so far?* — open total. *At the age of 20 / when she was 20* — age at an event.
+
+See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
+
+## Ask, clarify and confirm directions
+
+*Excuse me, could you tell me how to get there?* · *How far is it?* · *How long does it take to walk there?* · *Did you say left or right?* · *So I turn left at the next corner, right?* · *Thanks very much.*
+
+See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).

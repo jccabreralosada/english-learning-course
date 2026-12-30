@@ -126,3 +126,96 @@ See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
 Choose by viewpoint: she works (habit), is working (activity), worked (finished past), was working (past activity), has worked (past connected to now), is going to work (intention/prediction), will work (prediction/decision/commitment). She is meeting us tomorrow (arrangement).
 
 See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
+
+## Pre-intermediate 7A — to-infinitive and first-day preparation
+
+*She wants to learn / She wanted to learn / Does she want to learn?* The main verb changes; to + base stays the same. After modal verbs use the bare base: *She can learn*. Negative intended action: *She decided not to leave*.
+
+See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
+
+## Pre-intermediate 7B — gerund and activity preferences
+
+Form -ing: read → reading, make → making, sit → sitting, lie → lying. Change the main verb for tense and agreement (*she enjoys reading*). Negate the activity with *not reading*. British travelling and American traveling are both correct.
+
+See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
+
+## Pre-intermediate 7C — obligations and prohibitions
+
+Have to: I/we/they have to, she has to; does she have to? Past had to and didn’t have to; future will have to. Must is invariant and takes the base verb without to.
+
+See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
+
+## Pre-intermediate Practical English 4 — pharmacy communication
+
+Present: I feel / she feels, I have / she has, my throat hurts / my ears hurt. Past starting event: *It started yesterday*. Modal requests use the base form: *Could you explain?*; would like + to-infinitive.
+
+See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
+
+## Pre-intermediate 8A — advice and get
+
+Should is invariant: she should go, they shouldn’t go. Get → got → got (common British English) / gotten (common American English for dynamic meanings). After a modal use get; getting describes an ongoing change in *It’s getting dark*.
+
+See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
+
+## Pre-intermediate 8B — future conditions and confusing verbs
+
+Present in a future if-clause: *If she arrives / doesn't arrive*, not ordinary future *if she will arrive*. In the result, will/won't + base: *we'll wait / we won't wait*. Useful irregular forms: bring/brought/brought, take/took/taken, lend/lent/lent, lose/lost/lost, hear/heard/heard, win/won/won.
+
+See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
+
+## Pre-intermediate 8C — possession and manner
+
+Match be to the object, not the owner: *This is mine. Those are mine.* *Belong to* in present simple: *It belongs to her. They belong to us. Who does this belong to?* With a manner adverb: *She checked the label carefully.* Compare linking *The label looks clear* with action *She looked carefully at the label*.
+
+See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
+
+## Pre-intermediate Revise and Check 7–8
+
+Review verb patterns and question order: *want to learn, finish working, stop to ask / stop asking; Do we have to arrive early? What will we do if the room is full?* Use present in an ordinary future condition, and the base verb after will/should/must.
+
+See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
+
+## Pre-intermediate 9A — hypothetical situations and animals
+
+Hypothetical past forms: *have/had, know/knew, live/lived, be/were, do/did*. Negative: *If we didn't have space, we wouldn't use it*. After would/could/might use the base form. *I'd visit* = I would visit here; *What would you choose if you had more space?*
+
+See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).
+
+## Duration and ongoing states
+
+| Base | Past | Past participle | Ongoing example |
+|---|---|---|---|
+| know | knew | known | I have known her since May. |
+| be | was/were | been | He has been here for a week. |
+| have | had | had | She has had it for years. |
+| live | lived | lived | We have lived here since 2024. |
+
+See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
+
+## Biographical past forms and participles
+
+| Base | Past | Participle |
+|---|---|---|
+| write | wrote | written |
+| win | won | won |
+| become | became | become |
+| begin | began | begun |
+| teach | taught | taught |
+| give | gave | given |
+
+*Did she write it? Has she written it?*
+
+See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
+
+## Direction and travel verbs
+
+| Base | Past | Participle |
+|---|---|---|
+| get | got | got (UK); got/gotten (US, depends on meaning) |
+| take | took | taken |
+| go | went | gone |
+| turn | turned | turned |
+
+*Get there; take the next left; go past the café; turn at the corner.*
+
+See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).

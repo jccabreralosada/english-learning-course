@@ -666,3 +666,75 @@ See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
 Common degree modifiers: a bit, a little, fairly, quite, rather, pretty (informal), really, very, extremely, almost, slightly. Too signals excess relative to a purpose, enough sufficiency.
 
 See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
+
+## Pre-intermediate 7A — to-infinitive and first-day preparation
+
+First-day preparation: attend a workshop (asistir a un taller), join a group (unirse a un grupo), organizer (organizador), notebook (cuaderno), entrance (entrada), instructions (instrucciones), feel nervous about (sentir nervios por).
+
+See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
+
+## Pre-intermediate 7B — gerund and activity preferences
+
+Describe activities and preferences: painting, making things by hand, playing board games, chatting, spending time outdoors, avoiding noise, sharing tools, and taking part in an activity.
+
+See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
+
+## Pre-intermediate 7C — obligations and prohibitions
+
+Rules and practical requirements: required, optional, forbidden, booking code, visitor badge, permission, induction, exception and responsibility. Feeling chunks: afraid of, excited about, pleased with, proud of.
+
+See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
+
+## Pre-intermediate Practical English 4 — pharmacy communication
+
+Fictional symptom descriptions: headache, sore throat, cough, runny nose, stomach ache, feel dizzy, feel tired, feel unwell. Pharmacy communication: pharmacist, prescription, label, instructions, question, appointment. This is vocabulary practice, not healthcare guidance.
+
+See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
+
+## Pre-intermediate 8A — advice and get
+
+Get can mean acquire, receive, become, arrive, take transport or (informally) understand: *get a ticket, get a message, get cold, get home, get the bus, get the joke*. Context determines the meaning.
+
+See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
+
+## Pre-intermediate 8B — future conditions and confusing verbs
+
+Contingency-plan language: *a reserved hall, a locked gate, a caretaker, a volunteer, a welcome desk, a collection*. *Bring your books here; take the box to the office; wear a coat; carry a bag; watch a match; look at a map*. Learn the viewpoint and common object together.
+
+See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
+
+## Pre-intermediate 8C — possession and manner
+
+Lost-property and handling language: *tag, label, claim, confirmed owner, unknown owner, pencil case, scarf, glass jar*. Manner adverbs: *carefully, quietly, slowly, politely, clearly, easily, gently, well, fast, hard*. Match the adverb to the action.
+
+See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
+
+## Pre-intermediate Revise and Check 7–8
+
+Review event and lost-property language: *spare tools, reserved hall, visitor, volunteer, tag, claim, confirmed owner, handle carefully*. Pharmacy communication is language-only: describe a fictional sensation and timing, ask for repetition and clarify staff availability.
+
+See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
+
+## Pre-intermediate 9A — hypothetical situations and animals
+
+Animals and insects: *dog, cat, rabbit, sheep, deer, fox, owl, duck, snake, frog, bee, butterfly, ant, beetle, mosquito*. Plurals: sheep, deer, mice, butterflies. Features: fur, feathers, scales, wings, tail, paws, claws, beak; habitat, nest, burrow. Movement: fly, swim, crawl, hop.
+
+See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).
+
+## Feelings in context
+
+*Afraid, scared, frightened* (fear); *nervous, worried* (unease or concern); *confident* (sure); *relieved* (less worried after a concern ends). *Terrified* describes strong fear; it is not a diagnosis.
+
+See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
+
+## Biography and creative work
+
+A *director* directs a film, a *screenwriter* writes its script, an *actor* plays a role, an *editor* edits recorded material and an *audience* watches the performance. An *achievement* is an accomplishment, not necessarily an award.
+
+See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
+
+## Landmarks and entrances
+
+*Corner, junction/intersection, roundabout, pedestrian crossing/crosswalk, entrance, exit, pavement/sidewalk, block.* *Opposite/across from* means on the facing side; *beside/next to* means adjacent.
+
+See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).

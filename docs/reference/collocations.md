@@ -340,3 +340,94 @@ See [Pre-intermediate 6B](../pre_intermediate/unit_06/lesson_b.md).
 A fairly clear explanation, a rather noisy room, really interesting, absolutely exhausted, much clearer, slightly cheaper, loud enough, too noisy to record, almost ready.
 
 See [Pre-intermediate 6C](../pre_intermediate/unit_06/lesson_c.md).
+
+## Pre-intermediate 7A — to-infinitive and first-day preparation
+
+*make a good impression, take notes, check instructions, ask a question, join a group, attend a workshop, arrange to meet, manage to finish, promise to call, remember to bring*.
+
+See [Pre-intermediate 7A](../pre_intermediate/unit_07/lesson_a.md).
+
+## Pre-intermediate 7B — gerund and activity preferences
+
+Spend time outdoors, share ideas, take a break, make a mess, take part in an activity, clear up the room, practise speaking and enjoy making things.
+
+See [Pre-intermediate 7B](../pre_intermediate/unit_07/lesson_b.md).
+
+## Pre-intermediate 7C — obligations and prohibitions
+
+Follow the rules, check the instructions, show a pass, meet a requirement, take responsibility for, ask for permission. Learn *good at*, *interested in*, *worried about*, *responsible for* with nouns or -ing activities.
+
+See [Pre-intermediate 7C](../pre_intermediate/unit_07/lesson_c.md).
+
+## Pre-intermediate Practical English 4 — pharmacy communication
+
+*Have a headache, have a sore throat, feel dizzy, speak to the pharmacist, ask for advice, check a label, read the instructions, ask for clarification.* These are language chunks, not recommendations.
+
+See [Practical English 4](../pre_intermediate/unit_07/practical_english.md).
+
+## Pre-intermediate 8A — advice and get
+
+Get a message, get a ticket, get ready, get tired, get to the station, get home, get a bus. Ask for advice, take advice, make a decision, weigh up options and check a timetable.
+
+See [Pre-intermediate 8A](../pre_intermediate/unit_08/lesson_a.md).
+
+## Pre-intermediate 8B — future conditions and confusing verbs
+
+*Miss the bus; lose your keys; lend someone a pen; borrow a pen from someone; remind someone to call; say hello; tell someone the news; wait for the bus; expect rain; win a prize; earn money.* Context determines bring/take and see/watch choices.
+
+See [Pre-intermediate 8B](../pre_intermediate/unit_08/lesson_b.md).
+
+## Pre-intermediate 8C — possession and manner
+
+*Check carefully, speak clearly, ask politely, reply calmly, carry gently, write neatly, work hard, read aloud, confirm ownership, identify an owner, return an item*. *A colleague of mine* is a natural introduction to one of my colleagues.
+
+See [Pre-intermediate 8C](../pre_intermediate/unit_08/lesson_c.md).
+
+## Pre-intermediate Revise and Check 7–8
+
+Review *interested in learning, good at fixing, worried about a problem, get to the hall, get a message, borrow a pen, remind someone to call, handle carefully, confirm ownership*. Practise these in connected messages.
+
+See [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
+
+## Pre-intermediate 9A — hypothetical situations and animals
+
+*A pet rabbit, a herd of cows, a flock of sheep, a pair of wings, soft fur, brown feathers, a curved beak, live in a forest, build a nest, identify a species, a photo of a fox*. Use accurate descriptions rather than unsupported generalizations.
+
+See [Pre-intermediate 9A](../pre_intermediate/unit_09/lesson_a.md).
+
+## Feelings and duration
+
+| Combination | Example |
+|---|---|
+| afraid of | afraid of heights |
+| nervous about | nervous about a performance |
+| worried about | worried about a delay |
+| build confidence | build confidence through practice |
+| for a long time | known her for a long time |
+
+See [Pre-intermediate 9B](../pre_intermediate/unit_09/lesson_b.md).
+
+## Biography combinations
+
+| Expression | Example |
+|---|---|
+| be born | was born in 1994 |
+| graduate from | graduated from college |
+| win an award | won a festival award |
+| build a career | built a career in film |
+| take part in | took part in a festival |
+
+See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
+
+## Directions and route phrases
+
+| Combination | Example |
+|---|---|
+| turn left at | turn left at the café |
+| go straight along | go straight along Oak Street |
+| walk one block | walk one block to the bank |
+| on foot | get there on foot |
+| arrive at | arrive at the station |
+| arrive in | arrive in a city |
+
+See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).

@@ -248,3 +248,5 @@ Ask for two to four useful corrections after meaningful turns, then reformulate 
 ## 8. Where to go next
 
 If a pattern is still difficult, revisit the corresponding lesson in the review map, explain the rule in your own words, practise a new example and use it with your tutor. Use [English Quick Reference](../../reference/index.md) for fast recall, including [Verb Forms](../../reference/verb-forms.md), [Grammar Rules](../../reference/grammar-rules.md), [Numbers & Dates](../../reference/numbers-dates.md), [Collocations](../../reference/collocations.md), [Confusing Words](../../reference/confusing-words.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Phrasal Verbs](../../reference/phrasal-verbs.md) and [Useful Expressions](../../reference/useful-expressions.md). Return to the [Pre-intermediate route](../index.md).
+
+Once you have retrieved these patterns, continue to [7A — First day nerves](../unit_07/lesson_a.md) to connect actions, intentions and reasons.

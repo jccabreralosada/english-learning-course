@@ -3446,7 +3446,7 @@ levels:
       editorial_status: published
   - number: 7
     status: source_index_confirmed
-    source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."
+    source_note: "Unit 7 topics directly checked against original user-supplied contents page 3; 7A authored, 7B/C pending."
     grammar:
     - "uses of the infinitive with to"
     - "uses of the gerund (verb + -ing)"
@@ -3477,6 +3477,228 @@ levels:
       pronunciation: "stress on prepositions"
       source: user_supplied_index
       source_page: 3
+    lessons:
+    - id: pre_intermediate.unit_07.lesson_a
+      source_lesson: 7A
+      title: First day nerves
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image(1).png
+        asset_sha256: 493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831
+        scope: Contents page 3, Unit 7A; lesson starts on textbook page 54; uses of the infinitive with to; verbs +
+          infinitive; weak form of to, linking
+        verified_against_user_image: true
+      grammar:
+      - name: uses of the infinitive with to
+        origin: source_index_confirmed
+      - name: verb and adjective patterns, purpose, negative scope, practical question words and introductory contrasts
+        origin: program_extension
+      vocabulary:
+      - name: verbs + infinitive
+        origin: source_index_confirmed
+      - name: first-day preparation, intentions, attempts, commitments and everyday collocations
+        origin: program_extension
+      source_pronunciation:
+      - name: weak form of to, linking
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_11.lesson_b
+      - pre_intermediate.unit_03.lesson_a
+      - pre_intermediate.unit_05.lesson_c
+      - pre_intermediate.unit_06.lesson_b
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Use the to-infinitive after common verbs and adjectives, to express purpose and after selected question
+          words; distinguish modal + base and negative scope.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use verb + to-infinitive chunks for intentions, effort, decisions and reminders, with natural first-day
+          collocations.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a fictional first-day preparation message with specific intentions, purposes, a practical question
+          and a reminder.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify intentions, attempts, accepted offers, reasons and missing practical information in a fresh
+          spoken exchange.
+        origin: program_extension
+      - skill: speaking
+        outcome: Discuss preparation for an unfamiliar activity, clarify procedure and adjust a plan in evolving conversation.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize weak to and linking in connected speech; practise intelligible natural stress with audio-supported
+          feedback.
+        origin: program_extension
+      writing_outcome: Write a fictional preparation message and reply distinguishing planned actions, purpose, accepted
+        offers and unknown information.
+      review_tags:
+      - to_infinitive
+      - purpose
+      - verb_patterns
+      - first_day_language
+      - weak_to_linking
+      content_version: 0.1.0
+      editorial_status: published
+    - id: pre_intermediate.unit_07.lesson_b
+      source_lesson: 7B
+      title: Happiness is...
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image(1).png
+        asset_sha256: 493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831
+        scope: Contents page 3, Unit 7B; lesson starts on textbook page 56; uses of gerund; verbs + gerund; -ing, the letter o
+        verified_against_user_image: true
+      grammar:
+      - name: uses of the gerund (verb + -ing)
+        origin: source_index_confirmed
+      - name: subject and complement functions, selected prepositions, spelling, negative scope and infinitive contrasts
+        origin: program_extension
+      vocabulary:
+      - name: verbs + gerund
+        origin: source_index_confirmed
+      - name: activity preferences, suggestions, collocations and phrasal verbs
+        origin: program_extension
+      source_pronunciation:
+      - name: "-ing, the letter o"
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_06.lesson_b
+      - pre_intermediate.unit_01.lesson_c
+      - pre_intermediate.unit_07.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Use gerunds as subject and complement, after selected verbs and prepositions, contrasting infinitives and continuous forms.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use natural verb + -ing chunks to describe interests, habits, suggestions and activities.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Explain preferences, reasons and suggestions in an informal message.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify preferences, objections, suggestions and agreed or unresolved arrangements.
+        origin: program_extension
+      - skill: speaking
+        outcome: Negotiate an activity, ask follow-up questions and adapt to a changed constraint.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and practise -ing and different sounds represented by letter o with audio-supported feedback.
+        origin: program_extension
+      writing_outcome: Write an informal fictional activity proposal and a personal preference message with reasons and a practical question.
+      review_tags:
+      - gerund
+      - verb_patterns
+      - activity_preferences
+      - ing_spelling
+      - letter_o
+      content_version: 0.1.0
+      editorial_status: published
+    - id: pre_intermediate.unit_07.lesson_c
+      source_lesson: 7C
+      title: Could you pass the test?
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image(1).png
+        asset_sha256: 493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831
+        scope: Contents page 3, Unit 7C; lesson starts on textbook page 58; have to, don't have to, must, mustn't; adjectives + prepositions; stress on prepositions
+        verified_against_user_image: true
+      grammar:
+      - name: have to, don't have to, must, mustn't
+        origin: source_index_confirmed
+      - name: meaning contrasts, question forms, past and future necessity, prohibition and pragmatic tone
+        origin: program_extension
+      vocabulary:
+      - name: adjectives + prepositions
+        origin: source_index_confirmed
+      - name: fictional induction rules, permission, responsibility and practical collocations
+        origin: program_extension
+      source_pronunciation:
+      - name: stress on prepositions
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_05.lesson_a
+      - pre_intermediate.unit_07.lesson_a
+      - pre_intermediate.unit_07.lesson_b
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Distinguish obligation, lack of obligation and prohibition; form questions and describe past or future necessities.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use adjective + preposition combinations for feelings, abilities and responsibilities, including noun or gerund complements.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a clear welcome message and fictional rules that distinguish requirements, options and prohibitions.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify required, optional and forbidden actions and changes in a fresh spoken induction.
+        origin: program_extension
+      - skill: speaking
+        outcome: Clarify permission and requirements, explain concerns and adapt to changed rules in conversation.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize ordinary low-prominence prepositions and contrastive emphasis with audio-supported feedback.
+        origin: program_extension
+      writing_outcome: Write a fictional induction message and a set of rules with reasons, a concern and a practical question.
+      review_tags:
+      - have_to
+      - must
+      - obligation_prohibition
+      - adjective_preposition
+      - preposition_stress
+      content_version: 0.1.0
+      editorial_status: published
   - number: 8
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."
@@ -3493,7 +3715,7 @@ levels:
       title: "Should I stay or should I go?"
       grammar: "should"
       vocabulary: "get"
-      pronunciation: "/ʊ/ and /uː/"
+      pronunciation: "Vowel contrast; exact printed symbols unverified"
       source: user_supplied_index
       source_page: 3
     - source_lesson: "8B"
@@ -3510,6 +3732,223 @@ levels:
       pronunciation: "reading aloud"
       source: user_supplied_index
       source_page: 3
+    lessons:
+    - id: pre_intermediate.unit_08.lesson_a
+      source_lesson: 8A
+      title: Should I stay or should I go?
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image(1).png
+        asset_sha256: 493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831
+        scope: Contents page 3, Unit 8A; textbook starts p. 62; should; get; vowel contrast visible but exact printed symbols unverified
+        verified_against_user_image: true
+      grammar:
+      - name: should
+        origin: source_index_confirmed
+      - name: advice, negative advice, modal contrasts, question patterns and expectations
+        origin: program_extension
+      vocabulary:
+      - name: get
+        origin: source_index_confirmed
+      - name: get patterns for acquisition, change, arrival, transport and selected everyday phrasal verbs
+        origin: program_extension
+      source_pronunciation:
+      - name: vowel contrast (exact printed symbols unverified)
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_05.lesson_a
+      - pre_intermediate.unit_06.lesson_b
+      - pre_intermediate.unit_07.lesson_a
+      - pre_intermediate.unit_07.lesson_c
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Give and ask for advice with should; contrast advice, necessity, possibility and expectations.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Choose natural get patterns for acquisition, changes, arrival and everyday activities.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write an informal recommendation comparing options, reasons and constraints without inventing a decision.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify recommendations, constraints, expectations and unresolved decisions in fresh spoken advice.
+        origin: program_extension
+      - skill: speaking
+        outcome: Ask and give advice, compare options and adapt a choice to changed conditions.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and practise independently selected vowel contrasts with actual audio; exact source contrast unverified.
+        origin: program_extension
+      writing_outcome: Compose a fictional decision message and compare options, recommendations and constraints using get phrases.
+      review_tags:
+      - should_advice
+      - modal_contrasts
+      - get_patterns
+      - decision_language
+      - vowel_listening
+      content_version: 0.1.0
+      editorial_status: published
+    - id: pre_intermediate.unit_08.lesson_b
+      source_lesson: 8B
+      title: Murphy's Law
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image(1).png
+        asset_sha256: 493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831
+        scope: Contents page 3, Unit 8B; textbook starts p. 64; first conditional, confusing verbs, homophones
+        verified_against_user_image: true
+      grammar:
+      - name: if + present, will + infinitive (first conditional)
+        origin: source_index_confirmed
+      - name: condition-result meaning, questions, negatives, clause order, modal and imperative results, unless and future time
+        origin: program_extension
+      vocabulary:
+      - name: confusing verbs
+        origin: source_index_confirmed
+      - name: original everyday verb contrasts, collocations and contingency-planning expressions
+        origin: program_extension
+      source_pronunciation:
+      - name: homophones
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_03.lesson_a
+      - pre_intermediate.unit_06.lesson_a
+      - pre_intermediate.unit_08.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Express possible future conditions, consequences and alternative responses in statements and questions.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Distinguish everyday confusing verbs through meaning, viewpoint, objects and prepositions.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Communicate a fictional practical plan with clear contingencies, responsibilities and uncertainty.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify conditions, consequences and confirmed versus possible information in fresh spoken plans.
+        origin: program_extension
+      - skill: speaking
+        outcome: Negotiate a flexible plan, ask about changes and choose accurate contrasting verbs.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize homophones in spoken context and clarify spelling or meaning using audio-supported feedback.
+        origin: program_extension
+      writing_outcome: Compose a fictional contingency message with clear conditions, alternative actions and accurate verb choices.
+      review_tags:
+      - first_conditional
+      - future_conditions
+      - confusing_verbs
+      - contingency_plans
+      - homophones
+      content_version: 0.1.0
+      editorial_status: published
+    - id: pre_intermediate.unit_08.lesson_c
+      source_lesson: 8C
+      title: Who is Vivienne?
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image(1).png
+        asset_sha256: 493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831
+        scope: Contents page 3, Unit 8C; textbook starts p. 66; possessive pronouns, adverbs of manner, reading aloud
+        verified_against_user_image: true
+      grammar:
+      - name: possessive pronouns
+        origin: source_index_confirmed
+      - name: possessive adjectives versus independent possessives, whose questions, agreement, named possessives and clear reference
+        origin: program_extension
+      vocabulary:
+      - name: adverbs of manner
+        origin: source_index_confirmed
+      - name: formation, position, irregular forms, adjective contrasts and original ownership and handling expressions
+        origin: program_extension
+      source_pronunciation:
+      - name: reading aloud
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_01.lesson_c
+      - elementary.unit_04.lesson_a
+      - elementary.unit_06.lesson_a
+      - elementary.unit_11.lesson_a
+      - pre_intermediate.unit_08.lesson_b
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Distinguish dependent and independent possessives, ask ownership questions and make reference clear.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Choose manner adverbs by meaning, spelling, position and contrast with adjectives and similar forms.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a fictional ownership message separating confirmed facts from claims and describing actions clearly.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify owners, unconfirmed claims and how actions occurred in a fresh spoken exchange.
+        origin: program_extension
+      - skill: speaking
+        outcome: Ask whose objects they are, reject wrong identification politely and negotiate confirmation.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Read original short passages aloud with meaningful phrase groups, contrastive stress and audio-supported feedback.
+        origin: program_extension
+      writing_outcome: Compose a fictional lost-property message with clear ownership, manner, conditions and clarification.
+      review_tags:
+      - possessive_pronouns
+      - pronoun_reference
+      - manner_adverbs
+      - adjective_adverb_contrast
+      - reading_aloud
+      content_version: 0.1.0
+      editorial_status: published
   - number: 9
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."
@@ -3540,9 +3979,226 @@ levels:
       title: "Scream queens"
       grammar: "present perfect or past simple? (2)"
       vocabulary: "biographies"
-      pronunciation: "word stress; vowel sound (see source image)"
+      pronunciation: "word stress; vowel sound (exact printed symbol unverified)"
       source: user_supplied_index
       source_page: 3
+    lessons:
+    - id: pre_intermediate.unit_09.lesson_a
+      source_lesson: 9A
+      title: Beware of the dog
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image(1).png
+        asset_sha256: 493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831
+        scope: Contents page 3, Unit 9A; textbook starts p. 70; second conditional, animals and insects, word stress
+        verified_against_user_image: true
+      grammar:
+      - name: if + past, would + infinitive (second conditional)
+        origin: source_index_confirmed
+      - name: hypothetical present or future meaning, first versus second conditional, questions, negatives, were, modal alternatives and tentative advice
+        origin: program_extension
+      vocabulary:
+      - name: animals and insects
+        origin: source_index_confirmed
+      - name: original animal features, plural forms, habitats, movement and exhibit expressions
+        origin: program_extension
+      source_pronunciation:
+      - name: word stress
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_07.lesson_a
+      - elementary.unit_07.lesson_c
+      - pre_intermediate.unit_06.lesson_a
+      - pre_intermediate.unit_08.lesson_a
+      - pre_intermediate.unit_08.lesson_b
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Describe hypothetical present or future situations and imagined results, contrasting open future conditions.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Name familiar animals and insects, describe features and habitats and use natural related phrases.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a fictional exhibit proposal distinguishing actual resources from imagined alternatives and reasons.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Distinguish actual arrangements and imagined possibilities and identify animal descriptions in fresh spoken discussion.
+        origin: program_extension
+      - skill: speaking
+        outcome: Ask hypothetical questions, negotiate alternatives and give tentative advice with clear reasons.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and practise word stress in independently selected vocabulary with actual audio.
+        origin: program_extension
+      writing_outcome: Compose a fictional exhibit message with hypothetical conditions, alternatives, accurate vocabulary and a question.
+      review_tags:
+      - second_conditional
+      - first_second_conditional
+      - hypothetical_advice
+      - animals_insects
+      - word_stress
+      content_version: 0.1.0
+      editorial_status: published
+    - id: pre_intermediate.unit_09.lesson_b
+      source_lesson: 9B
+      title: Fearof.net
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image(1).png
+        asset_sha256: 493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831
+        scope: Contents page 3, Unit 9B; textbook starts p. 72; present perfect with for and since, fear vocabulary, duration phrases, sentence stress
+        verified_against_user_image: true
+      grammar:
+      - name: present perfect + for and since
+        origin: source_index_confirmed
+      - name: continuing states, completed starting events, how long, negative duration and state versus activity contrasts
+        origin: program_extension
+      vocabulary:
+      - name: words related to fear, phrases with for and since
+        origin: source_index_confirmed
+      - name: original feeling adjectives, preposition combinations, collocations and duration expressions
+        origin: program_extension
+      source_pronunciation:
+      - name: sentence stress
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_12.lesson_a
+      - pre_intermediate.unit_04.lesson_a
+      - pre_intermediate.unit_04.lesson_b
+      - pre_intermediate.unit_07.lesson_c
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Describe continuing states with present perfect, for and since, contrasting completed starting events.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use natural feeling adjectives, preposition combinations and duration phrases in fictional contexts.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a coherent fictional profile distinguishing starting points, durations and current states.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Reconstruct continuing and finished intervals and identify feeling expressions from fresh spoken input.
+        origin: program_extension
+      - skill: speaking
+        outcome: Ask duration and starting-event questions, clarify timelines and sustain a fictional interview.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognize and produce meaning-dependent sentence stress in duration and contrastive phrases with audio.
+        origin: program_extension
+      writing_outcome: Compose a fictional character profile with consistent timeline, feeling vocabulary and duration questions.
+      review_tags:
+      - present_perfect_duration
+      - for_since
+      - fear_vocabulary
+      - sentence_stress
+      content_version: 0.1.0
+      editorial_status: published
+    - id: pre_intermediate.unit_09.lesson_c
+      source_lesson: 9C
+      title: Scream queens
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition original contents (project source)
+        asset: image(1).png
+        asset_sha256: 493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831
+        scope: Contents page 3, Unit 9C; textbook starts p. 74; present perfect versus past simple (2), biographies, word stress; exact printed vowel symbol unverified
+        verified_against_user_image: true
+      grammar:
+      - name: present perfect or past simple? (2)
+        origin: source_index_confirmed
+      - name: open and closed time frames, lifetime and career perspective, experience questions and finished-event follow-ups
+        origin: program_extension
+      vocabulary:
+      - name: biographies
+        origin: source_index_confirmed
+      - name: original life events, career and film vocabulary, collocations and time connectors
+        origin: program_extension
+      source_pronunciation:
+      - name: word stress; vowel sound (exact printed symbol unverified)
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_07.lesson_c
+      - elementary.unit_12.lesson_b
+      - pre_intermediate.unit_04.lesson_a
+      - pre_intermediate.unit_04.lesson_b
+      - pre_intermediate.unit_09.lesson_b
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Select present perfect or past simple according to open and closed time frames in biographies and follow-up questions.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Describe life events, careers and achievements with natural combinations and temporal connectors.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a coherent fictional biography with completed events, continuing states and open totals.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify and reconstruct distinct time frames and career facts from fresh spoken biographies.
+        origin: program_extension
+      - skill: speaking
+        outcome: Exchange biography facts, ask experience and finished-event questions, clarify uncertainties and summarize.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Practise word stress in career vocabulary and independently selected vowel contrasts with audio, without claiming an exact printed vowel target.
+        origin: program_extension
+      writing_outcome: Compose a fictional biography with consistent time frames, natural career phrases and follow-up questions.
+      review_tags:
+      - present_perfect_past_simple
+      - biography_timeline
+      - career_vocabulary
+      - word_stress
+      content_version: 0.1.0
+      editorial_status: published
   - number: 10
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."
@@ -3810,9 +4466,95 @@ levels:
     tutor_protocol: governance/pre_intermediate_unit_06_revise_and_check_protocol.md
     editorial_status: published
     content_version: 0.1.0
-  - {after_unit: 7, type: practical_english, episode: 4, topic: "going to a pharmacy", page: 60}
-  - {after_unit: 8, type: revise_and_check, scope: "7&8", page: 68}
-  - {after_unit: 9, type: practical_english, episode: 5, topic: "asking how to get there", page: 76}
+  - after_unit: 7
+    type: practical_english
+    episode: 4
+    topic: going to a pharmacy
+    page: 60
+    vocabulary: feeling ill
+    pronunciation: null
+    source_topic_gaps: [pronunciation]
+    origin: source_index_confirmed
+    source_references:
+    - type: user_supplied_index
+      title: English File Pre-intermediate Fourth Edition original contents (project source)
+      asset: image(1).png
+      asset_sha256: 493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831
+      scope: Contents page 3, Practical English Episode 4, textbook page 60; going to a pharmacy; feeling ill vocabulary; separate pronunciation topic not shown
+      verified_against_user_image: true
+    practice_scope_origin: program_extension
+    activity_id: pre_intermediate.unit_07.practical_english
+    prerequisites:
+    - elementary.unit_05.lesson_a
+    - pre_intermediate.unit_01.lesson_a
+    - pre_intermediate.unit_07.lesson_a
+    - pre_intermediate.unit_07.lesson_b
+    - pre_intermediate.unit_07.lesson_c
+    path: docs/pre_intermediate/unit_07/practical_english.md
+    tutor_protocol: governance/pre_intermediate_unit_07_practical_english_protocol.md
+    editorial_status: published
+    content_version: 0.1.0
+  - after_unit: 8
+    type: revise_and_check
+    scope: 7&8
+    page: 68
+    grammar: null
+    vocabulary: null
+    pronunciation: null
+    source_topic_gaps:
+    - grammar
+    - vocabulary
+    - pronunciation
+    origin: source_index_confirmed
+    source_references:
+    - type: user_supplied_index
+      title: English File Pre-intermediate Fourth Edition original contents (project source)
+      asset: image(1).png
+      asset_sha256: 493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831
+      scope: Contents page 3, Revise and Check 7&8, textbook page 68; label and placement only; no separate grammar, vocabulary or pronunciation topics
+      verified_against_user_image: true
+    practice_scope_origin: program_extension
+    activity_id: pre_intermediate.unit_08.revise_and_check
+    prerequisites:
+    - pre_intermediate.unit_07.lesson_a
+    - pre_intermediate.unit_07.lesson_b
+    - pre_intermediate.unit_07.lesson_c
+    - pre_intermediate.unit_08.lesson_a
+    - pre_intermediate.unit_08.lesson_b
+    - pre_intermediate.unit_08.lesson_c
+    path: docs/pre_intermediate/unit_08/revise_and_check.md
+    tutor_protocol: governance/pre_intermediate_unit_08_revise_and_check_protocol.md
+    editorial_status: published
+    content_version: 0.1.0
+  - after_unit: 9
+    type: practical_english
+    episode: 5
+    topic: asking how to get there
+    page: 76
+    vocabulary: directions
+    pronunciation: null
+    source_topic_gaps: [pronunciation]
+    origin: source_index_confirmed
+    source_references:
+    - type: user_supplied_index
+      title: English File Pre-intermediate Fourth Edition original contents (project source)
+      asset: image(1).png
+      asset_sha256: 493cd51c7a96ebecdd86019ea00176d616b8e11d5fd6613965a30eeef4d21831
+      scope: Contents page 3, Practical English Episode 5, textbook page 76; asking how to get there; directions vocabulary; separate pronunciation topic not shown
+      verified_against_user_image: true
+    practice_scope_origin: program_extension
+    activity_id: pre_intermediate.unit_09.practical_english
+    prerequisites:
+    - elementary.unit_07.lesson_c
+    - elementary.unit_08.lesson_c
+    - pre_intermediate.unit_01.lesson_a
+    - pre_intermediate.unit_07.lesson_c
+    - pre_intermediate.unit_08.lesson_b
+    - pre_intermediate.unit_09.lesson_a
+    path: docs/pre_intermediate/unit_09/practical_english.md
+    tutor_protocol: governance/pre_intermediate_unit_09_practical_english_protocol.md
+    editorial_status: published
+    content_version: 0.1.0
   - {after_unit: 10, type: revise_and_check, scope: "9&10", page: 84}
   - {after_unit: 11, type: practical_english, episode: 6, topic: "on the phone", page: 92}
   - {after_unit: 12, type: revise_and_check, scope: "11&12", page: 100}
