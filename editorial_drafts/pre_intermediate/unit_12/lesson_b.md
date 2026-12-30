@@ -259,7 +259,7 @@ Object pronouns go inside separable phrasal verbs: *pass it on, point it out*. W
 | 15 | Complete: Please let me ___ if the time changes. |
 | 16 | Choose: We should (check / make) the details before sending the message. |
 | 17 | Mina said she would call. Does this prove she kept her promise? Explain. |
-| 18 | Rewrite using a natural reporting phrase: Ana told Lee a new detail so that Lee could tell the other volunteers. |
+| 18 | Rewrite using a natural reporting phrase: Ana told Lee a new detail and asked Lee to tell the other volunteers. |
 
 ??? example "Answers and reasons"
     1. **said** — say + clause.
@@ -288,7 +288,7 @@ Object pronouns go inside separable phrasal verbs: *pass it on, point it out*. W
 Using the Monday message record, write 85–115 words as Lee to Ana on Wednesday. Report the room, the earlier action, the plan, the promise and one uncertain or unknown detail. Do not claim any promised action was completed without evidence. End with a practical clarification question or next step.
 
 ??? example "One possible handover"
-    Hi Ana, Mina phoned me on Monday. She told me the workshop was in Room C. She said she was checking the equipment that day and had already sent the new list. She also said she would phone me on Tuesday, but I don't have confirmation that she did. Mina thought the spare cable might be in Room A, and she didn't know whether the projector worked. Have we received an update since Monday? Could you confirm the equipment status before the workshop?
+    Hi Ana, Mina gave me an update on Monday. She told me the workshop was in Room C. She said she was checking the equipment that day and had already sent the new list. She also said she would phone me on Tuesday, but the Monday message alone doesn't confirm that the call took place. Mina thought the spare cable might be in Room A, and she didn't know whether the projector worked. Have we received an update since Monday? Could you confirm the equipment status before the workshop?
 
 ### Free writing
 

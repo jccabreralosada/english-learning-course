@@ -76,9 +76,9 @@ This is more reliable than memorising that who never takes did. Who can ask abou
 | Function | Structure | Example |
 |---|---|---|
 | Subject, present | who/what + present verb | Who lives nearby? |
-| Object, present | question word + do/does + subject + base | Where does Leo live? |
+| Non-subject, present | question word + do/does + subject + base | Where does Leo live? |
 | Subject, past | who/what + past verb | Who broke the handle? |
-| Object, past | question word + did + subject + base | What did Leo break? |
+| Non-subject, past | question word + did + subject + base | What did Leo break? |
 
 Question words who/what usually take singular present agreement when the number of the answer is unknown: *Who knows the answer?* Several people may answer. With an explicit plural question phrase, plural agreement applies: *Which volunteers know the answer?* Compare *How many people work here?* and *How many people does Anna know?* In the second question, Anna is the subject, so does is used.
 
@@ -203,7 +203,7 @@ Form a normal, neutral direct question unless instructed otherwise. Use the answ
 
 What and which can overlap. *Which book did you choose?* suggests a known or limited set; *What book did you choose?* is more open. *Which volunteer called?* is a subject question; *Which volunteer did Lee call?* asks about the object. Whose asks possession and sounds like who's when spoken, but who's is a contraction of who is or who has: *Whose keys are these? / Who's using the keys?*
 
-How many takes countable plural nouns, how much takes uncountable nouns or asks price. *How long* can also ask physical length; context tells you which meaning is intended. *How far* asks distance, not travel duration, so the answer might be two kilometres rather than ten minutes. If you need travel duration, ask *How long does it take?*
+How many takes countable plural nouns, how much takes uncountable nouns or asks price. *How long* can also ask physical length; context tells you which meaning is intended. *How far* asks distance, so the answer might be two kilometres. In everyday travel contexts people also estimate distance by travel time (*about ten minutes away*); ask for the distance in kilometres if needed. If you need travel duration, ask *How long does it take?*
 
 ### Natural question chunks and delivery
 

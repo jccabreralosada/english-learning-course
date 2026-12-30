@@ -60,7 +60,7 @@ Imagine it is Saturday evening, after the workshop. Read each row as a separate 
 
 | Practice workshop record | Known information |
 |---|---|
-| Noor | Played the piano at school; does not play now. |
+| Noor | Played the piano regularly at school; does not play now. |
 | Sam | Did not enjoy chemistry at school; still prefers history. |
 | Bea | Can play the guitar. Noor can too. |
 | Room | Booked at 15:00; projector failed at 17:00. |
@@ -78,9 +78,9 @@ Imagine it is Saturday evening, after the workshop. Read each row as a separate 
 ??? example "Possible answers"
     1. Noor used to play the piano, but doesn't play now.
     2. So can I. / I can too.
-    3. By the time the meeting started, the projector had been repaired. (Past perfect passive is an optional extension; *Someone had repaired the projector* is the simpler active alternative.)
+    3. Someone had repaired the projector by the time the meeting started. (The passive *The projector had been repaired* is an optional extension.)
     4. Bea told Sam (that) she would bring her guitar the next day.
-    5. Whose bag is this? / Who left the blue bag? Where might the spare microphone be? The record does not identify the owner or confirm the microphone's location.
+    5. Whose bag is this? / Who does this bag belong to? Where might the spare microphone be? The record does not identify the owner or confirm the microphone's location.
 
 ## 3. Grammar practice
 
@@ -206,7 +206,7 @@ Role-play a call between a workshop organiser and a participant. The participant
 
     Organiser: You're welcome. I'll pass on your message.
 
-Now switch roles, change the name or date and report the message afterwards. A promised callback is different from a confirmed meeting date.
+Now switch roles, change the name or date and report the message afterwards. A promise to pass on a message is different from a confirmed meeting date.
 
 ## 6. Writing
 
@@ -215,7 +215,7 @@ Now switch roles, change the name or date and report the message afterwards. A p
 Write 90–120 words to someone who missed the workshop. Use the record in Section 2: describe one past habit, a shared ability, events before the meeting, Bea's earlier message and one uncertain possibility. Ask a clear question about an unknown fact. Do not add unconfirmed information.
 
 ??? example "Possible message"
-    Hi Alex, we talked about school before the workshop. Noor used to play the piano, but doesn't play now. Bea can play the guitar, and so can Noor. The organiser had booked the room before the projector failed. Someone had repaired it by the time the meeting started, so we could use it. On Friday, Bea told Sam she would bring her guitar the next day, and she did. The spare microphone might be in the cupboard, but we aren't sure. Someone left a blue bag. Do you know whose bag it is? Please let us know.
+    Hi Alex, here is a short update about the workshop and our former classmates. Noor used to play the piano, but doesn't play now. Bea can play the guitar, and so can Noor. Someone had booked the room before the projector failed. Someone had repaired the projector by the time the meeting started. On Friday, Bea told Sam she would bring her guitar the next day, and she did. The spare microphone might be in the cupboard, but we aren't sure. Someone left a blue bag. Do you know whose bag it is? Please let us know.
 
 ### Free task
 
