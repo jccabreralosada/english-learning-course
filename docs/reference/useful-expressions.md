@@ -476,3 +476,9 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 | Where did the ball stop? | Check location |
 
 [Study 10A](../pre_intermediate/unit_10/lesson_a.md).
+
+## Clarify a task
+
+*Could you turn it off? Which one do you mean? Have you set it up yet? I can look after it until tomorrow.*
+
+[Study 10B](../pre_intermediate/unit_10/lesson_b.md).

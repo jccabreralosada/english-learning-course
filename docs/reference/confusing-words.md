@@ -368,3 +368,9 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 | in / into | Be in the hall; walk into the hall. |
 
 [Study 10A](../pre_intermediate/unit_10/lesson_a.md).
+
+## Search vs discovery
+
+*Look for* a missing cable (search); *find* the cable (locate it); *look up* an address (consult information); *find out* why the office is closed (discover a fact).
+
+[Study 10B](../pre_intermediate/unit_10/lesson_b.md).

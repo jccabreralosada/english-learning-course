@@ -73,5 +73,6 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 ## Unit 10
 
 - [10A — Into the net](unit_10/lesson_a.md): movement, sports vocabulary and word stress.
+- [10B — Phrasal verb word order](unit_10/lesson_b.md): everyday multiword verbs and linking.
 
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

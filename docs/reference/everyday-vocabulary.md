@@ -751,3 +751,9 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 | score | marcador / marcar |
 
 [Study 10A](../pre_intermediate/unit_10/lesson_a.md).
+
+## Preparing an event
+
+*Registration form* — formulario de inscripción; *spare cable* — cable de repuesto; *parcel* — paquete; *tape* — cinta adhesiva; *supplies* — materiales o suministros.
+
+[Study 10B](../pre_intermediate/unit_10/lesson_b.md).

@@ -19,3 +19,23 @@ With actual audio, model BASketball, VOLleyball, compeTItion, specTAtor and eQUI
 ### Feedback and extension
 
 Sustain flexible learner-led discussion for about five minutes or longer if useful. After meaningful turns give two to four prioritized corrections, distinguishing meaning, form and optional naturalness, then invite reformulation and transfer to a new route. Revisit Elementary 8C or 2C, 6C and Practical English 5 as needed. No grades or private progress updates.
+
+## pre_intermediate.unit_10.lesson_b
+
+Retrieve this exact ID, page and prerequisites. Use a neutral fictional preparation scenario. Work on meaning and object patterns, not memorized lists. This is formative practice, not scored assessment.
+
+### Listening
+
+Invent a short spoken exchange about an event with at least four multiword verbs: a separable verb with a pronoun, a fixed-order verb, a no-object use and a problem/solution. Withhold text when real audio is available. Ask what has been done, which object is meant and what should happen next. Introduce one genuinely ambiguous referent and invite clarification. Replay, slow, rephrase or offer brief Spanish support, then show the script.
+
+### Speaking
+
+Together plan a room or a meeting. Ask what to set up, put away, look for or look after. Introduce a change such as running out of supplies or postponing a call. Swap roles. Encourage the learner to choose appropriate noun or pronoun forms, report completed tasks in the past or present perfect and ask polite follow-up questions. Accept both valid noun positions and appropriate meanings; elicit the mandatory middle position of personal object pronouns with separable verbs.
+
+### Pronunciation
+
+With audio, model connected chunks such as turn it off, pick it up, look after her and find out at a natural accessible speed. Invite noticing of word boundaries and then meaningful reuse. Slow and rebuild unclear chunks without requiring accent imitation or IPA. If audio is unavailable, explain the limitation; never infer acoustic accuracy from a text transcript.
+
+### Feedback and extension
+
+Sustain learner-led exchange for about five minutes or longer if useful. Batch two to four high-value corrections after meaningful turns; contrast word-order errors, unclear referents, wrong meanings and optional register preferences. Invite reformulation and transfer to a new problem. Review Elementary 4B, 8C and 10A as needed. No grades, scoring or private progress changes.

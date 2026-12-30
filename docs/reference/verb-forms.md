@@ -230,3 +230,14 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 | hit | hit | hit | golpear |
 
 [Study 10A](../pre_intermediate/unit_10/lesson_a.md).
+
+## Multiword verb recall
+
+| Base | Past | Participle | Example |
+|---|---|---|---|
+| wake | woke | woken | wake up |
+| set | set | set | set up |
+| find | found | found | find out |
+| put | put | put | put away |
+
+[Study 10B](../pre_intermediate/unit_10/lesson_b.md).

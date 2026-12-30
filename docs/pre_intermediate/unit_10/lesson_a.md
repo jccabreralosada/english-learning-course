@@ -187,7 +187,7 @@ Choose or write the target forms. The answers are below; try first.
     13. They are running along the track. Be + -ing; double n in running.
     14. Mia threw the ball into the basket. Threw is past of throw; the object precedes the path.
     15. walk across the road — crossing, not following.
-    16. She crossed the court / She walked across the court. Cross needs a direct object.
+    16. She crossed the court / She walked across the court. Cross takes a direct object here.
     17. We arrived at the stadium at noon. A specific place takes at.
     18. Leo put the ball into the bag. It is in the bag now. Put the ball in the bag is also natural.
     19. Walk across the court, then walk through the arch. Accept past or imperative forms if context remains clear.
@@ -269,4 +269,4 @@ Ask for two to four prioritized corrections after meaningful turns, then reformu
 - *Into/out of* express entry or exit; *in/outside* can describe position.
 - *Win a match*, *beat an opponent*, *score a goal*, *take part in an event*.
 
-Review [Grammar Rules](../../reference/grammar-rules.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Verb Forms](../../reference/verb-forms.md), [Collocations](../../reference/collocations.md) and [Practical English 5](../unit_09/practical_english.md). Return to [Pre-intermediate](../index.md).
+Review [Grammar Rules](../../reference/grammar-rules.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Verb Forms](../../reference/verb-forms.md), [Collocations](../../reference/collocations.md) and [Practical English 5](../unit_09/practical_english.md). Continue to [10B — phrasal verb word order](lesson_b.md), or return to [Pre-intermediate](../index.md).

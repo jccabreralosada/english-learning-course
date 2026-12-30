@@ -6,23 +6,46 @@ PR #14 squash 71513da359d5884d65b03689031b7845dd5138f5 (tree c326b39bfecd3ff4723
 
 ## Source evidence and gaps
 
-The current private project scratch copy of pre_intermediate_2.png has SHA-256 dfb621cd0b755d33df036db211cb10de021a0f5e8d9c22693bfe7c3d065ad3e2; pre_intermediate_1.png has a31034fa0b2a18521e54ff2e30ef2a593a19d6045765e92c7a982375502fde00. The historical original-copy fingerprints are documented in the preceding batch; do not claim byte identity. Directly viewed current p. 3 bottom row 10A, textbook start p. 78: expressing movement, sports and expressing movement, word stress. Current scratch copy stops at that row; subsequent index rows not visible. Existing syllabus transcriptions for 10B–12C and supplements are planning hypotheses until a suitable supplied source is directly inspected; use the private Grammar/Vocabulary Bank where available for specific topic confirmation. Do not invent page numbers, pronunciation symbols, CEFR descriptors or unseen textbook exercises. No private image or commercial content in public repo.
+The current private project scratch copy of pre_intermediate_2.png has SHA-256 dfb621cd0b755d33df036db211cb10de021a0f5e8d9c22693bfe7c3d065ad3e2; pre_intermediate_1.png has a31034fa0b2a18521e54ff2e30ef2a593a19d6045765e92c7a982375502fde00. The historical original-copy fingerprints are documented in the preceding batch; do not claim byte identity. Directly viewed current p. 3 bottom row 10A, textbook start p. 78: expressing movement, sports and expressing movement, word stress. Current scratch copy stops at that row; subsequent index rows not visible. The private index rows for 10B–12C and the final three supplementary sections are unavailable in the current copy. See the external corroboration below; do not label those sections as directly verified against the private image. Do not invent page numbers, pronunciation symbols, CEFR descriptors or unseen textbook exercises. No private image or commercial content in public repo.
 
 | Section | Planned scope from existing syllabus | Current check |
 |---|---|---|
 | 10A | Movement, sports, word stress | Directly confirmed p. 78 |
-| 10B | Phrasal verb order, phrasal verbs, linking | Pending fresh evidence |
-| 10C | Passive, people from different countries, pronunciation | Pending fresh evidence |
-| Revise and Check 9–10 | Cumulative practice | Placement from syllabus, current row not visible |
-| 11A | Used to, school subjects | Pending fresh evidence |
-| 11B | Might, noun formation | Pending fresh evidence |
-| 11C | So/neither + auxiliaries, similarities and differences | Pending fresh evidence |
-| Practical English 6 | On the phone | Placement/topic from syllabus, current row not visible |
-| 12A | Past perfect, time expressions | Pending fresh evidence |
-| 12B | Reported speech, say/tell | Pending fresh evidence |
-| 12C | Questions without auxiliaries, question words | Pending fresh evidence |
-| Revise and Check 11–12 | Cumulative practice | Placement from syllabus, current row not visible |
+| 10B | Phrasal verb order, phrasal verbs, linking | Externally corroborated; private row unavailable |
+| 10C | Passive, people from different countries, pronunciation | Externally corroborated; private row unavailable |
+| Revise and Check 9–10 | Cumulative practice | Externally corroborated placement; private row unavailable |
+| 11A | Used to, school subjects | Externally corroborated; private row unavailable |
+| 11B | Might, noun formation | Externally corroborated; private row unavailable |
+| 11C | So/neither + auxiliaries, similarities and differences | Externally corroborated; private row unavailable |
+| Practical English 6 | On the phone | Externally corroborated placement and phone function; private row unavailable |
+| 12A | Past perfect, time expressions | Externally corroborated; private row unavailable |
+| 12B | Reported speech, say/tell | Externally corroborated; private row unavailable |
+| 12C | Questions without auxiliaries, question words | Externally corroborated; private row unavailable |
+| Revise and Check 11–12 | Cumulative practice | Externally corroborated placement; private row unavailable |
 
 10A authored as independent fictional sports route, path/position/arrival contrasts, natural sport combinations and original 20 grammar and 16 vocabulary items with reasons and alternatives. Reading table, guided and free Writing, all six skills and exact-ID tutor operation. No CEFR claim. Next: exact HEAD CI, inspect four-mode activity route, academic review and verify 10B source scope. No partial release.
 
 Local validator (64 lesson records, 21 supplements, 103 Markdown documents), 24 tests, compilation pass. Release gate rejects the one in_review record as intended. Local MkDocs/Chromium unavailable; exact HEAD Actions and visual inspection required. Seven progressive Quick Reference categories plus index, navigation, metadata, tutor index and UX capture updated.
+
+
+## Source reconciliation — 30 December 2026, second checkpoint
+
+Inspected all 14 pages of the supplied private Pre-intermediate Grammar/Vocabulary Bank PDF (SHA-256 3a5d2b43f0ea08dcc2dc0d1279781e239889c81ecdc6f1898e7f2c97fcb76ae3). PDF pages 1–6 cover Grammar Bank Units 1–3; pages 7–14 cover early vocabulary themes. No Unit 10–12 grammar or vocabulary bank pages were found. Current private contents image stops at 10A. No private-source verification for subsequent rows; the private evidence gap remains explicit.
+
+An independent authoritative institution syllabus, Mardin Artuklu University School of Foreign Languages, English Preparatory Program Main Course, explicitly identifies English File Fourth Edition Pre-intermediate and lists individual 10B–12C rows with grammar, vocabulary and pronunciation columns plus the telephone function and both review placements. Inspected 2026-12-30: https://www.artuklu.edu.tr/upload/yabanci_diller_yuksek/yuzdeotuz_ingilizce/MC_SYLLABUS_FOR0_PROGRAMME_sona2.pdf (weekly programme weeks 30–32; detailed 10B–12C table). This is secondary **external_index_confirmed** evidence, not direct publisher/private image verification. Preserve URL and scope as required by schema, set verified_against_user_image false, do not import institutional CEFR labels or exercises. Supplement pages: record externally supported function/placement, leave unsupported separate source cells empty; do not infer original book page numbers from ranges.
+
+- 10B: word order of multiword verbs, multiword verb vocabulary, linking.
+- 10C: passive, people from different countries, sh/ch/j sound contrast.
+- 11A: used to, school subjects, pronunciation of used to and didn't use to.
+- 11B: might, noun formation, vowel glides.
+- 11C: agreement using so/neither and auxiliaries, similarities/differences, two th sounds.
+- 12A: past perfect, temporal expressions, letter i sounds.
+- 12B: reported speech, say/tell, double consonants.
+- 12C: subject questions without auxiliary, question words and their pronunciation.
+- Review placements after Units 10 and 12 and telephone function after Unit 11 corroborated; separate private-topic cells not seen.
+
+## Academic review and exact-HEAD QA
+
+10A on initial commit 18948f982d9aec609c7d40a32f8fc4aa5015edee: quality 52705116403, visual review 52705116364 and public UX 52705116342 completed successfully. Inspected the activity-route table screenshots in desktop/mobile and light/dark from artifact 18220769288; all text and row order legible, no reported UX problems. Read the 20 grammar and 16 vocabulary prompts, answer keys, writing tasks and tutor operation; refined wording on transitive cross to avoid implying every use requires an object. Revalidate on new HEAD.
+
+10B authored as original community preparation scenario. Six skills, meaning-dependent patterns, separable versus fixed-order combinations, object pronouns, tense/question/negative forms, Spanish-speaker traps, 20 grammar and 16 vocabulary items with reasons and alternatives, accessible preparation table, two writing tasks and exact-ID tutor. Metadata external_index_confirmed; no private fingerprint falsely attached to the external source. Quick Reference and navigation updated. Review all new content on next exact HEAD; no partial publication.

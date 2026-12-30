@@ -443,3 +443,9 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 | go cycling | They went cycling. |
 
 [Study 10A](../pre_intermediate/unit_10/lesson_a.md).
+
+## Prepare a room
+
+*Set up a table; fill in a form; put off a meeting; run out of tape; pick up a parcel.*
+
+[Study 10B](../pre_intermediate/unit_10/lesson_b.md).

@@ -556,3 +556,16 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 | Did + base form | Did she run across the court? |
 
 [Study 10A](../pre_intermediate/unit_10/lesson_a.md).
+
+## Multiword verbs: object position
+
+| Pattern | Example |
+|---|---|
+| No object | I woke up. |
+| Separable + noun | Turn the fan on / turn on the fan. |
+| Separable + personal pronoun | Turn it on. |
+| Fixed order | Look after it. |
+
+The verb carries tense: *She turned it on; did she turn it on?*
+
+[Study 10B](../pre_intermediate/unit_10/lesson_b.md).
