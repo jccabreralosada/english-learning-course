@@ -219,3 +219,14 @@ See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
 *Get there; take the next left; go past the café; turn at the corner.*
 
 See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).
+
+## Sport movement — irregular verbs
+
+| Base | Past | Participle | Spanish |
+|---|---|---|---|
+| throw | threw | thrown | lanzar |
+| catch | caught | caught | atrapar |
+| beat | beat | beaten | vencer |
+| hit | hit | hit | golpear |
+
+[Study 10A](../pre_intermediate/unit_10/lesson_a.md).

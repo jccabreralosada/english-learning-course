@@ -94,6 +94,8 @@ After the Elementary review, advance to [Pre-intermediate](pre_intermediate/inde
 - **Unit 8 — Advice and choices:** [8A — Advice and get](pre_intermediate/unit_08/lesson_a.md), [8B — First conditional](pre_intermediate/unit_08/lesson_b.md), [8C — Possessive pronouns](pre_intermediate/unit_08/lesson_c.md), [Revise and Check 7–8](pre_intermediate/unit_08/revise_and_check.md).
 - **Unit 9 — Hypothetical situations:** [9A — Second conditional and animals](pre_intermediate/unit_09/lesson_a.md), [9B — Present perfect duration and feelings](pre_intermediate/unit_09/lesson_b.md), [9C — Biographies and time frames](pre_intermediate/unit_09/lesson_c.md), [Practical English 5 — Asking how to get there](pre_intermediate/unit_09/practical_english.md).
 
+- **Unit 10 — Movement and sports:** [10A — Expressing movement](pre_intermediate/unit_10/lesson_a.md).
+
 ## Six connected skills
 
 | Study on this site | Practise with your interactive tutor |

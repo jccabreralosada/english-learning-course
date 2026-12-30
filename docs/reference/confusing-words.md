@@ -358,3 +358,13 @@ See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
 *Go past* = move beyond; *be opposite* = face or be across from; *turn left* = change direction, *on your left* = position relative to your facing direction. *How far?* asks distance; *How long?* asks duration.
 
 See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).
+
+## Movement and results
+
+| Contrast | Example |
+|---|---|
+| win / beat | Win a game; beat a team. |
+| towards / to | Move towards the gate; walk to the gate. |
+| in / into | Be in the hall; walk into the hall. |
+
+[Study 10A](../pre_intermediate/unit_10/lesson_a.md).

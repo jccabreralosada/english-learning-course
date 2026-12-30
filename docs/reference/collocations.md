@@ -431,3 +431,15 @@ See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
 | arrive in | arrive in a city |
 
 See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).
+
+## Sports and results
+
+| Combination | Example |
+|---|---|
+| win a match | We won the match. |
+| beat an opponent | They beat us 2–1. |
+| score a goal | She scored a goal. |
+| take part in an event | We took part in a race. |
+| go cycling | They went cycling. |
+
+[Study 10A](../pre_intermediate/unit_10/lesson_a.md).

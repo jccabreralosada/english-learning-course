@@ -466,3 +466,13 @@ See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
 *Excuse me, could you tell me how to get there?* · *How far is it?* · *How long does it take to walk there?* · *Did you say left or right?* · *So I turn left at the next corner, right?* · *Thanks very much.*
 
 See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).
+
+## Clarify a movement
+
+| Phrase | Use |
+|---|---|
+| Did you go across or along the court? | Check trajectory |
+| Did you reach the gate? | Check arrival |
+| Where did the ball stop? | Check location |
+
+[Study 10A](../pre_intermediate/unit_10/lesson_a.md).

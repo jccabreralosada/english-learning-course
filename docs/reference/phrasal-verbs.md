@@ -299,3 +299,13 @@ See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
 *Get on/off* a bus; *get in/out of* a car; *go back* — return; *carry on* — continue; *look out for* a landmark — try to notice it. *Get to* a destination, but *get there/home/here*.
 
 See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).
+
+## Activity-day expressions
+
+| Expression | Meaning | Example |
+|---|---|---|
+| warm up | prepare for activity | They warmed up before the game. |
+| go back | return | We went back to the gate. |
+| turn around | face another direction | She turned around. |
+
+[Study 10A](../pre_intermediate/unit_10/lesson_a.md).

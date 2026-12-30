@@ -4232,6 +4232,79 @@ levels:
       pronunciation: "/ʃ/, /tʃ/, and /dʒ/"
       source: user_supplied_index
       source_page: 3
+    lessons:
+    - id: pre_intermediate.unit_10.lesson_a
+      source_lesson: 10A
+      title: Into the net
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Pre-intermediate Fourth Edition contents (current project copy)
+        asset: pre_intermediate_2.png
+        asset_sha256: dfb621cd0b755d33df036db211cb10de021a0f5e8d9c22693bfe7c3d065ad3e2
+        scope: Contents page 3, visible Unit 10A; textbook starts p. 78; expressing movement, sports and movement, word stress. Current scratch-copy fingerprint, not
+          historical byte identity.
+        verified_against_user_image: true
+      grammar:
+      - name: expressing movement
+        origin: source_index_confirmed
+      - name: path and position, direction versus arrival, boundary crossing, object movement, tense and question contrasts
+        origin: program_extension
+      vocabulary:
+      - name: sports, expressing movement
+        origin: source_index_confirmed
+      - name: sport places, equipment, people, results, collocations and movement expressions
+        origin: program_extension
+      source_pronunciation:
+      - name: word stress
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_07.lesson_c
+      - elementary.unit_08.lesson_c
+      - pre_intermediate.unit_02.lesson_c
+      - pre_intermediate.unit_06.lesson_c
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Express manner, direction, path and destination with accurate movement constructions.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use familiar sport activities, equipment and result collocations.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Describe an imagined game or activity route using clear sequence and path phrases.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Reconstruct a new movement sequence and identify incomplete or ambiguous paths.
+        origin: program_extension
+      - skill: speaking
+        outcome: Describe a fictional sports route or game, clarify turns and report a result.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Hear and practise word stress in original sport and movement examples using audio.
+        origin: program_extension
+      writing_outcome: Write a fictional activity account explaining movements, locations, sequence and result.
+      review_tags:
+      - movement
+      - path_prepositions
+      - sports
+      - word_stress
+      content_version: 0.1.0
+      editorial_status: in_review
   - number: 11
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."

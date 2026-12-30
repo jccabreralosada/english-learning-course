@@ -738,3 +738,16 @@ See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
 *Corner, junction/intersection, roundabout, pedestrian crossing/crosswalk, entrance, exit, pavement/sidewalk, block.* *Opposite/across from* means on the facing side; *beside/next to* means adjacent.
 
 See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).
+
+## Sports and activity routes
+
+| Word | Meaning |
+|---|---|
+| court | cancha |
+| pitch / field | cancha de fútbol / campo |
+| racket | raqueta |
+| spectator | espectador |
+| referee | árbitro |
+| score | marcador / marcar |
+
+[Study 10A](../pre_intermediate/unit_10/lesson_a.md).

@@ -544,3 +544,15 @@ See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
 Use base verb for instructions (*Turn left*), do not + base for negative instructions, and present form in open if-clauses (*If it is closed, ask at reception*).
 
 See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).
+
+## Movement and position
+
+| Meaning | Example |
+|---|---|
+| Across / along / through | Walk across the court / along the path / through the gate. |
+| Direction / destination | Run towards the gate (direction); run to the gate (destination). |
+| Entry / position | Walk into the hall; be in the hall. |
+| Exit | Walk out of the hall. |
+| Did + base form | Did she run across the court? |
+
+[Study 10A](../pre_intermediate/unit_10/lesson_a.md).
