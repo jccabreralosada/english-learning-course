@@ -492,3 +492,7 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 ## Comparing old and current routines
 
 *What did you use to do after class? I used to take notes by hand, but now I type them. I didn't use to like history. What changed?* [Study 11A](../pre_intermediate/unit_11/lesson_a.md).
+
+## Uncertain plans
+
+*We might meet outside. We might not have enough time. Do you think the room might be free? I'm not sure yet. I'll find out before we decide.* [Study 11B](../pre_intermediate/unit_11/lesson_b.md).

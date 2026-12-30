@@ -591,3 +591,7 @@ Questions invert be: *Was it printed?* Active focuses on the agent; passive on t
 | Single past event | I took an exam yesterday. |
 
 Use used to + base; after did/didn't use use to + base. A past simple habit is possible with an explicit past time/frequency frame. [Study 11A](../pre_intermediate/unit_11/lesson_a.md).
+
+## Possibility with might
+
+*Might + base*: She might come. *Might not + base*: She might not come. *Do you think she might come?* is a natural tentative question. Present or future context gives the time. *Might not* is uncertainty, *mustn't* is prohibition, *don't have to* means not necessary. [Study 11B](../pre_intermediate/unit_11/lesson_b.md).

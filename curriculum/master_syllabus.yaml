@@ -4551,6 +4551,77 @@ levels:
       - connected_speech
       content_version: 0.1.0
       editorial_status: in_review
+    - id: pre_intermediate.unit_11.lesson_b
+      source_lesson: 11B
+      title: Possibilities and noun formation
+      source_verification: external_index_confirmed
+      source_references:
+      - type: other_authoritative_index
+        title: Mardin Artuklu University School of Foreign Languages — English Preparatory Program, Main Course syllabus (English File Fourth Edition Pre-intermediate)
+        scope: Section-specific 11B row on PDF page 14 confirms might, noun formation and moving vowel sounds. Reinspected 2026-12-30; private row unavailable, no claim of private image verification or official CEFR alignment.
+        url: https://www.artuklu.edu.tr/upload/yabanci_diller_yuksek/yuzdeotuz_ingilizce/MC_SYLLABUS_FOR0_PROGRAMME_sona2.pdf
+        verified_against_user_image: false
+      grammar:
+      - name: might
+        origin: source_index_confirmed
+      - name: present and future possibility, negative and tentative questions, modal contrasts, open if-clause, passive and progressive recognition
+        origin: program_extension
+      vocabulary:
+      - name: noun formation
+        origin: source_index_confirmed
+      - name: common verb and adjective noun families, spelling, countability and decision-making collocations
+        origin: program_extension
+      source_pronunciation:
+      - name: diphthongs
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_05.lesson_a
+      - elementary.unit_10.lesson_c
+      - pre_intermediate.unit_06.lesson_a
+      - pre_intermediate.unit_08.lesson_a
+      - pre_intermediate.unit_11.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Express uncertain present and future possibilities and distinguish them from obligations and commitments.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use selected noun families with correct spelling, countability and natural combinations.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a clear provisional update distinguishing confirmed facts, possibilities and next steps.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify evidence, uncertain possibilities and next steps in an original spoken planning exchange.
+        origin: program_extension
+      - skill: speaking
+        outcome: Negotiate options, clarify missing information and discuss an appropriate provisional decision.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Hear and practise selected moving vowel sounds with actual audio in meaningful chunks.
+        origin: program_extension
+      writing_outcome: Write a coherent fictional planning update using might and might not accurately and natural noun families.
+      review_tags:
+      - might_possibility
+      - modal_base
+      - noun_formation
+      - vowel_glides
+      content_version: 0.1.0
+      editorial_status: in_review
   - number: 12
     status: source_index_confirmed
     source_note: "Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific lesson design not yet authored."

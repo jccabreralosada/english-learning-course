@@ -32,4 +32,4 @@ Find a word, verb form, rule or expression **without opening a full lesson**. Th
 
 **Unit 10:** [10A — Expressing movement, sports and natural activity phrases](../pre_intermediate/unit_10/lesson_a.md), [10B — Phrasal verb word order](../pre_intermediate/unit_10/lesson_b.md), [10C — The passive](../pre_intermediate/unit_10/lesson_c.md), [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).
 
-**Unit 11:** [11A — Past habits and school subjects](../pre_intermediate/unit_11/lesson_a.md).
+**Unit 11:** [11A — Past habits and school subjects](../pre_intermediate/unit_11/lesson_a.md), [11B — Possibilities and noun formation](../pre_intermediate/unit_11/lesson_b.md).

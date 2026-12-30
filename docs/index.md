@@ -96,7 +96,7 @@ After the Elementary review, advance to [Pre-intermediate](pre_intermediate/inde
 
 - **Unit 10 — Movement and sports:** [10A — Expressing movement](pre_intermediate/unit_10/lesson_a.md), [10B — Phrasal verb word order](pre_intermediate/unit_10/lesson_b.md), [10C — The passive](pre_intermediate/unit_10/lesson_c.md), [Revise and Check 9–10](pre_intermediate/unit_10/revise_and_check.md).
 
-- **Unit 11 — Past habits:** [11A — Past habits and school subjects](pre_intermediate/unit_11/lesson_a.md).
+- **Unit 11 — Past habits and possibilities:** [11A — Past habits and school subjects](pre_intermediate/unit_11/lesson_a.md), [11B — Possibilities and noun formation](pre_intermediate/unit_11/lesson_b.md).
 
 ## Six connected skills
 

@@ -325,3 +325,7 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 ## Study and submission
 
 *Hand in an assignment / hand it in; look up a word / look it up*. [Study 11A](../pre_intermediate/unit_11/lesson_a.md).
+
+## Exploring options
+
+*Look into an option / look into it*: investigate. *Rule out an option / rule it out*: eliminate a possibility. *Make up your mind*: decide. [Study 11B](../pre_intermediate/unit_11/lesson_b.md).

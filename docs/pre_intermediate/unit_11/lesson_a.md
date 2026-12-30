@@ -271,4 +271,4 @@ Ask for two to four prioritized corrections after meaningful turns; reformulate 
 - **past simple**: one finished event or a repeated action with a stated past frame.
 - **be/get used to + noun/-ing**: familiarity, not the past-habit construction.
 
-Review [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Collocations](../../reference/collocations.md), [Confusing Words](../../reference/confusing-words.md) or [Revise and Check 9–10](../unit_10/revise_and_check.md). Return to [Pre-intermediate](../index.md).
+Review [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Collocations](../../reference/collocations.md), [Confusing Words](../../reference/confusing-words.md) or [Revise and Check 9–10](../unit_10/revise_and_check.md). Continue to [11B — Possibilities and noun formation](lesson_b.md), or return to [Pre-intermediate](../index.md).

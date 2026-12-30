@@ -19,3 +19,23 @@ With actual audio, model used to walk, used to be, didn't use to like and Did yo
 ### Feedback and extension
 
 Aim for flexible sustained conversation of about five minutes or longer if useful, not a forced minimum. After meaningful turns batch two to four high-value corrections: base-verb form, did/use to, past-versus-current time, study collocations or an intelligibility issue where actual audio supports it. Distinguish necessary corrections from optional naturalness. Invite reformulation then transfer to a new learning situation. Review 2A, 7B or 10B if needed. No grades or private progress changes.
+
+## pre_intermediate.unit_11.lesson_b
+
+Retrieve the exact ID, page and prerequisites. Work with an invented event or neutral planning scenario. The focus is language of uncertainty and noun formation; do not turn a guessed possibility into factual advice or a probability score. Formative practice only.
+
+### Listening
+
+Create a fresh short spoken planning exchange including two confirmed facts, two uncertain options (one might not), a question about a possibility and a clear next step. Include natural noun families such as decide/decision and inform/information; do not simply read the public practice record. With actual audio, initially withhold the written script. Ask the learner to distinguish what is known from what is only possible, reconstruct the plan and identify a missing fact. Replay, slow, rephrase or offer brief Spanish support as needed; then reveal the script.
+
+### Speaking
+
+Negotiate an invented workshop, study session or trip. Offer a possible arrangement with might, invite an alternative with could, distinguish a rule with mustn't and a non-obligation with don't have to. Ask what would resolve uncertainty and what the learner will actually do. Exchange roles and introduce a genuine change of condition. Accept natural may/could alternatives where they express the intended possibility, while eliciting might when practising its form. Encourage use of noun families naturally in longer responses, not as isolated suffix drills. Avoid false claims about a fixed probability hierarchy.
+
+### Pronunciation
+
+Using actual audio, model moving vowels in might/light, day/way, go/no and now/how; compare them with one steady vowel as helpful. Use slow listening discrimination with fresh words, then meaningful chunks such as We might go now and It may rain today. Include word stress in decision/explanation if it affects intelligibility. Respect regional vowel variation; no mandatory IPA or diagnosis from text-only transcription.
+
+### Feedback and extension
+
+Sustain flexible conversation for about five minutes or longer if useful, never insist on a minimum. After meaningful turns, give two to four prioritized corrections: modal + base, negative and question wording, uncertainty versus commitment, noun form/countability or natural collocations. Distinguish errors from optional style. Invite reformulation and a new planning scenario to retrieve the corrected language. Revisit 6A, 8A, 10B or 11A as needed. No grades, official assessment or private progress changes.

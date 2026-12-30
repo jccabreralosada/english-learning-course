@@ -257,3 +257,7 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 ## Used to
 
 *I used to study; she used to study; they didn't use to study; did he use to study?* Use the base form after to; don't add a second past marker. A familiarity pattern is different: *I'm used to studying*. [Study 11A](../pre_intermediate/unit_11/lesson_a.md).
+
+## Might
+
+*I might go; she might go; they might not go.* A modal takes the base form, without to or third-person -s. *The meeting might be moved* is a passive possibility. [Study 11B](../pre_intermediate/unit_11/lesson_b.md).

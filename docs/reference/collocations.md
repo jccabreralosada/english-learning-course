@@ -459,3 +459,7 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 ## Study routines
 
 *Do homework; take notes; sit/take an exam; pass an exam; revise/study for a test; hand in an assignment; be good at maths.* [Study 11A](../pre_intermediate/unit_11/lesson_a.md).
+
+## Options and decisions
+
+*Make a decision; reach an agreement; give an explanation; ask for information; make a suggestion; have a discussion.* [Study 11B](../pre_intermediate/unit_11/lesson_b.md).

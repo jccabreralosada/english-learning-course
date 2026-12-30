@@ -384,3 +384,7 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 ## Used to / be used to; study / learn
 
 *I used to study at night* (old habit); *I'm used to studying at night* (familiarity). *Study* is the activity; *learn* means gain knowledge or ability; *teach* means help another person learn. *Take an exam* is not necessarily *pass an exam*. [Study 11A](../pre_intermediate/unit_11/lesson_a.md).
+
+## Maybe / may be; advice / suggestion
+
+*Maybe it's ready* uses an adverb; *It may be ready* uses modal + be. *Some advice* or *a piece of advice*, but *a suggestion/two suggestions*. *Actually* means in fact; *currently* means at present. [Study 11B](../pre_intermediate/unit_11/lesson_b.md).
