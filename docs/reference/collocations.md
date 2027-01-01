@@ -431,3 +431,42 @@ See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
 | arrive in | arrive in a city |
 
 See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).
+
+## Sports and results
+
+| Combination | Example |
+|---|---|
+| win a match | We won the match. |
+| beat an opponent | They beat us 2–1. |
+| score a goal | She scored a goal. |
+| take part in an event | We took part in a race. |
+| go cycling | They went cycling. |
+
+[Study 10A](../pre_intermediate/unit_10/lesson_a.md).
+
+## Prepare a room
+
+*Set up a table; fill in a form; put off a meeting; run out of tape; pick up a parcel.*
+
+[Study 10B](../pre_intermediate/unit_10/lesson_b.md).
+
+## Exhibitions and processes
+
+*Design a model; build a bridge; translate a guide into Spanish; print labels; check a machine; be based in a city.*
+
+[Study 10C](../pre_intermediate/unit_10/lesson_c.md) · [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).
+
+## Study routines
+
+*Do homework; take notes; sit/take an exam; pass an exam; revise/study for a test; hand in an assignment; be good at maths.* [Study 11A](../pre_intermediate/unit_11/lesson_a.md).
+
+## Options and decisions
+
+*Make a decision; reach an agreement; give an explanation; ask for information; make a suggestion; have a discussion.* [Study 11B](../pre_intermediate/unit_11/lesson_b.md).
+
+## Shared interests
+
+Share an interest in, have a lot in common, have similar taste in music, agree with someone, agree on a time, agree to a plan. [Study 11C](../pre_intermediate/unit_11/lesson_c.md).
+
+### Calls and records
+*Take a message, return a call, confirm a number, leave a voicemail, miss a deadline, meet a deadline, pass on a message.* [Practical English 6](../pre_intermediate/unit_11/practical_english.md) · [12A](../pre_intermediate/unit_12/lesson_a.md) · [12B](../pre_intermediate/unit_12/lesson_b.md).

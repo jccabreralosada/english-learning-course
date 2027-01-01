@@ -4,8 +4,8 @@
 
 Created 27 December 2026 after verified publication of Units 7–9 ([PR #10](https://github.com/jccabreralosada/english-learning-course/pull/10), main `3293bedd8e529685c4e990018e5755147d46d561`, [Pages run](https://github.com/jccabreralosada/english-learning-course/actions/runs/52075801569), [main quality](https://github.com/jccabreralosada/english-learning-course/actions/runs/52075801450)). All twelve new public pages returned HTTP 200 and matched all 123 expected H1/H2 headings. No other open PR. Final Elementary batch, not yet published.
 
-- Origin: user-supplied *English File Elementary Fourth Edition* contents page 3, `elementary_2.png`.
-- SHA-256: `9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373`, matching the level's existing registered fingerprint.
+- Origin: user-supplied *English File Elementary Fourth Edition* contents page 3, the private reference copy.
+- SHA-256: `[recorded privately]`, matching the level's existing registered fingerprint.
 - Direct visual check: 27 December 2026. The source image remains private. The index confirms topic labels, sequence and page references, not textbook exercises, explanations or CEFR descriptors.
 
 ## Confirmed sequence

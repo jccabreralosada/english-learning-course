@@ -299,3 +299,40 @@ See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
 *Get on/off* a bus; *get in/out of* a car; *go back* — return; *carry on* — continue; *look out for* a landmark — try to notice it. *Get to* a destination, but *get there/home/here*.
 
 See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).
+
+## Activity-day expressions
+
+| Expression | Meaning | Example |
+|---|---|---|
+| warm up | prepare for activity | They warmed up before the game. |
+| go back | return | We went back to the gate. |
+| turn around | face another direction | She turned around. |
+
+[Study 10A](../pre_intermediate/unit_10/lesson_a.md).
+
+## Preparation and problem solving
+
+*Set up* a table, *put away* tools, *fill in/out* a form, *look up* a word, *look for* a key, *look after* a plant, *run out of* paper. Remember *set it up* but *look for it*.
+
+[Study 10B](../pre_intermediate/unit_10/lesson_b.md).
+
+## Multiword verbs in passive notices
+
+*The kit is put together here. The cards are handed out at the entrance. The display was set up yesterday.* Keep the particle with the verb.
+
+[Study 10C](../pre_intermediate/unit_10/lesson_c.md) · [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).
+
+## Study and submission
+
+*Hand in an assignment / hand it in; look up a word / look it up*. [Study 11A](../pre_intermediate/unit_11/lesson_a.md).
+
+## Exploring options
+
+*Look into an option / look into it*: investigate. *Rule out an option / rule it out*: eliminate a possibility. *Make up your mind*: decide. [Study 11B](../pre_intermediate/unit_11/lesson_b.md).
+
+## Finding shared interests
+
+*Get along with* (British also *get on with*): have a friendly relationship. *Find out*: discover information. *Find out what the club offers.* [Study 11C](../pre_intermediate/unit_11/lesson_c.md).
+
+### Calls and messages
+*Call back* = return a call; *hold on* = wait briefly; *pass on a message* = communicate it to another person; *write down the number* = record it in writing. With a pronoun: *write it down*, *pass it on*. [Practical English 6](../pre_intermediate/unit_11/practical_english.md).

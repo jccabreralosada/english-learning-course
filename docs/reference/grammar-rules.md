@@ -544,3 +544,65 @@ See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
 Use base verb for instructions (*Turn left*), do not + base for negative instructions, and present form in open if-clauses (*If it is closed, ask at reception*).
 
 See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).
+
+## Movement and position
+
+| Meaning | Example |
+|---|---|
+| Across / along / through | Walk across the court / along the path / through the gate. |
+| Direction / destination | Run towards the gate (direction); run to the gate (destination). |
+| Entry / position | Walk into the hall; be in the hall. |
+| Exit | Walk out of the hall. |
+| Did + base form | Did she run across the court? |
+
+[Study 10A](../pre_intermediate/unit_10/lesson_a.md).
+
+## Multiword verbs: object position
+
+| Pattern | Example |
+|---|---|
+| No object | I woke up. |
+| Separable + noun | Turn the fan on / turn on the fan. |
+| Separable + personal pronoun | Turn it on. |
+| Fixed order | Look after it. |
+
+The verb carries tense: *She turned it on; did she turn it on?*
+
+[Study 10B](../pre_intermediate/unit_10/lesson_b.md).
+
+## Passive voice
+
+| Time | Structure | Example |
+|---|---|---|
+| Present | am/is/are + participle | The labels are printed. |
+| Past | was/were + participle | The label was printed. |
+| Modal | modal + be + participle | The label must be printed. |
+
+Questions invert be: *Was it printed?* Active focuses on the agent; passive on the receiver.
+
+[Study 10C](../pre_intermediate/unit_10/lesson_c.md) · [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).
+
+## Past habits and states
+| Meaning | Example |
+|---|---|
+| Past habit | I used to walk to school. |
+| Negative | I didn't use to like history. |
+| Question | Did you use to take notes? |
+| Single past event | I took an exam yesterday. |
+
+Use used to + base; after did/didn't use use to + base. A past simple habit is possible with an explicit past time/frequency frame. [Study 11A](../pre_intermediate/unit_11/lesson_a.md).
+
+## Possibility with might
+
+*Might + base*: She might come. *Might not + base*: She might not come. *Do you think she might come?* is a natural tentative question. Present or future context gives the time. *Might not* is uncertainty, *mustn't* is prohibition, *don't have to* means not necessary. [Study 11B](../pre_intermediate/unit_11/lesson_b.md).
+
+## Short agreement with so and neither
+
+Use so + auxiliary + subject after affirmative statements (*So do I*); neither/nor + affirmative auxiliary + subject after negative statements (*Neither can she*). Match the tense and new subject: *So does Leo; Neither were they*. For contrast, use *I do / I don’t*. [Study 11C](../pre_intermediate/unit_11/lesson_c.md).
+
+### Earlier past, reported statements and questions
+Use **had + past participle** to look back from a past reference point: *When I arrived, the class had started.* Past simple can show ordered events with a clear connector. [Study 12A](../pre_intermediate/unit_12/lesson_a.md).
+
+With reported statements, *She said she was busy* can report *I'm busy*. If the situation still holds, *She said she is busy* may be natural. Change time and person references only where the new context requires it. Tell usually takes a person; say does not take a direct person object. [Study 12B](../pre_intermediate/unit_12/lesson_b.md).
+
+Ask *Who called you?* about the subject, but *Who did you call?* about the object. Keep auxiliaries already required by the verb pattern: *Who has called? Who has Mina called?* [Study 12C](../pre_intermediate/unit_12/lesson_c.md).

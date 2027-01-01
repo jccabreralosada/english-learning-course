@@ -466,3 +466,42 @@ See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
 *Excuse me, could you tell me how to get there?* · *How far is it?* · *How long does it take to walk there?* · *Did you say left or right?* · *So I turn left at the next corner, right?* · *Thanks very much.*
 
 See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).
+
+## Clarify a movement
+
+| Phrase | Use |
+|---|---|
+| Did you go across or along the court? | Check trajectory |
+| Did you reach the gate? | Check arrival |
+| Where did the ball stop? | Check location |
+
+[Study 10A](../pre_intermediate/unit_10/lesson_a.md).
+
+## Clarify a task
+
+*Could you turn it off? Which one do you mean? Have you set it up yet? I can look after it until tomorrow.*
+
+[Study 10B](../pre_intermediate/unit_10/lesson_b.md).
+
+## Clarify facts about an object
+
+*Where was it made? Who was it designed by? How is it checked? Do we know who built it?*
+
+[Study 10C](../pre_intermediate/unit_10/lesson_c.md) · [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).
+
+## Comparing old and current routines
+
+*What did you use to do after class? I used to take notes by hand, but now I type them. I didn't use to like history. What changed?* [Study 11A](../pre_intermediate/unit_11/lesson_a.md).
+
+## Uncertain plans
+
+*We might meet outside. We might not have enough time. Do you think the room might be free? I'm not sure yet. I'll find out before we decide.* [Study 11B](../pre_intermediate/unit_11/lesson_b.md).
+
+## Joining a conversation
+
+*So do I / Me too / I do too* (affirmative agreement); *Neither do I / Me neither / I don’t either* (negative agreement). A friendly contrast: *I do, actually. What do you prefer?* [Study 11C](../pre_intermediate/unit_11/lesson_c.md).
+
+### Telephone calls and reliable messages
+*Could I speak to Maya, please? Could you hold for a moment? May I take a message? Let me read that back to you.* Repeat details rather than guess them. [Practical English 6](../pre_intermediate/unit_11/practical_english.md).
+
+*She said that the room was free. She told me to wait.* The second example is a reported instruction, not a statement; focus on the distinction between *say something* and *tell someone something*. [Study 12B](../pre_intermediate/unit_12/lesson_b.md).

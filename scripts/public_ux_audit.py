@@ -4,7 +4,7 @@ import argparse
 import json
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
-from playwright.sync_api import sync_playwright
+import yaml
 
 PAGES = [
     "", "curriculum/", "elementary/", "elementary/unit_01/lesson_a/",
@@ -24,7 +24,10 @@ PAGES = [
     "elementary/unit_10/lesson_a/", "elementary/unit_10/lesson_b/", "elementary/unit_10/lesson_c/", "elementary/unit_10/revise_and_check/",
     "elementary/unit_11/lesson_a/", "elementary/unit_11/lesson_b/", "elementary/unit_11/lesson_c/", "elementary/unit_11/practical_english/",
     "elementary/unit_12/lesson_a/", "elementary/unit_12/lesson_b/", "elementary/unit_12/lesson_c/", "elementary/unit_12/revise_and_check/",
-    "pre_intermediate/", "pre_intermediate/unit_01/lesson_a/", "pre_intermediate/unit_01/lesson_b/", "pre_intermediate/unit_01/lesson_c/", "pre_intermediate/unit_01/practical_english/", "pre_intermediate/unit_02/lesson_a/", "pre_intermediate/unit_02/lesson_b/", "pre_intermediate/unit_02/lesson_c/", "pre_intermediate/unit_02/revise_and_check/", "pre_intermediate/unit_03/lesson_a/", "pre_intermediate/unit_03/lesson_b/", "pre_intermediate/unit_03/lesson_c/", "pre_intermediate/unit_03/practical_english/", "pre_intermediate/unit_04/lesson_a/", "pre_intermediate/unit_04/lesson_b/", "pre_intermediate/unit_04/lesson_c/", "pre_intermediate/unit_04/revise_and_check/", "pre_intermediate/unit_05/lesson_a/", "pre_intermediate/unit_05/lesson_b/", "pre_intermediate/unit_05/lesson_c/", "pre_intermediate/unit_05/practical_english/", "pre_intermediate/unit_06/lesson_a/", "pre_intermediate/unit_06/lesson_b/", "pre_intermediate/unit_06/lesson_c/", "pre_intermediate/unit_06/revise_and_check/", "pre_intermediate/unit_07/lesson_a/", "pre_intermediate/unit_07/lesson_b/", "pre_intermediate/unit_07/lesson_c/", "pre_intermediate/unit_07/practical_english/", "pre_intermediate/unit_08/lesson_a/", "pre_intermediate/unit_08/lesson_b/", "pre_intermediate/unit_08/lesson_c/", "pre_intermediate/unit_08/revise_and_check/", "pre_intermediate/unit_09/lesson_a/", "pre_intermediate/unit_09/lesson_b/", "pre_intermediate/unit_09/lesson_c/", "pre_intermediate/unit_09/practical_english/", "intermediate/", "intermediate_plus/",
+    "pre_intermediate/", "pre_intermediate/unit_01/lesson_a/", "pre_intermediate/unit_01/lesson_b/", "pre_intermediate/unit_01/lesson_c/", "pre_intermediate/unit_01/practical_english/", "pre_intermediate/unit_02/lesson_a/", "pre_intermediate/unit_02/lesson_b/", "pre_intermediate/unit_02/lesson_c/", "pre_intermediate/unit_02/revise_and_check/", "pre_intermediate/unit_03/lesson_a/", "pre_intermediate/unit_03/lesson_b/", "pre_intermediate/unit_03/lesson_c/", "pre_intermediate/unit_03/practical_english/", "pre_intermediate/unit_04/lesson_a/", "pre_intermediate/unit_04/lesson_b/", "pre_intermediate/unit_04/lesson_c/", "pre_intermediate/unit_04/revise_and_check/", "pre_intermediate/unit_05/lesson_a/", "pre_intermediate/unit_05/lesson_b/", "pre_intermediate/unit_05/lesson_c/", "pre_intermediate/unit_05/practical_english/", "pre_intermediate/unit_06/lesson_a/", "pre_intermediate/unit_06/lesson_b/", "pre_intermediate/unit_06/lesson_c/", "pre_intermediate/unit_06/revise_and_check/", "pre_intermediate/unit_07/lesson_a/", "pre_intermediate/unit_07/lesson_b/", "pre_intermediate/unit_07/lesson_c/", "pre_intermediate/unit_07/practical_english/", "pre_intermediate/unit_08/lesson_a/", "pre_intermediate/unit_08/lesson_b/", "pre_intermediate/unit_08/lesson_c/", "pre_intermediate/unit_08/revise_and_check/", "pre_intermediate/unit_09/lesson_a/", "pre_intermediate/unit_09/lesson_b/", "pre_intermediate/unit_09/lesson_c/", "pre_intermediate/unit_09/practical_english/", "pre_intermediate/unit_10/lesson_a/", "pre_intermediate/unit_10/lesson_b/", "pre_intermediate/unit_10/lesson_c/", "pre_intermediate/unit_10/revise_and_check/", "pre_intermediate/unit_11/lesson_a/", "pre_intermediate/unit_11/lesson_b/", "pre_intermediate/unit_11/lesson_c/", "intermediate/", "intermediate_plus/",
+    "pre_intermediate/unit_11/practical_english/", "pre_intermediate/unit_12/lesson_a/",
+    "pre_intermediate/unit_12/lesson_b/", "pre_intermediate/unit_12/lesson_c/",
+    "pre_intermediate/unit_12/revise_and_check/",
     "upper_intermediate/", "advanced/", "advanced_plus/", "reference/",
     "reference/verb-forms/", "reference/everyday-vocabulary/",
     "reference/grammar-rules/", "reference/phrasal-verbs/",
@@ -32,13 +35,43 @@ PAGES = [
     "reference/confusing-words/", "reference/numbers-dates/",
 ]
 CAPTURE = {"elementary/unit_12/revise_and_check/", "elementary/unit_12/lesson_c/", "elementary/unit_12/lesson_b/", "elementary/unit_12/lesson_a/", "elementary/unit_11/practical_english/", "elementary/unit_11/lesson_c/", "elementary/unit_11/lesson_b/", "elementary/unit_11/lesson_a/", "elementary/unit_10/revise_and_check/", "elementary/unit_10/lesson_c/", "elementary/unit_10/lesson_b/", "elementary/unit_10/lesson_a/", "elementary/unit_09/practical_english/", "elementary/unit_09/lesson_c/", "elementary/unit_09/lesson_b/", "elementary/unit_09/lesson_a/", "elementary/unit_08/revise_and_check/", "elementary/unit_08/lesson_c/", "elementary/unit_08/lesson_b/", "elementary/unit_08/lesson_a/", "elementary/unit_07/practical_english/", "elementary/unit_07/lesson_c/", "elementary/unit_07/lesson_b/", "elementary/unit_07/lesson_a/", "elementary/unit_06/revise_and_check/", "elementary/unit_06/lesson_c/", "elementary/unit_06/lesson_b/", "elementary/unit_06/lesson_a/", "elementary/unit_05/practical_english/", "elementary/unit_05/lesson_c/", "elementary/unit_05/lesson_b/", "elementary/unit_05/lesson_a/", "elementary/unit_04/revise_and_check/", "elementary/unit_04/lesson_c/", "elementary/unit_04/lesson_b/", "elementary/unit_04/lesson_a/", "elementary/unit_01/lesson_a/", "elementary/unit_01/lesson_b/", "elementary/unit_01/lesson_c/", "", "curriculum/", "elementary/", "reference/", "reference/grammar-rules/", "intermediate/", "elementary/unit_01/practical_english/", "elementary/unit_02/lesson_a/", "elementary/unit_02/lesson_b/", "elementary/unit_02/lesson_c/", "elementary/unit_02/revise_and_check/", "elementary/unit_03/lesson_a/", "elementary/unit_03/lesson_b/", "elementary/unit_03/lesson_c/", "elementary/unit_03/practical_english/"}
-CAPTURE.update({"pre_intermediate/", "pre_intermediate/unit_01/lesson_a/", "pre_intermediate/unit_01/lesson_b/", "pre_intermediate/unit_01/lesson_c/", "pre_intermediate/unit_01/practical_english/", "pre_intermediate/unit_02/lesson_a/", "pre_intermediate/unit_02/lesson_b/", "pre_intermediate/unit_02/lesson_c/", "pre_intermediate/unit_02/revise_and_check/", "pre_intermediate/unit_03/lesson_a/", "pre_intermediate/unit_03/lesson_b/", "pre_intermediate/unit_03/lesson_c/", "pre_intermediate/unit_03/practical_english/", "pre_intermediate/unit_04/lesson_a/", "pre_intermediate/unit_04/lesson_b/", "pre_intermediate/unit_04/lesson_c/", "pre_intermediate/unit_04/revise_and_check/", "pre_intermediate/unit_05/lesson_a/", "pre_intermediate/unit_05/lesson_b/", "pre_intermediate/unit_05/lesson_c/", "pre_intermediate/unit_05/practical_english/", "pre_intermediate/unit_06/lesson_a/", "pre_intermediate/unit_06/lesson_b/", "pre_intermediate/unit_06/lesson_c/", "pre_intermediate/unit_06/revise_and_check/", "pre_intermediate/unit_07/lesson_a/", "pre_intermediate/unit_07/lesson_b/", "pre_intermediate/unit_07/lesson_c/", "pre_intermediate/unit_07/practical_english/", "pre_intermediate/unit_08/lesson_a/", "pre_intermediate/unit_08/lesson_b/", "pre_intermediate/unit_08/lesson_c/", "pre_intermediate/unit_08/revise_and_check/", "pre_intermediate/unit_09/lesson_a/", "pre_intermediate/unit_09/lesson_b/", "pre_intermediate/unit_09/lesson_c/", "pre_intermediate/unit_09/practical_english/"})
+CAPTURE.update({"pre_intermediate/unit_11/practical_english/", "pre_intermediate/unit_12/lesson_a/", "pre_intermediate/unit_12/lesson_b/", "pre_intermediate/unit_12/lesson_c/", "pre_intermediate/unit_12/revise_and_check/"})
+CAPTURE.update({"pre_intermediate/unit_11/lesson_b/", "pre_intermediate/unit_11/lesson_c/", "pre_intermediate/unit_11/lesson_a/", "pre_intermediate/unit_10/lesson_c/", "pre_intermediate/unit_10/revise_and_check/", "pre_intermediate/unit_10/lesson_b/", "pre_intermediate/unit_10/lesson_a/", "pre_intermediate/", "pre_intermediate/unit_01/lesson_a/", "pre_intermediate/unit_01/lesson_b/", "pre_intermediate/unit_01/lesson_c/", "pre_intermediate/unit_01/practical_english/", "pre_intermediate/unit_02/lesson_a/", "pre_intermediate/unit_02/lesson_b/", "pre_intermediate/unit_02/lesson_c/", "pre_intermediate/unit_02/revise_and_check/", "pre_intermediate/unit_03/lesson_a/", "pre_intermediate/unit_03/lesson_b/", "pre_intermediate/unit_03/lesson_c/", "pre_intermediate/unit_03/practical_english/", "pre_intermediate/unit_04/lesson_a/", "pre_intermediate/unit_04/lesson_b/", "pre_intermediate/unit_04/lesson_c/", "pre_intermediate/unit_04/revise_and_check/", "pre_intermediate/unit_05/lesson_a/", "pre_intermediate/unit_05/lesson_b/", "pre_intermediate/unit_05/lesson_c/", "pre_intermediate/unit_05/practical_english/", "pre_intermediate/unit_06/lesson_a/", "pre_intermediate/unit_06/lesson_b/", "pre_intermediate/unit_06/lesson_c/", "pre_intermediate/unit_06/revise_and_check/", "pre_intermediate/unit_07/lesson_a/", "pre_intermediate/unit_07/lesson_b/", "pre_intermediate/unit_07/lesson_c/", "pre_intermediate/unit_07/practical_english/", "pre_intermediate/unit_08/lesson_a/", "pre_intermediate/unit_08/lesson_b/", "pre_intermediate/unit_08/lesson_c/", "pre_intermediate/unit_08/revise_and_check/", "pre_intermediate/unit_09/lesson_a/", "pre_intermediate/unit_09/lesson_b/", "pre_intermediate/unit_09/lesson_c/", "pre_intermediate/unit_09/practical_english/"})
 SIZES = [("desktop-light", 1440, 900, "default"),
          ("desktop-dark", 1440, 900, "slate"),
          ("mobile-light", 390, 844, "default"),
          ("mobile-dark", 390, 844, "slate")]
 
+def navigation_routes(nav):
+    """Return the directory URLs of all Markdown pages registered in MkDocs."""
+    if isinstance(nav, str):
+        if not nav.endswith(".md") or urlsplit(nav).scheme:
+            raise ValueError(f"Unexpected navigation entry: {nav}")
+        yield nav.removesuffix("index.md") if nav == "index.md" or nav.endswith("/index.md") else nav.removesuffix(".md") + "/"
+    elif isinstance(nav, list):
+        for item in nav:
+            yield from navigation_routes(item)
+    elif isinstance(nav, dict):
+        for item in nav.values():
+            yield from navigation_routes(item)
+
+
+def validate_audit_coverage(nav, pages, capture):
+    """Fail before browser launch if any navigable page is omitted or duplicated."""
+    expected = set(navigation_routes(nav))
+    actual = set(pages)
+    missing, unexpected = expected - actual, actual - expected
+    if missing or unexpected or len(actual) != len(pages) or not set(capture) <= actual:
+        raise ValueError(
+            f"UX coverage mismatch: missing={sorted(missing)}, unexpected={sorted(unexpected)}, "
+            f"duplicate_routes={len(pages)-len(actual)}, unaudited_captures={sorted(set(capture)-actual)}"
+        )
+
+
 def main():
+    from playwright.sync_api import sync_playwright
+    config = yaml.safe_load((Path(__file__).resolve().parents[1] / "mkdocs.yml").read_text(encoding="utf-8"))
+    validate_audit_coverage(config["nav"], PAGES, CAPTURE)
     parser = argparse.ArgumentParser()
     parser.add_argument("--base-url", default="http://127.0.0.1:8765/")
     parser.add_argument("--before-url", default="http://127.0.0.1:8766/")
@@ -150,6 +183,18 @@ def main():
                     "pre_intermediate/unit_09/lesson_a/": ("Practice exhibit board", "pre-intermediate-exhibit-board"),
                     "pre_intermediate/unit_09/lesson_b/": ("Character timeline", "pre-intermediate-character-timeline"),
                     "pre_intermediate/unit_09/lesson_c/": ("Festival biography record", "pre-intermediate-festival-biography"),
+                    "pre_intermediate/unit_10/lesson_a/": ("Practice route", "pre-intermediate-sport-route"),
+                    "pre_intermediate/unit_10/lesson_b/": ("Requested action", "pre-intermediate-preparation-board"),
+                    "pre_intermediate/unit_10/lesson_c/": ("Practice exhibit", "pre-intermediate-exhibit-passive"),
+                    "pre_intermediate/unit_10/revise_and_check/": ("Practice centre record", "pre-intermediate-centre-review"),
+                    "pre_intermediate/unit_11/lesson_a/": ("Practice learning record", "pre-intermediate-learning-memory"),
+                    "pre_intermediate/unit_11/lesson_b/": ("Practice decision record", "pre-intermediate-decision-record"),
+                    "pre_intermediate/unit_11/lesson_c/": ("Practice profile record", "pre-intermediate-profile-record"),
+                    "pre_intermediate/unit_11/practical_english/": ("Practice call record", "pre-intermediate-call-record"),
+                    "pre_intermediate/unit_12/lesson_a/": ("Practice event timeline", "pre-intermediate-event-timeline"),
+                    "pre_intermediate/unit_12/lesson_b/": ("Practice message record", "pre-intermediate-message-record"),
+                    "pre_intermediate/unit_12/lesson_c/": ("Practice question map", "pre-intermediate-question-map"),
+                    "pre_intermediate/unit_12/revise_and_check/": ("Practice workshop record", "pre-intermediate-workshop-record"),
                 }.get(path)
                 if pre_intermediate_target:
                     marker, slug = pre_intermediate_target

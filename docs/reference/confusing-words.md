@@ -358,3 +358,40 @@ See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
 *Go past* = move beyond; *be opposite* = face or be across from; *turn left* = change direction, *on your left* = position relative to your facing direction. *How far?* asks distance; *How long?* asks duration.
 
 See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).
+
+## Movement and results
+
+| Contrast | Example |
+|---|---|
+| win / beat | Win a game; beat a team. |
+| towards / to | Move towards the gate; walk to the gate. |
+| in / into | Be in the hall; walk into the hall. |
+
+[Study 10A](../pre_intermediate/unit_10/lesson_a.md).
+
+## Search vs discovery
+
+*Look for* a missing cable (search); *find* the cable (locate it); *look up* an address (consult information); *find out* why the office is closed (discover a fact).
+
+[Study 10B](../pre_intermediate/unit_10/lesson_b.md).
+
+## Agent, material and place
+
+*Made by a team* names the agent; *made of metal* names the material; *made in Bogotá* names the place. *Invent* (create something new) and *discover* (find or learn) describe different actions.
+
+[Study 10C](../pre_intermediate/unit_10/lesson_c.md) · [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).
+
+## Used to / be used to; study / learn
+
+*I used to study at night* (old habit); *I'm used to studying at night* (familiarity). *Study* is the activity; *learn* means gain knowledge or ability; *teach* means help another person learn. *Take an exam* is not necessarily *pass an exam*. [Study 11A](../pre_intermediate/unit_11/lesson_a.md).
+
+## Maybe / may be; advice / suggestion
+
+*Maybe it's ready* uses an adverb; *It may be ready* uses modal + be. *Some advice* or *a piece of advice*, but *a suggestion/two suggestions*. *Actually* means in fact; *currently* means at present. [Study 11B](../pre_intermediate/unit_11/lesson_b.md).
+
+## Similar, same and different
+
+Use similar to, the same as and different from (different to in British English is also common). *What does she look like?* asks appearance; *What is she like?* asks description; *What does she like?* asks preferences. [Study 11C](../pre_intermediate/unit_11/lesson_c.md).
+
+### Say / tell; before / ago
+*Say something (to someone); tell someone something.* Fixed expressions include *tell the truth* and *tell a story*. [Study 12B](../pre_intermediate/unit_12/lesson_b.md). *Two days ago* normally counts from now; *two days before* can count from a past event. [Study 12A](../pre_intermediate/unit_12/lesson_a.md).

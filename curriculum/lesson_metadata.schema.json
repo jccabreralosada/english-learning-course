@@ -273,9 +273,8 @@
               "type": "object",
               "required": [
                 "type",
-                "asset",
-                "asset_sha256",
-                "verified_against_user_image"
+                "verified_against_user_image",
+                "evidence_ref"
               ],
               "properties": {
                 "type": {
@@ -440,17 +439,13 @@
         "verified_against_user_image": {
           "type": "boolean"
         },
-        "asset": {
-          "type": "string",
-          "pattern": "^[A-Za-z0-9_().-]+\\.(png|jpg|jpeg|pdf)$"
-        },
-        "asset_sha256": {
-          "type": "string",
-          "pattern": "^[a-f0-9]{64}$"
-        },
         "url": {
           "type": "string",
           "pattern": "^https://"
+        },
+        "evidence_ref": {
+          "type": "string",
+          "pattern": "^evidence:[a-z_]+(?:\\.unit_[0-9]{2}\\.[a-z_]+)?:[1-9][0-9]*$"
         }
       },
       "required": [
@@ -462,9 +457,16 @@
       "oneOf": [
         {
           "required": [
-            "asset",
-            "asset_sha256"
+            "evidence_ref"
           ],
+          "properties": {
+            "type": {
+              "const": "user_supplied_index"
+            },
+            "verified_against_user_image": {
+              "const": true
+            }
+          },
           "not": {
             "required": [
               "url"
@@ -475,18 +477,20 @@
           "required": [
             "url"
           ],
+          "properties": {
+            "type": {
+              "enum": [
+                "published_sample_index",
+                "other_authoritative_index"
+              ]
+            },
+            "verified_against_user_image": {
+              "const": false
+            }
+          },
           "not": {
-            "anyOf": [
-              {
-                "required": [
-                  "asset"
-                ]
-              },
-              {
-                "required": [
-                  "asset_sha256"
-                ]
-              }
+            "required": [
+              "evidence_ref"
             ]
           }
         }

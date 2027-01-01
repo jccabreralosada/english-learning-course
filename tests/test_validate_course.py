@@ -36,13 +36,37 @@ class TestCourseValidation(unittest.TestCase):
         candidate = {**self.record, "source_verification": "pending_original_index"}
         self.assertTrue(list(VALIDATOR.iter_errors(candidate)))
 
-    def test_original_index_provenance_has_private_fingerprint(self):
+    def test_original_index_provenance_has_private_evidence_ref(self):
         references = self.record["source_references"]
         self.assertEqual(self.record["source_verification"], "source_index_confirmed")
         self.assertTrue(any(x.get("type") == "user_supplied_index" and
                             x.get("verified_against_user_image") and
-                            len(x.get("asset_sha256", "")) == 64 for x in references))
+                            course.valid_private_evidence_ref(x, self.record["id"]) for x in references))
         self.assertFalse(list(VALIDATOR.iter_errors(self.record)))
+
+    def test_raw_private_source_fields_rejected(self):
+        import copy
+        record = copy.deepcopy(self.record)
+        record["source_references"][0]["asset"] = "private.png"
+        self.assertTrue(list(VALIDATOR.iter_errors(record)))
+        course.ERRORS.clear()
+        course.validate_public_evidence(record)
+        self.assertTrue(any("private source fields" in e for e in course.ERRORS))
+        course.ERRORS.clear()
+
+    def test_wrong_owner_or_duplicate_evidence_rejected(self):
+        import copy
+        record = copy.deepcopy(self.record)
+        source = record["source_references"][0]
+        course.ERRORS.clear()
+        record["source_references"].append(copy.deepcopy(source))
+        course.validate_public_evidence(record)
+        self.assertTrue(any("duplicate evidence" in e for e in course.ERRORS))
+        course.ERRORS.clear()
+        source["evidence_ref"] = "evidence:unrelated:1"
+        course.validate_public_evidence(record)
+        self.assertTrue(any("reference owner" in e for e in course.ERRORS))
+        course.ERRORS.clear()
 
     def test_original_index_without_private_reference_is_rejected(self):
         candidate = {**self.record, "source_references": [{
@@ -152,7 +176,7 @@ class TestCourseValidation(unittest.TestCase):
         disallowed = [
             "Editorial draft — not approved", "Available on development branch",
             "This lesson is not yet published", "See Pull Request #17",
-            "source copy: elementary_1.png", "Lesson ID: elementary.unit_01.lesson_a"
+            "source copy: elementary_99.png", "Lesson ID: elementary.unit_01.lesson_a"
         ]
         allowed = [
             "Review the grammar and practise the questions.",
@@ -305,16 +329,34 @@ class TestCourseValidation(unittest.TestCase):
         syllabus = course.load_yaml(ROOT / "curriculum/master_syllabus.yaml")
         config = course.load_yaml(ROOT / "mkdocs.yml")
         record = syllabus["levels"][0]["units"][0]["source_followup"]
-        record["source_references"][0]["asset_sha256"] = "invalid"
+        record["source_references"][0]["evidence_ref"] = "invalid"
         record["practice_scope_origin"] = "source_index_confirmed"
         record["prerequisites"] = ["elementary.unit_99.lesson_a"]
         old_errors = list(course.ERRORS)
         try:
             course.ERRORS.clear()
             course.check_supplementary_activities(syllabus, config)
-            self.assertTrue(any("original-index fingerprint and scope" in e for e in course.ERRORS))
+            self.assertTrue(any("original-index evidence reference and scope" in e for e in course.ERRORS))
             self.assertTrue(any("distinguished from index topics" in e for e in course.ERRORS))
             self.assertTrue(any("mismatched supplementary prerequisites" in e for e in course.ERRORS))
+        finally:
+            course.ERRORS[:] = old_errors
+
+    def test_external_supplementary_source_cannot_claim_private_verification(self):
+        syllabus = course.load_yaml(ROOT / "curriculum/master_syllabus.yaml")
+        config = course.load_yaml(ROOT / "mkdocs.yml")
+        level = next(x for x in syllabus["levels"] if x["id"] == "pre_intermediate")
+        record = next(x for x in level["source_sections"] if x.get("activity_id") == "pre_intermediate.unit_10.revise_and_check")
+        old_errors = list(course.ERRORS)
+        try:
+            record["source_references"][0]["verified_against_user_image"] = True
+            record["grammar"] = "unsupported topic"
+            record["practice_scope_origin"] = "source_index_confirmed"
+            course.ERRORS.clear()
+            course.check_supplementary_activities(syllabus, config)
+            self.assertTrue(any("authoritative URL, scope" in e for e in course.ERRORS))
+            self.assertTrue(any("unsupported supplementary source topic" in e for e in course.ERRORS))
+            self.assertTrue(any("distinguished from index topics" in e for e in course.ERRORS))
         finally:
             course.ERRORS[:] = old_errors
 

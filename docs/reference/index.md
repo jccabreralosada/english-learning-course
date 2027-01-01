@@ -29,3 +29,9 @@ Find a word, verb form, rule or expression **without opening a full lesson**. Th
 **Unit 8:** [8A — Advice and get](../pre_intermediate/unit_08/lesson_a.md), [8B — First conditional](../pre_intermediate/unit_08/lesson_b.md), [8C — Possessive pronouns](../pre_intermediate/unit_08/lesson_c.md), [Revise and Check 7–8](../pre_intermediate/unit_08/revise_and_check.md).
 
 **Unit 9:** [9A — Second conditional and animals](../pre_intermediate/unit_09/lesson_a.md), [9B — Present perfect duration and feelings](../pre_intermediate/unit_09/lesson_b.md), [9C — Biographies and time frames](../pre_intermediate/unit_09/lesson_c.md), [Practical English 5 — Asking how to get there](../pre_intermediate/unit_09/practical_english.md).
+
+**Unit 10:** [10A — Expressing movement, sports and natural activity phrases](../pre_intermediate/unit_10/lesson_a.md), [10B — Phrasal verb word order](../pre_intermediate/unit_10/lesson_b.md), [10C — The passive](../pre_intermediate/unit_10/lesson_c.md), [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).
+
+**Unit 11:** [11A — Past habits and school subjects](../pre_intermediate/unit_11/lesson_a.md), [11B — Possibilities and noun formation](../pre_intermediate/unit_11/lesson_b.md), [11C — Finding similarities and differences](../pre_intermediate/unit_11/lesson_c.md), [Practical English 6 — On the phone](../pre_intermediate/unit_11/practical_english.md).
+
+**Unit 12:** [12A — What had happened before?](../pre_intermediate/unit_12/lesson_a.md), [12B — Passing on a message](../pre_intermediate/unit_12/lesson_b.md), [12C — Asking the right question](../pre_intermediate/unit_12/lesson_c.md), [Revise and Check 11–12](../pre_intermediate/unit_12/revise_and_check.md).

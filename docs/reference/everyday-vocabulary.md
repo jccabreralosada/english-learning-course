@@ -738,3 +738,43 @@ See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
 *Corner, junction/intersection, roundabout, pedestrian crossing/crosswalk, entrance, exit, pavement/sidewalk, block.* *Opposite/across from* means on the facing side; *beside/next to* means adjacent.
 
 See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).
+
+## Sports and activity routes
+
+| Word | Meaning |
+|---|---|
+| court | cancha |
+| pitch / field | cancha de fútbol / campo |
+| racket | raqueta |
+| spectator | espectador |
+| referee | árbitro |
+| score | marcador / marcar |
+
+[Study 10A](../pre_intermediate/unit_10/lesson_a.md).
+
+## Preparing an event
+
+*Registration form* — formulario de inscripción; *spare cable* — cable de repuesto; *parcel* — paquete; *tape* — cinta adhesiva; *supplies* — materiales o suministros.
+
+[Study 10B](../pre_intermediate/unit_10/lesson_b.md).
+
+## Countries, languages and identities
+
+*Colombia – Colombian; Canada – Canadian; Japan – Japanese; France – French; Spain – Spanish.* Capitalize country, nationality and language names. Being based in a country or speaking a language does not establish nationality.
+
+[Study 10C](../pre_intermediate/unit_10/lesson_c.md) · [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).
+
+## School subjects
+
+*Maths/math* — matemáticas; *history* — historia; *geography* — geografía; *biology* — biología; *chemistry* — química; *physics* — física; *art* — arte; *PE* — educación física. Language names take capitals: *English*. [Study 11A](../pre_intermediate/unit_11/lesson_a.md).
+
+## Noun families
+
+*Decide → decision* (decidir → decisión); *invite → invitation* (invitar → invitación); *improve → improvement* (mejorar → mejora); *happy → happiness* (feliz → felicidad); *choose → choice* (elegir → elección). Learn each whole word; not one suffix for every base. [Study 11B](../pre_intermediate/unit_11/lesson_b.md).
+
+## Similarities and differences
+
+Both, neither, the same as, similar to, different from, unlike, whereas, look alike and have something in common help describe shared features and differences. [Study 11C](../pre_intermediate/unit_11/lesson_c.md).
+
+### Time, messages and questions
+*By noon* marks a deadline; *until noon* marks continuation. *Earlier* refers back from another point; *ago* normally counts back from now. [Study 12A](../pre_intermediate/unit_12/lesson_a.md). *How far* asks distance; *how long* asks duration or length; *how often* asks frequency. [Study 12C](../pre_intermediate/unit_12/lesson_c.md).

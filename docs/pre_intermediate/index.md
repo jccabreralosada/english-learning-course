@@ -70,4 +70,27 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 - [9C — Scream queens](unit_09/lesson_c.md): present perfect versus past simple, biographies, career vocabulary and word stress.
 - [Practical English 5 — Asking how to get there](unit_09/practical_english.md): polite questions, directions, clarification and alternative routes.
 
+## Unit 10
+
+- [10A — Into the net](unit_10/lesson_a.md): movement, sports vocabulary and word stress.
+- [10B — Phrasal verb word order](unit_10/lesson_b.md): everyday multiword verbs and linking.
+- [10C — The passive and people from different countries](unit_10/lesson_c.md): passive voice, nationality and language expressions, sound contrasts.
+- [Revise and Check 9–10](unit_10/revise_and_check.md): cumulative hypothetical situations, duration, movement, multiword verbs and passive.
+
+## Unit 11
+
+- [11A — Past habits and school subjects](unit_11/lesson_a.md): used to, changed routines, school subjects and connected speech.
+
+- [11B — Possibilities and noun formation](unit_11/lesson_b.md): might, uncertainty, noun families and moving vowel sounds.
+- [11C — Finding similarities and differences](unit_11/lesson_c.md): so/neither, auxiliary agreement, comparison phrases and th sounds.
+
+- [Practical English 6 — On the phone](unit_11/practical_english.md): telephone communication, clarification and messages.
+
+## Unit 12
+
+- [12A — What had happened before?](unit_12/lesson_a.md): past perfect, time expressions and narrative chronology.
+- [12B — Passing on a message](unit_12/lesson_b.md): reported statements, say/tell and context changes.
+- [12C — Asking the right question](unit_12/lesson_c.md): subject and object questions and question words.
+- [Revise and Check 11–12](unit_12/revise_and_check.md): cumulative formative practice.
+
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

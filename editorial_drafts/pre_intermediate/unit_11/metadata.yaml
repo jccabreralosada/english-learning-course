@@ -1,0 +1,34 @@
+# Proposed source_sections entry; not registered or active.
+  - after_unit: 11
+    type: practical_english
+    episode: 6
+    topic: on the phone
+    page: null
+    grammar: null
+    vocabulary: null
+    pronunciation: null
+    source_topic_gaps:
+    - grammar
+    - vocabulary
+    - pronunciation
+    origin: external_index_confirmed
+    source_references:
+    - type: other_authoritative_index
+      title: Mardin Artuklu University School of Foreign Languages — English Preparatory Program Main Course syllabus (English File Fourth Edition Pre-intermediate)
+      scope: Previously inspected 2026-12-30, weekly programme following Unit 11 corroborates telephone function and placement; current private row unavailable, separate source topics and exact original book page not verified.
+      url: https://www.artuklu.edu.tr/upload/yabanci_diller_yuksek/yuzdeotuz_ingilizce/MC_SYLLABUS_FOR0_PROGRAMME_sona2.pdf
+      verified_against_user_image: false
+    practice_scope_origin: program_extension
+    activity_id: pre_intermediate.unit_11.practical_english
+    prerequisites:
+    - elementary.unit_01.lesson_c
+    - elementary.unit_11.lesson_c
+    - pre_intermediate.unit_01.lesson_a
+    - pre_intermediate.unit_03.lesson_b
+    - pre_intermediate.unit_06.lesson_b
+    - pre_intermediate.unit_11.lesson_b
+    - pre_intermediate.unit_11.lesson_c
+    path: docs/pre_intermediate/unit_11/practical_english.md
+    tutor_protocol: governance/pre_intermediate_unit_11_practical_english_protocol.md
+    editorial_status: in_review
+    content_version: 0.1.0

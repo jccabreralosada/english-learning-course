@@ -219,3 +219,52 @@ See [Pre-intermediate 9C](../pre_intermediate/unit_09/lesson_c.md).
 *Get there; take the next left; go past the café; turn at the corner.*
 
 See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical_english.md).
+
+## Sport movement — irregular verbs
+
+| Base | Past | Participle | Spanish |
+|---|---|---|---|
+| throw | threw | thrown | lanzar |
+| catch | caught | caught | atrapar |
+| beat | beat | beaten | vencer |
+| hit | hit | hit | golpear |
+
+[Study 10A](../pre_intermediate/unit_10/lesson_a.md).
+
+## Multiword verb recall
+
+| Base | Past | Participle | Example |
+|---|---|---|---|
+| wake | woke | woken | wake up |
+| set | set | set | set up |
+| find | found | found | find out |
+| put | put | put | put away |
+
+[Study 10B](../pre_intermediate/unit_10/lesson_b.md).
+
+## Passive participles
+
+| Base | Past | Participle |
+|---|---|---|
+| build | built | built |
+| write | wrote | written |
+| take | took | taken |
+| choose | chose | chosen |
+| speak | spoke | spoken |
+
+[Study 10C](../pre_intermediate/unit_10/lesson_c.md) · [Revise and Check 9–10](../pre_intermediate/unit_10/revise_and_check.md).
+
+## Used to
+
+*I used to study; she used to study; they didn't use to study; did he use to study?* Use the base form after to; don't add a second past marker. A familiarity pattern is different: *I'm used to studying*. [Study 11A](../pre_intermediate/unit_11/lesson_a.md).
+
+## Might
+
+*I might go; she might go; they might not go.* A modal takes the base form, without to or third-person -s. *The meeting might be moved* is a passive possibility. [Study 11B](../pre_intermediate/unit_11/lesson_b.md).
+
+## Auxiliaries in agreement
+
+Present simple do/does, past simple did, present/past be, perfect have/has and modals match the original tense and new subject: *I’ve finished — So has Leo; I didn’t go — Neither did she*. Lexical have uses do in simple present. [Study 11C](../pre_intermediate/unit_11/lesson_c.md).
+
+### Past perfect
+*I had left; she hadn't left; had they left?* Had stays the same for every subject. The next verb is a past participle, not always the past simple form (*had gone*, not *had went*). [Study 12A](../pre_intermediate/unit_12/lesson_a.md).
