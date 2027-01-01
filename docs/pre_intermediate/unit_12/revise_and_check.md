@@ -4,7 +4,7 @@ activity_id: pre_intermediate.unit_12.revise_and_check
 level: pre_intermediate
 unit: 12
 content_version: 0.1.0
-editorial_status: in_review
+editorial_status: published
 source_origin: external_index_confirmed
 prerequisites:
   - pre_intermediate.unit_11.lesson_a

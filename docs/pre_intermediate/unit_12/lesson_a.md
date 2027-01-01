@@ -5,7 +5,7 @@ level: pre_intermediate
 unit: 12
 source_lesson: 12A
 content_version: 0.1.0
-editorial_status: in_review
+editorial_status: published
 cefr_orientation: null
 cefr_alignment: not_mapped
 source_origin: external_index_confirmed

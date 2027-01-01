@@ -5742,7 +5742,7 @@ levels:
       - sports
       - word_stress
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
     - id: pre_intermediate.unit_10.lesson_b
       source_lesson: 10B
       title: Phrasal verb word order
@@ -5814,7 +5814,7 @@ levels:
       - word_order
       - linking
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
     - id: pre_intermediate.unit_10.lesson_c
       source_lesson: 10C
       title: The passive and people from different countries
@@ -5889,7 +5889,7 @@ levels:
       - countries_nationalities
       - sh_ch_j
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
   - number: 11
     status: source_index_confirmed
     source_note: Historical contents outline retained; current private copy does not show Unit 11. Lesson-specific external
@@ -6000,7 +6000,7 @@ levels:
       - school_subjects
       - connected_speech
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
     - id: pre_intermediate.unit_11.lesson_b
       source_lesson: 11B
       title: Possibilities and noun formation
@@ -6074,7 +6074,7 @@ levels:
       - noun_formation
       - vowel_glides
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
     - id: pre_intermediate.unit_11.lesson_c
       source_lesson: 11C
       title: Finding similarities and differences
@@ -6149,7 +6149,7 @@ levels:
       - similarities_differences
       - th_contrast
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
   - number: 12
     status: source_index_confirmed
     source_note: Unit and 1A/1B/1C themes transcribed from original user-supplied complete contents images; section-specific
@@ -6260,7 +6260,7 @@ levels:
       - past_time_expressions
       - letter_i_sounds
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
     - id: pre_intermediate.unit_12.lesson_b
       source_lesson: 12B
       title: Passing on a message
@@ -6338,7 +6338,7 @@ levels:
       - message_accuracy
       - double_consonant_spelling_and_sound
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
     - id: pre_intermediate.unit_12.lesson_c
       source_lesson: 12C
       title: Asking the right question
@@ -6418,7 +6418,7 @@ levels:
       - clarification_questions
       - question_word_pronunciation
       content_version: 0.1.0
-      editorial_status: in_review
+      editorial_status: published
   source_sections:
   - after_unit: 1
     type: practical_english
@@ -6725,7 +6725,7 @@ levels:
     - pre_intermediate.unit_10.lesson_c
     path: docs/pre_intermediate/unit_10/revise_and_check.md
     tutor_protocol: governance/pre_intermediate_unit_10_revise_and_check_protocol.md
-    editorial_status: in_review
+    editorial_status: published
     content_version: 0.1.0
   - after_unit: 11
     type: practical_english
@@ -6760,7 +6760,7 @@ levels:
     - pre_intermediate.unit_11.lesson_c
     path: docs/pre_intermediate/unit_11/practical_english.md
     tutor_protocol: governance/pre_intermediate_unit_11_practical_english_protocol.md
-    editorial_status: in_review
+    editorial_status: published
     content_version: 0.1.0
   - after_unit: 12
     type: revise_and_check
@@ -6793,7 +6793,7 @@ levels:
     - pre_intermediate.unit_12.lesson_c
     path: docs/pre_intermediate/unit_12/revise_and_check.md
     tutor_protocol: governance/pre_intermediate_unit_12_revise_and_check_protocol.md
-    editorial_status: in_review
+    editorial_status: published
     content_version: 0.1.0
   notes: The supplied original Fourth Edition contents images now cover all twelve units. Some small pronunciation symbols
     are recorded as pending exact transcription rather than guessed. Indexed topics only; original Oxford pages are not stored
