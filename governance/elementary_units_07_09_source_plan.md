@@ -4,8 +4,8 @@
 
 Created 24 December 2026 after verified publication of Units 4–6 ([PR #9](https://github.com/jccabreralosada/english-learning-course/pull/9), main `a8dc808a30826c39d13ef7f2a048b898f20e6737`, [Pages run](https://github.com/jccabreralosada/english-learning-course/actions/runs/51687169330)). The twelve new paths returned HTTP 200 with 133 expected H1/H2 headings present. This third batch is a draft; the source map is not a completed lesson or CEFR certification.
 
-- Origin: user-supplied *English File Elementary Fourth Edition* contents page 3, `elementary_2.png`.
-- SHA-256: `9eee12479e1df508214f9f2c49a74869f5eeb9ff5dd772f2f65321a552b90373`, matching the level's existing fingerprint in master_syllabus.yaml.
+- Origin: user-supplied *English File Elementary Fourth Edition* contents page 3, the private reference copy.
+- SHA-256: `[recorded privately]`, matching the level's existing fingerprint in master_syllabus.yaml.
 - Direct visual check: 24 December 2026. The original image is kept private; no scan or commercial learning material is included here. The index establishes topic labels and sequencing, not the textbook's exercises or explanations. Register these specific source fields in each authored lesson or supplement; distinguish independent additions and leave unsupported claims empty.
 
 ## Confirmed sequence and scope

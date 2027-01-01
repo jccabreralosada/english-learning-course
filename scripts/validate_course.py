@@ -33,8 +33,39 @@ def load_yaml(file):
         return yaml.safe_load(handle)
 
 
+def valid_private_evidence_ref(source, owner):
+    return bool(re.fullmatch(r"evidence:" + re.escape(owner) + r":[1-9][0-9]*",
+                             str(source.get("evidence_ref", ""))))
+
+
+def validate_public_evidence(syllabus):
+    """Check public identifiers only; private bytes are reviewed outside CI."""
+    seen = set()
+    forbidden = {"asset", "asset_sha256", "source_file_id", "fingerprint", "sha256"}
+    def visit(value, owner=""):
+        if isinstance(value, dict):
+            owner = value.get("activity_id", value.get("id", owner))
+            if forbidden.intersection(value):
+                fail(f"{owner}: private source fields are prohibited in public curriculum")
+            if "evidence_ref" in value:
+                ref = value["evidence_ref"]
+                if not valid_private_evidence_ref(value, owner):
+                    fail(f"{owner}: invalid evidence reference owner or format")
+                elif ref in seen:
+                    fail(f"{owner}: duplicate evidence reference")
+                else:
+                    seen.add(ref)
+            for item in value.values():
+                visit(item, owner)
+        elif isinstance(value, list):
+            for item in value:
+                visit(item, owner)
+    visit(syllabus)
+
+
 def validate_curriculum():
     syllabus = load_yaml(ROOT / "curriculum/master_syllabus.yaml")
+    validate_public_evidence(syllabus)
     schema = json.loads((ROOT / "curriculum/lesson_metadata.schema.json").read_text(encoding="utf-8"))
     Draft202012Validator.check_schema(schema)
     validator = Draft202012Validator(schema)
@@ -98,9 +129,9 @@ def validate_curriculum():
                 if verification == "source_index_confirmed":
                     if not any(src.get("type") == "user_supplied_index"
                                and src.get("verified_against_user_image") is True
-                               and src.get("asset") and re.fullmatch(r"[a-f0-9]{64}", src.get("asset_sha256", ""))
+                               and valid_private_evidence_ref(src, lid)
                                for src in record.get("source_references", [])):
-                        fail(f"{lid}: direct original-index verification requires a private asset fingerprint")
+                        fail(f"{lid}: direct original-index verification requires a private evidence reference")
                     gaps = set(record.get("source_topic_gaps", []))
                     source_pronunciation = record.get("source_pronunciation")
                     if "pronunciation" in gaps:
@@ -138,12 +169,11 @@ def validate_curriculum():
         fail("Elementary must retain three A/B/C lessons per unit")
     pre = next((l for l in levels if l["id"] == "pre_intermediate"), None)
     if pre and pre.get("coverage") == "complete_contents_index_available":
-        indexed_assets = pre.get("index_provenance", {}).get("source_assets", [])
+        indexed_assets = pre.get("index_provenance", {}).get("source_evidence", [])
         if {x.get("source_page") for x in indexed_assets} != {2, 3} or any(
-            not re.fullmatch(r"[a-f0-9]{64}", x.get("asset_sha256", ""))
-            or not x.get("asset") for x in indexed_assets
+            not valid_private_evidence_ref(x, "pre_intermediate") for x in indexed_assets
         ):
-            fail("Pre-intermediate original index needs two private image fingerprints")
+            fail("Pre-intermediate original index needs two private evidence references")
 
         if [u["number"] for u in pre["units"]] != list(range(1, 13)):
             fail("Complete Pre-intermediate index must contain all twelve units")
@@ -188,9 +218,9 @@ EDITORIAL_LEAKS = [
      "obsolete draft/approval notice"),
     (re.compile(r"\b(?:development\s+branch|branch[- ]only|not\s+(?:yet\s+)?(?:publicly\s+)?deployed|not\s+(?:yet\s+)?published)\b", re.I),
      "obsolete development or publication notice"),
-    (re.compile(r"\b(?:pull\s+request|PR\s*#\d+|squash\s+and\s+merge|editorial_status|asset_sha256)\b", re.I),
+    (re.compile(r"\b(?:pull\s+request|PR\s*#\d+|squash\s+and\s+merge|editorial_status|asset_sha256|evidence_ref)\b", re.I),
      "internal editorial metadata"),
-    (re.compile(r"\b(?:elementary_[12]\.png|curriculum/master_syllabus\.yaml|feature/elementary-unit)\b", re.I),
+    (re.compile(r"\b(?:(?:elementary|pre_intermediate|intermediate|intermediate_plus|upper_intermediate|advanced|advanced_plus)_[0-9]+\.png|curriculum/master_syllabus\.yaml|feature/elementary-unit)\b", re.I),
      "private source or development-path disclosure"),
     (re.compile(r"\blesson\s+id\s*:|\bsha[- ]?256\b", re.I),
      "technical identifiers"),
@@ -327,10 +357,9 @@ def check_supplementary_activities(syllabus, config, require_published=False):
                 fail(f"{aid}: supplementary source origin differs from curriculum")
             if not any(src.get("type") == "user_supplied_index"
                        and src.get("verified_against_user_image") is True
-                       and src.get("asset") and src.get("scope")
-                       and re.fullmatch(r"[a-f0-9]{64}", src.get("asset_sha256", ""))
+                       and src.get("scope") and valid_private_evidence_ref(src, aid)
                        for src in record.get("source_references", [])):
-                fail(f"{aid}: confirmed supplementary activity needs original-index fingerprint and scope")
+                fail(f"{aid}: confirmed supplementary activity needs original-index evidence reference and scope")
             if record.get("practice_scope_origin") != "program_extension":
                 fail(f"{aid}: supplementary practice must be distinguished from index topics")
         elif record.get("origin") == "external_index_confirmed":
@@ -339,7 +368,7 @@ def check_supplementary_activities(syllabus, config, require_published=False):
             if not any(src.get("type") in {"other_authoritative_index", "published_sample_index"}
                        and src.get("verified_against_user_image") is False
                        and re.fullmatch(r"https://[^\s]+", src.get("url", ""))
-                       and src.get("scope") and not src.get("asset_sha256")
+                       and src.get("scope") and not src.get("evidence_ref")
                        for src in record.get("source_references", [])):
                 fail(f"{aid}: externally confirmed supplementary activity needs authoritative URL, scope and explicit non-private verification")
             if record.get("practice_scope_origin") != "program_extension":
