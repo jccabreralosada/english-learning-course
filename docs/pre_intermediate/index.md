@@ -84,4 +84,13 @@ The confirmed contents outline includes **12 units with A/B/C lessons**.
 - [11B — Possibilities and noun formation](unit_11/lesson_b.md): might, uncertainty, noun families and moving vowel sounds.
 - [11C — Finding similarities and differences](unit_11/lesson_c.md): so/neither, auxiliary agreement, comparison phrases and th sounds.
 
+- [Practical English 6 — On the phone](unit_11/practical_english.md): telephone communication, clarification and messages.
+
+## Unit 12
+
+- [12A — What had happened before?](unit_12/lesson_a.md): past perfect, time expressions and narrative chronology.
+- [12B — Passing on a message](unit_12/lesson_b.md): reported statements, say/tell and context changes.
+- [12C — Asking the right question](unit_12/lesson_c.md): subject and object questions and question words.
+- [Revise and Check 11–12](unit_12/revise_and_check.md): cumulative formative practice.
+
 For preparation, explore [Elementary](../elementary/index.md) or look up everyday English in [English Quick Reference](../reference/index.md).

@@ -599,3 +599,10 @@ Use used to + base; after did/didn't use use to + base. A past simple habit is p
 ## Short agreement with so and neither
 
 Use so + auxiliary + subject after affirmative statements (*So do I*); neither/nor + affirmative auxiliary + subject after negative statements (*Neither can she*). Match the tense and new subject: *So does Leo; Neither were they*. For contrast, use *I do / I don’t*. [Study 11C](../pre_intermediate/unit_11/lesson_c.md).
+
+### Earlier past, reported statements and questions
+Use **had + past participle** to look back from a past reference point: *When I arrived, the class had started.* Past simple can show ordered events with a clear connector. [Study 12A](../pre_intermediate/unit_12/lesson_a.md).
+
+With reported statements, *She said she was busy* can report *I'm busy*. If the situation still holds, *She said she is busy* may be natural. Change time and person references only where the new context requires it. Tell usually takes a person; say does not take a direct person object. [Study 12B](../pre_intermediate/unit_12/lesson_b.md).
+
+Ask *Who called you?* about the subject, but *Who did you call?* about the object. Keep auxiliaries already required by the verb pattern: *Who has called? Who has Mina called?* [Study 12C](../pre_intermediate/unit_12/lesson_c.md).

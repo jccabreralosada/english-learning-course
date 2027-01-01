@@ -467,3 +467,6 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 ## Shared interests
 
 Share an interest in, have a lot in common, have similar taste in music, agree with someone, agree on a time, agree to a plan. [Study 11C](../pre_intermediate/unit_11/lesson_c.md).
+
+### Calls and records
+*Take a message, return a call, confirm a number, leave a voicemail, miss a deadline, meet a deadline, pass on a message.* [Practical English 6](../pre_intermediate/unit_11/practical_english.md) · [12A](../pre_intermediate/unit_12/lesson_a.md) · [12B](../pre_intermediate/unit_12/lesson_b.md).

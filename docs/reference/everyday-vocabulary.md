@@ -775,3 +775,6 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 ## Similarities and differences
 
 Both, neither, the same as, similar to, different from, unlike, whereas, look alike and have something in common help describe shared features and differences. [Study 11C](../pre_intermediate/unit_11/lesson_c.md).
+
+### Time, messages and questions
+*By noon* marks a deadline; *until noon* marks continuation. *Earlier* refers back from another point; *ago* normally counts back from now. [Study 12A](../pre_intermediate/unit_12/lesson_a.md). *How far* asks distance; *how long* asks duration or length; *how often* asks frequency. [Study 12C](../pre_intermediate/unit_12/lesson_c.md).

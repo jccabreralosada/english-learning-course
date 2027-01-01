@@ -6184,6 +6184,241 @@ levels:
       pronunciation: question words
       source: user_supplied_index
       source_page: 3
+    lessons:
+    - id: pre_intermediate.unit_12.lesson_a
+      source_lesson: 12A
+      title: What had happened before?
+      source_verification: external_index_confirmed
+      source_references:
+      - type: other_authoritative_index
+        title: Mardin Artuklu University School of Foreign Languages — English Preparatory Program, Main Course syllabus (English
+          File Fourth Edition Pre-intermediate)
+        scope: Section-specific 12A row previously inspected 2026-12-30 confirms past perfect, time expressions and sounds
+          of letter i. No direct private image verification or original textbook page confirmed.
+        url: https://www.artuklu.edu.tr/upload/yabanci_diller_yuksek/yuzdeotuz_ingilizce/MC_SYLLABUS_FOR0_PROGRAMME_sona2.pdf
+        verified_against_user_image: false
+      grammar:
+      - name: past perfect
+        origin: source_index_confirmed
+      - name: earlier past reference, participles, earlier completion and narrative tense contrasts
+        origin: program_extension
+      vocabulary:
+      - name: time expressions
+        origin: source_index_confirmed
+      - name: deadlines, narrative connectors, everyday problem-solving collocations and phrasal verbs
+        origin: program_extension
+      source_pronunciation:
+      - name: the letter i
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_07.lesson_c
+      - elementary.unit_12.lesson_a
+      - pre_intermediate.unit_02.lesson_a
+      - pre_intermediate.unit_02.lesson_b
+      - pre_intermediate.unit_02.lesson_c
+      - pre_intermediate.unit_09.lesson_c
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Use past perfect with a clear past reference point and contrast it with past simple and past continuous.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use time expressions and natural narrative collocations to describe the sequence and outcome of events.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write an original evidence-based account of a fictional unexpected event with a clear chronology.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Reconstruct earlier and later events, ongoing background and an unknown fact from a new spoken story.
+        origin: program_extension
+      - skill: speaking
+        outcome: Explain an unexpected event and retell the sequence with a changed viewpoint and clear past reference points.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Hear and practise common sounds represented by letter i in meaningful words and phrases with actual audio.
+        origin: program_extension
+      writing_outcome: Write a coherent past narrative distinguishing an earlier cause, reference event, background and subsequent
+        outcome.
+      review_tags:
+      - past_perfect
+      - earlier_past_reference
+      - narrative_tense_contrast
+      - past_time_expressions
+      - letter_i_sounds
+      content_version: 0.1.0
+      editorial_status: in_review
+    - id: pre_intermediate.unit_12.lesson_b
+      source_lesson: 12B
+      title: Passing on a message
+      source_verification: external_index_confirmed
+      source_references:
+      - type: other_authoritative_index
+        title: Mardin Artuklu University School of Foreign Languages — English Preparatory Program, Main Course syllabus (English
+          File Fourth Edition Pre-intermediate)
+        scope: Section-specific 12B row previously inspected 2026-12-30 confirms reported speech, say/tell and double consonants.
+          No direct private image verification or original textbook page confirmed.
+        url: https://www.artuklu.edu.tr/upload/yabanci_diller_yuksek/yuzdeotuz_ingilizce/MC_SYLLABUS_FOR0_PROGRAMME_sona2.pdf
+        verified_against_user_image: false
+      grammar:
+      - name: reported speech
+        origin: source_index_confirmed
+      - name: statement backshift and alternatives, pronouns and time/place reference, recognition of reported questions and
+          requests
+        origin: program_extension
+      vocabulary:
+      - name: say or tell
+        origin: source_index_confirmed
+      - name: reporting collocations, message accuracy and everyday phrasal verbs
+        origin: program_extension
+      source_pronunciation:
+      - name: double consonants
+        origin: source_index_confirmed
+      prerequisites:
+      - pre_intermediate.unit_01.lesson_a
+      - pre_intermediate.unit_02.lesson_a
+      - pre_intermediate.unit_03.lesson_b
+      - pre_intermediate.unit_04.lesson_a
+      - pre_intermediate.unit_06.lesson_a
+      - pre_intermediate.unit_12.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Report statements from a specified context using appropriate tense, pronouns and reference expressions.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use say and tell with natural object patterns and selected message-related collocations.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write an accurate fictional handover distinguishing reported information, promises and uncertainty.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify original speaker, purpose, timing, certainty and missing details in a fresh spoken message.
+        origin: program_extension
+      - skill: speaking
+        outcome: Relay a message in a shifted context and negotiate clarification through connected conversation.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Hear and practise natural pronunciations of selected words with doubled consonant spellings using actual
+          audio.
+        origin: program_extension
+      writing_outcome: Write a clear fictional handover with accurate reporting patterns, reference changes and an explicit
+        unresolved detail.
+      review_tags:
+      - reported_statements
+      - backshift_and_reference
+      - say_tell_patterns
+      - message_accuracy
+      - double_consonant_spelling_and_sound
+      content_version: 0.1.0
+      editorial_status: in_review
+    - id: pre_intermediate.unit_12.lesson_c
+      source_lesson: 12C
+      title: Asking the right question
+      source_verification: external_index_confirmed
+      source_references:
+      - type: other_authoritative_index
+        title: Mardin Artuklu University School of Foreign Languages — English Preparatory Program, Main Course syllabus (English
+          File Fourth Edition Pre-intermediate)
+        scope: Section-specific 12C row previously inspected 2026-12-30 confirms questions without auxiliaries, revision of
+          question words and question-word pronunciation. No direct private image verification or original textbook page confirmed.
+        url: https://www.artuklu.edu.tr/upload/yabanci_diller_yuksek/yuzdeotuz_ingilizce/MC_SYLLABUS_FOR0_PROGRAMME_sona2.pdf
+        verified_against_user_image: false
+      grammar:
+      - name: questions without auxiliaries
+        origin: source_index_confirmed
+      - name: subject/object distinction, required auxiliaries across tenses and modals, negative and emphatic exceptions,
+          embedded question review
+        origin: program_extension
+      vocabulary:
+      - name: revision of question words
+        origin: source_index_confirmed
+      - name: information question phrases, question-word contrasts and clarification collocations
+        origin: program_extension
+      source_pronunciation:
+      - name: question words
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_03.lesson_c
+      - elementary.unit_12.lesson_c
+      - pre_intermediate.unit_01.lesson_a
+      - pre_intermediate.unit_02.lesson_a
+      - pre_intermediate.unit_04.lesson_a
+      - pre_intermediate.unit_06.lesson_a
+      - pre_intermediate.unit_12.lesson_b
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Form subject and object questions with the correct verb form and auxiliary when required.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Select question words and natural clarification phrases that request the intended information.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Prepare questions for a fictional inquiry and write an evidence-based summary distinguishing known and unknown
+          facts.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify the information requested by a spoken question and respond from an original spoken record.
+        origin: program_extension
+      - skill: speaking
+        outcome: Sustain a role-based interview using spontaneous follow-up, repair, and accurate subject/object question
+          patterns.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Hear and practise selected question-word sounds and meaningful question rhythm with actual audio.
+        origin: program_extension
+      writing_outcome: Write a clear inquiry and summary using varied question types, accurate auxiliary placement and explicit
+        unknowns.
+      review_tags:
+      - subject_object_questions
+      - auxiliary_selection
+      - question_words
+      - clarification_questions
+      - question_word_pronunciation
+      content_version: 0.1.0
+      editorial_status: in_review
   source_sections:
   - after_unit: 1
     type: practical_english
@@ -6496,11 +6731,70 @@ levels:
     type: practical_english
     episode: 6
     topic: on the phone
-    page: 92
+    page: null
+    grammar: null
+    vocabulary: null
+    pronunciation: null
+    source_topic_gaps:
+    - grammar
+    - vocabulary
+    - pronunciation
+    origin: external_index_confirmed
+    source_references:
+    - type: other_authoritative_index
+      title: Mardin Artuklu University School of Foreign Languages — English Preparatory Program Main Course syllabus (English
+        File Fourth Edition Pre-intermediate)
+      scope: Previously inspected 2026-12-30, weekly programme following Unit 11 corroborates telephone function and placement;
+        current private row unavailable, separate source topics and exact original book page not verified.
+      url: https://www.artuklu.edu.tr/upload/yabanci_diller_yuksek/yuzdeotuz_ingilizce/MC_SYLLABUS_FOR0_PROGRAMME_sona2.pdf
+      verified_against_user_image: false
+    practice_scope_origin: program_extension
+    activity_id: pre_intermediate.unit_11.practical_english
+    prerequisites:
+    - elementary.unit_01.lesson_c
+    - elementary.unit_11.lesson_c
+    - pre_intermediate.unit_01.lesson_a
+    - pre_intermediate.unit_03.lesson_b
+    - pre_intermediate.unit_06.lesson_b
+    - pre_intermediate.unit_11.lesson_b
+    - pre_intermediate.unit_11.lesson_c
+    path: docs/pre_intermediate/unit_11/practical_english.md
+    tutor_protocol: governance/pre_intermediate_unit_11_practical_english_protocol.md
+    editorial_status: in_review
+    content_version: 0.1.0
   - after_unit: 12
     type: revise_and_check
     scope: 11&12
-    page: 100
+    page: null
+    grammar: null
+    vocabulary: null
+    pronunciation: null
+    source_topic_gaps:
+    - grammar
+    - vocabulary
+    - pronunciation
+    origin: external_index_confirmed
+    source_references:
+    - type: other_authoritative_index
+      title: Mardin Artuklu University School of Foreign Languages — English Preparatory Program Main Course syllabus (English
+        File Fourth Edition Pre-intermediate)
+      scope: Previously inspected 2026-12-30 programme corroborates review placement after Unit 12; exact textbook page and
+        separate review topic cells unavailable for direct verification.
+      url: https://www.artuklu.edu.tr/upload/yabanci_diller_yuksek/yuzdeotuz_ingilizce/MC_SYLLABUS_FOR0_PROGRAMME_sona2.pdf
+      verified_against_user_image: false
+    practice_scope_origin: program_extension
+    activity_id: pre_intermediate.unit_12.revise_and_check
+    prerequisites:
+    - pre_intermediate.unit_11.lesson_a
+    - pre_intermediate.unit_11.lesson_b
+    - pre_intermediate.unit_11.lesson_c
+    - pre_intermediate.unit_12.lesson_a
+    - pre_intermediate.unit_12.lesson_b
+    - pre_intermediate.unit_12.lesson_c
+    path: docs/pre_intermediate/unit_12/revise_and_check.md
+    tutor_protocol: governance/pre_intermediate_unit_12_revise_and_check_protocol.md
+    editorial_status: in_review
+    content_version: 0.1.0
   notes: The supplied original Fourth Edition contents images now cover all twelve units. Some small pronunciation symbols
     are recorded as pending exact transcription rather than guessed. Indexed topics only; original Oxford pages are not stored
     in the public repository.

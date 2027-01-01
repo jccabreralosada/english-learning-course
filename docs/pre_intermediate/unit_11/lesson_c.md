@@ -295,3 +295,5 @@ After meaningful turns, ask for two to four useful corrections and try the revis
 - Use short replies to listen and connect, then ask follow-up questions.
 
 Review [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Everyday Vocabulary](../../reference/everyday-vocabulary.md), [Collocations](../../reference/collocations.md), [Useful Expressions](../../reference/useful-expressions.md), [Confusing Words](../../reference/confusing-words.md) and [11B](lesson_b.md), or return to [Pre-intermediate](../index.md).
+
+**Continue:** [Practical English 6](practical_english.md).

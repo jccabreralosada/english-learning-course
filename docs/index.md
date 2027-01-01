@@ -96,7 +96,9 @@ After the Elementary review, advance to [Pre-intermediate](pre_intermediate/inde
 
 - **Unit 10 — Movement and sports:** [10A — Expressing movement](pre_intermediate/unit_10/lesson_a.md), [10B — Phrasal verb word order](pre_intermediate/unit_10/lesson_b.md), [10C — The passive](pre_intermediate/unit_10/lesson_c.md), [Revise and Check 9–10](pre_intermediate/unit_10/revise_and_check.md).
 
-- **Unit 11 — Past habits, possibilities and similarities:** [11A — Past habits and school subjects](pre_intermediate/unit_11/lesson_a.md), [11B — Possibilities and noun formation](pre_intermediate/unit_11/lesson_b.md), [11C — Finding similarities and differences](pre_intermediate/unit_11/lesson_c.md).
+- **Unit 11 — Past habits, possibilities and similarities:** [11A — Past habits and school subjects](pre_intermediate/unit_11/lesson_a.md), [11B — Possibilities and noun formation](pre_intermediate/unit_11/lesson_b.md), [11C — Finding similarities and differences](pre_intermediate/unit_11/lesson_c.md), [Practical English 6 — On the phone](pre_intermediate/unit_11/practical_english.md).
+
+- **Unit 12 — Earlier events, messages and questions:** [12A — What had happened before?](pre_intermediate/unit_12/lesson_a.md), [12B — Passing on a message](pre_intermediate/unit_12/lesson_b.md), [12C — Asking the right question](pre_intermediate/unit_12/lesson_c.md), [Revise and Check 11–12](pre_intermediate/unit_12/revise_and_check.md).
 
 ## Six connected skills
 

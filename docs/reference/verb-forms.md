@@ -265,3 +265,6 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 ## Auxiliaries in agreement
 
 Present simple do/does, past simple did, present/past be, perfect have/has and modals match the original tense and new subject: *I’ve finished — So has Leo; I didn’t go — Neither did she*. Lexical have uses do in simple present. [Study 11C](../pre_intermediate/unit_11/lesson_c.md).
+
+### Past perfect
+*I had left; she hadn't left; had they left?* Had stays the same for every subject. The next verb is a past participle, not always the past simple form (*had gone*, not *had went*). [Study 12A](../pre_intermediate/unit_12/lesson_a.md).

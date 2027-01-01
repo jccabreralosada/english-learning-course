@@ -333,3 +333,6 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 ## Finding shared interests
 
 *Get along with* (British also *get on with*): have a friendly relationship. *Find out*: discover information. *Find out what the club offers.* [Study 11C](../pre_intermediate/unit_11/lesson_c.md).
+
+### Calls and messages
+*Call back* = return a call; *hold on* = wait briefly; *pass on a message* = communicate it to another person; *write down the number* = record it in writing. With a pronoun: *write it down*, *pass it on*. [Practical English 6](../pre_intermediate/unit_11/practical_english.md).

@@ -44,6 +44,9 @@ The English Learning Program tutor must retrieve the approved main revision at t
    For Pre-intermediate 10A, 10B and 10C use [pre_intermediate_unit_10_tutor_protocol.md](pre_intermediate_unit_10_tutor_protocol.md), exact sections pre_intermediate.unit_10.lesson_a, pre_intermediate.unit_10.lesson_b and pre_intermediate.unit_10.lesson_c.
    For pre_intermediate.unit_10.revise_and_check use [pre_intermediate_unit_10_revise_and_check_protocol.md](pre_intermediate_unit_10_revise_and_check_protocol.md), matching the exact activity ID.
    For Pre-intermediate 11A–C use [pre_intermediate_unit_11_tutor_protocol.md](pre_intermediate_unit_11_tutor_protocol.md), exact sections pre_intermediate.unit_11.lesson_a, pre_intermediate.unit_11.lesson_b and pre_intermediate.unit_11.lesson_c.
+   For pre_intermediate.unit_11.practical_english use [pre_intermediate_unit_11_practical_english_protocol.md](pre_intermediate_unit_11_practical_english_protocol.md), matching the exact activity ID.
+   For Pre-intermediate 12A–C use [pre_intermediate_unit_12_tutor_protocol.md](pre_intermediate_unit_12_tutor_protocol.md), exact sections pre_intermediate.unit_12.lesson_a, pre_intermediate.unit_12.lesson_b and pre_intermediate.unit_12.lesson_c.
+   For pre_intermediate.unit_12.revise_and_check use [pre_intermediate_unit_12_revise_and_check_protocol.md](pre_intermediate_unit_12_revise_and_check_protocol.md), matching the exact activity ID.
 4. Find the exact second-level heading matching the identifier; use only that section until the next second-level heading. Combine it with the public page and general pedagogical guidelines. If the file or heading is missing or inaccessible, disclose the limitation and use only verified public learning objectives. Do not fabricate assessments or evidence.
 5. This is a documented read-only interface, not a guarantee of automatic configuration of the separate ChatGPT project. Private assessment rubrics and progress remain separate.
 
