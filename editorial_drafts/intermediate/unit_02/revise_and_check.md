@@ -101,7 +101,7 @@ Do the items without looking at the answers, then revisit any unclear concept. N
 
 ## 4. Vocabulary and conversational retrieval
 
-1. Choose: *dice / stir* an onion into small pieces.
+1. Choose: *chop / stir* an onion into small pieces.
 2. Complete: We're running ___ of flour.
 3. Which describes personality: *What is she like? / What does she like?*
 4. Complete: I get ___ well with my cousin.
@@ -116,7 +116,7 @@ Do the items without looking at the answers, then revisit any unclear concept. N
 
 ### Vocabulary and conversation answers
 
-1. *dice* — cut into small cubes; stir mixes.
+1. *chop* — cut into pieces; stir mixes.
 2. *out* — run out of a supply.
 3. *What is she like?* — character; the other asks about preferences.
 4. *on* or *along* — good relationship.
