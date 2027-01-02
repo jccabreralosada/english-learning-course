@@ -37,7 +37,7 @@ For each row, the public ID follows `evidence:intermediate.unit_01.lesson_a:1` w
 - [x] 1A: original editorial draft, metadata, 15 mixed exercises plus 8 vocabulary practice items, writing and tutor protocol; final integration/QA pending.
 - [x] 1B and Practical English 1: original editorial drafts, proposed metadata and tutor protocols. 1B includes 18 grammar and 10 vocabulary items; PE1 includes 16 formative conversation items. Final integration/QA pending.
 - [x] 2A, 2B and Revise and Check 1–2: original editorial drafts, proposed metadata and exact-ID tutor protocols; 2A and 2B each include 18 grammar and 10 vocabulary items; review includes 30 retrieval items plus integrated Writing. Final integration/QA pending.
-- [ ] 3A, 3B and Practical English 2: same checks.
+- [x] 3A, 3B and Practical English 2: original editorial drafts, proposed metadata and exact-ID tutor protocols. 3A and 3B each include 18 grammar and 10 vocabulary items; PE2 includes 18 formative dialogue items. Final integration/QA pending.
 - [ ] Validate prerequisites, IDs, public evidence references, metadata and oral protocol index.
 - [ ] Update Quick Reference progressively, Home, Curriculum, level navigation and next/previous links.
 - [ ] Review semantic accuracy, Spanish-speaker errors, accepted alternatives, writing checklists, original purposeful visuals and alt text.
@@ -48,6 +48,6 @@ For each row, the public ID follows `evidence:intermediate.unit_01.lesson_a:1` w
 
 ## Continuity checkpoint
 
-Units 1 and 2 now have six draft learner activities with corresponding metadata and tutor protocol drafts under `editorial_drafts/intermediate/unit_01/` and `unit_02/`. Continue with 3A, 3B and Practical English 2, using the same evidence and editorial gates. The draft files are not registered in the live course, and all academic integration, navigation, accessibility and exact-head release checks remain open. No published state change is authorised until the full batch passes.
+Units 1–3 now have all nine editorial draft activities, metadata and tutor protocols under `editorial_drafts/intermediate/unit_01/`, `unit_02/` and `unit_03/`. Next: integrate all nine into the actual learner site with draft status, validate the syllabus, metadata, prerequisites and tutor index, add Quick Reference and navigation links, then audit the complete rendered candidate in both themes and viewports. Do not open a new batch. Only synchronize published status after the full review and release gates pass. The draft files are not registered in the live course, and all academic integration, navigation, accessibility and exact-head release checks remain open. No published state change is authorised until the full batch passes.
 
 Do not alter official assessment criteria, personal progress, publication state or site structure during draft authoring.
