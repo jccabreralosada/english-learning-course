@@ -35,3 +35,9 @@ Find a word, verb form, rule or expression **without opening a full lesson**. Th
 **Unit 11:** [11A — Past habits and school subjects](../pre_intermediate/unit_11/lesson_a.md), [11B — Possibilities and noun formation](../pre_intermediate/unit_11/lesson_b.md), [11C — Finding similarities and differences](../pre_intermediate/unit_11/lesson_c.md), [Practical English 6 — On the phone](../pre_intermediate/unit_11/practical_english.md).
 
 **Unit 12:** [12A — What had happened before?](../pre_intermediate/unit_12/lesson_a.md), [12B — Passing on a message](../pre_intermediate/unit_12/lesson_b.md), [12C — Asking the right question](../pre_intermediate/unit_12/lesson_c.md), [Revise and Check 11–12](../pre_intermediate/unit_12/revise_and_check.md).
+
+## Intermediate coverage — Units 1–3
+
+- **Unit 1 — Present-time contrasts, cooking and future plans:** [1A — What are we cooking today?](../intermediate/unit_01/lesson_a.md) · [1B — Let's get everyone together](../intermediate/unit_01/lesson_b.md) · [Practical English 1 — Reacting and keeping a conversation going](../intermediate/unit_01/practical_english.md).
+- **Unit 2 — Experiences, money and ongoing activities:** [2A — Have you ever paid for something you didn't need?](../intermediate/unit_02/lesson_a.md) · [2B — How long have you been working on it?](../intermediate/unit_02/lesson_b.md) · [Revise and Check 1–2 — Plans, experiences and progress](../intermediate/unit_02/revise_and_check.md).
+- **Unit 3 — Transport, articles and giving opinions:** [3A — Which way should we travel?](../intermediate/unit_03/lesson_a.md) · [3B — What are we talking about?](../intermediate/unit_03/lesson_b.md) · [Practical English 2 — Giving opinions and finding agreement](../intermediate/unit_03/practical_english.md).
