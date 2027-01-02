@@ -336,3 +336,6 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 
 ### Calls and messages
 *Call back* = return a call; *hold on* = wait briefly; *pass on a message* = communicate it to another person; *write down the number* = record it in writing. With a pronoun: *write it down*, *pass it on*. [Practical English 6](../pre_intermediate/unit_11/practical_english.md).
+
+### Cooking and journeys
+*Run out of milk* = have none left; *pick up an ingredient* = collect or buy it; *get on a bus* = board it; *get off at the next stop* = leave the vehicle there. [1A](../intermediate/unit_01/lesson_a.md) · [3A](../intermediate/unit_03/lesson_a.md).
