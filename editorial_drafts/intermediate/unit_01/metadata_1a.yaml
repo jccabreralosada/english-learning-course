@@ -1,0 +1,105 @@
+{
+  "id": "intermediate.unit_01.lesson_a",
+  "source_lesson": "1A",
+  "title": "What are we cooking today?",
+  "source_verification": "source_index_confirmed",
+  "source_references": [
+    {
+      "type": "user_supplied_index",
+      "title": "English File Intermediate, fourth edition — contents",
+      "scope": "1A grammar, food and cooking, short and long vowel contrasts; topic scope only",
+      "verified_against_user_image": true,
+      "evidence_ref": "evidence:intermediate.unit_01.lesson_a:1"
+    }
+  ],
+  "grammar": [
+    {
+      "name": "present simple and continuous; action and non-action verbs",
+      "origin": "source_index_confirmed"
+    },
+    {
+      "name": "time-frame contrasts, changing verb meanings and pragmatic exceptions",
+      "origin": "program_extension"
+    }
+  ],
+  "vocabulary": [
+    {
+      "name": "food and cooking",
+      "origin": "source_index_confirmed"
+    },
+    {
+      "name": "preparation collocations, flavour, texture, quantities and everyday phrasal verbs",
+      "origin": "program_extension"
+    }
+  ],
+  "source_pronunciation": [
+    {
+      "name": "short and long vowel contrasts",
+      "origin": "source_index_confirmed"
+    }
+  ],
+  "prerequisites": [
+    "pre_intermediate.unit_01.lesson_b",
+    "pre_intermediate.unit_01.lesson_c"
+  ],
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "writing",
+    "listening",
+    "speaking",
+    "pronunciation"
+  ],
+  "cefr": {
+    "target_band": null,
+    "alignment": "not_mapped",
+    "descriptor_reference": null
+  },
+  "objectives": [
+    {
+      "skill": "grammar",
+      "text": "Contrast usual routines, states, temporary actions and changing situations, choosing verb forms by meaning.",
+      "origin": "program_extension",
+      "verification": "provisional"
+    },
+    {
+      "skill": "vocabulary",
+      "text": "Use cooking actions, quantities, flavours, textures and natural collocations in a familiar scenario.",
+      "origin": "program_extension",
+      "verification": "provisional"
+    },
+    {
+      "skill": "writing",
+      "text": "Write a coherent message about meal routines and temporary changes, with a practical suggestion.",
+      "origin": "program_extension",
+      "verification": "provisional"
+    }
+  ],
+  "oral_activities": [
+    {
+      "skill": "listening",
+      "outcome": "Recognise usual and temporary events in a new spoken kitchen situation and confirm details.",
+      "origin": "program_extension"
+    },
+    {
+      "skill": "speaking",
+      "outcome": "Negotiate a cooking plan, explain a routine and describe a current change with follow-up.",
+      "origin": "program_extension"
+    },
+    {
+      "skill": "pronunciation",
+      "outcome": "Recognise and practise meaningful short and long vowel contrasts using actual spoken models.",
+      "origin": "program_extension"
+    }
+  ],
+  "writing_outcome": "Write a coherent meal-planning message contrasting general routines and temporary situations.",
+  "review_tags": [
+    "present_simple",
+    "present_continuous",
+    "state_action_verbs",
+    "food_and_cooking",
+    "vowel_contrast"
+  ],
+  "content_version": "0.1.0",
+  "editorial_status": "draft"
+}

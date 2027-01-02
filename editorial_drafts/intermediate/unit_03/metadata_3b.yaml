@@ -1,0 +1,110 @@
+{
+  "id": "intermediate.unit_03.lesson_b",
+  "source_lesson": "3B",
+  "title": "What are we talking about?",
+  "source_verification": "source_index_confirmed",
+  "source_references": [
+    {
+      "type": "user_supplied_index",
+      "title": "English File Intermediate, fourth edition — contents",
+      "scope": "3B a/an, the and no article; verbs/adjectives with prepositions; weak vowel and two pronunciations of the; topic scope only",
+      "verified_against_user_image": true,
+      "evidence_ref": "evidence:intermediate.unit_03.lesson_b:1"
+    }
+  ],
+  "grammar": [
+    {
+      "name": "articles: a/an, the and no article",
+      "origin": "source_index_confirmed"
+    },
+    {
+      "name": "countability, shared reference, institutional expressions and geographical patterns",
+      "origin": "program_extension"
+    }
+  ],
+  "vocabulary": [
+    {
+      "name": "verb and adjective + preposition collocations",
+      "origin": "source_index_confirmed"
+    },
+    {
+      "name": "meaning contrasts, preposition complements and community project collocations",
+      "origin": "program_extension"
+    }
+  ],
+  "source_pronunciation": [
+    {
+      "name": "weak vowel (schwa) and two pronunciations of the",
+      "origin": "source_index_confirmed"
+    }
+  ],
+  "prerequisites": [
+    "elementary.unit_02.lesson_a",
+    "elementary.unit_09.lesson_a",
+    "pre_intermediate.unit_05.lesson_c",
+    "intermediate.unit_01.lesson_a",
+    "intermediate.unit_03.lesson_a"
+  ],
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "writing",
+    "listening",
+    "speaking",
+    "pronunciation"
+  ],
+  "cefr": {
+    "target_band": null,
+    "alignment": "not_mapped",
+    "descriptor_reference": null
+  },
+  "objectives": [
+    {
+      "skill": "grammar",
+      "text": "Select a/an, the or zero article by countability, reference, sound and contextual meaning.",
+      "origin": "program_extension",
+      "verification": "provisional"
+    },
+    {
+      "skill": "vocabulary",
+      "text": "Use verb/adjective plus preposition chunks and relevant meaning contrasts accurately.",
+      "origin": "program_extension",
+      "verification": "provisional"
+    },
+    {
+      "skill": "writing",
+      "text": "Write a coherent announcement introducing and identifying referents and using natural collocations.",
+      "origin": "program_extension",
+      "verification": "provisional"
+    }
+  ],
+  "oral_activities": [
+    {
+      "skill": "listening",
+      "outcome": "Identify intended referents and contextual relationships in a new spoken community announcement.",
+      "origin": "program_extension"
+    },
+    {
+      "skill": "speaking",
+      "outcome": "Discuss responsibilities and interests, resolve unclear reference and sustain a conversation.",
+      "origin": "program_extension"
+    },
+    {
+      "skill": "pronunciation",
+      "outcome": "Recognise and practise weak article vowels and common pronunciations of the using actual audio.",
+      "origin": "program_extension"
+    }
+  ],
+  "writing_outcome": "Write an organised community announcement with accurate article choices and verb/adjective preposition collocations.",
+  "review_tags": [
+    "articles",
+    "countability",
+    "definite_reference",
+    "zero_article",
+    "preposition_collocations",
+    "weak_forms",
+    "the_pronunciation"
+  ],
+  "content_version": "0.1.0",
+  "editorial_status": "draft"
+}

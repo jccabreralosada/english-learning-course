@@ -244,3 +244,5 @@ Ask for two to four prioritized corrections after meaningful exchanges. Reformul
 Return to the [Pre-intermediate route](../index.md), [Unit 11](../unit_11/lesson_a.md), or [Unit 12](lesson_a.md). Review [Grammar Rules](../../reference/grammar-rules.md), [Verb Forms](../../reference/verb-forms.md), [Collocations](../../reference/collocations.md), [Useful Expressions](../../reference/useful-expressions.md) and [Confusing Words](../../reference/confusing-words.md).
 
 **Previous:** [12C](lesson_c.md) · **Continue:** [Intermediate overview](../../intermediate/index.md).
+
+**Next level:** [Intermediate 1A](../../intermediate/unit_01/lesson_a.md).

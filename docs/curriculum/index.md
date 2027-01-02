@@ -37,3 +37,10 @@ Grammar, Vocabulary, Writing, Listening, Speaking and Pronunciation matter equal
 
 Need to check a form quickly? Open [English Quick Reference](../reference/index.md).
 
+## Intermediate — Study route
+
+| Unit | Lessons and companion practice |
+|---|---|
+| 1 · Present-time contrasts, cooking and future plans | [1A — What are we cooking today?](../intermediate/unit_01/lesson_a.md) · [1B — Let's get everyone together](../intermediate/unit_01/lesson_b.md) · [Practical English 1 — Reacting and keeping a conversation going](../intermediate/unit_01/practical_english.md) |
+| 2 · Experiences, money and ongoing activities | [2A — Have you ever paid for something you didn't need?](../intermediate/unit_02/lesson_a.md) · [2B — How long have you been working on it?](../intermediate/unit_02/lesson_b.md) · [Revise and Check 1–2 — Plans, experiences and progress](../intermediate/unit_02/revise_and_check.md) |
+| 3 · Transport, articles and giving opinions | [3A — Which way should we travel?](../intermediate/unit_03/lesson_a.md) · [3B — What are we talking about?](../intermediate/unit_03/lesson_b.md) · [Practical English 2 — Giving opinions and finding agreement](../intermediate/unit_03/practical_english.md) |

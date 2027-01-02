@@ -395,3 +395,6 @@ Use similar to, the same as and different from (different to in British English 
 
 ### Say / tell; before / ago
 *Say something (to someone); tell someone something.* Fixed expressions include *tell the truth* and *tell a story*. [Study 12B](../pre_intermediate/unit_12/lesson_b.md). *Two days ago* normally counts from now; *two days before* can count from a past event. [Study 12A](../pre_intermediate/unit_12/lesson_a.md).
+
+### For / since; borrow / lend
+*For three weeks* describes duration; *since Monday* gives a starting point. *Borrow* means receive temporarily; *lend* means give temporarily. [2A](../intermediate/unit_02/lesson_a.md) · [2B](../intermediate/unit_02/lesson_b.md).

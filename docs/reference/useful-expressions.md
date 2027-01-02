@@ -505,3 +505,6 @@ See [Pre-intermediate Practical English 5](../pre_intermediate/unit_09/practical
 *Could I speak to Maya, please? Could you hold for a moment? May I take a message? Let me read that back to you.* Repeat details rather than guess them. [Practical English 6](../pre_intermediate/unit_11/practical_english.md).
 
 *She said that the room was free. She told me to wait.* The second example is a reported instruction, not a statement; focus on the distinction between *say something* and *tell someone something*. [Study 12B](../pre_intermediate/unit_12/lesson_b.md).
+
+### Reactions and views
+*That's good news! That sounds frustrating. What happened next? I see your point. I'm not sure I agree. Could we consider another option?* Match tone to the context; invite the other person to explain. [Practical English 1](../intermediate/unit_01/practical_english.md) · [Practical English 2](../intermediate/unit_03/practical_english.md).
