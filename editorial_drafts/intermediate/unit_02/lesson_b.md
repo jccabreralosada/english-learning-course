@@ -2,7 +2,7 @@
 
 **Editorial draft — not yet in public navigation.**
 
-Lesson ID: `intermediate.unit_02.lesson_b`. Verified topic scope: present perfect with for/since, present perfect continuous, strong adjectives and sentence stress. The explanations, projects, examples, writing and tutor activities are original. Retrieve Pre-intermediate 4A–4B, Intermediate 1A (state/action verbs) and 2A (time perspective).
+Lesson ID: `intermediate.unit_02.lesson_b`. Verified topic scope: present perfect with for/since, present perfect continuous, strong adjectives and sentence stress. The explanations, projects, examples, writing and tutor activities are original. Retrieve Pre-intermediate 4A–4B and 9B, Intermediate 1A (state/action verbs) and 2A (time perspective).
 
 ## Learning goals
 
@@ -121,7 +121,6 @@ Instantaneous completed events typically prefer the simple: *I've lost my keys* 
 | funny | hilarious | His story was hilarious. |
 | interesting | fascinating | The workshop was fascinating. |
 | happy | delighted / thrilled | I'm delighted with the progress. |
-| impossible | impossible (non-gradable in its literal sense) | It's completely impossible without the key. |
 
 Strong adjectives are not identical to ordinary adjectives + very. *Furious* conveys intense anger; *terrified* intense fear; *delighted* strong pleasure. *Starving* and *freezing* can be everyday exaggerations (*I'm starving!* when very hungry) but their literal meanings can be serious; avoid trivialising a real emergency.
 
