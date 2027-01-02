@@ -606,3 +606,11 @@ Use **had + past participle** to look back from a past reference point: *When I 
 With reported statements, *She said she was busy* can report *I'm busy*. If the situation still holds, *She said she is busy* may be natural. Change time and person references only where the new context requires it. Tell usually takes a person; say does not take a direct person object. [Study 12B](../pre_intermediate/unit_12/lesson_b.md).
 
 Ask *Who called you?* about the subject, but *Who did you call?* about the object. Keep auxiliaries already required by the verb pattern: *Who has called? Who has Mina called?* [Study 12C](../pre_intermediate/unit_12/lesson_c.md).
+
+### Intermediate: choosing meaning before form
+- Present simple for usual facts and states; present continuous for an activity or situation in progress or temporary: *I think it's ready / I'm thinking about dinner*. [1A](../intermediate/unit_01/lesson_a.md).
+- Future: *We're meeting at six* (arrangement), *We're going to cook* (intention), *I'll bring bread* (decision or offer). Context can support more than one form. [1B](../intermediate/unit_01/lesson_b.md).
+- Present perfect connects an experience or period to now; past simple locates a completed event: *Have you ever bought one? When did you buy it?* [2A](../intermediate/unit_02/lesson_a.md).
+- *I've known her for years* (state); *I've been working all morning* (activity). Compare completed quantity with ongoing duration. [2B](../intermediate/unit_02/lesson_b.md).
+- *A little faster*, *much less expensive*, *the most convenient of the three*. Compare within a clear group. [3A](../intermediate/unit_03/lesson_a.md).
+- *A bus* (one unspecified bus); *the bus* (identifiable bus); *buses* (general category). Choose *a/an* by sound, not spelling. [3B](../intermediate/unit_03/lesson_b.md).
