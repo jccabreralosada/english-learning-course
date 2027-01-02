@@ -268,3 +268,6 @@ Present simple do/does, past simple did, present/past be, perfect have/has and m
 
 ### Past perfect
 *I had left; she hadn't left; had they left?* Had stays the same for every subject. The next verb is a past participle, not always the past simple form (*had gone*, not *had went*). [Study 12A](../pre_intermediate/unit_12/lesson_a.md).
+
+### Intermediate present perfect simple and continuous
+*She has finished / She has been working.* Both use *has/have*; the continuous adds *been + -ing*. With states, the simple form often fits better (*I've known him since June*). [2B](../intermediate/unit_02/lesson_b.md).
