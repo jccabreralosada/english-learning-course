@@ -36,7 +36,7 @@ For each row, the public ID follows `evidence:intermediate.unit_01.lesson_a:1` w
 - [x] Verify topic boundaries and sequence for all nine entries; preserve private evidence separately.
 - [x] 1A: original editorial draft, metadata, 15 mixed exercises plus 8 vocabulary practice items, writing and tutor protocol; final integration/QA pending.
 - [x] 1B and Practical English 1: original editorial drafts, proposed metadata and tutor protocols. 1B includes 18 grammar and 10 vocabulary items; PE1 includes 16 formative conversation items. Final integration/QA pending.
-- [ ] 2A, 2B and Revise and Check 1–2: same checks, cumulative retrieval.
+- [x] 2A, 2B and Revise and Check 1–2: original editorial drafts, proposed metadata and exact-ID tutor protocols; 2A and 2B each include 18 grammar and 10 vocabulary items; review includes 30 retrieval items plus integrated Writing. Final integration/QA pending.
 - [ ] 3A, 3B and Practical English 2: same checks.
 - [ ] Validate prerequisites, IDs, public evidence references, metadata and oral protocol index.
 - [ ] Update Quick Reference progressively, Home, Curriculum, level navigation and next/previous links.
@@ -48,6 +48,6 @@ For each row, the public ID follows `evidence:intermediate.unit_01.lesson_a:1` w
 
 ## Continuity checkpoint
 
-Unit 1 now has three draft learner activities with corresponding metadata and tutor protocol drafts under `editorial_drafts/intermediate/unit_01/`. Continue with Unit 2A, then 2B and Revise and Check 1–2, using the same evidence and editorial gates. The draft files are not registered in the live course, and all academic integration, navigation, accessibility and exact-head release checks remain open. No published state change is authorised until the full batch passes.
+Units 1 and 2 now have six draft learner activities with corresponding metadata and tutor protocol drafts under `editorial_drafts/intermediate/unit_01/` and `unit_02/`. Continue with 3A, 3B and Practical English 2, using the same evidence and editorial gates. The draft files are not registered in the live course, and all academic integration, navigation, accessibility and exact-head release checks remain open. No published state change is authorised until the full batch passes.
 
 Do not alter official assessment criteria, personal progress, publication state or site structure during draft authoring.
