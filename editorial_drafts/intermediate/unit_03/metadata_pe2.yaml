@@ -1,0 +1,32 @@
+# Proposed source_sections entry; not registered or active.
+after_unit: 3
+type: practical_english
+episode: 2
+topic: giving opinions
+page: null
+grammar: null
+vocabulary: null
+pronunciation: null
+source_topic_gaps:
+  - grammar
+  - vocabulary
+  - pronunciation
+origin: source_index_confirmed
+source_references:
+  - type: user_supplied_index
+    title: English File Intermediate, fourth edition — contents
+    scope: Episode 2 conversational function and placement; no separate grammar, vocabulary or pronunciation topic asserted.
+    verified_against_user_image: true
+    evidence_ref: evidence:intermediate.unit_03.practical_english:1
+practice_scope_origin: program_extension
+activity_id: intermediate.unit_03.practical_english
+prerequisites:
+  - intermediate.unit_01.lesson_b
+  - intermediate.unit_01.practical_english
+  - intermediate.unit_02.lesson_b
+  - intermediate.unit_03.lesson_a
+  - intermediate.unit_03.lesson_b
+path: docs/intermediate/unit_03/practical_english.md
+tutor_protocol: governance/intermediate_unit_03_practical_english_protocol.md
+editorial_status: draft
+content_version: 0.1.0
