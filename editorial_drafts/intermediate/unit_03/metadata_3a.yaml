@@ -1,0 +1,109 @@
+{
+  "id": "intermediate.unit_03.lesson_a",
+  "source_lesson": "3A",
+  "title": "Which way should we travel?",
+  "source_verification": "source_index_confirmed",
+  "source_references": [
+    {
+      "type": "user_supplied_index",
+      "title": "English File Intermediate, fourth edition — contents",
+      "scope": "3A comparative and superlative choices, transport, sh/j/ch consonant contrasts and linking; topic scope only",
+      "verified_against_user_image": true,
+      "evidence_ref": "evidence:intermediate.unit_03.lesson_a:1"
+    }
+  ],
+  "grammar": [
+    {
+      "name": "choosing between comparatives and superlatives",
+      "origin": "source_index_confirmed"
+    },
+    {
+      "name": "comparison criterion, reference group, degree modifiers, equality and adverb forms",
+      "origin": "program_extension"
+    }
+  ],
+  "vocabulary": [
+    {
+      "name": "transport",
+      "origin": "source_index_confirmed"
+    },
+    {
+      "name": "journey and fare vocabulary, access questions and transport collocations",
+      "origin": "program_extension"
+    }
+  ],
+  "source_pronunciation": [
+    {
+      "name": "sh, j and ch consonant contrasts and linking",
+      "origin": "source_index_confirmed"
+    }
+  ],
+  "prerequisites": [
+    "pre_intermediate.unit_05.lesson_a",
+    "pre_intermediate.unit_05.lesson_b",
+    "intermediate.unit_01.lesson_b",
+    "intermediate.unit_02.lesson_a"
+  ],
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "writing",
+    "listening",
+    "speaking",
+    "pronunciation"
+  ],
+  "cefr": {
+    "target_band": null,
+    "alignment": "not_mapped",
+    "descriptor_reference": null
+  },
+  "objectives": [
+    {
+      "skill": "grammar",
+      "text": "Compare choices by explicit criteria and reference group using accurate comparative and superlative structures.",
+      "origin": "program_extension",
+      "verification": "provisional"
+    },
+    {
+      "skill": "vocabulary",
+      "text": "Use transport terminology and collocations to describe routes, fares, connections and access.",
+      "origin": "program_extension",
+      "verification": "provisional"
+    },
+    {
+      "skill": "writing",
+      "text": "Write a reasoned journey recommendation supported by clear comparisons and trade-offs.",
+      "origin": "program_extension",
+      "verification": "provisional"
+    }
+  ],
+  "oral_activities": [
+    {
+      "skill": "listening",
+      "outcome": "Identify and compare fictional routes, prices, times and changes from a new spoken exchange.",
+      "origin": "program_extension"
+    },
+    {
+      "skill": "speaking",
+      "outcome": "Negotiate a transport choice and adjust it to new priorities or constraints.",
+      "origin": "program_extension"
+    },
+    {
+      "skill": "pronunciation",
+      "outcome": "Practise sh/j/ch consonant contrasts and natural linking in actual spoken transport phrases.",
+      "origin": "program_extension"
+    }
+  ],
+  "writing_outcome": "Write a coherent conditional journey recommendation with comparison structures and clear evidence.",
+  "review_tags": [
+    "comparatives",
+    "superlatives",
+    "as_as",
+    "degree_modifiers",
+    "transport",
+    "consonant_contrasts",
+    "linking"
+  ],
+  "content_version": "0.1.0",
+  "editorial_status": "draft"
+}
