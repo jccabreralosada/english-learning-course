@@ -778,3 +778,6 @@ Both, neither, the same as, similar to, different from, unlike, whereas, look al
 
 ### Time, messages and questions
 *By noon* marks a deadline; *until noon* marks continuation. *Earlier* refers back from another point; *ago* normally counts back from now. [Study 12A](../pre_intermediate/unit_12/lesson_a.md). *How far* asks distance; *how long* asks duration or length; *how often* asks frequency. [Study 12C](../pre_intermediate/unit_12/lesson_c.md).
+
+### Cooking, personality, money and travel
+*Chop onions, simmer soup, a reliable colleague, a generous host, a refund, a receipt, a fare, a direct train, a connecting bus.* [1A](../intermediate/unit_01/lesson_a.md) · [1B](../intermediate/unit_01/lesson_b.md) · [2A](../intermediate/unit_02/lesson_a.md) · [3A](../intermediate/unit_03/lesson_a.md).
