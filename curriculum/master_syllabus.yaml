@@ -6817,6 +6817,152 @@ levels:
     - family and personality adjectives
     status: source_index_confirmed
     source_note: ''
+    lessons:
+    - id: intermediate.unit_01.lesson_a
+      source_lesson: 1A
+      title: What are we cooking today?
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Intermediate, fourth edition — contents
+        scope: 1A grammar, food and cooking, short and long vowel contrasts; topic scope only
+        verified_against_user_image: true
+        evidence_ref: evidence:intermediate.unit_01.lesson_a:1
+      grammar:
+      - name: present simple and continuous; action and non-action verbs
+        origin: source_index_confirmed
+      - name: time-frame contrasts, changing verb meanings and pragmatic exceptions
+        origin: program_extension
+      vocabulary:
+      - name: food and cooking
+        origin: source_index_confirmed
+      - name: preparation collocations, flavour, texture, quantities and everyday phrasal verbs
+        origin: program_extension
+      source_pronunciation:
+      - name: short and long vowel contrasts
+        origin: source_index_confirmed
+      prerequisites:
+      - pre_intermediate.unit_01.lesson_b
+      - pre_intermediate.unit_01.lesson_c
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Contrast usual routines, states, temporary actions and changing situations, choosing verb forms by meaning.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use cooking actions, quantities, flavours, textures and natural collocations in a familiar scenario.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a coherent message about meal routines and temporary changes, with a practical suggestion.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Recognise usual and temporary events in a new spoken kitchen situation and confirm details.
+        origin: program_extension
+      - skill: speaking
+        outcome: Negotiate a cooking plan, explain a routine and describe a current change with follow-up.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognise and practise meaningful short and long vowel contrasts using actual spoken models.
+        origin: program_extension
+      writing_outcome: Write a coherent meal-planning message contrasting general routines and temporary situations.
+      review_tags:
+      - present_simple
+      - present_continuous
+      - state_action_verbs
+      - food_and_cooking
+      - vowel_contrast
+      content_version: 0.1.0
+      editorial_status: in_review
+    - id: intermediate.unit_01.lesson_b
+      source_lesson: 1B
+      title: Let's get everyone together
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Intermediate, fourth edition — contents
+        scope: 1B future forms, family and personality adjectives, sentence and word stress; topic scope only
+        verified_against_user_image: true
+        evidence_ref: evidence:intermediate.unit_01.lesson_b:1
+      grammar:
+      - name: 'future forms: present continuous, be going to, will and won''t'
+        origin: source_index_confirmed
+      - name: pragmatic contrasts, schedule review, future time clauses, contingencies and might
+        origin: program_extension
+      vocabulary:
+      - name: family and personality adjectives
+        origin: source_index_confirmed
+      - name: relationship vocabulary, natural collocations and planning phrasal verbs
+        origin: program_extension
+      source_pronunciation:
+      - name: sentence stress and word stress
+        origin: source_index_confirmed
+      prerequisites:
+      - pre_intermediate.unit_03.lesson_a
+      - pre_intermediate.unit_03.lesson_b
+      - pre_intermediate.unit_06.lesson_a
+      - pre_intermediate.unit_06.lesson_b
+      - intermediate.unit_01.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Choose and explain future forms for arrangements, intentions, evidence, beliefs and commitments.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use respectful family and personality language with natural relationship and planning collocations.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a coherent message confirming an event, anticipating uncertainty and offering help.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Recognise arrangements, intentions, offers, changed details and uncertainties in a spoken plan.
+        origin: program_extension
+      - skill: speaking
+        outcome: Negotiate meeting logistics and describe people respectfully in a sustained interactive situation.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Use audible word stress and contrastive sentence prominence to make a plan intelligible.
+        origin: program_extension
+      writing_outcome: Write a clear invitation or planning message integrating future forms, relationship vocabulary and
+        a contingency.
+      review_tags:
+      - future_arrangements
+      - going_to
+      - will_wont
+      - future_time_clauses
+      - family
+      - personality
+      - word_stress
+      - sentence_stress
+      content_version: 0.1.0
+      editorial_status: in_review
   - number: 2
     grammar:
     - present perfect vs past simple
@@ -6826,6 +6972,155 @@ levels:
     - strong adjectives
     status: source_index_confirmed
     source_note: ''
+    lessons:
+    - id: intermediate.unit_02.lesson_a
+      source_lesson: 2A
+      title: Have you ever paid for something you didn't need?
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Intermediate, fourth edition — contents
+        scope: 2A present perfect and past simple, money, o and or sound topics; topic scope only
+        verified_against_user_image: true
+        evidence_ref: evidence:intermediate.unit_02.lesson_a:1
+      grammar:
+      - name: present perfect and past simple
+        origin: source_index_confirmed
+      - name: experience-to-event discourse, time-frame contrasts, current results and regional alternatives
+        origin: program_extension
+      vocabulary:
+      - name: money
+        origin: source_index_confirmed
+      - name: transaction roles, payment collocations, receipts, refunds and money phrasal verbs
+        origin: program_extension
+      source_pronunciation:
+      - name: o and or sound contrasts
+        origin: source_index_confirmed
+      prerequisites:
+      - pre_intermediate.unit_02.lesson_a
+      - pre_intermediate.unit_04.lesson_a
+      - pre_intermediate.unit_04.lesson_b
+      - intermediate.unit_01.lesson_b
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Choose present perfect or past simple according to experience, result, time frame and discourse purpose.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use money vocabulary and transaction collocations with clear agent, direction and payment method.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a coherent purchase account moving from current relevance to specific past details and next steps.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify transactions, completed events, payment details and unresolved issues in a new spoken exchange.
+        origin: program_extension
+      - skill: speaking
+        outcome: Discuss fictional spending experiences and follow up with specific past questions and polite clarification.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognise and practise o/or sound contrasts using actual audio and intelligible speech.
+        origin: program_extension
+      writing_outcome: Write an organised transaction-related message contrasting present relevance and completed past events.
+      review_tags:
+      - present_perfect
+      - past_simple
+      - open_closed_time
+      - money
+      - payment_collocations
+      - o_or_sounds
+      content_version: 0.1.0
+      editorial_status: in_review
+    - id: intermediate.unit_02.lesson_b
+      source_lesson: 2B
+      title: How long have you been working on it?
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Intermediate, fourth edition — contents
+        scope: 2B present perfect with for/since, present perfect continuous, strong adjectives and sentence stress; topic
+          scope only
+        verified_against_user_image: true
+        evidence_ref: evidence:intermediate.unit_02.lesson_b:1
+      grammar:
+      - name: present perfect with for and since; present perfect continuous
+        origin: source_index_confirmed
+      - name: state/activity, completed quantity versus duration, recent and repeated activity
+        origin: program_extension
+      vocabulary:
+      - name: strong adjectives
+        origin: source_index_confirmed
+      - name: intensifier combinations, participial adjectives and project collocations
+        origin: program_extension
+      source_pronunciation:
+      - name: sentence stress
+        origin: source_index_confirmed
+      prerequisites:
+      - pre_intermediate.unit_04.lesson_a
+      - pre_intermediate.unit_04.lesson_b
+      - pre_intermediate.unit_09.lesson_b
+      - intermediate.unit_01.lesson_a
+      - intermediate.unit_02.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Distinguish starting point from duration and choose simple or continuous perfect forms for state, result and
+          activity.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Select strong adjectives, intensifiers and project collocations according to degree and context.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a coherent project update distinguishing duration, completed outcomes and ongoing activity.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify starting points, duration, completed quantity and ongoing activity in a spoken update.
+        origin: program_extension
+      - skill: speaking
+        outcome: Discuss a fictional project through sustained dialogue, answer follow-up questions and explain reactions.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Use sentence prominence in actual audio to distinguish contrasted time periods, results and emotions.
+        origin: program_extension
+      writing_outcome: Write an organised progress update with accurate time perspective, results and suitable strong adjectives.
+      review_tags:
+      - present_perfect_continuous
+      - for_since
+      - duration
+      - state_action_verbs
+      - result_activity
+      - strong_adjectives
+      - sentence_stress
+      content_version: 0.1.0
+      editorial_status: in_review
   - number: 3
     grammar:
     - comparatives and superlatives
@@ -6835,6 +7130,156 @@ levels:
     - 'collocations: verbs/adjectives + prepositions'
     status: source_index_confirmed
     source_note: ''
+    lessons:
+    - id: intermediate.unit_03.lesson_a
+      source_lesson: 3A
+      title: Which way should we travel?
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Intermediate, fourth edition — contents
+        scope: 3A comparative and superlative choices, transport, sh/j/ch consonant contrasts and linking; topic scope only
+        verified_against_user_image: true
+        evidence_ref: evidence:intermediate.unit_03.lesson_a:1
+      grammar:
+      - name: choosing between comparatives and superlatives
+        origin: source_index_confirmed
+      - name: comparison criterion, reference group, degree modifiers, equality and adverb forms
+        origin: program_extension
+      vocabulary:
+      - name: transport
+        origin: source_index_confirmed
+      - name: journey and fare vocabulary, access questions and transport collocations
+        origin: program_extension
+      source_pronunciation:
+      - name: sh, j and ch consonant contrasts and linking
+        origin: source_index_confirmed
+      prerequisites:
+      - pre_intermediate.unit_05.lesson_a
+      - pre_intermediate.unit_05.lesson_b
+      - intermediate.unit_01.lesson_b
+      - intermediate.unit_02.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Compare choices by explicit criteria and reference group using accurate comparative and superlative structures.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use transport terminology and collocations to describe routes, fares, connections and access.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a reasoned journey recommendation supported by clear comparisons and trade-offs.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify and compare fictional routes, prices, times and changes from a new spoken exchange.
+        origin: program_extension
+      - skill: speaking
+        outcome: Negotiate a transport choice and adjust it to new priorities or constraints.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Practise sh/j/ch consonant contrasts and natural linking in actual spoken transport phrases.
+        origin: program_extension
+      writing_outcome: Write a coherent conditional journey recommendation with comparison structures and clear evidence.
+      review_tags:
+      - comparatives
+      - superlatives
+      - as_as
+      - degree_modifiers
+      - transport
+      - consonant_contrasts
+      - linking
+      content_version: 0.1.0
+      editorial_status: in_review
+    - id: intermediate.unit_03.lesson_b
+      source_lesson: 3B
+      title: What are we talking about?
+      source_verification: source_index_confirmed
+      source_references:
+      - type: user_supplied_index
+        title: English File Intermediate, fourth edition — contents
+        scope: 3B a/an, the and no article; verbs/adjectives with prepositions; weak vowel and two pronunciations of the;
+          topic scope only
+        verified_against_user_image: true
+        evidence_ref: evidence:intermediate.unit_03.lesson_b:1
+      grammar:
+      - name: 'articles: a/an, the and no article'
+        origin: source_index_confirmed
+      - name: countability, shared reference, institutional expressions and geographical patterns
+        origin: program_extension
+      vocabulary:
+      - name: verb and adjective + preposition collocations
+        origin: source_index_confirmed
+      - name: meaning contrasts, preposition complements and community project collocations
+        origin: program_extension
+      source_pronunciation:
+      - name: weak vowel (schwa) and two pronunciations of the
+        origin: source_index_confirmed
+      prerequisites:
+      - elementary.unit_02.lesson_a
+      - elementary.unit_09.lesson_a
+      - pre_intermediate.unit_05.lesson_c
+      - intermediate.unit_01.lesson_a
+      - intermediate.unit_03.lesson_a
+      skills:
+      - grammar
+      - vocabulary
+      - writing
+      - listening
+      - speaking
+      - pronunciation
+      cefr:
+        target_band: null
+        alignment: not_mapped
+        descriptor_reference: null
+      objectives:
+      - skill: grammar
+        text: Select a/an, the or zero article by countability, reference, sound and contextual meaning.
+        origin: program_extension
+        verification: provisional
+      - skill: vocabulary
+        text: Use verb/adjective plus preposition chunks and relevant meaning contrasts accurately.
+        origin: program_extension
+        verification: provisional
+      - skill: writing
+        text: Write a coherent announcement introducing and identifying referents and using natural collocations.
+        origin: program_extension
+        verification: provisional
+      oral_activities:
+      - skill: listening
+        outcome: Identify intended referents and contextual relationships in a new spoken community announcement.
+        origin: program_extension
+      - skill: speaking
+        outcome: Discuss responsibilities and interests, resolve unclear reference and sustain a conversation.
+        origin: program_extension
+      - skill: pronunciation
+        outcome: Recognise and practise weak article vowels and common pronunciations of the using actual audio.
+        origin: program_extension
+      writing_outcome: Write an organised community announcement with accurate article choices and verb/adjective preposition
+        collocations.
+      review_tags:
+      - articles
+      - countability
+      - definite_reference
+      - zero_article
+      - preposition_collocations
+      - weak_forms
+      - the_pronunciation
+      content_version: 0.1.0
+      editorial_status: in_review
   - number: 4
     grammar:
     - 'obligation and prohibition: have to, must, should'
@@ -6905,6 +7350,94 @@ levels:
   - after units 2, 4, 6, 8, 10
   practical_english:
   - after units 1, 3, 5, 7, 9
+  source_sections:
+  - after_unit: 1
+    type: practical_english
+    episode: 1
+    topic: reacting to what people say
+    page: null
+    grammar: null
+    vocabulary: null
+    pronunciation: null
+    source_topic_gaps:
+    - grammar
+    - vocabulary
+    - pronunciation
+    origin: source_index_confirmed
+    source_references:
+    - type: user_supplied_index
+      title: English File Intermediate, fourth edition — contents
+      scope: Episode 1 conversational function and placement; no separate grammar, vocabulary or pronunciation topic asserted.
+      verified_against_user_image: true
+      evidence_ref: evidence:intermediate.unit_01.practical_english:1
+    practice_scope_origin: program_extension
+    activity_id: intermediate.unit_01.practical_english
+    prerequisites:
+    - intermediate.unit_01.lesson_a
+    - intermediate.unit_01.lesson_b
+    path: docs/intermediate/unit_01/practical_english.md
+    tutor_protocol: governance/intermediate_unit_01_practical_english_protocol.md
+    editorial_status: in_review
+    content_version: 0.1.0
+  - after_unit: 2
+    type: revise_and_check
+    scope: 1&2
+    page: null
+    grammar: null
+    vocabulary: null
+    pronunciation: null
+    source_topic_gaps:
+    - grammar
+    - vocabulary
+    - pronunciation
+    origin: source_index_confirmed
+    source_references:
+    - type: user_supplied_index
+      title: English File Intermediate, fourth edition — contents
+      scope: Review of Units 1–2 and placement; separate grammar, vocabulary and pronunciation topic cells are not asserted.
+      verified_against_user_image: true
+      evidence_ref: evidence:intermediate.unit_02.revise_and_check:1
+    practice_scope_origin: program_extension
+    activity_id: intermediate.unit_02.revise_and_check
+    prerequisites:
+    - intermediate.unit_01.lesson_a
+    - intermediate.unit_01.lesson_b
+    - intermediate.unit_02.lesson_a
+    - intermediate.unit_02.lesson_b
+    path: docs/intermediate/unit_02/revise_and_check.md
+    tutor_protocol: governance/intermediate_unit_02_revise_and_check_protocol.md
+    editorial_status: in_review
+    content_version: 0.1.0
+  - after_unit: 3
+    type: practical_english
+    episode: 2
+    topic: giving opinions
+    page: null
+    grammar: null
+    vocabulary: null
+    pronunciation: null
+    source_topic_gaps:
+    - grammar
+    - vocabulary
+    - pronunciation
+    origin: source_index_confirmed
+    source_references:
+    - type: user_supplied_index
+      title: English File Intermediate, fourth edition — contents
+      scope: Episode 2 conversational function and placement; no separate grammar, vocabulary or pronunciation topic asserted.
+      verified_against_user_image: true
+      evidence_ref: evidence:intermediate.unit_03.practical_english:1
+    practice_scope_origin: program_extension
+    activity_id: intermediate.unit_03.practical_english
+    prerequisites:
+    - intermediate.unit_01.lesson_b
+    - intermediate.unit_02.lesson_b
+    - intermediate.unit_03.lesson_a
+    - intermediate.unit_03.lesson_b
+    path: docs/intermediate/unit_03/practical_english.md
+    tutor_protocol: governance/intermediate_unit_03_practical_english_protocol.md
+    editorial_status: in_review
+    content_version: 0.1.0
 - id: intermediate_plus
   name: Intermediate Plus
   sequence: 4
