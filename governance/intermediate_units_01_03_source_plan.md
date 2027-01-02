@@ -34,8 +34,8 @@ For each row, the public ID follows `evidence:intermediate.unit_01.lesson_a:1` w
 
 - [x] Confirm previous deployment and exact main revision; no concurrent open batch.
 - [x] Verify topic boundaries and sequence for all nine entries; preserve private evidence separately.
-- [ ] 1A: original lesson, metadata, ungraded practice/rationales, writing and tutor protocol.
-- [ ] 1B and Practical English 1: same academic and metadata checks.
+- [x] 1A: original editorial draft, metadata, 15 mixed exercises plus 8 vocabulary practice items, writing and tutor protocol; final integration/QA pending.
+- [x] 1B and Practical English 1: original editorial drafts, proposed metadata and tutor protocols. 1B includes 18 grammar and 10 vocabulary items; PE1 includes 16 formative conversation items. Final integration/QA pending.
 - [ ] 2A, 2B and Revise and Check 1–2: same checks, cumulative retrieval.
 - [ ] 3A, 3B and Practical English 2: same checks.
 - [ ] Validate prerequisites, IDs, public evidence references, metadata and oral protocol index.
@@ -45,5 +45,9 @@ For each row, the public ID follows `evidence:intermediate.unit_01.lesson_a:1` w
 - [ ] UX desktop/mobile light/dark for every new page; check readability, overflow and contrast.
 - [ ] Only after all nine are complete, synchronize published metadata and mark ready; exact-head Actions green and mergeable before expected-SHA squash merge.
 - [ ] Verify Pages workflow and all live URLs including content before opening the next batch.
+
+## Continuity checkpoint
+
+Unit 1 now has three draft learner activities with corresponding metadata and tutor protocol drafts under `editorial_drafts/intermediate/unit_01/`. Continue with Unit 2A, then 2B and Revise and Check 1–2, using the same evidence and editorial gates. The draft files are not registered in the live course, and all academic integration, navigation, accessibility and exact-head release checks remain open. No published state change is authorised until the full batch passes.
 
 Do not alter official assessment criteria, personal progress, publication state or site structure during draft authoring.
