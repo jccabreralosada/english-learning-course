@@ -51,3 +51,7 @@ For each row, the public ID follows `evidence:intermediate.unit_01.lesson_a:1` w
 Units 1–3 now have all nine editorial draft activities, metadata and tutor protocols under `editorial_drafts/intermediate/unit_01/`, `unit_02/` and `unit_03/`. Next: integrate all nine into the actual learner site with draft status, validate the syllabus, metadata, prerequisites and tutor index, add Quick Reference and navigation links, then audit the complete rendered candidate in both themes and viewports. Do not open a new batch. Only synchronize published status after the full review and release gates pass. The draft files are not registered in the live course, and all academic integration, navigation, accessibility and exact-head release checks remain open. No published state change is authorised until the full batch passes.
 
 Do not alter official assessment criteria, personal progress, publication state or site structure during draft authoring.
+
+## Integration candidate
+
+All nine learner pages and their exact-ID tutor operations prepared with in-review metadata, study route, prerequisites and reference extensions. PE1 is linked as companion practice rather than a formal prerequisite because the existing supplementary validator requires main lesson IDs. Academic review, strict build, full tests, browser checks and release verification remain mandatory.
