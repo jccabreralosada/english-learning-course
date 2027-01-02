@@ -38,8 +38,8 @@ For each row, the public ID follows `evidence:intermediate.unit_01.lesson_a:1` w
 - [x] 1B and Practical English 1: original editorial drafts, proposed metadata and tutor protocols. 1B includes 18 grammar and 10 vocabulary items; PE1 includes 16 formative conversation items. Final integration/QA pending.
 - [x] 2A, 2B and Revise and Check 1–2: original editorial drafts, proposed metadata and exact-ID tutor protocols; 2A and 2B each include 18 grammar and 10 vocabulary items; review includes 30 retrieval items plus integrated Writing. Final integration/QA pending.
 - [x] 3A, 3B and Practical English 2: original editorial drafts, proposed metadata and exact-ID tutor protocols. 3A and 3B each include 18 grammar and 10 vocabulary items; PE2 includes 18 formative dialogue items. Final integration/QA pending.
-- [ ] Validate prerequisites, IDs, public evidence references, metadata and oral protocol index.
-- [ ] Update Quick Reference progressively, Home, Curriculum, level navigation and next/previous links.
+- [x] Register and locally check prerequisites, IDs, metadata and oral protocol index; full repository validation remains pending.
+- [x] Update Quick Reference progressively, Home, Curriculum, level navigation and next/previous links.
 - [ ] Review semantic accuracy, Spanish-speaker errors, accepted alternatives, writing checklists, original purposeful visuals and alt text.
 - [ ] Validate all existing and new tests, validate_course.py, release gate, strict MkDocs, internal links/anchors.
 - [ ] UX desktop/mobile light/dark for every new page; check readability, overflow and contrast.
@@ -48,9 +48,10 @@ For each row, the public ID follows `evidence:intermediate.unit_01.lesson_a:1` w
 
 ## Continuity checkpoint
 
-Units 1–3 now have all nine editorial draft activities, metadata and tutor protocols under `editorial_drafts/intermediate/unit_01/`, `unit_02/` and `unit_03/`. Next: integrate all nine into the actual learner site with draft status, validate the syllabus, metadata, prerequisites and tutor index, add Quick Reference and navigation links, then audit the complete rendered candidate in both themes and viewports. Do not open a new batch. Only synchronize published status after the full review and release gates pass. The draft files are not registered in the live course, and all academic integration, navigation, accessibility and exact-head release checks remain open. No published state change is authorised until the full batch passes.
+The nine learner pages, six tutor-operation files (nine exact IDs), syllabus records, navigation and Quick Reference updates are now committed on the feature branch. All new records and page front matter use in-review status. The earlier editorial drafts remain for traceability. The preceding published site is unchanged.
 
-Do not alter official assessment criteria, personal progress, publication state or site structure during draft authoring.
+Local checks passed: all six main lesson JSON-schema records, nine metadata and prerequisite matches, exact tutor headings and three oral skills, new learner-page links against the navigation route set, and all three UX-coverage unit tests. These were checks of the integrated candidate, not a complete repository build or rendered UX audit. Inspect Actions for the exact latest commit, including all validation and browser workflows. Do not merge or begin another batch before academic review, all links/anchors and full browser QA, published-status synchronization and successful release workflow.
+
 
 ## Integration candidate
 
