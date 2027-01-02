@@ -47,6 +47,12 @@ The English Learning Program tutor must retrieve the approved main revision at t
    For pre_intermediate.unit_11.practical_english use [pre_intermediate_unit_11_practical_english_protocol.md](pre_intermediate_unit_11_practical_english_protocol.md), matching the exact activity ID.
    For Pre-intermediate 12A–C use [pre_intermediate_unit_12_tutor_protocol.md](pre_intermediate_unit_12_tutor_protocol.md), exact sections pre_intermediate.unit_12.lesson_a, pre_intermediate.unit_12.lesson_b and pre_intermediate.unit_12.lesson_c.
    For pre_intermediate.unit_12.revise_and_check use [pre_intermediate_unit_12_revise_and_check_protocol.md](pre_intermediate_unit_12_revise_and_check_protocol.md), matching the exact activity ID.
+   For Intermediate 1A–B use [intermediate_unit_01_tutor_protocol.md](intermediate_unit_01_tutor_protocol.md), exact sections intermediate.unit_01.lesson_a and intermediate.unit_01.lesson_b.
+   For intermediate.unit_01.practical_english use [intermediate_unit_01_practical_english_protocol.md](intermediate_unit_01_practical_english_protocol.md), matching the exact activity ID.
+   For Intermediate 2A–B use [intermediate_unit_02_tutor_protocol.md](intermediate_unit_02_tutor_protocol.md), exact sections intermediate.unit_02.lesson_a and intermediate.unit_02.lesson_b.
+   For intermediate.unit_02.revise_and_check use [intermediate_unit_02_revise_and_check_protocol.md](intermediate_unit_02_revise_and_check_protocol.md), matching the exact activity ID.
+   For Intermediate 3A–B use [intermediate_unit_03_tutor_protocol.md](intermediate_unit_03_tutor_protocol.md), exact sections intermediate.unit_03.lesson_a and intermediate.unit_03.lesson_b.
+   For intermediate.unit_03.practical_english use [intermediate_unit_03_practical_english_protocol.md](intermediate_unit_03_practical_english_protocol.md), matching the exact activity ID.
 4. Find the exact second-level heading matching the identifier; use only that section until the next second-level heading. Combine it with the public page and general pedagogical guidelines. If the file or heading is missing or inaccessible, disclose the limitation and use only verified public learning objectives. Do not fabricate assessments or evidence.
 5. This is a documented read-only interface, not a guarantee of automatic configuration of the separate ChatGPT project. Private assessment rubrics and progress remain separate.
 
