@@ -43,6 +43,8 @@ The two columns use different ways of presenting time. A temporary activity need
 
 After *does/doesn't*, use the base form: *Does Omar make lunch?* not *Does Omar makes lunch?* The verb *be* is exceptional in the simple form: *Is the kitchen open?* not *Does the kitchen be open?*
 
+Frequency adverbs usually go before the main verb (*we often cook together*) but after simple *be* (*the kitchen is usually busy*). In questions, they normally follow the subject (*Do you often cook?*). With a continuous form, *always* commonly follows the auxiliary (*She's always leaving the fridge open*).
+
 Spelling: *mix → mixes/mixing; carry → carries/carrying; make → makes/making; cut → cuts/cutting; lie → lies/lying*. Double a final consonant in common short stressed patterns such as *chop/chopping*; do not double it in *open/opening*.
 
 ### Actions, states and changes of meaning
@@ -95,7 +97,7 @@ A continuous form is not automatically wrong with a verb that often describes a 
 | slice a loaf | cut into flat pieces / cortar en rebanadas | Slice the loaf before serving. |
 | grate cheese | cut into tiny strips / rallar | Grate a little cheese over the pasta. |
 | stir the sauce | move around with a spoon / remover | Stir the sauce gently. |
-| simmer a soup | cook gently below a strong boil / cocinar a fuego lento | Let the soup simmer for ten minutes. |
+| simmer the soup | cook gently below a strong boil / cocinar a fuego lento | Let the soup simmer for ten minutes. |
 | roast vegetables | cook with dry heat / asar | We're roasting vegetables today. |
 | bake bread | cook in an oven / hornear | They bake bread twice a week. |
 | rinse the beans | wash briefly with water / enjuagar | Rinse the beans before adding them. |
@@ -153,6 +155,30 @@ Complete the tasks, then compare with the explanations. In open tasks, other mea
 13. The simple form frames work there as routine or current general situation. The continuous frames it as temporary or ongoing around now. Context may support either.
 14. Example: *I usually make pancakes on Sunday, but this week I'm making fruit salad instead.* Accept any logical contrast and correct forms.
 15. Example: *We have a small oven, and we're having lunch outside today.* Accept other natural possession/activity combinations.
+
+## Vocabulary practice — from ingredients to instructions
+
+Use the most natural expression. Explain your choice before checking.
+
+1. You want thin, flat pieces of cucumber. Do you *grate*, *slice* or *stir* it?
+2. Choose a quantity: *a pinch of salt / a loaf of salt*.
+3. Describe bread with a firm, crunchy crust and vegetables that are easy to chew. Use two texture adjectives.
+4. The soup has very little flavour. Suggest one way to improve it using *bland* and *season*.
+5. There is only a little rice left. Complete: *We're running ___ of rice.*
+6. Replace *the leftovers* with a pronoun: *Please heat up the leftovers.*
+7. Rewrite the instruction to make it precise: *Cook the soup gently without a strong boil.*
+8. Write a two-step food preparation instruction using two different cooking verbs and one quantity expression.
+
+### Vocabulary answers
+
+1. *Slice it* — flat pieces; *grate* makes small strips, *stir* mixes.
+2. *A pinch of salt* — a small amount; *a loaf* is a shape of bread.
+3. *Crispy bread and tender vegetables.* *Crunchy crust* is also natural; the adjectives refer to different texture qualities.
+4. *The soup is bland. Season it with a little pepper.* Other suitable seasonings are welcome.
+5. *out* — *run out of* means exhaust a supply; the continuous signals that it is nearly exhausted in this context.
+6. *Please heat them up.* Pronoun goes between heat and up.
+7. *Let the soup simmer.* *Simmer the soup gently* also works.
+8. Example: *Slice two tomatoes. Stir a pinch of salt into the dressing.* Accept instructions that fit the actions and ingredients.
 
 ## Writing workshop
 
