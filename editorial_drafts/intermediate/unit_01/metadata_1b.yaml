@@ -1,0 +1,111 @@
+{
+  "id": "intermediate.unit_01.lesson_b",
+  "source_lesson": "1B",
+  "title": "Let's get everyone together",
+  "source_verification": "source_index_confirmed",
+  "source_references": [
+    {
+      "type": "user_supplied_index",
+      "title": "English File Intermediate, fourth edition — contents",
+      "scope": "1B future forms, family and personality adjectives, sentence and word stress; topic scope only",
+      "verified_against_user_image": true,
+      "evidence_ref": "evidence:intermediate.unit_01.lesson_b:1"
+    }
+  ],
+  "grammar": [
+    {
+      "name": "future forms: present continuous, be going to, will and won't",
+      "origin": "source_index_confirmed"
+    },
+    {
+      "name": "pragmatic contrasts, schedule review, future time clauses, contingencies and might",
+      "origin": "program_extension"
+    }
+  ],
+  "vocabulary": [
+    {
+      "name": "family and personality adjectives",
+      "origin": "source_index_confirmed"
+    },
+    {
+      "name": "relationship vocabulary, natural collocations and planning phrasal verbs",
+      "origin": "program_extension"
+    }
+  ],
+  "source_pronunciation": [
+    {
+      "name": "sentence stress and word stress",
+      "origin": "source_index_confirmed"
+    }
+  ],
+  "prerequisites": [
+    "pre_intermediate.unit_03.lesson_a",
+    "pre_intermediate.unit_03.lesson_b",
+    "pre_intermediate.unit_06.lesson_a",
+    "pre_intermediate.unit_06.lesson_b",
+    "intermediate.unit_01.lesson_a"
+  ],
+  "skills": [
+    "grammar",
+    "vocabulary",
+    "writing",
+    "listening",
+    "speaking",
+    "pronunciation"
+  ],
+  "cefr": {
+    "target_band": null,
+    "alignment": "not_mapped",
+    "descriptor_reference": null
+  },
+  "objectives": [
+    {
+      "skill": "grammar",
+      "text": "Choose and explain future forms for arrangements, intentions, evidence, beliefs and commitments.",
+      "origin": "program_extension",
+      "verification": "provisional"
+    },
+    {
+      "skill": "vocabulary",
+      "text": "Use respectful family and personality language with natural relationship and planning collocations.",
+      "origin": "program_extension",
+      "verification": "provisional"
+    },
+    {
+      "skill": "writing",
+      "text": "Write a coherent message confirming an event, anticipating uncertainty and offering help.",
+      "origin": "program_extension",
+      "verification": "provisional"
+    }
+  ],
+  "oral_activities": [
+    {
+      "skill": "listening",
+      "outcome": "Recognise arrangements, intentions, offers, changed details and uncertainties in a spoken plan.",
+      "origin": "program_extension"
+    },
+    {
+      "skill": "speaking",
+      "outcome": "Negotiate meeting logistics and describe people respectfully in a sustained interactive situation.",
+      "origin": "program_extension"
+    },
+    {
+      "skill": "pronunciation",
+      "outcome": "Use audible word stress and contrastive sentence prominence to make a plan intelligible.",
+      "origin": "program_extension"
+    }
+  ],
+  "writing_outcome": "Write a clear invitation or planning message integrating future forms, relationship vocabulary and a contingency.",
+  "review_tags": [
+    "future_arrangements",
+    "going_to",
+    "will_wont",
+    "future_time_clauses",
+    "family",
+    "personality",
+    "word_stress",
+    "sentence_stress"
+  ],
+  "content_version": "0.1.0",
+  "editorial_status": "draft"
+}
