@@ -470,3 +470,6 @@ Share an interest in, have a lot in common, have similar taste in music, agree w
 
 ### Calls and records
 *Take a message, return a call, confirm a number, leave a voicemail, miss a deadline, meet a deadline, pass on a message.* [Practical English 6](../pre_intermediate/unit_11/practical_english.md) · [12A](../pre_intermediate/unit_12/lesson_a.md) · [12B](../pre_intermediate/unit_12/lesson_b.md).
+
+### Intermediate collocations
+*Pay for a meal; spend money on travel; borrow from a friend; lend money to a friend; interested in art; responsible for a task; depend on the weather.* Learn the preposition as part of the phrase. [2A](../intermediate/unit_02/lesson_a.md) · [3B](../intermediate/unit_03/lesson_b.md).
